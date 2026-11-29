@@ -119,7 +119,7 @@ function render(entry, sectionKey) {
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead">
-    <a class="wordmark" href="/"><img src="/brand/logo-badge-68.webp" width="34" height="34" alt="The ARCHV monogram" /><span class="wordmark__the">THE</span><span class="wordmark__archv">ARCHV</span></a>
+    <a class="wordmark" href="/"><img class="wordmark__lockup" src="/brand/archv-horizontal-on-light.svg" width="176" height="32" alt="The ARCHV" /></a>
     <nav class="masthead__actions" aria-label="Primary">
       <a class="btn btn--ghost" href="https://instagram.com/thearchvfc" target="_blank" rel="noopener noreferrer">Follow</a>
       <a class="btn btn--gold" href="${APP_STORE_URL}">Download the app</a>

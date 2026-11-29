@@ -100,7 +100,8 @@
       color: var(--cream);
       line-height: 1;
     }
-    .wordmark .dot { color: var(--gold); }
+    /* The horizontal lockup (identity approved 29 Nov 2026), sized by height. */
+    .wordmark__lockup { display: block; width: auto; height: clamp(36px, 10vw, 48px); max-width: none; }
 
     .tagline {
       margin-top: 14px;
@@ -254,7 +255,7 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <main class="hub" id="main">
-    <h1 class="wordmark">The ARCHV<span class="dot">.</span></h1>
+    <h1 class="wordmark"><img class="wordmark__lockup" src="/brand/archv-horizontal-on-light.svg" width="264" height="48" alt="The ARCHV" /></h1>
     <p class="tagline">Sport drawn down to the moment that decided it.</p>
 
     <!-- The app download, first thing under the title, in the slot the Dispatch email form held

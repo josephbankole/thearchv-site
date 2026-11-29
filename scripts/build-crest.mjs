@@ -1,34 +1,30 @@
-/* Build every crest-derived asset the site serves, from the one committed monogram SVG.
+/* Build every brand asset the site serves, from the committed identity masters.
  *
- * Run it with `npm run crest`; it also runs first in `npm run build`, so a crest asset can
- * never drift from its source. Before this existed, `scripts/brand-assets.mjs` built the two
- * logo-badge files and NOTHING generated the five crest-badge files or any favicon: those were
- * made by hand, off-repo, and a brand change meant redoing that by hand. That gap is closed —
- * after this script, no crest asset exists that a script cannot regenerate.
+ * Run it with `npm run crest`; it also runs first in `npm run build`, so a brand asset can never
+ * drift from its source. No brand file in public/ is made by hand: edit the masters and re-run.
  *
- * SOURCE OF TRUTH: scripts/brand/crest-monogram-{light,ink}.svg
- *   Option 02, the monogram (founder pick, 2026-08-09): one Anton A at full field height, its
- *   crossbar overprinted by an accent rule, the name moved out to the ring. Type is outlined,
- *   not live, so nothing depends on Anton being installed. The two files are the same geometry
- *   in the two colourways the brief designed: `light` is ink marks for white grounds, `ink` is
- *   paper marks on the #1E223D ground. Both are needed. On the ink ground the wordmark's
- *   THE/ARCHV colour split cannot clear AA, which is why the dark colourway exists as its own
- *   drawing rather than as a filter over the light one.
+ * SOURCE OF TRUTH: scripts/brand/identity-2026-11-29/*.svg
+ *   The identity the founder approved on 29 November 2026: a bar beside THE over ARCHV (stacked),
+ *   one line with a small raised THE (horizontal, for headers), and the bar and A (monogram).
+ *   Copied unchanged from brand/identity-2026-11-29/v2/deliver/svg/, where build_identity.py
+ *   makes them with outlined type, so nothing here depends on a font being installed. Never
+ *   redraw the mark here: if a size or colourway is missing, make it in the kit and copy it in.
+ *   The previous disc monogram is archived in scripts/brand/_superseded/.
  *
- * Every element in both sources carries a `data-crest` role, and that is the whole mechanism
- * here. Two variants are cut from the same drawing by keeping or dropping roles:
+ * COLOURWAYS: on-light is ink and red, for the paper ground every page family uses. on-dark is
+ *   cream and yellow, for the two surfaces that are dark by design (the infogram story cards and
+ *   the /lab/ landing page, both through the crest-badge-ink files).
  *
- *   full     everything. For 192px and up, where the ring type is legible.
- *   compact  ground, disc, accent ring, letter, crossbar. No ring type, no dots, no keyline.
- *            For 180px and down. The ring type stops being legible around 120px and the 2.5px
- *            keyline is a sixteenth of a pixel at favicon scale, so at small sizes they are not
- *            detail, they are grey. A seal is allowed to carry two amounts of information at
- *            two sizes; dropping them is the reason the mark still reads at 16px.
- *
- * GROUND: the `ground` role is the full-bleed square behind the disc. Dropped, the asset is a
- * disc on transparency, which is what every in-page crest wants so it sits on white or on the
- * sunken grey without a visible corner. Kept, the asset is an opaque square, which is what the
- * favicons and apple-touch-icon want: iOS composites a transparent touch icon onto black.
+ * WHAT IT WRITES
+ *   public/brand/archv-*.svg      the lockups the pages draw (masthead, footer), served as files
+ *   public/favicon.{svg,ico,png}  the red tile with the yellow stripe and the cream A
+ *   public/apple-touch-icon.png   the same tile at 180, opaque (iOS puts a transparent icon on black)
+ *   public/brand/archv-icon-{192,512}.png and public/site.webmanifest
+ *   public/brand/archv-logo-512.png  the Organization logo in the JSON-LD (opaque square tile)
+ *   LEGACY NAMES (crest-badge*, logo-badge*): the old monogram's file names, kept because pages
+ *   outside this repo and old shares link them. They now carry the new monogram (bar and A,
+ *   padded so a circle crop keeps it whole with one bar width of clear space), so nothing anywhere
+ *   shows the old mark.
  */
 import sharp from "sharp";
 import { mkdir, writeFile } from "node:fs/promises";
@@ -42,38 +38,36 @@ const SRC = join(__dirname, "brand");
 const PUBLIC = join(ROOT, "public");
 const BRAND = join(PUBLIC, "brand");
 
-const SOURCES = {
-  light: readFileSync(join(SRC, "crest-monogram-light.svg"), "utf8"),
-  ink: readFileSync(join(SRC, "crest-monogram-ink.svg"), "utf8"),
-};
+const KIT = join(SRC, "identity-2026-11-29");
+const master = (name) => readFileSync(join(KIT, `${name}.svg`), "utf8");
 
-const FULL = new Set(["ground", "disc", "keyline", "ring", "ringtype", "dot", "letter", "bar"]);
-const COMPACT = new Set(["ground", "disc", "ring", "letter", "bar"]);
+/** Give a master an explicit pixel size so sharp rasterises at that size, not at viewBox units. */
+function sized(svg, w, h) {
+  return svg.replace(/^<svg /, `<svg width="${w}" height="${h}" `);
+}
 
-/** Cut a variant out of a source drawing. `keep` is the role set; `ground:false` drops the square. */
-function variant(svg, { keep = FULL, ground = false, size = null } = {}) {
-  const out = svg
-    .split("\n")
-    .filter((line) => {
-      const m = line.match(/data-crest="([a-z]+)"/);
-      if (!m) return true;
-      const role = m[1];
-      if (role === "ground") return ground;
-      return keep.has(role);
-    })
-    .join("\n");
-  if (!out.includes('data-crest="letter"')) throw new Error("crest variant lost the letter");
-  // Rasterise at native resolution rather than letting sharp scale a 512px render.
-  return size ? out.replace(/width="512" height="512"/, `width="${size}" height="${size}"`) : out;
+/** Pad a lockup's viewBox to a square with `pad` viewBox units of clear space on every side.
+    Only the viewBox changes; the drawing is the master's own. With `round`, the square is big
+    enough that the circle inscribed in it still holds the whole mark plus the clear space: the
+    old crest was a disc, and the places that show these files (the author fallback portrait, the
+    infogram cards, the /lab/ reveal) crop them to a circle. */
+function square(svg, pad, { round = false } = {}) {
+  const m = svg.match(/viewBox="([-\d.]+) ([-\d.]+) ([-\d.]+) ([-\d.]+)"/);
+  if (!m) throw new Error("master has no viewBox");
+  let [x, y, w, h] = m.slice(1).map(Number);
+  x -= pad; y -= pad; w += 2 * pad; h += 2 * pad;
+  const S = round ? Math.hypot(w - 2 * pad, h - 2 * pad) + 2 * pad : Math.max(w, h);
+  x -= (S - w) / 2; y -= (S - h) / 2;
+  return svg.replace(m[0], `viewBox="${x.toFixed(1)} ${y.toFixed(1)} ${S.toFixed(1)} ${S.toFixed(1)}"`);
 }
 
 async function png(svg, size, path) {
-  await sharp(Buffer.from(svg)).png({ compressionLevel: 9 }).toFile(path);
+  await sharp(Buffer.from(sized(svg, size, size))).png({ compressionLevel: 9 }).toFile(path);
   return `${path.replace(ROOT + "/", "")} (${size}px)`;
 }
 
 async function webp(svg, size, path) {
-  await sharp(Buffer.from(svg)).webp({ quality: 92, alphaQuality: 100 }).toFile(path);
+  await sharp(Buffer.from(sized(svg, size, size))).webp({ quality: 92, alphaQuality: 100 }).toFile(path);
   return `${path.replace(ROOT + "/", "")} (${size}px)`;
 }
 
@@ -104,70 +98,77 @@ function ico(images) {
 await mkdir(BRAND, { recursive: true });
 const wrote = [];
 
-/* ---------- in-page crests: light colourway, disc on transparency ---------- */
-// crest-badge* are the site's crest. Filenames and sizes are held to what shipped before so no
-// cached or external reference 404s; crest-badge@512.png was a 797px hand render and is now a
-// true 512, which nothing measures against (every consumer sizes it in CSS).
-for (const [name, size, fmt] of [
-  ["crest-badge.png", 512, png],
-  ["crest-badge@192.png", 192, png],
-  ["crest-badge@512.png", 512, png],
-  ["crest-badge-216.webp", 216, webp],
-  ["crest-badge-400.webp", 400, webp],
+/* ---------- lockups the pages draw, as SVG files (crisp at any pixel ratio) ---------- */
+for (const name of [
+  "archv-horizontal-on-light", // every masthead on the paper ground
+  "archv-horizontal-on-dark", // for a dark or red surface
+  "archv-stacked-on-light", // the front-page footer
+  "archv-stacked-on-dark",
 ]) {
-  wrote.push(await fmt(variant(SOURCES.light, { size }), size, join(BRAND, name)));
+  await writeFile(join(BRAND, `${name}.svg`), master(name) + "\n");
+  wrote.push(`public/brand/${name}.svg (vector)`);
 }
 
-// logo-badge.png is the masthead lockup mark. logo-badge@192.png is the Organization `logo` in
-// the JSON-LD on seven page families, which Google reads, so that one keeps an opaque white
-// ground rather than shipping a transparent square to a consumer that may composite on anything.
-wrote.push(await png(variant(SOURCES.light, { size: 512 }), 512, join(BRAND, "logo-badge.png")));
-// The masthead draws the mark at 34px, so the page shell and the content.css pages load this 68px
-// (2x) WebP instead of the 512px PNG: about 41 KB down to a couple, on nearly every page
-// (2026-10-12). Same full variant as logo-badge.png so the masthead looks exactly as it did.
-// logo-badge.png stays for anything outside that still links it.
-wrote.push(await webp(variant(SOURCES.light, { size: 68 }), 68, join(BRAND, "logo-badge-68.webp")));
-wrote.push(
-  await png(variant(SOURCES.light, { ground: true, size: 192 }), 192, join(BRAND, "logo-badge@192.png")),
-);
-
-/* ---------- ink colourway, for the two surfaces that are still dark by design ---------- */
-// The infogram story cards are a founder-approved navy poster format and the lab landing page
-// declares its own dark :root. Both used to read crest-badge@512/@192, which are now light, so
-// they get their own named files instead of the family carrying two colourways under one name.
-for (const [name, size] of [
-  ["crest-badge-ink@512.png", 512],
-  ["crest-badge-ink@192.png", 192],
-]) {
-  wrote.push(await png(variant(SOURCES.ink, { size }), size, join(BRAND, name)));
-}
-
-/* ---------- favicons: ink colourway, compact, opaque square ---------- */
-const faviconSvg = variant(SOURCES.ink, { keep: COMPACT, ground: true });
-await writeFile(join(PUBLIC, "favicon.svg"), faviconSvg + "\n");
-wrote.push("public/favicon.svg (vector, compact)");
-
-wrote.push(
-  await png(variant(SOURCES.ink, { keep: COMPACT, ground: true, size: 96 }), 96, join(PUBLIC, "favicon.png")),
-);
-wrote.push(
-  await png(
-    variant(SOURCES.ink, { keep: COMPACT, ground: true, size: 180 }),
-    180,
-    join(PUBLIC, "apple-touch-icon.png"),
-  ),
-);
+/* ---------- the tile: favicons, touch icon, manifest icons, Organization logo ---------- */
+const tile = master("archv-favicon");
+await writeFile(join(PUBLIC, "favicon.svg"), tile + "\n");
+wrote.push("public/favicon.svg (vector)");
+wrote.push(await png(tile, 96, join(PUBLIC, "favicon.png")));
+wrote.push(await png(tile, 180, join(PUBLIC, "apple-touch-icon.png")));
+wrote.push(await png(tile, 192, join(BRAND, "archv-icon-192.png")));
+wrote.push(await png(tile, 512, join(BRAND, "archv-icon-512.png")));
+// Organization `logo` in the JSON-LD on every page family. Google reads it; an opaque square is
+// safe on whatever it is composited onto.
+wrote.push(await png(tile, 512, join(BRAND, "archv-logo-512.png")));
 
 const icoSizes = [16, 32, 48];
 const icoImages = [];
 for (const size of icoSizes) {
-  const data = await sharp(Buffer.from(variant(SOURCES.ink, { keep: COMPACT, ground: true, size })))
-    .png({ compressionLevel: 9 })
-    .toBuffer();
+  const data = await sharp(Buffer.from(sized(tile, size, size))).png({ compressionLevel: 9 }).toBuffer();
   icoImages.push({ size, data });
 }
 await writeFile(join(PUBLIC, "favicon.ico"), ico(icoImages));
 wrote.push(`public/favicon.ico (${icoSizes.join("/")}px)`);
 
+const manifest = {
+  name: "The ARCHV",
+  short_name: "The ARCHV",
+  start_url: "/",
+  background_color: "#F4F1EA",
+  theme_color: "#F4F1EA",
+  icons: [
+    { src: "/brand/archv-icon-192.png", sizes: "192x192", type: "image/png" },
+    { src: "/brand/archv-icon-512.png", sizes: "512x512", type: "image/png" },
+  ],
+};
+await writeFile(join(PUBLIC, "site.webmanifest"), JSON.stringify(manifest, null, 2) + "\n");
+wrote.push("public/site.webmanifest");
+
+/* ---------- legacy file names, now carrying the new monogram ---------- */
+// Clear space of one bar width (96 viewBox units in the monogram master) on every side.
+const BAR = 96;
+const monoLight = square(master("archv-monogram-on-light"), BAR, { round: true });
+const monoDark = square(master("archv-monogram-on-dark"), BAR, { round: true });
+for (const [name, size, fmt] of [
+  ["crest-badge.png", 512, png],
+  ["crest-badge@192.png", 192, png],
+  ["crest-badge@512.png", 512, png],
+  ["crest-badge-216.webp", 216, webp],
+  ["crest-badge-400.webp", 400, webp], // the author page's fallback portrait
+  ["logo-badge.png", 512, png],
+  ["logo-badge-68.webp", 68, webp],
+]) {
+  wrote.push(await fmt(monoLight, size, join(BRAND, name)));
+}
+// Dark surfaces by design: the infogram story cards and the /lab/ landing page.
+for (const [name, size] of [
+  ["crest-badge-ink@512.png", 512],
+  ["crest-badge-ink@192.png", 192],
+]) {
+  wrote.push(await png(monoDark, size, join(BRAND, name)));
+}
+// Was the Organization logo before archv-logo-512.png; kept opaque for any outside link to it.
+wrote.push(await png(tile, 192, join(BRAND, "logo-badge@192.png")));
+
 for (const line of wrote) console.log("✓ " + line);
-console.log(`✓ crest: ${wrote.length} assets from scripts/brand/crest-monogram-{light,ink}.svg`);
+console.log(`✓ brand: ${wrote.length} assets from scripts/brand/identity-2026-11-29/`);

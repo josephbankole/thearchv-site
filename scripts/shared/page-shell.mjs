@@ -92,7 +92,7 @@ export const ORG_NODE = {
   foundingDate: "2026",
   description:
     "An independent illustrated sports publication: a daily football desk, question pages on the NFL, Formula 1, tennis, golf and basketball, and long reads on the systems behind the games. Every desk entry names its sources, and every player image is our own illustration or a credited free-licence photograph.",
-  logo: { "@type": "ImageObject", url: `${SITE}/brand/logo-badge@192.png`, width: 192, height: 192 },
+  logo: { "@type": "ImageObject", url: `${SITE}/brand/archv-logo-512.png`, width: 512, height: 512 },
   image: `${SITE}/og.jpg`,
   founder: PERSON_REF,
   publishingPrinciples: `${SITE}/about/#standards`,
@@ -632,7 +632,7 @@ export function masthead(currentSportKey = DEFAULT_SPORT) {
   return `<a class="skip" href="#main">Skip to content</a>
   ${marginArt(currentSportKey)}
   <header class="masthead">
-    <a class="wordmark" href="/"><img src="/brand/logo-badge-68.webp" width="34" height="34" alt="The ARCHV monogram" /><span class="wordmark__the">THE</span><span class="wordmark__archv">ARCHV</span></a>
+    <a class="wordmark" href="/"><img class="wordmark__lockup" src="/brand/archv-horizontal-on-light.svg" width="176" height="32" alt="The ARCHV" /></a>
     <div class="masthead__actions">
       <a class="masthead__search" href="/search/" aria-label="Search the archive">
         <svg class="masthead__search-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="6.8" cy="6.8" r="4.9" fill="none" stroke="currentColor" stroke-width="1.7" /><path d="M10.5 10.5 L14.4 14.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" /></svg>
@@ -955,6 +955,8 @@ export function documentShell(opts = {}) {
     `  <meta name="twitter:description" content="${escAttr(description)}" />`,
     ...(twitterImage ? [`  <meta name="twitter:image" content="${escAttr(ogImage)}" />`] : []),
     `  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />`,
+    `  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />`,
+    `  <link rel="manifest" href="/site.webmanifest" />`,
     ...(stylesheet ? [`  <link rel="stylesheet" href="${escAttr(stylesheet)}" />`] : []),
     ...(rss ? [`  ${RSS_LINK}`] : []),
     ...(ld ? [`  <script type="application/ld+json">${ld}</script>`] : []),
@@ -1174,10 +1176,12 @@ export function pageStyles() {
 
     .masthead { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem .9rem; max-width: 72rem; margin: 0 auto; padding: 1.1rem 1.25rem; }
     .wordmark { display: inline-flex; align-items: center; gap: .5rem; color: var(--cream); font-weight: 700; letter-spacing: .02em; flex-shrink: 0; white-space: nowrap; }
-    .wordmark img { width: 34px; height: 34px; }
-    .wordmark__the { opacity: .7; font-size: .8rem; letter-spacing: .18em; }
-    .wordmark__archv { font-size: 1.35rem; font-family: var(--display); text-transform: uppercase; letter-spacing: .01em; }
-    .wordmark__the { color: var(--accent-ink); opacity: 1; font-family: var(--display); }
+    /* The horizontal lockup (identity of 29 Nov 2026), an SVG file sized by height. 32px keeps the
+       masthead row the height it was with the 34px badge. MIRROR of .wordmark__lockup in
+       public/content.css; the front page sets its own size in src/style.css. */
+    .wordmark img.wordmark__lockup { width: auto; height: 32px; max-width: none; }
+    /* Below 360px the 32px lockup pushes search and menu to a second row; 26px keeps one row. */
+    @media (max-width: 359px) { .wordmark img.wordmark__lockup { height: 26px; } }
     /* The accent hairline under the masthead: the front page's one bar of colour, repeated here
        so a reader landing on an article sees the same publication. */
     .mast-rule { height: 3px; background: var(--accent-fill); max-width: 72rem; margin: 0 auto; }

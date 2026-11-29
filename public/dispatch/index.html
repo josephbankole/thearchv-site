@@ -93,7 +93,8 @@
       letter-spacing: 0.01em;
     }
     .wordmark a { color: inherit; text-decoration: none; }
-    .wordmark .dot { color: var(--gold); }
+    /* The horizontal lockup (identity approved 29 Nov 2026), sized by height. */
+    .wordmark__lockup { display: block; width: auto; height: 30px; max-width: none; }
     .wordmark a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 
     h1 {
@@ -137,7 +138,7 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <main class="wrap" id="main">
-    <div class="wordmark"><a href="/">The ARCHV<span class="dot">.</span></a></div>
+    <div class="wordmark"><a href="/"><img class="wordmark__lockup" src="/brand/archv-horizontal-on-light.svg" width="165" height="30" alt="The ARCHV" /></a></div>
     <h1>The Dispatch is paused</h1>
     <p class="lede">No new issues are going out for now. Our long reads are on this site.</p>
     <p class="cta"><a href="/reads/">Every long read</a></p>

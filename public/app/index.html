@@ -118,7 +118,8 @@
       color: var(--cream-dim);
       line-height: 1;
     }
-    .wordmark .dot { color: var(--gold); }
+    /* The horizontal lockup (identity approved 29 Nov 2026), sized by height. */
+    .wordmark__lockup { display: block; width: auto; height: 26px; max-width: none; }
 
     /* The story leads. Measured 2026-07-21: on /start the illustrated story card took 108
        of 149 clicks and the App Store badge took 13. People tap the work, not the ask, so
@@ -288,7 +289,7 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <main class="page" id="main">
-    <div class="wordmark">The ARCHV<span class="dot">.</span></div>
+    <div class="wordmark"><img class="wordmark__lockup" src="/brand/archv-horizontal-on-light.svg" width="143" height="26" alt="The ARCHV" /></div>
 
     <!-- Today's story. Populated from the live feed; the static poster and brand line
          below are the pre-JS state, so the page is never empty or imageless. -->

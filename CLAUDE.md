@@ -1156,7 +1156,35 @@ mark. The infogram story cards are still navy, and that is deliberate rather tha
 (a founder-approved poster format, not a share preview of a page). **The crest is DONE as of
 2026-08-09 — see the crest section below.**
 
-## The crest, and the one rule about it (2026-08-09)
+## The identity of 29 November 2026 (supersedes the crest below)
+
+The founder approved a new identity on 29 November 2026: a bar beside THE over ARCHV (stacked), one
+line with a small raised THE (horizontal, for headers), and the bar and A (monogram). Kit and
+generator: `../brand/identity-2026-11-29/v2/`. The vector masters (outlined type) are copied
+unchanged into `scripts/brand/identity-2026-11-29/`, and that copy is what the build reads (trap 0).
+Never redraw the mark in this repo; make a missing size or colourway in the kit and copy it in.
+
+- `scripts/build-crest.mjs` is still the only thing that makes a brand asset. It writes the lockup
+  SVGs to `public/brand/archv-*.svg`, the favicon set (red tile, yellow stripe, cream A:
+  `favicon.svg/.ico/.png`, `apple-touch-icon.png`, `brand/archv-icon-{192,512}.png`,
+  `site.webmanifest`), the Organization logo `brand/archv-logo-512.png`, and the legacy
+  `crest-badge*` and `logo-badge*` names, which now carry the new monogram padded so a circle
+  crop keeps it whole (outside pages and old shares link those names).
+- Every masthead draws `/brand/archv-horizontal-on-light.svg` as an `<img alt="The ARCHV">`
+  inside the home link: `index.html` (sized by `.wordmark__lockup` in `src/style.css`, 30 to 49px
+  tall, which keeps the row at 99.5px at 1440 and 119.6px at 390), and at 32px in `masthead()`
+  (page-shell), `build-content.mjs` and `build-day-pages.mjs` (rule in `pageStyles()` and
+  `public/content.css`), which keeps those rows at 83.2px. The five hand-built pages under
+  `public/` (`/app`, `/start`, `/quiz`, `/support`, `/dispatch`) carry the same image in place of
+  the old Fraunces "The ARCHV." text. The front-page footer draws the stacked lockup.
+- Share cards: `wordmark()` in `card-brand.mjs` returns the horizontal lockup as a PNG data URI
+  (master read in `scripts/shared/brand-lockup.mjs`, so the satori guard test still holds).
+  `public/og.jpg` is the kit's link-preview image, converted by `npm run og` (`make-og.mjs`).
+- Not changed on purpose: the navy infogram story cards keep their own "THE ARCHV." header type
+  (a founder-approved poster format); their fallback crest is the new on-dark monogram. The
+  `/lab/` landing page's letter-by-letter wordmark animation and its room text are untouched.
+
+## The crest, and the one rule about it (2026-08-09; superseded 29 Nov 2026, see above)
 
 The mark is **option 02, the monogram**, founder-picked from `../brand-crest-2026-08/`: one
 Anton A at full field height, its crossbar overprinted by an accent rule, the name moved out to

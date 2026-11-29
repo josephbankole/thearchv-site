@@ -37,6 +37,7 @@
     <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <link rel="alternate" type="application/rss+xml" title="The ARCHV" href="/feed.xml" />
 
     <!-- Anton, the headline face: self-hosted latin subset, preloaded because the front-page
@@ -89,9 +90,9 @@
             "description": "An independent illustrated sports publication: a daily football desk, question pages on the NFL, Formula 1, tennis, golf and basketball, and long reads on the systems behind the games. Every desk entry names its sources, and every player image is our own illustration or a credited free-licence photograph.",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://thearchv.ca/brand/logo-badge@192.png",
-              "width": 192,
-              "height": 192
+              "url": "https://thearchv.ca/brand/archv-logo-512.png",
+              "width": 512,
+              "height": 512
             },
             "image": "https://thearchv.ca/og.jpg",
             "founder": {
@@ -170,12 +171,11 @@
          (/glossary/) became "Football, explained" (/explainers/) on 2026-10-20: the glossary now
          sits inside that section (founder). -->
     <header class="masthead">
-      <!-- The link takes its name from its visible text (no aria-label), so the two can never
-           disagree (Lighthouse label-content-name-mismatch, 2026-09-12). The space after THE is
-           inside the flex item, where it collapses at the line end and draws nothing, but it
-           makes the name read "THE ARCHV" rather than one run-together word. -->
+      <!-- The horizontal lockup (identity approved 29 Nov 2026), an SVG file with outlined type.
+           The link takes its name from the image's alt (no aria-label), so the two can never
+           disagree (Lighthouse label-content-name-mismatch, 2026-09-12). -->
       <a class="wordmark" href="/">
-        <span class="wordmark__the">THE </span><span class="wordmark__archv">ARCHV</span>
+        <img class="wordmark__lockup" src="/brand/archv-horizontal-on-light.svg" width="270" height="49" alt="The ARCHV" />
       </a>
       <p class="masthead__tagline">Football with no betting ads. Ever.</p>
       <div class="masthead__actions">
@@ -313,13 +313,10 @@
     <footer class="footer">
       <div class="wrap">
         <div class="footer__top">
-          <!-- Named by its content, as the masthead wordmark is: the crest's alt plus the visible
-               wordmark (no aria-label to fall out of step with them, 2026-09-12). -->
+          <!-- Named by its content, as the masthead wordmark is: the stacked lockup's alt (no
+               aria-label to fall out of step with it). Identity approved 29 Nov 2026. -->
           <a class="footer__brand" href="#top">
-            <img class="footer__badge" src="/brand/crest-badge-216.webp" width="72" height="72" alt="The ARCHV monogram" loading="lazy" decoding="async" />
-            <span class="wordmark wordmark--lg">
-              <span class="wordmark__the">THE </span><span class="wordmark__archv">ARCHV</span>
-            </span>
+            <img class="footer__lockup" src="/brand/archv-stacked-on-light.svg" width="256" height="64" alt="The ARCHV" loading="lazy" decoding="async" />
           </a>
         </div>
         <nav class="footer__cta" aria-label="Follow the archive" data-stagger>

@@ -84,7 +84,8 @@
       font-size: 1.4rem;
     }
     .wordmark a { color: inherit; text-decoration: none; }
-    .wordmark .dot { color: var(--gold); }
+    /* The horizontal lockup (identity approved 29 Nov 2026), sized by height. */
+    .wordmark__lockup { display: block; width: auto; height: 28px; max-width: none; }
     h1 {
       font-family: "Fraunces", Georgia, serif;
       font-weight: 400;
@@ -160,7 +161,7 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <main class="card" id="main">
-    <div class="wordmark"><a href="/">The ARCHV<span class="dot">.</span></a></div>
+    <div class="wordmark"><a href="/"><img class="wordmark__lockup" src="/brand/archv-horizontal-on-light.svg" width="154" height="28" alt="The ARCHV" /></a></div>
 
     <!-- Intro -->
     <section id="intro">

@@ -280,12 +280,10 @@ main, .footer { position: relative; z-index: 2; }
   padding: 1.6rem var(--gutter) 1.1rem;
   background: var(--bg);
 }
-.wordmark { display: inline-flex; align-items: baseline; gap: 0.28em; letter-spacing: -0.02em; line-height: 0.9; text-transform: uppercase; }
-.wordmark__badge { width: 38px; height: 38px; display: block; }
-.wordmark__the { font-family: var(--display); font-size: clamp(1.5rem, 3.4vw, 2.4rem); color: var(--accent-ink); }
-.wordmark__archv { font-family: var(--display); font-size: clamp(2.1rem, 6vw, 3.5rem); color: var(--ink); }
-.wordmark--lg .wordmark__archv { font-size: clamp(2.2rem, 6vw, 4rem); }
-.wordmark--lg .wordmark__the { font-size: clamp(1.1rem, 3vw, 1.8rem); }
+.wordmark { display: inline-flex; align-items: center; flex-shrink: 0; }
+/* The horizontal lockup (identity approved 29 Nov 2026), an SVG file sized by height. The clamp
+   keeps the masthead row the height the type wordmark gave it (99.5px at 1440, 119.6px at 390). */
+.wordmark__lockup { display: block; width: auto; height: clamp(30px, 3.5vw, 49px); max-width: none; }
 .masthead__tagline { font-family: var(--serif); font-style: italic; font-size: 0.95rem; color: var(--ink-soft); margin-right: auto; padding-left: 1.5rem; }
 /* 2026-09-12 (founder, D-2026-09-12j): the tagline is the lead line, so phones show it too, on its own
    full-width line under the wordmark and the search/menu row, instead of hiding it. */
@@ -463,9 +461,10 @@ section { padding-block: clamp(5rem, 12vh, 10rem); }
 .manifesto__line { margin-top: 1.75rem; max-width: 40ch; color: var(--cream-dim); font-family: var(--serif); font-weight: 300; font-size: clamp(1.2rem, 2.4vw, 1.7rem); line-height: 1.45; }
 
 /* ---------- footer brand lockup ---------- */
-.footer__brand { display: inline-flex; align-items: center; gap: 1rem; }
-.footer__badge { width: 64px; height: 64px; display: block; }
-@media (max-width: 520px) { .footer__badge { width: 48px; height: 48px; } }
+.footer__brand { display: inline-flex; align-items: center; }
+/* The stacked lockup (identity approved 29 Nov 2026), sized by height. */
+.footer__lockup { width: auto; height: 64px; display: block; max-width: none; }
+@media (max-width: 520px) { .footer__lockup { height: 48px; } }
 
 /* ---------- reveal states ----------
    Content is visible by default. GSAP uses gsap.from() to animate it in, so if the

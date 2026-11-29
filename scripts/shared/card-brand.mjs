@@ -28,6 +28,7 @@ import { fileURLToPath } from "node:url";
 import satori from "satori";
 import { Resvg } from "@resvg/resvg-js";
 import sharp from "sharp";
+import { LOCKUP_MARKUP, LOCKUP_RATIO } from "./brand-lockup.mjs";
 
 const FONTS_DIR = join(dirname(fileURLToPath(import.meta.url)), "..", "fonts");
 
@@ -65,14 +66,20 @@ export const text = (style, value) => ({ type: "div", props: { style, children: 
 export const accentRule = (width, height = 10) =>
   div({ display: "flex", width, height, backgroundColor: CARD.accentFill }, []);
 
-/** THE ARCHV. — the wordmark as the masthead sets it: Anton throughout, "THE" in the accent ink
-    and letterspaced, the full stop in the bright accent. */
+/** The ARCHV: the horizontal lockup on the paper ground, as the masthead draws it (identity of
+    29 November 2026). Drawn from the committed vector master, never as live type, so the card and
+    the page carry the same mark. resvg rasterises it once at 3x the card height and the PNG rides
+    in as a data URI (the master is read in brand-lockup.mjs).
+    `size` keeps its old meaning, the cap size the type wordmark was set at, so callers are unchanged. */
+const lockupPng = new Map();
 export function wordmark(size = 34) {
-  return div({ display: "flex", alignItems: "baseline" }, [
-    text({ fontFamily: "Anton", fontSize: Math.round(size * 0.62), letterSpacing: size * 0.14, color: CARD.accentInk, marginRight: Math.round(size * 0.22) }, "THE"),
-    text({ fontFamily: "Anton", fontSize: size, letterSpacing: size * 0.01, color: CARD.ink }, "ARCHV"),
-    text({ fontFamily: "Anton", fontSize: size, color: CARD.accentFill }, "."),
-  ]);
+  const height = Math.round(size * 1.1);
+  const width = Math.round(height * LOCKUP_RATIO);
+  if (!lockupPng.has(height)) {
+    const png = new Resvg(LOCKUP_MARKUP, { fitTo: { mode: "height", value: height * 3 } }).render().asPng();
+    lockupPng.set(height, `data:image/png;base64,${Buffer.from(png).toString("base64")}`);
+  }
+  return { type: "img", props: { src: lockupPng.get(height), width, height, style: { display: "flex", width, height } } };
 }
 
 /* ---------- the render pipeline ----------

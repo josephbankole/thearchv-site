@@ -1180,6 +1180,8 @@ export function pageStyles() {
        masthead row the height it was with the 34px badge. MIRROR of .wordmark__lockup in
        public/content.css; the front page sets its own size in src/style.css. */
     .wordmark img.wordmark__lockup { width: auto; height: 32px; max-width: none; }
+    /* Below 360px the 32px lockup pushes search and menu to a second row; 26px keeps one row. */
+    @media (max-width: 359px) { .wordmark img.wordmark__lockup { height: 26px; } }
     /* The accent hairline under the masthead: the front page's one bar of colour, repeated here
        so a reader landing on an article sees the same publication. */
     .mast-rule { height: 3px; background: var(--accent-fill); max-width: 72rem; margin: 0 auto; }

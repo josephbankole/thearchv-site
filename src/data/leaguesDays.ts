@@ -7,6 +7,19 @@ import type { DayEntry } from './worldCupDays';
 
 export const leaguesDays: DayEntry[] = [
   {
+    date: "2026-11-30",
+    day: "Monday",
+    headline: "Manchester United go into December 19th, one point above Crystal Palace, after Hull win at Selhurst Park",
+    dek: "Manchester United are 19th in the Premier League on eight points after back-to-back 4-0 defeats, one point above Crystal Palace, who lost 3-2 at home to Hull City on Sunday. Police attended a small protest at Carrington the same day.",
+    body: "Manchester United are 19th in the Premier League, one point above the bottom, after Crystal Palace lost 3-2 at home to Hull City at Selhurst Park on Sunday (Sky Sports). A win would have lifted Palace above United. Instead they stay bottom on seven points after six league defeats in a row, their longest losing run since 2020.\n\nPalace have conceded 30 goals in their opening 12 games, more than any other side, and five of the previous six teams to reach that mark were relegated (Sky Sports). Oli McBurnie scored one and made one for Hull, his seventh goal contribution in five games; late goals from Jorgen Strand Larsen and Adam Wharton came too late for Palace.\n\nUnited have lost their first two league games under Mauricio Pochettino 4-0, at Liverpool and then at home to Brentford on Saturday, and have gone 10 Premier League matches without a win (RTÉ Sport).\n\nOn Sunday, with the players on a day off, Greater Manchester Police attended a small protest outside the club's Carrington training ground. Its statement said the protest \"passed peacefully and dispersed without any incident or arrests\" (RTÉ Sport). At Old Trafford on Saturday, supporters chanted at the owners and director of football Jason Wilcox, and a banner called for Wilcox and chief executive Omar Berrada to leave.\n\nSources: Sky Sports; RTÉ Sport.",
+    status: "verified",
+    publishedAt: "2026-11-30T06:27:07-05:00",
+    index: "noindex",
+    seoTitle: "Manchester United 19th, one point above bottom club Palace",
+    sources: [{"outlet":"Sky Sports","url":"https://www.skysports.com/football/crystal-palace-vs-hull-city/report/559556","published":"2026-11-29"},{"outlet":"RTÉ Sport","url":"https://www.rte.ie/sport/soccer/2026/1129/1601063-police-called-to-man-utds-carrington-training-ground/","published":"2026-11-29"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-11-27",
     day: "Friday",
     headline: "Manchester United draw 2-2 at Sporting, and the Opta model now gives them a 27.5% chance of relegation",

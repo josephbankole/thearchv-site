@@ -21,6 +21,10 @@
               and " to stay byte-identical across the escaped HTML and the JSON. Its first
               sentence is reused as the page's meta description.
      depth    2-3 short paragraphs of history / why it matters / a concrete pre-2025 example.
+     revision OPTIONAL, 2026-11-30 (search plan item (d), glossary deepening): { date, note, cases:
+              [{ q, paras }], sources: [{ label, url }] }. Rendered after `depth` as the dated note,
+              one <h3> per case question and a numbered Sources list. Appended content only; the
+              answer and depth above it stay as they were unless the note says what was corrected.
      related  3 curated slugs from this same list, the entry's "Related terms" neighbours on its
               page (scripts/build-glossary-pages.mjs's relatedList() looks these up by slug, so a
               typo here is a build-time error, not a silent broken link). Hand-picked for topical
@@ -220,7 +224,7 @@ export const glossaryEntries = [
   },
   {
     slug: "release-clause",
-    updated: "2026-07-28",
+    updated: "2026-11-30",
     title: "Release clauses and buy-out clauses",
     question: "What is a release clause in football?",
     answer:
@@ -230,6 +234,42 @@ export const glossaryEntries = [
       "A buy-out clause comes from Spanish employment law, where every professional contract has to carry one. The buying side deposits the sum with the league on the player's behalf, the contract is terminated unilaterally, and the selling club has no say. That is why Spanish clubs set the figures deliberately high.",
       "Clauses are often conditional in ways that never make the headline. They can apply only to clubs abroad, only in a particular window, only above a certain league position, or lapse entirely after a set date. A player and their agent will push for a low, wide clause; the club will push for a high, narrow one.",
     ],
+    revision: {
+      "date": "2026-11-30",
+      "note": "Revised, 30 November 2026: two cases added below, each checked against two published sources. Nothing above has changed.",
+      "cases": [
+        {
+          "q": "How did Paris Saint-Germain pay Neymar's 222 million euro clause?",
+          "paras": [
+            "Neymar's Barcelona contract carried a buy-out clause of 222 million euros, and Paris Saint-Germain met it in August 2017 for what was then the world record fee. Barcelona had no say in the price. LaLiga refused to accept the money at its Madrid offices, so on 3 August the player's lawyers paid it to Barcelona in person, in Neymar's name. He signed a five-year contract in Paris the same day."
+          ]
+        },
+        {
+          "q": "Why did Atletico Madrid say Barcelona underpaid for Antoine Griezmann?",
+          "paras": [
+            "Griezmann's clause at Atletico stood at 200 million euros until 1 July 2019, when it fell to 120 million. Barcelona paid the 120 million on 12 July and gave him a new clause of 800 million. Atletico said the deposit was 80 million short, because in its view Griezmann had agreed terms with Barcelona before the figure dropped. Barcelona said the payment was correct."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sports Illustrated, Barcelona confirm Neymar has paid the release clause, 3 August 2017",
+          "url": "https://www.si.com/soccer/2017/08/03/barcelona-confirm-neymar-has-paid-eu220m-release-clause-ahead-world-record-move-psg"
+        },
+        {
+          "label": "Al Jazeera, Neymar signs PSG deal to complete world record transfer, 3 August 2017",
+          "url": "https://www.aljazeera.com/amp/sports/2017/8/3/neymar-signs-psg-deal-to-complete-world-record-transfer"
+        },
+        {
+          "label": "FC Barcelona, Barca sign Antoine Griezmann, 12 July 2019",
+          "url": "https://www.fcbarcelona.com/en/news/1277948/barca-sign-antoine-griezmann"
+        },
+        {
+          "label": "Sky Sports, Atletico Madrid dispute Griezmann move over release clause, July 2019",
+          "url": "https://www.skysports.com/football/news/11833/11761753/antoine-griezmann-to-barcelona-atletico-madrid-dispute-move-over-release-clause"
+        }
+      ]
+    },
     related: ["buy-back-clause", "sell-on-clause", "personal-terms"],
   },
   {
@@ -248,7 +288,7 @@ export const glossaryEntries = [
   },
   {
     slug: "buy-back-clause",
-    updated: "2026-09-11",
+    updated: "2026-11-30",
     title: "The buy-back clause",
     question: "What is a buy-back clause?",
     seoTitle: "Buy-back clause: the price to re-sign a player you sold",
@@ -259,6 +299,46 @@ export const glossaryEntries = [
       "The terms usually restrict when it can be used. A buy-back might be exercisable only in a particular summer, or only once, or only before the player turns a certain age, and the price often rises each year it goes unused.",
       "The clause can also work against the buying club in the market. A player known to carry a buy-back is harder to sell to anyone else, because a third club would be buying an asset another club can reclaim, so some deals attach a higher price to buying the clause out.",
     ],
+    revision: {
+      "date": "2026-11-30",
+      "note": "Revised, 30 November 2026: two cases added below, each checked against two published sources. Nothing above has changed.",
+      "cases": [
+        {
+          "q": "How did Real Madrid get Alvaro Morata back from Juventus?",
+          "paras": [
+            "Real Madrid sold Morata to Juventus for 20 million euros in July 2014 and kept the right to re-sign him in the summer of 2016 or 2017 for up to 30 million. It took him back on 6 July 2016 for 30 million. Juventus booked a gain of about 16 million euros on the deal in its 2016-17 accounts, by its own statement."
+          ]
+        },
+        {
+          "q": "What did Dani Carvajal's buy-back cost?",
+          "paras": [
+            "Real Madrid sold Carvajal to Bayer Leverkusen for 5 million euros in July 2012 and bought him back in June 2013, after a single Bundesliga season, for 6.5 million. Leverkusen sold him back for 1.5 million euros more than it had paid."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sky Sports, Juventus sign Alvaro Morata from Real Madrid for 20m euros, 19 July 2014",
+          "url": "https://www1.skysports.com/football/news/12961/9387534/transfer-news-juventus-sign-striker-alvaro-morata-from-real-madrid-for-20m-euros"
+        },
+        {
+          "label": "Sky Sports, Alvaro Morata has returned to Real Madrid, Juventus confirm, 6 July 2016",
+          "url": "https://www.skysports.com/football/news/11065/10457884/alvaro-morata-has-returned-to-real-madrid-juventus-confirm"
+        },
+        {
+          "label": "Juventus, statement on the sale of Alvaro Morata, July 2016",
+          "url": "https://www.juventus.com/it/news/news/2016/suerte-alvaro.php"
+        },
+        {
+          "label": "UEFA, Carvajal returns to Madrid from Leverkusen, June 2013",
+          "url": "https://uefa.com/uefachampionsleague/news/0250-0c5101575c8f-e8cc021f4c61-1000--carvajal-returns-to-madrid-from-leverkusen"
+        },
+        {
+          "label": "Bundesliga, Carvajal makes Real Madrid return, June 2013",
+          "url": "https://www.bundesliga.com/en/news/Bundesliga/0000256403.jsp"
+        }
+      ]
+    },
     related: ["sell-on-clause", "release-clause", "loan-with-option"],
   },
   {
@@ -418,7 +498,7 @@ export const glossaryEntries = [
   },
   {
     slug: "undisclosed-fee",
-    updated: "2026-07-28",
+    updated: "2026-11-30",
     title: "The undisclosed fee",
     question: "What does an undisclosed transfer fee mean?",
     answer:
@@ -428,6 +508,50 @@ export const glossaryEntries = [
       "The number still tends to emerge, usually from the clubs' published accounts a year or more later, and often at a different figure to the one reported at the time. Those accounts are the only version of a fee that anybody has signed off.",
       "This is why fee reporting is one of the easiest places to get a story wrong. The ARCHV leads on the highest figure a named source has printed and does not round one up, invent one or repeat an aggregator's estimate as though it were a confirmed price.",
     ],
+    revision: {
+      "date": "2026-11-30",
+      "note": "Revised, 30 November 2026: two cases added below, each checked against two published sources. Nothing above has changed.",
+      "cases": [
+        {
+          "q": "What did Liverpool pay for Virgil van Dijk?",
+          "paras": [
+            "Liverpool agreed to sign Van Dijk from Southampton on 27 December 2017 and neither club gave a figure. Southampton said only that it was a world record for a defender. Reuters reported that English media put the fee at 75 million pounds, while The Globe and Mail reported a base of 70 million that could reach 75 million with add-ons. Both are estimates of a price the clubs' announcements never stated."
+          ]
+        },
+        {
+          "q": "Can one club publish a fee the other keeps quiet?",
+          "paras": [
+            "Yes. When Liverpool signed Mohamed Salah in June 2017, Roma announced an initial 42 million euros plus up to 8 million in add-ons. Sources close to Liverpool told ESPN the whole deal was worth 39 million euros. Roma's sporting director Monchi said later that the club received 50 million once the bonuses were paid."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sports Illustrated, Liverpool and Southampton confirm world record deal for Virgil van Dijk, 27 December 2017",
+          "url": "https://www.si.com/soccer/2017/12/27/liverpool-and-southampton-officially-confirm-world-record-deal-defender-virgil-van-dijk"
+        },
+        {
+          "label": "South China Morning Post (Reuters), Van Dijk most expensive defender after 75 million pound Liverpool move, December 2017",
+          "url": "https://scmp.com/sport/soccer/article/2125906/virgil-van-dijk-most-expensive-defender-after-ps75-million-liverpool"
+        },
+        {
+          "label": "The Globe and Mail, Liverpool lands defender Virgil van Dijk in record-breaking deal, December 2017",
+          "url": "https://www.theglobeandmail.com/sports/soccer/liverpool-lands-defender-virgil-van-dijk-in-record-breaking-deal/article37436960/"
+        },
+        {
+          "label": "AS Roma, Roma and Liverpool agree Salah transfer, June 2017",
+          "url": "https://www.asroma.com/en/news/41866/roma-and-liverpool-agree-salah-transfer"
+        },
+        {
+          "label": "ESPN, Liverpool complete Mohamed Salah signing from Roma, June 2017",
+          "url": "https://global.espn.com/football/story/_/id/37525124/liverpool-complete-mohamed-salah-signing-roma"
+        },
+        {
+          "label": "FourFourTwo, Monchi accepts Salah sale fee could have been better, 2018",
+          "url": "https://www.fourfourtwo.com/news/monchi-accepts-salah-sale-fee-couldve-been-better"
+        }
+      ]
+    },
     related: ["add-ons", "structured-payments", "sell-on-clause"],
   },
   {
@@ -792,7 +916,7 @@ export const glossaryEntries = [
   },
   {
     slug: "tennis-seeding",
-    updated: "2026-07-28",
+    updated: "2026-11-30",
     title: "Tennis seeding",
     question: "How does seeding work in tennis?",
     answer:
@@ -802,11 +926,55 @@ export const glossaryEntries = [
       "Seedings normally follow the rankings exactly, and where they have not, it has caused arguments. Wimbledon long used its own formula that weighted recent grass court results, which could move a player several places either way, before dropping it in favour of the standard rankings.",
       "Being seeded is worth more than the ranking alone suggests. A seed cannot draw another seed until the third round, so the difference between being ranked just inside and just outside the cut-off is the difference between two winnable matches and a possible meeting with a top player on day one.",
     ],
+    revision: {
+      "date": "2026-11-30",
+      "note": "Revised, 30 November 2026: two cases added below, each checked against two published sources. Nothing above has changed.",
+      "cases": [
+        {
+          "q": "When did Grand Slams start seeding 32 players?",
+          "paras": [
+            "Wimbledon seeded 32 players for the first time in 2001, up from 16, after clay court players argued the old system favoured grass specialists. The Grand Slam board doubled the seeds that June, and the US Open used 32 the same year. Players ranked 17th to 32nd gained the early-round protection that only the top 16 had had before."
+          ]
+        },
+        {
+          "q": "Why was Serena Williams seeded 25th at Wimbledon in 2018?",
+          "paras": [
+            "Williams came back from maternity leave in 2018 ranked outside the top 180. The French Open seeded strictly by ranking and left her unseeded. Wimbledon's committee, which may reorder the women's seeds to produce a balanced draw, seeded her 25th on her grass record. The men's draw there still ran on a grass court formula, which in 2019 put Roger Federer, third in the ATP rankings, above Rafael Nadal, second. The All England Club scrapped it from 2021, and both singles draws now follow the world rankings."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN, Hingis is women's top seed (Wimbledon's first 32-seed draw), 18 June 2001",
+          "url": "https://m.espn.com/tennis/news/2001/0618/1215344.html"
+        },
+        {
+          "label": "Tennis Abstract, The effect of 32 seeds",
+          "url": "https://www.tennisabstract.com/blog/?p=1635"
+        },
+        {
+          "label": "CBS Sports, Wimbledon 2018 seeding: Serena Williams gets No. 25, June 2018",
+          "url": "https://www.cbssports.com/tennis/news/wimbledon-2018-seeding-serena-williams-gets-no-25-rafael-nadal-no-2-behind-roger-federer"
+        },
+        {
+          "label": "The Week, Wimbledon 2018: Serena Williams seeded 25th, June 2018",
+          "url": "https://www.theweek.co.uk/wimbledon-2018/94611/wimbledon-2018-seeds-serena-williams-simona-halep-roger-federer"
+        },
+        {
+          "label": "Wimbledon, About seeding at The Championships",
+          "url": "https://wimbledon.com/en_GB/atoz/seeds.html"
+        },
+        {
+          "label": "Tennis.com, Wimbledon eliminates seeding formula, July 2020",
+          "url": "https://tennis.com/news/articles/wimbledon-eliminates-seeding-formula-will-distribute-2020-prize-money"
+        }
+      ]
+    },
     related: ["tennis-qualifying", "protected-ranking", "walkover"],
   },
   {
     slug: "protected-ranking",
-    updated: "2026-09-11",
+    updated: "2026-11-30",
     title: "Protected and special rankings in tennis",
     question: "What is a protected ranking in tennis?",
     seoTitle: "Protected ranking: injured players enter on old ranking",
@@ -814,9 +982,39 @@ export const glossaryEntries = [
       "A protected ranking lets a player who has been out injured for a long spell enter tournaments using their old ranking rather than the one they dropped to. The ATP calls it a protected ranking and the WTA a special ranking. Both limit how many events it can be used for.",
     depth: [
       "Rankings are calculated from results over a rolling period, so a player who misses most of a year loses almost everything they had earned. Without protection, a former top ten player coming back from surgery would have to start in the smallest tournaments, which is a punishing route back for an injury they did not choose.",
-      "The rules set a minimum absence before a player qualifies, freeze the ranking at an average of where they stood around the time they stopped, and then cap how many tournaments they may enter on it and over what period. It gets them into main draws; it does not get them seeded.",
-      "That last point matters. A returning player entering on a protected ranking is unseeded, so they can draw one of the best players in the world in the first round. Comebacks therefore often look worse on paper than the player's form deserves.",
+      "The rules set a minimum absence before a player qualifies, freeze the ranking at an average of where they stood around the time they stopped, and then cap how many tournaments they may enter on it and over what period. It gets them into main draws. On the ATP Tour it does not get them seeded.",
+      "That last point matters. On the ATP Tour a returning player entering on a protected ranking is unseeded, so they can draw one of the best players in the world in the first round. Comebacks therefore often look worse on paper than the player's form deserves.",
     ],
+    revision: {
+      "date": "2026-11-30",
+      "note": "Revised, 30 November 2026: this page said a protected or special ranking never brings a seeding. That still holds on the ATP Tour, but since a December 2018 rule change the WTA has let players returning from pregnancy use a special ranking towards seeding. The two paragraphs above now say so, and a case and sources are added below.",
+      "cases": [
+        {
+          "q": "What happened when Serena Williams came back in 2018?",
+          "paras": [
+            "Williams left the tour as world No. 1 in January 2017 and returned after the birth of her daughter ranked outside the top 450. She entered the 2018 French Open on her special ranking, which put her in the main draw but not among the seeds. WTA events did not allow seeding on a special ranking then, Grand Slams seeded at their own discretion, and the French Open stuck to the rankings. In December 2018 the WTA changed the rule. A player returning from pregnancy can now use a special ranking for up to three years from the birth, and it can count towards seeding."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Roland Garros, Demystifying protected rankings, 26 May 2018",
+          "url": "https://www.rolandgarros.com/en-us/article/roland-garros-2018-demystifying-protected-rankings"
+        },
+        {
+          "label": "WTA, In focus: WTA maternity leave policy, rankings and seedings, 27 June 2018",
+          "url": "https://www.wtatennis.com/news/1441425/in-focus-wta-maternity-leave-policy-rankings-and-seedings"
+        },
+        {
+          "label": "NBC Sports, WTA rule changes on ranking after pregnancy, 17 December 2018",
+          "url": "https://www.nbcsports.com/tennis/news/wta-rule-changes-on-ranking-after-pregnancy-leggings"
+        },
+        {
+          "label": "SBS, WTA increases rankings protection for returning mothers, December 2018",
+          "url": "https://www.sbs.com.au/news/article/wta-increases-rankings-protection-for-returning-mothers/n7rfqs83j"
+        }
+      ]
+    },
     related: ["tennis-seeding", "tennis-qualifying", "walkover"],
   },
   {

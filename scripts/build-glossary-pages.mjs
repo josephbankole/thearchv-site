@@ -131,6 +131,16 @@ function renderEntry(entry, hasCard = false) {
   const description = clampDescription(firstSentence(entry.answer));
   const socialTitle = `${entry.title} · The ARCHV`;
   const depth = entry.depth.map((p) => `<p>${esc(p)}</p>`).join("\n        ");
+  // Item (d), glossary deepening (2026-11-30): an optional dated revision appended after depth.
+  const rev = entry.revision;
+  const revision = rev
+    ? [
+        `<p class="article__meta">${esc(rev.note)}</p>`,
+        ...rev.cases.flatMap((c) => [`<h3>${esc(c.q)}</h3>`, ...c.paras.map((p) => `<p>${esc(p)}</p>`)]),
+        `<h3>Sources</h3>`,
+        `<ol class="glossary__sources">${rev.sources.map((x) => `<li><a href="${escAttr(x.url)}" rel="noopener">${esc(x.label)}</a></li>`).join("")}</ol>`,
+      ].join("\n        ")
+    : "";
 
   return `${documentShell({
   // `seoTitle` (the answer, under 60) when the entry carries one; the question otherwise. The
@@ -162,6 +172,7 @@ function renderEntry(entry, hasCard = false) {
       <div class="article__body">
         <p class="glossary__answer">${esc(entry.answer)}</p>
         ${depth}
+        ${revision}
       </div>
       ${appCtaBlock()}${nextTerm(entry.slug)}
       ${relatedList(entry.slug)}

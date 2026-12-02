@@ -7,6 +7,19 @@ import type { DayEntry } from './worldCupDays';
 
 export const leaguesDays: DayEntry[] = [
   {
+    date: "2026-12-02",
+    day: "Wednesday",
+    headline: "Jason Wilcox leaves Manchester United, and ESPN and Sky Sports split on who comes next",
+    dek: "Manchester United confirmed on Tuesday that director of football Jason Wilcox is leaving by mutual agreement, with the club 19th in the Premier League. ESPN names Paul Mitchell as an early candidate to replace him; Sky Sports was told any names are premature.",
+    body: "Manchester United confirmed on Tuesday 1 December that Jason Wilcox is leaving his role as director of football \"by mutual agreement\". The club's statement said he \"joined the club as technical director in April 2024 and has always approached his role with the highest degree of integrity, dedication and professionalism\" (Sky Sports).\n\nThe decision came out of the review that ended with Michael Carrick's sacking. ESPN's Rob Dawson and Mark Ogden were told the final call was made by minority owner Sir Jim Ratcliffe, and, according to one source, the review questioned whether Wilcox had been quick enough to recommend Carrick's sacking during the dip in form. Sky Sports was told the review identified areas where earlier action should have been taken, and that Ratcliffe was involved.\n\nManchester United are 19th with eight points from 12 games, and Mauricio Pochettino has lost 4-0 in each of his first two Premier League matches, to Liverpool and Brentford (ESPN).\n\nOn the successor, the two outlets disagree. ESPN's sources name Paul Mitchell, who worked with Pochettino at Southampton and Tottenham, as an early name in the frame. Sky Sports was told by club sources that any names linked with the role are premature speculation. Both report that Wilcox's responsibilities will be handled internally for now. Whoever is appointed will be the third director of football since INEOS took over football operations in February 2024 (Sky Sports).\n\nWilcox, in a statement released by the club, said the results this season \"have been disappointing, particularly after a third place finish and qualification for Champions League last season\" (ESPN).\n\nManchester United play Newcastle United at St James' Park on Wednesday 2 December, without the suspended Harry Maguire.\n\nSources: ESPN; Sky Sports.",
+    status: "verified",
+    publishedAt: "2026-12-02T06:28:24-05:00",
+    index: "noindex",
+    seoTitle: "Jason Wilcox leaves Manchester United by mutual agreement",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/soccer/story/_/id/50653029/jason-wilcox-man-united-director-football","published":"2026-12-01"},{"outlet":"Sky Sports","url":"https://www.skysports.com/football/news/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone","published":"2026-12-01"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-11-30",
     day: "Monday",
     headline: "Manchester United go into December 19th, one point above Crystal Palace, after Hull win at Selhurst Park",

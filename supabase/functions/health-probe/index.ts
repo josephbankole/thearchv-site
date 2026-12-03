@@ -26,7 +26,11 @@
 //       row it could not use alert as pages-deploy-blind (checks.ts nextSkipRun)
 //   (k) no founder email about a support ticket (an L2 or L3 escalation, a triage that kept
 //       failing, a follow-up) has failed to send in the last 24h (a count only)
-// On any failure, sends ONE alert email to the founder via the same Zoho Mail send path
+// Freshness checks (feed-stale, football-lead, jb-news) are QUIET since 3 Dec 2026: they stay in
+// the reply for the cloud health routine but never email (alert.ts Failure.quiet). Uptime checks
+// (site, feed, lead-image, jb-site) retry once after RETRY_MS before they count, so one GitHub
+// Pages blip during a deploy is not a founder email (probeFetch below).
+// On any other failure, sends ONE alert email to the founder via the same Zoho Mail send path
 // support-triage's L3 escalation uses (../_shared/zoho.ts), subject "ARCHV health: <check> failing".
 // Debounced per check: health_alert_state records the last alert time, and a check will not
 // re-alert within 6 hours of its own last alert. An email that fails gives its slot back so the
@@ -82,6 +86,23 @@ const SPORT_FEED_URL = (sport: string) => `https://thearchv.ca/feed/${sport}.jso
 const FEED_STALE_MS = 72 * 60 * 60 * 1000;
 const PUSH_STALE_MS = 76 * 60 * 60 * 1000;
 const DEBOUNCE_MS = 6 * 60 * 60 * 1000;
+const RETRY_MS = 8_000; // four uptime checks x 8s stays well inside the cron call's 60s timeout
+
+// An uptime fetch that gets one second chance: a non-200 or a thrown fetch waits RETRY_MS and asks
+// again, and only the second answer counts. Returns the response (body unread) or throws the
+// second error.
+async function probeFetch(url: string, init: RequestInit = {}): Promise<Response> {
+  const once = () => fetch(url, { cache: "no-store", signal: AbortSignal.timeout(15_000), ...init });
+  try {
+    const res = await once();
+    if (res.status === 200) return res;
+    await res.body?.cancel();
+  } catch (e) {
+    console.error(`health-probe: ${url} first try failed, retrying: ${String(e).slice(0, 120)}`);
+  }
+  await new Promise((r) => setTimeout(r, RETRY_MS));
+  return await once();
+}
 
 Deno.serve(async (req) => {
   // Fail CLOSED (security sweep 2026-07-22): an unset PUSH_SECRET must refuse, not run open.
@@ -96,7 +117,8 @@ Deno.serve(async (req) => {
 
   // (a) site 200
   try {
-    const res = await fetch(SITE_URL, { method: "GET", cache: "no-store" });
+    const res = await probeFetch(SITE_URL);
+    await res.body?.cancel();
     if (res.status !== 200) failures.push({ check: "site", detail: `status ${res.status}` });
   } catch (e) {
     failures.push({ check: "site", detail: `unreachable: ${String(e).slice(0, 120)}` });
@@ -105,8 +127,9 @@ Deno.serve(async (req) => {
   // (b) feed 200 + fresh. The parsed document is kept for check (c), which needs its lead.
   let todayDoc: unknown = null;
   try {
-    const res = await fetch(FEED_URL, { cache: "no-store" });
+    const res = await probeFetch(FEED_URL);
     if (res.status !== 200) {
+      await res.body?.cancel();
       failures.push({ check: "feed", detail: `status ${res.status}` });
     } else {
       const data = await res.json();
@@ -124,7 +147,7 @@ Deno.serve(async (req) => {
       } else {
         const dayEnd = new Date(dayStart.getTime() + 24 * 60 * 60 * 1000);
         if (now.getTime() - dayEnd.getTime() > FEED_STALE_MS) {
-          failures.push({ check: "feed", detail: `stale: lastUpdated ${raw} (day ended ${dayEnd.toISOString()})` });
+          failures.push({ check: "feed-stale", quiet: true, detail: `stale: lastUpdated ${raw} (day ended ${dayEnd.toISOString()})` });
         }
       }
     }
@@ -143,7 +166,7 @@ Deno.serve(async (req) => {
       const image = data?.lead?.image;
       if (image) {
         const imageUrl = `https://thearchv.ca${image}`;
-        const imgRes = await fetch(imageUrl, { method: "HEAD", cache: "no-store" });
+        const imgRes = await probeFetch(imageUrl, { method: "HEAD" });
         if (imgRes.status !== 200) {
           failures.push({ check: "lead-image", detail: `status ${imgRes.status} for ${imageUrl}` });
         }
@@ -160,7 +183,7 @@ Deno.serve(async (req) => {
   // not read the feed, which it has already reported.
   if (todayDoc !== null) {
     const detail = footballLeadStale(todayDoc, now, FEED_STALE_MS);
-    if (detail) failures.push({ check: "football-lead", detail });
+    if (detail) failures.push({ check: "football-lead", quiet: true, detail });
   }
 
   // (c) push_state, gated to 08:00-20:59 Edmonton (pushCheckDue in push_check.ts): outside that,
@@ -379,7 +402,7 @@ Deno.serve(async (req) => {
   // (i) josephbankole.ca: the site answers, and its Tuesday and Friday news desk is still
   //     publishing (jbNewsStale in checks.ts).
   try {
-    const res = await fetch(JB_SITE_URL, { cache: "no-store", signal: AbortSignal.timeout(15_000) });
+    const res = await probeFetch(JB_SITE_URL);
     await res.body?.cancel();
     if (res.status !== 200) failures.push({ check: "jb-site", detail: `status ${res.status}` });
   } catch (e) {
@@ -392,7 +415,7 @@ Deno.serve(async (req) => {
       failures.push({ check: "jb-news", detail: `status ${res.status}` });
     } else {
       const detail = jbNewsStale(await res.text(), now);
-      if (detail) failures.push({ check: "jb-news", detail });
+      if (detail) failures.push({ check: "jb-news", quiet: true, detail });
     }
   } catch (e) {
     failures.push({ check: "jb-news", detail: `unreachable: ${String(e).slice(0, 120)}` });
@@ -443,6 +466,7 @@ Deno.serve(async (req) => {
   return json({
     ok: failures.length === 0,
     failures,
+    quiet: failures.filter((f) => f.quiet).map((f) => f.check),
     alerted,
     mailFailed: outcome.mailFailed,
     fallback: outcome.fallback,

@@ -5,7 +5,10 @@
 // tick (30 minutes later) tries again instead of the alert being lost for six hours. When any email
 // fails and a second channel is configured (ALERT_NTFY_URL), one short message naming the checks
 // goes there; if it lands, those checks keep their slot, so the second channel is debounced too.
-export type Failure = { check: string; detail: string };
+// quiet: a freshness finding (a desk late with an edition), not an outage. It stays in the probe's
+// reply and in health_alert_state's absence, for the cloud health routine to read and fix, but it
+// never emails: the founder asked on 3 Dec 2026 for email only when a site is actually in trouble.
+export type Failure = { check: string; detail: string; quiet?: boolean };
 
 export type AlertDeps = {
   // The last alert time for a check, or null for none. An error reads as none (and is logged by
@@ -49,6 +52,7 @@ export async function dispatchAlerts(
   const mailFailed: string[] = [];
   const stamp = now.toISOString();
   for (const f of failures) {
+    if (f.quiet) continue;
     const last = await deps.readLast(f.check);
     if (last) {
       const at = new Date(last).getTime();

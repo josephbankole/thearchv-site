@@ -34,7 +34,7 @@ const SHAPES = {
   Poster: { required: ["slug", "year", "title", "moment", "stamp"], optional: ["host", "city", "etsyUrl", "image"] },
   Legend: { required: ["no", "name", "nation", "headshot", "bio"], optional: ["years"] },
   Upset: { required: ["n", "match", "meta", "body"], optional: [] },
-  LongRead: { required: ["kicker", "title", "meta", "date", "body"], optional: ["url", "bodyMarkdown", "sport"] },
+  LongRead: { required: ["kicker", "title", "meta", "date", "body"], optional: ["url", "bodyMarkdown", "sport", "photo", "photoSquare", "photoAlt", "photoCredit", "photoLicence", "photoLicenceUrl", "photoSource"] },
   StorefrontItem: { required: ["id", "name", "price"], optional: [], urls: ["image", "url"] },
 };
 
@@ -183,7 +183,7 @@ export function photoProblems(e, where) {
     // A registry photo always rides beside its illustration. An entry's own photo (D-2026-12-03a)
     // may have none, and then the app's share poster draws the house card; never the photo.
     // Only what the licence requires (26 Nov 2026): empty for CC0, else "Photo: …, <licence>, cropped".
-    if (/^CC0\b/.test(e.photoLicence ?? "")) { if (e.photoCredit !== "") out.push(`${where}.photoCredit: a CC0 photo carries no credit`); }
+    if (/^(CC0|Public domain)\b/.test(e.photoLicence ?? "")) { if (e.photoCredit !== "") out.push(`${where}.photoCredit: a CC0 or public-domain photo carries no credit`); }
     else if (!/^Photo: .+, CC BY(-SA)? [234]\.0, cropped$/.test(e.photoCredit ?? "")) out.push(`${where}.photoCredit: not a credit line`);
     if (!/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/.test(e.photoSource ?? "")) out.push(`${where}.photoSource: not a Commons file page`);
     if (/\b(NC|ND)\b/.test(e.photoLicence ?? "")) out.push(`${where}.photoLicence: ${e.photoLicence} is not allowed`);

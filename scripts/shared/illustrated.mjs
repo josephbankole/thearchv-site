@@ -215,6 +215,10 @@ function entryPhotoArt(p, share) {
   };
 }
 
+/** The art for a bare `photo` object (a long read or a living answer, 3 Dec 2026): the same shape
+    entryArt() gives a day entry's own photo, with nothing behind it for a share card. */
+export const photoObjectArt = (p) => (p && p.src ? entryPhotoArt(p, null) : null);
+
 /** The art a file that leaves the site may carry: the illustration behind a photo, else the art. */
 export const shareArt = (art) => (art && art.kind === "photo" ? art.share : art);
 

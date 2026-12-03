@@ -12,7 +12,7 @@ import { createHash } from "node:crypto";
 import { byDateDesc, LANE_META, SPORTS, laneByFeedKey, articlePath, entrySeg } from "./shared/page-shell.mjs";
 import { loadDayData } from "./shared/day-data.mjs";
 import { infogramEligible, infogramAlt, infogramRelPath } from "./shared/infogram.mjs";
-import { withAppArt } from "./shared/app-art.mjs";
+import { withAppArt, entryPhotoFields } from "./shared/app-art.mjs";
 import { resolveLongReadSport } from "./shared/longread-sport.mjs";
 import { loadVideos, VIDEOS_SCHEMA } from "./videos/lib.mjs";
 
@@ -170,9 +170,11 @@ const feeds = {
     // `sport` (2026-10-28, additive): one of the feed's sport keys, or "multi" for an issue that
     // covers every sport, so the app can show the Dispatch on each sport tab
     // (scripts/shared/longread-sport.mjs). Old app builds ignore the key.
-    longReads: longReads.map((r) => {
+    longReads: longReads.map(({ photo, ...r }) => {
       const plain = longreadParagraphs(r.body).join("\n\n");
-      const out = { ...r, body: plain, url: `${SITE}${readPath(r.title)}` };
+      // A long read's own photograph (3 Dec 2026) leaves as the same seven flat photo fields a day
+      // entry's does; the object never reaches the feed.
+      const out = { ...r, body: plain, url: `${SITE}${readPath(r.title)}`, ...(photo && photo.src ? entryPhotoFields(photo) : {}) };
       const sport = longReadSport(r);
       if (sport) out.sport = sport;
       else delete out.sport;

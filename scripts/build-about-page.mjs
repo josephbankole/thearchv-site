@@ -36,7 +36,7 @@ import {
   ROBOTS_NOINDEX_FOLLOW, cspMeta, scriptHash, MASTHEAD_SCRIPT_HASH, POSTHOG_SCRIPT_HASH,
   ORG_REF, ORG_NODE, AUTHOR_NAME, AUTHOR_PERSONAL_URL,
 } from "./shared/page-shell.mjs";
-import { photoCreditHtml, entryArt } from "./shared/illustrated.mjs";
+import { photoCreditHtml, entryArt, photoObjectArt } from "./shared/illustrated.mjs";
 import { PL_NOTICE } from "./shared/logos.mjs";
 import { loadDayData } from "./shared/day-data.mjs";
 import { correctionsRows, correctionItem, correctionDay, reportCorrections } from "./shared/corrections-log.mjs";
@@ -168,15 +168,25 @@ const photoRows = readData("illustrated.json").players
   .filter((p) => p.kind === "photo" && p.photo && p.credit)
   .sort((a, b) => a.name.localeCompare(b.name, "en-GB"));
 const photoItem = (p) => `<li>${esc(p.name)}: ${photoCreditHtml({ kind: "photo", credit: p.credit, licence: p.licence }, escAttr)}</li>`;
-// Entry photographs (D-2026-12-03a): a sport desk entry's own Commons photo, credited under the
-// photo on its page and listed here too, so a small card picture of it is covered as well.
-const dayData = await loadDayData();
-const entryPhotoItems = Object.entries(dayData.sportDays)
-  .flatMap(([, days]) => days)
-  .filter((e) => e.photo && e.photo.src)
-  .map((e) => ({ e, art: entryArt(e) }))
-  .filter(({ art }) => art && art.credit)
-  .map(({ e, art }) => `<li>${esc(e.headline)}: ${photoCreditHtml(art, escAttr)}</li>`);
+// Article photographs (D-2026-12-03a; every article kind from 3 Dec 2026): a desk entry's, a long
+// read's or a living answer's own Commons photo, credited under the photo on its page and listed
+// here too, so a small card picture of it is covered as well. A public-domain photo needs no
+// credit and prints none on its page; it is listed here with its file page all the same.
+const dayData = await loadDayData({ extras: ["longReads", "answers"] });
+const photoLine = (label, art) => {
+  if (!art || art.kind !== "photo") return null;
+  if (art.credit) return `<li>${esc(label)}: ${photoCreditHtml(art, escAttr)}</li>`;
+  if (/^Public domain\b/i.test(art.licence?.name || "") && art.licence?.source) return `<li>${esc(label)}: public domain, <a href="${escAttr(art.licence.source)}" rel="noopener">file page</a></li>`;
+  return null;
+};
+const entryPhotoItems = [
+  ...[dayData.transferDays, dayData.worldCupDays, dayData.leaguesDays, ...Object.values(dayData.sportDays)]
+    .flatMap((days) => days || [])
+    .filter((e) => e.photo && e.photo.src)
+    .map((e) => photoLine(e.headline, entryArt(e))),
+  ...(dayData.longReads || []).filter((r) => r.photo && r.photo.src).map((r) => photoLine(r.title, photoObjectArt(r.photo))),
+  ...(dayData.answers || []).filter((a) => a.photo && a.photo.src).map((a) => photoLine(a.title, photoObjectArt(a.photo))),
+].filter(Boolean);
 const photoCreditsHtml = photoRows.length || entryPhotoItems.length
   ? `<h3 id="photo-credits">Photo credits</h3>
         <ul class="credits-list">

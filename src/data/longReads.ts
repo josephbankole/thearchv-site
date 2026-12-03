@@ -2,6 +2,8 @@
 // Expanded, humanised long-form. Full text in the DOM for SEO (crawlable).
 // British English, no em-dash spam, no AI tells. The daily engine prepends new essays
 // (newest first) after stripping any dead newsletter CTA. Ten distinct topics, no overlap.
+import type { EntryPhoto } from './worldCupDays';
+
 export interface LongRead {
   kicker: string;   // small category label
   title: string;    // period-terminated headline
@@ -9,6 +11,7 @@ export interface LongRead {
   date: string;     // ISO, for ordering
   body: string;     // full essay; paragraphs separated by a blank line
   sport?: string;   // feed sport key (football, nfl, f1, tennis, golf, basketball) or "multi"
+  photo?: EntryPhoto; // a real Commons photograph (founder, 3 Dec 2026), credited where its licence asks
 }
 
 export const longReads: LongRead[] = [

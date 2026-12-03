@@ -4,6 +4,8 @@
 // listed here that names its date. Nothing is redirected, merged or removed (plan 1.3, D-2026-08-05e).
 // Written by hand or by `archv-site-commit.mjs answer <sport> <entry.json>`, which upserts by slug,
 // appends a dated changelog line and sets `updated`. `index` follows G1: "index" needs `demand`.
+import type { EntryPhoto } from './worldCupDays';
+
 export interface AnswerFollow {
   lane: string;       // a section base, e.g. "/desk/transfer/"
   dates: string[];    // dated pages in that lane this page collects, newest first
@@ -26,6 +28,7 @@ export interface AnswerEntry {
   updated: string;    // ISO with zone, the page's dateModified
   index?: "index" | "noindex";
   demand?: string;    // G1 evidence for index: a query and its source
+  photo?: EntryPhoto; // a real Commons photograph (founder, 3 Dec 2026)
   changelog: AnswerLogLine[];
 }
 

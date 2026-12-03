@@ -23,6 +23,8 @@ import {
 } from "./shared/page-shell.mjs";
 import { loadDayData } from "./shared/day-data.mjs";
 import { noteLinked } from "./shared/source-links.mjs";
+import { photoObjectArt, photoCreditHtml } from "./shared/illustrated.mjs";
+import { thumbSrcAttrs } from "./shared/thumbs.mjs";
 import { appendUrls } from "./shared/sitemap.mjs";
 import { ANSWERS_BASE } from "./shared/living-answers.mjs";
 
@@ -98,6 +100,19 @@ function schema(a, url, items) {
   return JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c");
 }
 
+// A Commons photograph (3 Dec 2026), drawn as the day pages draw theirs: the square crop in the
+// circle, with the credit under it where the licence asks for one.
+function photoFigure(photo) {
+  const art = photoObjectArt(photo);
+  if (!art) return "";
+  const credit = photoCreditHtml(art, escAttr);
+  return `
+      <figure class="article__fig article__fig--photo">
+        <img${thumbSrcAttrs(art.square, 96)} alt="${escAttr(art.alt)}" width="96" height="96" loading="eager" decoding="async" />
+        ${credit ? `<figcaption class="article__credit">${credit}</figcaption>` : ""}
+      </figure>`;
+}
+
 function render(a, items, index) {
   const url = `${SITE}${ANSWERS_BASE}${a.slug}/`;
   const sportKey = SPORTS.some((s) => s.key === a.sport) ? a.sport : undefined;
@@ -151,7 +166,7 @@ function render(a, items, index) {
       <p class="article__eyebrow">${a.kind === "story" ? "Running story" : "Living answer"}</p>
       <h1>${esc(a.title)}</h1>
       <p class="article__byline">${esc(DESK_BYLINE)} · <a href="${escAttr(HOW_MADE_PATH)}">How this desk works</a></p>
-      <p class="article__meta">Last updated ${esc(longDate(String(a.updated).slice(0, 10)))}</p>
+      <p class="article__meta">Last updated ${esc(longDate(String(a.updated).slice(0, 10)))}</p>${photoFigure(a.photo)}
       <div class="article__body">
         <p><strong>${esc(a.dek)}</strong></p>${latestLine}${answerBody}
       </div>${list}${log}

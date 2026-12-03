@@ -266,7 +266,8 @@ export function renderReads(): string {
   const reads = [...longReads].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0)).slice(0, HOME_READS);
   const items = reads
     .map(
-      (r) => `<li class="homereads__item"><a href="${esc(readPath(r.title))}">
+      (r) => `<li class="homereads__item${r.photo?.square ? ' homereads__item--photo' : ''}"><a href="${esc(readPath(r.title))}">
+              ${r.photo?.square ? `<img class="homereads__thumb" src="${esc(r.photo.square)}" alt="${esc(r.photo.alt)}" width="48" height="48" loading="lazy" decoding="async" />` : ''}
               <span class="homereads__kicker">${esc(longDate(r.date))}</span>
               <span class="homereads__headline">${esc(r.title)}</span>
               <span class="homereads__time">${esc(readLabel(longreadPlain(r.body)))}</span>

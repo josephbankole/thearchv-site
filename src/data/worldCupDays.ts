@@ -51,7 +51,7 @@ export interface EntryPhoto {
   width: number;
   height: number;
   licence: {
-    name: string;        // "CC BY-SA 4.0", "CC BY 2.0", "CC0" (CC0 or CC BY / CC BY-SA 2.0, 3.0, 4.0 only)
+    name: string;        // "CC BY-SA 4.0", "CC BY 2.0", "CC0", "Public domain" (or CC BY / CC BY-SA 2.0, 3.0, 4.0)
     url: string;         // the licence deed
     source: string;      // the Commons file page, https://commons.wikimedia.org/wiki/File:...
     attribution?: string; // required for CC BY and CC BY-SA: the creator as the file page asks

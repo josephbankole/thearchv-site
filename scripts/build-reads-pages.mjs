@@ -24,8 +24,10 @@ import { appendUrls } from "./shared/sitemap.mjs";
 import {
   SITE, esc, escAttr, longDate, clampTitle, clampDescription,
   masthead, footer, documentShell, ROBOTS_INDEXABLE,
-  cspMeta, MASTHEAD_SCRIPT_HASH, POSTHOG_SCRIPT_HASH, NO_SPORT, ORG_REF, ORG_NODE,
+  cspMeta, MASTHEAD_SCRIPT_HASH, POSTHOG_SCRIPT_HASH, NO_SPORT, ORG_REF, ORG_NODE, cardArt,
 } from "./shared/page-shell.mjs";
+import { photoObjectArt, photoCreditHtml } from "./shared/illustrated.mjs";
+import { thumbSrcAttrs } from "./shared/thumbs.mjs";
 import { writePageCard } from "./shared/page-card.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -112,6 +114,19 @@ function head({ title, description, url, extraLd, ogImage = `${SITE}/og.jpg` }) 
   });
 }
 
+// A Commons photograph (3 Dec 2026), drawn as the day pages draw theirs: the square crop in the
+// circle, with the credit under it where the licence asks for one.
+function photoFigure(photo) {
+  const art = photoObjectArt(photo);
+  if (!art) return "";
+  const credit = photoCreditHtml(art, escAttr);
+  return `
+      <figure class="article__fig article__fig--photo">
+        <img${thumbSrcAttrs(art.square, 96)} alt="${escAttr(art.alt)}" width="96" height="96" loading="eager" decoding="async" />
+        ${credit ? `<figcaption class="article__credit">${credit}</figcaption>` : ""}
+      </figure>`;
+}
+
 function renderRead(read, hasCard = false) {
   const path = readPath(read.title);
   const url = `${SITE}${path}`;
@@ -171,7 +186,7 @@ function renderRead(read, hasCard = false) {
       <p class="breadcrumb"><a href="/">The ARCHV</a> / <a href="${INDEX_PATH}">Long reads</a></p>
       <p class="article__eyebrow">${esc(read.kicker)}</p>
       <h1>${esc(read.title)}</h1>
-      <p class="article__meta">${esc(read.meta)} · ${esc(longDate(read.date))} · ${esc(readLabel(words(read.body)))}</p>
+      <p class="article__meta">${esc(read.meta)} · ${esc(longDate(read.date))} · ${esc(readLabel(words(read.body)))}</p>${photoFigure(read.photo)}
       <div class="article__body">
         ${paras(read.body)}
       </div>
@@ -227,7 +242,7 @@ function renderIndex() {
       <p class="lane__lede">${esc(INDEX_LEDE)}</p>
       <ul class="lane-list" aria-label="Long reads, newest first">
         ${reads
-          .map((r) => `<li><a class="lane-card" href="${escAttr(readPath(r.title))}"><span class="lane-card__body"><span class="lane-card__kicker">${esc(r.kicker)} · ${esc(longDate(r.date))} · ${esc(readLabel(words(r.body)))}</span><span class="lane-card__headline">${esc(r.title)}</span><span class="lane-card__dek">${esc(r.meta)}</span></span></a></li>`)
+          .map((r) => `<li><a class="lane-card" href="${escAttr(readPath(r.title))}">${cardArt(null, { art: photoObjectArt(r.photo) })}<span class="lane-card__body"><span class="lane-card__kicker">${esc(r.kicker)} · ${esc(longDate(r.date))} · ${esc(readLabel(words(r.body)))}</span><span class="lane-card__headline">${esc(r.title)}</span><span class="lane-card__dek">${esc(r.meta)}</span></span></a></li>`)
           .join("\n        ")}
       </ul>
     </section>

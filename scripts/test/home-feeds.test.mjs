@@ -38,14 +38,6 @@ const coverLi = (t) =>
   `<li><a href="${attr(productUrl(t))}" data-shop="seasonal"><img src="${attr(t.image)}" alt="${attr(t.alt)}" loading="lazy" width="900" height="675" /><span>${attr(t.name)}</span></a></li>`;
 const coversBlock = (items) => items.map((t) => `              ${coverLi(t)}\n`).join("");
 
-// The Etsy listings that are not live since 2026-11-25. No built page and no feed may link one.
-const DEAD_LISTINGS = [
-  "4527680418", "4527296455", "4594017483", "4517396908", "4517398702", "4517399720", "4521778670",
-  "4521798833", "4521798166", "4521795943", "4521790986", "4521787127", "4527673755", "4517424545",
-  // The five Manchester United Women listings, already unavailable on Etsy on 2026-11-25.
-  "4539752764", "4539751302", "4539732851", "4539731211", "4539743978",
-];
-
 test("home-covers.json: the seasonal home tiles in home order, shop product links, thearchv.ca images, real alts", () => {
   const feed = readJson("feed/home-covers.json");
   assert.equal(feed.schema, "archv-home-covers/1");
@@ -106,37 +98,17 @@ test("the built shop block is the seasonal home tiles, linking to the shop", () 
   assert.ok(!/etsy\.com/.test(section), "the shop block must not link to Etsy");
 });
 
-test("no built page or feed links a deactivated Etsy listing (2026-11-25)", async () => {
-  const { readdirSync, statSync } = await import("node:fs");
-  const hits = [];
-  const walk = (dir) => {
-    for (const name of readdirSync(dir)) {
-      const full = join(dir, name);
-      if (statSync(full).isDirectory()) walk(full);
-      else if (/\.(html|json|xml|txt)$/.test(name)) {
-        const text = readFileSync(full, "utf8");
-        for (const id of DEAD_LISTINGS) if (text.includes(`listing/${id}`)) hits.push(`${full.slice(DIST.length)}: ${id}`);
-      }
-    }
-  };
-  walk(DIST);
-  assert.deepEqual(hits, []);
+// The two dist walks live in scripts/check-no-etsy.mjs, which `npm run build` runs after the last
+// page builder (this file runs straight after build-feed.mjs, before most pages exist). Here they
+// check whatever dist is present, which is the whole site on a hand run against a finished build.
+const { etsyProblems } = await import("../check-no-etsy.mjs");
+
+test("no built page or feed links a deactivated Etsy listing (2026-11-25)", () => {
+  assert.deepEqual(etsyProblems(DIST).filter((p) => p.what.startsWith("deactivated")), []);
 });
 
-test("no built page or feed links Etsy at all (founder, 3 Dec 2026: \"Remove Etsy\")", async () => {
-  const { readdirSync, statSync } = await import("node:fs");
-  const hits = [];
-  const walk = (dir) => {
-    for (const name of readdirSync(dir)) {
-      const full = join(dir, name);
-      if (statSync(full).isDirectory()) walk(full);
-      else if (/\.(html|json|xml|txt)$/.test(name) && /etsy\.com/i.test(readFileSync(full, "utf8"))) {
-        hits.push(full.slice(DIST.length));
-      }
-    }
-  };
-  walk(DIST);
-  assert.deepEqual(hits, []);
+test("no built page or feed links Etsy at all (founder, 3 Dec 2026: \"Remove Etsy\")", () => {
+  assert.deepEqual(etsyProblems(DIST).filter((p) => p.what === "links etsy.com"), []);
 });
 
 test("the Wire block, when the build has an edition, sits before the Dispatch and is calm", () => {

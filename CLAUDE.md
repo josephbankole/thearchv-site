@@ -1133,9 +1133,12 @@ purchase link, `shopUrl` in both feeds included, points there, and Etsy is off t
 hardcoded label "All prints in the Etsy shop" over a link to our shop until the app build that
 renames it ships. The `etsy_click` event and the `'etsy'` store value stay in `src/analytics.ts`
 because the dashboards read those names; they simply stop firing. Never rename them, and never add
-an Etsy link back. `scripts/test/home-feeds.test.mjs` checks the block, both feeds, that no built
-page or feed links any of the fourteen deactivated listings, and that no built page or feed contains
-`etsy.com` at all. (Until 3 Dec 2026 Etsy links used the Share & Save form,
+an Etsy link back. `scripts/test/home-feeds.test.mjs` checks the block and both feeds.
+`scripts/check-no-etsy.mjs` runs after the last page builder in `npm run build` (after
+`build-noindex-list.mjs`) and fails if any built page or feed (.html, .json, .xml, .txt) links one of
+the deactivated listings or contains `etsy.com` at all; `test:home` runs too early in the chain to see
+most pages, which is why the walk moved there (review, 3 Dec 2026). JS bundles are not scanned,
+because the `etsy_click` selector in `src/analytics.ts` names `etsy.com/listing`. (Until 3 Dec 2026 Etsy links used the Share & Save form,
 `https://thearchvca.etsy.com/listing/<id>`, D-2026-10-04b.) `index.html` carries
 Pinterest's `p:domain_verify` meta for the thearchv.ca claim; leave it in place or the claim drops.
 

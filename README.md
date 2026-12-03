@@ -81,7 +81,8 @@ shop.thearchv.ca product pages. Fourteen Etsy listings were deactivated that day
 Manchester United Women Etsy listings were already unavailable, and nothing links any of them.
 `src/data/posters.ts` lists the same four for the app's poster feed, `/feed/posters.json`. Since
 3 Dec 2026 (founder: "Remove Etsy") shop.thearchv.ca is the only shop: no built page and no feed
-links Etsy, which `scripts/test/home-feeds.test.mjs` checks. No fake links ship.
+links Etsy, which `scripts/check-no-etsy.mjs` checks at the end of `npm run build`, once every
+page is written. No fake links ship.
 
 ## Player headshots — brand illustrations only
 

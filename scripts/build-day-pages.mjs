@@ -121,6 +121,7 @@ function render(entry, sectionKey) {
   <header class="masthead">
     <a class="wordmark" href="/"><img class="wordmark__lockup" src="/brand/archv-horizontal-on-light.svg" width="176" height="32" alt="The ARCHV" /></a>
     <nav class="masthead__actions" aria-label="Primary">
+      <a class="masthead__search masthead__home" href="/" aria-label="Home"><svg class="masthead__search-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.2 7.4 L8 2.4 L13.8 7.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M3.9 6.3 V13.6 H12.1 V6.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" /></svg><span class="masthead__search-label">Home</span></a>
       <a class="btn btn--ghost" href="https://instagram.com/thearchvfc" target="_blank" rel="noopener noreferrer">Follow</a>
       <a class="btn btn--gold" href="${APP_STORE_URL}">Download the app</a>
     </nav>

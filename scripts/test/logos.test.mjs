@@ -20,10 +20,10 @@ test("plLogo: one unaltered img with real alt and explicit size, or nothing with
   assert.equal(plLogo({ enabled: false }), "");
 });
 
-test("the footer is five links and no legal text; the notice rides beside the logo instead (3 Dec 2026)", () => {
+test("the footer is seven links and no legal text; the notice rides beside the logo instead (3 Dec 2026)", () => {
   const f = footer();
   const hrefs = [...f.matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
-  assert.deepEqual(hrefs, ["/about/", "/feed.xml", "https://x.com/thearchvfc", "https://www.linkedin.com/company/thearchvfc/", "https://www.youtube.com/@thearchvca"]);
+  assert.deepEqual(hrefs, ["/about/", "/feed.xml", "https://x.com/thearchvfc", "https://www.linkedin.com/company/thearchvfc/", "https://www.youtube.com/@thearchvca", "https://apps.apple.com/app/id6786508653", "https://shop.thearchv.ca"]);
   assert.ok(!f.includes(PL_NOTICE) && !/trade mark|gambling|betting|© 2026/i.test(f));
   assert.equal(plNotice({ enabled: true }), `<p class="comp-notice">${PL_NOTICE}</p>`);
   assert.equal(plNotice({ enabled: false }), "");

@@ -280,6 +280,10 @@ function render(p, allPages) {
   <header class="masthead">
     <a class="wordmark" href="/"><img class="wordmark__lockup" src="/brand/archv-horizontal-on-light.svg" width="176" height="32" alt="The ARCHV" /></a>
     <div class="masthead__actions">
+      <a class="masthead__search masthead__home" href="/" aria-label="Home">
+        <svg class="masthead__search-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.2 7.4 L8 2.4 L13.8 7.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /><path d="M3.9 6.3 V13.6 H12.1 V6.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" /></svg>
+        <span class="masthead__search-label">Home</span>
+      </a>
       <a class="masthead__search" href="/search/" aria-label="Search the archive">
         <svg class="masthead__search-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="6.8" cy="6.8" r="4.9" fill="none" stroke="currentColor" stroke-width="1.7" /><path d="M10.5 10.5 L14.4 14.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" /></svg>
         <span class="masthead__search-label">Search</span>
@@ -291,19 +295,12 @@ function render(p, allPages) {
         <span class="masthead__toggle-bar"></span>
       </button>
       <nav class="masthead__panel" id="masthead-panel" aria-label="Primary" hidden>
-        <a class="masthead__panel-link" href="/">Front page</a>
-        <a class="masthead__panel-link" href="/scores/">Live scores</a>
-        <a class="masthead__panel-link" href="/football/">Football</a>
-        <a class="masthead__panel-link" href="/legends/">Legends</a>
-        <a class="masthead__panel-link" href="/reads/">Long reads</a>
-        <a class="masthead__panel-link" href="/explainers/">Football, explained</a>
-        <a class="masthead__panel-link" href="/posters/">Posters</a>
-        <a class="masthead__panel-link" href="/duel/">Player duels</a>
-        <a class="masthead__panel-link" href="/guess/">Daily archive game</a>
-        <a class="masthead__panel-link" href="/feed.xml">RSS feed</a>
-        <span class="masthead__panel-sep" role="separator"></span>
-        <a class="masthead__panel-link" href="https://instagram.com/thearchvfc" target="_blank" rel="noopener noreferrer">Follow</a>
-        <a class="masthead__panel-link masthead__panel-link--gold" href="${APP_STORE_URL}">Download the app</a>
+        <a class="masthead__panel-link" href="/about/">About</a>
+        <a class="masthead__panel-link" href="/feed.xml">RSS</a>
+        <a class="masthead__panel-link" href="https://x.com/thearchvfc" target="_blank" rel="noopener noreferrer">X</a>
+        <a class="masthead__panel-link" href="https://www.linkedin.com/company/thearchvfc/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="masthead__panel-link" href="https://www.youtube.com/@thearchvca" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a class="masthead__panel-link masthead__panel-link--gold" href="${APP_STORE_URL}">Download app</a>
         <a class="masthead__panel-link" href="${SHOP_URL}" data-shop="masthead">Shop</a>
       </nav>
       </div>

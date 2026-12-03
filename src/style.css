@@ -377,6 +377,13 @@ main, .footer { position: relative; z-index: 2; }
 .sportnav { overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; scrollbar-width: none; scroll-snap-type: x proximity; width: 100%; }
 .sportnav::-webkit-scrollbar { display: none; }
 .sportnav__row { display: flex; gap: 0; align-items: center; max-width: var(--maxw); margin: 0 auto; padding: 0 var(--gutter); width: max-content; min-width: 100%; }
+/* Landing page (founder, 3 Dec 2026: "center the second line, so football is level with The ARCHV
+   above it"): the tab row is the masthead's own centred box (--maxw, the same gutter), and the
+   first tab drops its left padding, so Football starts exactly under the wordmark at every width.
+   scroll-padding keeps that start when the row scrolls on a phone. */
+.sportnav-wrap--home .sportnav { scroll-padding-inline: var(--gutter); }
+.sportnav-wrap--home .sportnav__row { min-width: min(100%, var(--maxw)); }
+.sportnav-wrap--home .sportnav__link:first-child { padding-left: 0; }
 .sportnav__link {
   flex: 0 0 auto; scroll-snap-align: start; font-family: var(--grotesque);
   color: var(--ink-soft); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.09em;

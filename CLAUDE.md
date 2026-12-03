@@ -1186,12 +1186,15 @@ Never redraw the mark in this repo; make a missing size or colourway in the kit 
   `public/og.jpg` is the kit's link-preview image, converted by `npm run og` (`make-og.mjs`).
 - Infogram story cards (founder, 2 Dec 2026: "i dont want to see the old logo anymore on the
   app"; this supersedes the 29 Nov note that they kept their own type): the header draws the
-  horizontal ON-DARK lockup, `lockupOnDark(38)` in `card-brand.mjs` rasterising
+  horizontal ON-DARK lockup at 48px tall, `lockupOnDark(48)` in `card-brand.mjs` rasterising
   `archv-horizontal-on-dark.svg` (read in `brand-lockup.mjs`) to a PNG data URI that
   `build-infograms.mjs` passes into `infogramTree()`, so `infogram.mjs` stays free of the render
   stack and the satori guard test still holds. The lane label stands on the lockup's baseline.
   The navy poster format itself stays, and the fallback portrait is the on-dark monogram
-  (`crest-badge-ink@512.png`, built from `archv-monogram-on-dark.svg`).
+  (`crest-badge-ink@512.png`, built from `archv-monogram-on-dark.svg`), drawn bare at 200px with
+  no gold ring: a ring round our own mark reads as the retired disc crest. Real headshots keep
+  the ring. The lane label, header rule and ring stay on the muted gold `#C9A14A` beside the
+  lockup's `#FFD85F`; moving them to the new yellow is the founder's call.
 - Not changed on purpose: the `/lab/` landing page's letter-by-letter wordmark animation and its
   room text are untouched.
 

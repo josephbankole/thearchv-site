@@ -268,8 +268,12 @@ const schema = {
    - Privacy, "YouTube videos" (2 Dec 2026, app 1.7): the paragraph covers the site's plain
      nocookie iframe and the app's VideoPlayerSheet (IFrame Player API from youtube.com, nocookie
      host, thearchv.ca base URL, non-persistent WKWebsiteDataStore) and the app's video_play,
-     video_open_youtube, video_channel_tap and video_error PostHog events. It meets YouTube API
-     Services Developer Policies III.A.2.b, c, f and g. III.A.2.h (revoke through Google's security
+     video_open_youtube, video_channel_tap and video_error PostHog events. It sits under its own
+     heading, after the website section, so app readers find it too; "The app" points to it from
+     the usage analytics item and from the advertising line, which matches the 2 Dec
+     PrivacyInfo.xcprivacy (Third-Party Advertising declared for what YouTube collects). It meets
+     YouTube API Services Developer Policies III.A.2.a to g (checked against the live policy
+     2 Dec 2026). III.A.2.h (revoke through Google's security
      settings) applies only to Authorized Data, which needs OAuth; neither player uses OAuth, so
      the page makes no such claim. If either player starts using OAuth, add it.
    - Sections the old pages repeated were kept once: the old About's "How the work is checked",
@@ -433,7 +437,7 @@ const html = `${documentShell({
         <p class="updated">Last updated ${esc(longDate(PRIVACY_UPDATED))}</p>
 
         <p>The ARCHV is an independent football publication. We publish an iOS app and this
-        website. We run no ads on either, there are no accounts, and we do not track you
+        website. We run no ads of our own on either, there are no accounts, and we do not track you
         across other companies' apps or websites. This page says exactly what we do collect
         and which outside companies handle it for us, in plain words.</p>
 
@@ -476,7 +480,8 @@ const html = `${documentShell({
           software adds, including the phone model, iOS version, app version, language
           setting, and time zone. PostHog uses the IP address each event comes from to
           estimate a rough location, such as the city or country, and then discards the
-          address. We never use any of it to follow you anywhere else.</li>
+          address. We never use any of it to follow you anywhere else. Playing one of our
+          YouTube videos adds the events described under YouTube videos below.</li>
           <li><strong>Saved stories, and the story you last left unfinished, stay on your
           phone.</strong> The app does not upload them. The analytics events above do
           record a story's headline when you open or save it.</li>
@@ -487,8 +492,10 @@ const html = `${documentShell({
         and network provider worked out from that address, and the device details the request
         carries. It keeps those logs for seven days and then deletes them. We use them only to
         keep the server running and to fix faults. PostHog stores the analytics on its servers
-        in the United States. Nothing is sold, shared for advertising, or used to build a
-        profile of you.</p>
+        in the United States. We do not sell this data, share it for advertising, or build a
+        profile of you from it. The exception is a YouTube video you play, because Google
+        collects data in its own player and may use it for YouTube's adverts (see the YouTube
+        section below).</p>
 
         <h3>The website</h3>
         <p>This site uses the same PostHog analytics as the app. It records:</p>
@@ -525,26 +532,6 @@ const html = `${documentShell({
         its own fonts, so your browser does not request them from anyone else. Partnership enquiries come by email to
         <a href="mailto:partnerships@josephbankole.ca">partnerships@josephbankole.ca</a>, and the
         site has no contact form.</p>
-        <p><strong>YouTube videos.</strong> The front page of this site, and the Home screen of
-        the app from version 1.7, show videos from our YouTube channel. The thumbnails are our own
-        copies, served from thearchv.ca, so nothing is sent to Google until you play a video. On
-        this site, pressing play loads YouTube's player in its privacy-enhanced mode
-        (youtube-nocookie.com). In the app, tapping a video opens the same privacy-enhanced player
-        in a panel, driven by YouTube's IFrame Player API, a script that loads from youtube.com at
-        the same moment. From then on Google receives your IP address (from which it can estimate
-        your rough location), details of your device and browser, and what you watch and do in the
-        player, under <a href="https://www.google.com/policies/privacy" target="_blank" rel="noopener noreferrer">Google's
-        Privacy Policy</a>. Google may process that data outside Canada. On this site, YouTube may
-        store data in your browser. In the app, the player has storage of its own, separate from
-        Safari, and none of it is kept once you close the player. YouTube may show its own adverts
-        in the player, on the site and in the app; we do not sell or choose them. The app also
-        sends PostHog an event when you play a video, with the video's YouTube id, whether it is a
-        Short and its position in the list. It sends another when you open a video or our channel
-        on YouTube, and another when a video fails to play. None of these events carries a video's
-        title. A link that opens a video on youtube.com, or the Open in YouTube button in the app,
-        takes you to YouTube itself. This site and the app use YouTube API Services, so by playing
-        a video on either you agree to the
-        <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>.</p>
         <p>Android visitors to the <a href="/app/">app page</a> see a waitlist. Joining it
         stores your email address, your browser's user agent (the line of text that names
         your browser and operating system), and the page you signed up on, in the same
@@ -554,6 +541,29 @@ const html = `${documentShell({
         a one-way hash of the IP address you joined from, with a count of sign-ups from it in
         that hour. The raw IP address is not stored, and each count is deleted a day after the
         hour it covers.</p>
+
+        <h3>YouTube videos, on the site and in the app</h3>
+        <p>The front page of this site, and the Home screen of the app from version 1.7, show
+        videos from our YouTube channel. The thumbnails are our own copies, served from
+        thearchv.ca, so nothing is sent to Google until you play a video. On this site, pressing
+        play loads YouTube's player in its privacy-enhanced mode (youtube-nocookie.com). In the
+        app, tapping a video opens the same privacy-enhanced player in a panel, run by YouTube's
+        IFrame Player API, a script the app loads from youtube.com when you tap. From then on
+        Google receives your IP address (from which it can estimate your rough location), details
+        of your device and browser, and what you watch and do in the player, under
+        <a href="https://www.google.com/policies/privacy" target="_blank" rel="noopener noreferrer">Google's
+        Privacy Policy</a>. Google may process that data outside Canada. On this site, YouTube may
+        store cookies and similar data in your browser. In the app, YouTube may store cookies and
+        similar data in the player while it is open; that storage is separate from Safari, and
+        the app discards it when you close the player. YouTube may show its own adverts in the
+        player, on the site and in the app; we do not sell or choose them.</p>
+        <p>The app also sends PostHog an event when you play a video, with the video's YouTube
+        id, whether it is a Short and its position in the list. It sends another when you open a
+        video or our channel on YouTube, and another when a video fails to play. No video event
+        carries the video's title. A link that opens a video on youtube.com, or the Open in
+        YouTube button in the app, takes you to YouTube itself. This site and the app use YouTube
+        API Services, so by playing a video on either you agree to the
+        <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>.</p>
 
         <h3>How long we keep it</h3>
         <ul class="about__list">

@@ -24,6 +24,8 @@ import { longDate, shortDate } from "./page-shell.mjs";
 // ---- brand tokens (locked palette, matches render-mocks.mjs / the OG cards) ----
 export const INFOGRAM_NAVY_DEEP = "#071C2B";
 export const INFOGRAM_CREAM = "#F2EAD3";
+// Muted gold, kept on purpose for the lane label, header rule and headshot ring (approved mocks).
+// It sits beside the lockup's #FFD85F; moving it to that yellow is a founder call (review, 2 Dec 2026).
 export const INFOGRAM_GOLD = "#C9A14A";
 export const INFOGRAM_W = 1080;
 export const INFOGRAM_H = 1350;
@@ -104,7 +106,7 @@ function metaRow(label, value) {
 // The satori JSX-object tree for one story card. Pure: given an entry + lane, returns the tree;
 // the caller renders it to SVG→PNG. Reproduces the mock chrome (lockup + kicker header, gold
 // rules, Fraunces hero headline, mono facts row, thearchv.ca footer).
-export function infogramTree({ entry, laneLabel, portrait, lockup }) {
+export function infogramTree({ entry, laneLabel, portrait, portraitIsFallback = false, lockup }) {
   const eyebrow = `${entry.day} · ${longDate(entry.date)}`.toUpperCase();
 
   // The header carries the identity of 29 Nov 2026: the horizontal ON-DARK lockup (cream type,
@@ -156,21 +158,34 @@ export function infogramTree({ entry, laneLabel, portrait, lockup }) {
   // never a club mark - the same imagery rule the iOS app follows. The caller prepares the data
   // URI (satori cannot read webp, and this module stays pure so build-feed can import it without
   // pulling in sharp).
+  // The monogram fallback goes in bare: no gold ring, no circle crop. A mark inside a gold ring on
+  // navy is the silhouette of the retired disc crest (design review, 2 Dec 2026), and the kit's
+  // monogram has no enclosure. It is drawn at 200px, and the PNG's transparent padding (about 18%
+  // left of the bar) is pulled back so the bar lines up with the 76px text margin.
+  const PORTRAIT_SIZE = portraitIsFallback ? 200 : 240;
   const portraitEl = portrait
     ? {
         type: "img",
         props: {
           src: portrait,
-          width: 240,
-          height: 240,
-          style: {
-            width: 240,
-            height: 240,
-            borderRadius: 120,
-            objectFit: "cover",
-            border: `3px solid ${INFOGRAM_GOLD}`,
-            marginBottom: 44,
-          },
+          width: PORTRAIT_SIZE,
+          height: PORTRAIT_SIZE,
+          style: portraitIsFallback
+            ? {
+                width: PORTRAIT_SIZE,
+                height: PORTRAIT_SIZE,
+                objectFit: "contain",
+                marginLeft: -36,
+                marginBottom: 44,
+              }
+            : {
+                width: PORTRAIT_SIZE,
+                height: PORTRAIT_SIZE,
+                borderRadius: 120,
+                objectFit: "cover",
+                border: `3px solid ${INFOGRAM_GOLD}`,
+                marginBottom: 44,
+              },
         },
       }
     : null;

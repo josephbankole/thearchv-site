@@ -85,21 +85,23 @@ async function portraitFor(entry) {
   const rel = String(entry.image ?? "").trim();
   if (rel.startsWith("/")) {
     const head = await toDataUri(join(PUBLIC, rel.replace(/^\//, "")));
-    if (head) return head;
+    if (head) return { src: head, fallback: false };
   }
-  return toDataUri(CREST);
+  // fallback: true tells infogramTree to draw the monogram bare, without the headshot ring.
+  return { src: await toDataUri(CREST), fallback: true };
 }
 
 // The header mark: the on-dark horizontal lockup, rasterised once from the committed master.
-// 38px tall at 1080 wide (founder, 2 Dec 2026: the new identity replaces the typed wordmark).
-const LOCKUP = lockupOnDark(38);
+// 48px tall at 1080 wide, so THE still reads in the app reader at about 0.36 scale
+// (founder, 2 Dec 2026: the new identity replaces the typed wordmark; size from the design review).
+const LOCKUP = lockupOnDark(48);
 
-function renderInfogram(entry, laneLabel, portrait) {
-  return renderCard(infogramTree({ entry, laneLabel, portrait, lockup: LOCKUP }), {
-    width: INFOGRAM_W,
-    height: INFOGRAM_H,
-    fonts: INFOGRAM_FONTS,
-  });
+function renderInfogram(entry, laneLabel, p) {
+  // p.src null means no portrait at all; the card renders without one.
+  return renderCard(
+    infogramTree({ entry, laneLabel, portrait: p.src, portraitIsFallback: p.fallback, lockup: LOCKUP }),
+    { width: INFOGRAM_W, height: INFOGRAM_H, fonts: INFOGRAM_FONTS }
+  );
 }
 
 /* ---------- write cards ---------- */

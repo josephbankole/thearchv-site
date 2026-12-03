@@ -18,10 +18,10 @@ const { loadVideos, snapshotProblems, SHOW, EMBED_ORIGIN } = await import("../vi
 
 // Everything expected below is worked out from seasonal-tiles.json, so rotating the front-page
 // tiles (one edit to `home` there, then a deploy) never needs this file touched. Since 2026-11-25
-// the block is the seasonal shop range on shop.thearchv.ca, not the Etsy poster tiles.
+// the block is the seasonal shop range on shop.thearchv.ca, not the old poster tiles, and since
+// 3 Dec 2026 ("Remove Etsy") shop.thearchv.ca is the only shop anything links.
 const seasonal = JSON.parse(readFileSync(join(ROOT, "scripts", "data", "seasonal-tiles.json"), "utf8"));
 const SHOP = "https://shop.thearchv.ca";
-const ETSY = "https://thearchvca.etsy.com";
 const productUrl = (t) => `${SHOP}/products/${t.handle}`;
 // The homepage's four, as src/render/home.ts picks them.
 const homeTiles = seasonal.tiles.filter((t) => typeof t.home === "number").sort((a, b) => a.home - b.home).slice(0, 4);
@@ -49,8 +49,9 @@ const DEAD_LISTINGS = [
 test("home-covers.json: the seasonal home tiles in home order, shop product links, thearchv.ca images, real alts", () => {
   const feed = readJson("feed/home-covers.json");
   assert.equal(feed.schema, "archv-home-covers/1");
-  // Both app builds label this link "All prints in the Etsy shop", so it stays on Etsy (build-feed.mjs).
-  assert.equal(feed.shopUrl, ETSY);
+  // Our own shop since 3 Dec 2026. The live 1.6.3 app still draws its own built-in label over this
+  // link until the next app build renames it (build-feed.mjs).
+  assert.equal(feed.shopUrl, SHOP);
   assert.equal(feed.title, seasonal.title);
   assert.equal(feed.lede, seasonal.lede);
   assert.equal(feed.items.length, 4);
@@ -115,6 +116,22 @@ test("no built page or feed links a deactivated Etsy listing (2026-11-25)", asyn
       else if (/\.(html|json|xml|txt)$/.test(name)) {
         const text = readFileSync(full, "utf8");
         for (const id of DEAD_LISTINGS) if (text.includes(`listing/${id}`)) hits.push(`${full.slice(DIST.length)}: ${id}`);
+      }
+    }
+  };
+  walk(DIST);
+  assert.deepEqual(hits, []);
+});
+
+test("no built page or feed links Etsy at all (founder, 3 Dec 2026: \"Remove Etsy\")", async () => {
+  const { readdirSync, statSync } = await import("node:fs");
+  const hits = [];
+  const walk = (dir) => {
+    for (const name of readdirSync(dir)) {
+      const full = join(dir, name);
+      if (statSync(full).isDirectory()) walk(full);
+      else if (/\.(html|json|xml|txt)$/.test(name) && /etsy\.com/i.test(readFileSync(full, "utf8"))) {
+        hits.push(full.slice(DIST.length));
       }
     }
   };

@@ -1125,13 +1125,18 @@ white ground), metadata checked empty (exiftool; `clean_file.py` has no WebP bra
 WebP it is given, so never run it on one). App behaviour, read from the app repo on 2026-11-25:
 1.6.3 trusts etsy.com and shop.thearchv.ca purchase links, so it shows the seasonal covers and the
 shop storefront; 1.6.2 trusts etsy.com only, so it drops every shop item and draws no covers section
-and no storefront shelf (no crash), and its Buy Here falls back to the built-in Etsy link.
-`home-covers.json` keeps the Etsy shop as `shopUrl` because both builds label that link "All prints
-in the Etsy shop"; move it with the app build that renames the label.
-`scripts/test/home-feeds.test.mjs` checks the block, both feeds, and that no built page or feed
-links any of the fourteen deactivated listings.
-Storefront and fallback Etsy links use the Share & Save form, `https://thearchvca.etsy.com/listing/<id>`
-(D-2026-10-04b), so a sale that starts from the site or the app earns the fee credit. `index.html` carries
+and no storefront shelf (no crash), and its Buy Here falls back to its own built-in link.
+**Etsy is gone (founder, 3 Dec 2026: "Remove Etsy").** shop.thearchv.ca is the only shop: every
+purchase link, `shopUrl` in both feeds included, points there, and Etsy is off the schema.org
+`sameAs` lists, the posters page, the about and support copy and the start page's CTA binder.
+`home-covers.json` moved its `shopUrl` to shop.thearchv.ca that day, so the live 1.6.3 app shows its
+hardcoded label "All prints in the Etsy shop" over a link to our shop until the app build that
+renames it ships. The `etsy_click` event and the `'etsy'` store value stay in `src/analytics.ts`
+because the dashboards read those names; they simply stop firing. Never rename them, and never add
+an Etsy link back. `scripts/test/home-feeds.test.mjs` checks the block, both feeds, that no built
+page or feed links any of the fourteen deactivated listings, and that no built page or feed contains
+`etsy.com` at all. (Until 3 Dec 2026 Etsy links used the Share & Save form,
+`https://thearchvca.etsy.com/listing/<id>`, D-2026-10-04b.) `index.html` carries
 Pinterest's `p:domain_verify` meta for the thearchv.ca claim; leave it in place or the claim drops.
 
 **The art rule (D-2026-10-04a; founder, 4 Oct 2026: "anything that is a registered trademark, do

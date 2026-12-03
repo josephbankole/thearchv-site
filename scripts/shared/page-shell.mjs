@@ -31,8 +31,9 @@ export const APP_STORE_URL = "https://apps.apple.com/app/id6786508653";
 // The shop (2026-11-24): our own Shopify store, fulfilled by Printful. Every GENERAL Shop link
 // (masthead panel, the Shop tab at the end of the sport tab row, footers) points here, as a plain
 // same-window link because it is our own domain. Since 2026-11-25 the front page's shop tiles, the
-// four final posters on /posters/ and the app storefront link product pages here too, and no tile
-// links an Etsy listing (see scripts/build-feed.mjs for the app).
+// four final posters on /posters/ and the app storefront link product pages here too. Since
+// 3 Dec 2026 ("Remove Etsy") this is the only shop: nothing on the site or in a feed links Etsy
+// (see scripts/build-feed.mjs for the app).
 export const SHOP_URL = "https://shop.thearchv.ca";
 
 // The ARCHV Dispatch is PAUSED (founder, D-2026-10-06a). On 12 Oct 2026 the founder approved
@@ -129,7 +130,6 @@ export const ORG_SAMEAS = [
   "https://thearchvdispatch.substack.com",
   "https://www.linkedin.com/company/thearchvfc/",
   "https://x.com/thearchvfc",
-  "https://thearchvca.etsy.com",
   "https://apps.apple.com/app/id6786508653",
   "https://flipboard.com/@thearchv",
 ];

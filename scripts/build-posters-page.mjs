@@ -11,13 +11,13 @@
    posters with the skyline art link to their product pages on https://shop.thearchv.ca, with the
    shop's photo at 900x675 under public/shop/. The fourteen Etsy listings deactivated that day are
    off the page, and so are the five Manchester United Women posters, whose Etsy listings were
-   already unavailable. A tile may still link one live Etsy listing's Share & Save link
-   (https://thearchvca.etsy.com/listing/<id>, D-2026-10-04b). Keep in step with
+   already unavailable. Since 3 Dec 2026 (founder: "Remove Etsy") a tile links a product page on
+   our shop and nothing else, and the page carries no Etsy link at all. Keep in step with
    src/data/posters.ts, whose header holds the inclusion rules (README.md, Commerce). No quote
    posters are tiled: the art rule in CLAUDE.md ("The quote posters") holds.
 
    NO INLINE SCRIPT BEYOND THE SHARED PAIR. The tiles are plain links; the front page's analytics
-   hooks (etsy_click, shop_click) live in the bundled homepage script, which this page does not
+   hook (shop_click) lives in the bundled homepage script, which this page does not
    load, so a click here is an outbound link and PostHog's pageview. Add a hashed inline handler
    only if the funnel needs it. */
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
@@ -31,7 +31,6 @@ import {
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = process.env.CONTENT_OUT || join(ROOT, "dist");
 const URL = `${SITE}/posters/`;
-const ETSY = "https://thearchvca.etsy.com";
 const SHOP_POSTERS = "https://shop.thearchv.ca/collections/final-posters";
 
 const TITLE = "Manchester United posters · The ARCHV";
@@ -45,8 +44,8 @@ const men = tiles.filter((t) => t.group === "men");
 if (!men.length || men.length !== tiles.length) {
   throw new Error(`[build-posters-page] expected only men's tiles, found ${men.length} of ${tiles.length}`);
 }
-// A tile links to a product page on our shop or to one Etsy listing, nothing else.
-const LINK = /^https:\/\/(shop\.thearchv\.ca\/products\/[a-z0-9-]+|thearchvca\.etsy\.com\/listing\/\d{8,12})$/;
+// A tile links to a product page on our shop, nothing else.
+const LINK = /^https:\/\/shop\.thearchv\.ca\/products\/[a-z0-9-]+$/;
 for (const t of tiles) {
   if (!LINK.test(t.url ?? "")) throw new Error(`[build-posters-page] bad link on ${t.label}: ${t.url}`);
   if (!t.image.startsWith("/shop/") || !t.alt || !t.label) throw new Error(`[build-posters-page] incomplete tile: ${JSON.stringify(t)}`);
@@ -56,11 +55,8 @@ const span = (list) => {
   const ys = list.map((t) => Number(t.label.match(/(\d{4})$/)?.[1])).filter(Boolean);
   return `${Math.min(...ys)} to ${Math.max(...ys)}`;
 };
-// Our own shop opens in the same window, as every Shop link does; Etsy stays a new tab.
-const target = (url) => (url.startsWith("https://shop.thearchv.ca/") ? "" : ' target="_blank" rel="noopener noreferrer"');
-
 const tile = (t) =>
-  `<li><a href="${escAttr(t.url)}"${target(t.url)}><img src="${escAttr(t.image)}" alt="${escAttr(t.alt)}" loading="lazy" width="900" height="675" /><span>${esc(t.label)}</span></a></li>`;
+  `<li><a href="${escAttr(t.url)}"><img src="${escAttr(t.image)}" alt="${escAttr(t.alt)}" loading="lazy" width="900" height="675" /><span>${esc(t.label)}</span></a></li>`;
 
 const grid = (id, heading, list) => `      <h2 id="${id}">${esc(heading)}</h2>
       <ul class="posters__grid" aria-labelledby="${id}">
@@ -128,8 +124,7 @@ const html = `${documentShell({
       <h1>Posters</h1>
       <p class="lede">${esc(LEDE)}</p>
 ${grid("covers-men", `Manchester United, ${span(men)}`, men)}
-      <p class="posters__links"><a class="posters__shop" href="${SHOP_POSTERS}">The final posters in our shop</a>
-      <a class="posters__shop" href="${ETSY}" target="_blank" rel="noopener noreferrer">All prints in the Etsy shop</a></p>
+      <p class="posters__links"><a class="posters__shop" href="${SHOP_POSTERS}">The final posters in our shop</a></p>
     </section>
   </main>
   ${footer()}

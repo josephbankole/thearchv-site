@@ -18,8 +18,8 @@
 // Whether the match posters fall under the quote posters' art rule is an open founder question
 // (CLAUDE.md, the quote posters section). `etsyUrl` keeps its name because the app decodes it (no
 // app build reads it today): it holds the poster's purchase link, the product page on
-// shop.thearchv.ca. A poster added later on Etsy uses the Share & Save link
-// (https://thearchvca.etsy.com/listing/<id>, D-2026-10-04b).
+// shop.thearchv.ca. Since 3 Dec 2026 (founder: "Remove Etsy") a purchase link is a product page on
+// shop.thearchv.ca and nothing else.
 export interface PosterPack {
   slug: string;
   name: string;
@@ -39,8 +39,8 @@ export interface Poster {
   etsyUrl: string;
 }
 
-// The ARCHV shop on Etsy, which still lists the four final posters.
-export const storeUrl = 'https://thearchvca.etsy.com';
+// The ARCHV shop, which sells the four final posters.
+export const storeUrl = 'https://shop.thearchv.ca';
 
 export const posterPacks: PosterPack[] = [
   { slug: "united-men", name: "Manchester United: the men", summary: "From the 1968 European Cup final at Wembley to the 2008 Champions League final in Moscow." },

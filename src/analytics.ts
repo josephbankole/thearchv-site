@@ -147,11 +147,11 @@ function setupArticleLinkTracking(): void {
   });
 }
 
-// Track outbound clicks to the Etsy listings (the poster-funnel KPI), and to the shop behind
-// every Shop link (shop.thearchv.ca since 2026-11-24, store 'shopify'; links still on Etsy stay
-// 'etsy'). Shop links carry data-shop and count as shop_click. The listing selector matches
-// /listing/ URLs only, so a link to the shop root is never also counted as a listing click. The
-// homepage's seasonal tiles (2026-11-25) link shop.thearchv.ca products and count as shop_click.
+// Track outbound clicks to the shop behind every Shop link (shop.thearchv.ca, store 'shopify').
+// Shop links carry data-shop and count as shop_click; the homepage's seasonal tiles (2026-11-25)
+// link shop.thearchv.ca products and count the same way. Since 3 Dec 2026 ("Remove Etsy") nothing
+// links Etsy, so the etsy_click listener below never fires. It stays, with its event name and the
+// 'etsy' store value, because the dashboards read those names; do not rename them.
 function setupOutboundTracking(): void {
   document.querySelectorAll<HTMLAnchorElement>('a[href*="etsy.com/listing"]').forEach((el) => {
     el.addEventListener('click', () => {

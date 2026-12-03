@@ -454,7 +454,8 @@ export function renderFront(): string {
     used.add(item.entry);
   }
   column.sort(newestFirst);
-  const headlines = pool.filter((i) => !used.has(i.entry)).slice(0, 8);
+  // Three headlines (founder, 3 Dec 2026: "keep just 3 headlines").
+  const headlines = pool.filter((i) => !used.has(i.entry)).slice(0, 3);
 
   const colHtml = column
     .map(

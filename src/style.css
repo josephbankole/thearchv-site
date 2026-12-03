@@ -998,12 +998,6 @@ section { padding-block: clamp(5rem, 12vh, 10rem); }
   .front__grid { grid-template-columns: 1.15fr 1fr; }
   .front__lead { grid-column: 1 / -1; }
 }
-@media (min-width: 1024px) {
-  .front__grid { grid-template-columns: minmax(0, 2.1fr) minmax(0, 1.25fr) minmax(0, 1fr); gap: 2.25rem; }
-  .front__lead { grid-column: auto; }
-  .front__column { border-left: 1px solid var(--rule); padding-left: 2.25rem; }
-  .front__headlines { border-left: 1px solid var(--rule); padding-left: 2.25rem; }
-}
 .front__leadart { margin: 0 0 1.1rem; }
 .front__leadart img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; background: var(--bg-sunken); }
 .front__leadart--photo img { object-fit: cover; object-position: center 22%; }
@@ -1032,6 +1026,22 @@ section { padding-block: clamp(5rem, 12vh, 10rem); }
 .front__headlines-list a:hover .front__headline { color: var(--accent-ink); }
 .front__headline { display: block; font-family: var(--serif); font-weight: 500; font-size: 1rem; line-height: 1.35; overflow-wrap: anywhere; }
 .front__headlines-list .front__kicker { margin-bottom: 0.2rem; }
+/* Desktop (founder, 3 Dec 2026): three equal columns with equal gutters, and all three end on
+   the same bottom line. The grid stretches each column to the row height; inside, each is a flex
+   column whose last item sits on that line (the lead's byline, the last story, the last
+   headline). The rules sit in the middle of the gutters, so they take no width from a column. */
+@media (min-width: 1024px) {
+  .front__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3rem; align-items: stretch; }
+  .front__lead { grid-column: auto; }
+  .front__lead, .front__column, .front__headlines { display: flex; flex-direction: column; min-height: 100%; }
+  .front__column, .front__headlines { position: relative; }
+  .front__column::before, .front__headlines::before { content: ""; position: absolute; top: 0; bottom: 0; left: -1.5rem; border-left: 1px solid var(--rule); }
+  .front__lead .front__byline { margin-top: auto; padding-top: 0.6rem; }
+  .front__leadtitle { font-size: clamp(1.6rem, 2.2vw, 2.1rem); }
+  .front__leadart img { aspect-ratio: 3 / 2; }
+  .front__stories, .front__headlines-list { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-between; }
+  .front__story:last-child a, .front__headlines-list li:last-child a { padding-bottom: 0; }
+}
 
 /* /football/: the section head above the football lead. */
 .footballhead { padding-block: 0; border-bottom: 1px solid var(--rule); }

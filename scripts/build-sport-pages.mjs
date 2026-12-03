@@ -13,7 +13,7 @@ import {
   SITE, esc, escAttr, longDate, clampTitle, clampDescription,
   SPORTS, sportByKey, lanesForSport, SPORT_DESK_COPY, cardArt,
   masthead, sportIcon, deskNav, footer, documentShell, ROBOTS_INDEXABLE,
-  cspMeta, MASTHEAD_SCRIPT_HASH, POSTHOG_SCRIPT_HASH, RSS_LINK,
+  cspMeta, MASTHEAD_SCRIPT_HASH, POSTHOG_SCRIPT_HASH, RSS_LINK, entrySeg
 } from "./shared/page-shell.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -45,7 +45,7 @@ const COPY = SPORT_DESK_COPY;
 // build-lane-pages.mjs's laneCard so a sport section and a lane front render identically.
 function laneCard(entry, sportKey, laneKey) {
   const avatar = cardArt(entry);
-  return `<li><a class="lane-card" href="/${sportKey}/${laneKey}/${entry.date}/">${avatar}<span class="lane-card__body"><span class="lane-card__kicker">${esc(entry.day)} · ${esc(longDate(entry.date))}</span><span class="lane-card__headline">${esc(entry.headline)}</span><span class="lane-card__dek">${esc(entry.dek)}</span></span></a></li>`;
+  return `<li><a class="lane-card" href="/${sportKey}/${laneKey}/${entrySeg(entry)}/">${avatar}<span class="lane-card__body"><span class="lane-card__kicker">${esc(entry.day)} · ${esc(longDate(entry.date))}</span><span class="lane-card__headline">${esc(entry.headline)}</span><span class="lane-card__dek">${esc(entry.dek)}</span></span></a></li>`;
 }
 
 function renderSection(sport) {

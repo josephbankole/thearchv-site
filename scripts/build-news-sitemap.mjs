@@ -14,7 +14,7 @@
 import { writeFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { byDateDesc, SPORTS } from "./shared/page-shell.mjs";
+import { byDateDesc, SPORTS, entrySeg } from "./shared/page-shell.mjs";
 import { loadDayData } from "./shared/day-data.mjs";
 import { publishedAt, torontoIso } from "./shared/entry-dates.mjs";
 import { isIndexable } from "./shared/retro-noindex.mjs";
@@ -65,7 +65,7 @@ const reads = longReads.map((r) => ({
 // which rows are listed, it never stamps one.
 const cutoff = Date.now() - WINDOW_MS;
 const items = lanes
-  .flatMap(({ base, days }) => days.map((d) => ({ ...d, path: `${base}${d.date}/` })))
+  .flatMap(({ base, days }) => days.map((d) => ({ ...d, path: `${base}${entrySeg(d)}/` })))
   // G1 (search plan week 4, 2026-10-11): a noindex page leaves the news sitemap at once (plan 1.2),
   // whether its own fields say so or it is on the staged retro noindex list.
   .filter((it) => isIndexable(it, it.path, TODAY, indexDecision))

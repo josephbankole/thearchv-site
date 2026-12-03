@@ -155,6 +155,37 @@ interface ArtEntry {
   body?: string;
   image?: string;
   imageAlt?: string;
+  photo?: EntryPhotoIn;
+}
+
+// An entry's own Commons photograph (src/data/worldCupDays.ts EntryPhoto, D-2026-12-03a).
+interface EntryPhotoIn {
+  src: string;
+  square: string;
+  alt: string;
+  width: number;
+  height: number;
+  licence: { name: string; url: string; source: string; attribution?: string; title?: string; copyright?: string };
+}
+
+// MIRRORED from scripts/shared/photo-credit.mjs (creditText, NO_CREDIT) and the entryPhotoArt()
+// in scripts/shared/illustrated.mjs.
+function entryPhotoArt(p: EntryPhotoIn, share: EntryArt | null): EntryArt {
+  const l = { ...p.licence };
+  const noCredit = /^(CC0|Public domain)\b/i.test(String(l.name ?? '')) || !l.attribution;
+  const who = `${l.title ? `“${l.title}” by ` : ''}${l.attribution}${l.copyright ? `, ${l.copyright}` : ''}`;
+  return {
+    kind: 'photo',
+    src: p.src,
+    square: p.square,
+    squareSize: 640,
+    alt: p.alt,
+    width: p.width,
+    height: p.height,
+    credit: noCredit ? '' : `Photo: ${who}, ${l.name}, cropped`,
+    licence: l as unknown as Licence,
+    share: share ?? null,
+  };
 }
 
 /* The art a desk entry gets: its own filed image first, then a banked portrait of a player named
@@ -164,6 +195,10 @@ interface ArtEntry {
    lane, sport and author templates. One chain, so the front page and the article page cannot
    illustrate the same story differently. */
 export function entryArt(entry: ArtEntry): EntryArt | null {
+  if (entry.photo && entry.photo.src) {
+    const rest = entryArt({ ...entry, photo: undefined });
+    return entryPhotoArt(entry.photo, rest && rest.kind === 'photo' ? rest.share ?? null : rest);
+  }
   if (entry.image) {
     const filed: EntryArt = {
       kind: 'entry',

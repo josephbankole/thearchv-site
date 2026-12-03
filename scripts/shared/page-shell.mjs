@@ -92,7 +92,7 @@ export const ORG_NODE = {
   url: `${SITE}/`,
   foundingDate: "2026",
   description:
-    "An independent illustrated sports publication: a daily football desk, question pages on the NFL, Formula 1, tennis, golf and basketball, and long reads on the systems behind the games. Every desk entry names its sources, and every player image is our own illustration or a credited free-licence photograph.",
+    "An independent illustrated sports publication: a daily football desk, question pages on the NFL, Formula 1, tennis, golf, basketball and baseball, and long reads on the systems behind the games. Every desk entry names its sources, and every player image is our own illustration or a credited free-licence photograph.",
   logo: { "@type": "ImageObject", url: `${SITE}/brand/archv-logo-512.png`, width: 512, height: 512 },
   image: `${SITE}/og.jpg`,
   founder: PERSON_REF,
@@ -405,6 +405,12 @@ export const laneByFeedKey = Object.fromEntries(
 );
 // Canonical article path for a football day entry: /desk/<lane>/<date>/.
 export const articlePath = (feedKey, date) => `/desk/${laneByFeedKey[feedKey]}/${date}/`;
+// One day entry's path segment under its lane (founder, D-2026-12-03a). "<date>" for every entry
+// filed without a slug, which is every football entry and every sport entry from before
+// 3 December 2026, so those URLs are unchanged; "<date>/<slug>" for a sport entry filed with one,
+// which lets a sport carry several entries on one date at /<sport>/questions/<date>/<slug>/.
+// Every generator builds a dated URL or folder through this, never from entry.date alone.
+export const entrySeg = (e) => (e && e.slug ? `${e.date}/${e.slug}` : e.date);
 
 // ---------- multi-sport registry (2026-07-22) ----------
 // Build-side mirror of src/data/sports.ts. TWO SOURCES OF TRUTH, kept in step by hand: this
@@ -418,6 +424,7 @@ export const SPORTS = [
   { key: "tennis", label: "Tennis", shortLabel: "Tennis", urlBase: "tennis", order: 3, live: true, lanes: ["questions"] },
   { key: "golf", label: "Golf", shortLabel: "Golf", urlBase: "golf", order: 4, live: true, lanes: ["questions"] },
   { key: "basketball", label: "Basketball", shortLabel: "Basketball", urlBase: "basketball", order: 5, live: true, lanes: ["questions"] },
+  { key: "baseball", label: "Baseball", shortLabel: "Baseball", urlBase: "baseball", order: 6, live: true, lanes: ["questions"] },
 ];
 export const DEFAULT_SPORT = "football";
 // Pass to masthead() / sportNav() on a page that belongs to no one sport (the glossary, the long
@@ -463,6 +470,10 @@ export const SPORT_DESK_COPY = {
   basketball: {
     about: "The basketball desk answers questions on the NBA and the WNBA, covered equally.",
     holding: "The basketball desk opens soon.",
+  },
+  baseball: {
+    about: "The baseball desk answers the questions fans are asking about Major League Baseball.",
+    holding: "The baseball desk opens soon.",
   },
 };
 

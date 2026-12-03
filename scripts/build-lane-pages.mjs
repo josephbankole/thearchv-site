@@ -20,7 +20,7 @@ import {
   SITE, esc, escAttr, clampTitle, clampDescription, longDate, LANE_META, laneIndexTitle,
   cardArt, deskNav, masthead, sportIcon, footer, documentShell, ROBOTS_INDEXABLE,
   cspMeta, MASTHEAD_SCRIPT_HASH, POSTHOG_SCRIPT_HASH,
-  SPORTS, lanesForSport, QUESTION_LANE_META, SPORT_DESK_COPY,
+  SPORTS, lanesForSport, QUESTION_LANE_META, SPORT_DESK_COPY, entrySeg
 } from "./shared/page-shell.mjs";
 import { glossaryEntries } from "./glossary-data.mjs";
 import { torontoIso } from "./shared/entry-dates.mjs";
@@ -68,7 +68,7 @@ function laneCard(entry, laneKey) {
   // filed image first and falls back to a banked portrait or the club badge (phase 2B). Before
   // that, a lane front was a wall of text on every day the desk filed no image field.
   const avatar = cardArt(entry);
-  return `<li><a class="lane-card" href="/desk/${laneKey}/${entry.date}/">${avatar}<span class="lane-card__body"><span class="lane-card__kicker">${esc(entry.day)} · ${esc(longDate(entry.date))} · ${esc(readLabel(entry.dek, entry.body))}</span><span class="lane-card__headline">${esc(entry.headline)}</span><span class="lane-card__dek">${esc(entry.dek)}</span></span></a></li>`;
+  return `<li><a class="lane-card" href="/desk/${laneKey}/${entrySeg(entry)}/">${avatar}<span class="lane-card__body"><span class="lane-card__kicker">${esc(entry.day)} · ${esc(longDate(entry.date))} · ${esc(readLabel(entry.dek, entry.body))}</span><span class="lane-card__headline">${esc(entry.headline)}</span><span class="lane-card__dek">${esc(entry.dek)}</span></span></a></li>`;
 }
 
 /* ---------- the lane list: ten cards, then a compact list (declutter, 2026-09-12) ----------
@@ -165,7 +165,7 @@ function render(laneKey, lane) {
       <p class="lane__eyebrow">${esc(lane.label)}</p>
       <h1>${esc(lane.label)}</h1>
       <p class="lane__lede">${esc(lane.intro)}</p>
-      ${laneEntries(lane.days, lane.label, (entry) => laneCard(entry, laneKey), (entry) => `/desk/${laneKey}/${entry.date}/`)}
+      ${laneEntries(lane.days, lane.label, (entry) => laneCard(entry, laneKey), (entry) => `/desk/${laneKey}/${entrySeg(entry)}/`)}
     </section>
     ${glossaryStrip(lane)}
   </main>
@@ -202,8 +202,8 @@ function renderSportLane(sport, laneKey) {
     ? laneEntries(
         days,
         `${sport.label} ${laneLabel}`,
-        (entry) => `<li><a class="lane-card" href="/${sport.urlBase}/${laneKey}/${entry.date}/">${cardArt(entry)}<span class="lane-card__body"><span class="lane-card__kicker">${esc(entry.day)} · ${esc(longDate(entry.date))} · ${esc(readLabel(entry.dek, entry.body))}</span><span class="lane-card__headline">${esc(entry.headline)}</span><span class="lane-card__dek">${esc(entry.dek)}</span></span></a></li>`,
-        (entry) => `/${sport.urlBase}/${laneKey}/${entry.date}/`,
+        (entry) => `<li><a class="lane-card" href="/${sport.urlBase}/${laneKey}/${entrySeg(entry)}/">${cardArt(entry)}<span class="lane-card__body"><span class="lane-card__kicker">${esc(entry.day)} · ${esc(longDate(entry.date))} · ${esc(readLabel(entry.dek, entry.body))}</span><span class="lane-card__headline">${esc(entry.headline)}</span><span class="lane-card__dek">${esc(entry.dek)}</span></span></a></li>`,
+        (entry) => `/${sport.urlBase}/${laneKey}/${entrySeg(entry)}/`,
       )
     : `<div class="sport-holding"><p>${esc(copy.holding)}</p></div>`;
 

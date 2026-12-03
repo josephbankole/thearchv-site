@@ -58,10 +58,10 @@ import { assertPureDataFile } from "./data-shape.mjs";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const SRC = join(ROOT, "src");
 
-/* The eight day lanes, in the order every generator lists them. Football's three first, then the
-   four sports opened by the 2026-07-22 multi-sport pass, then basketball (2026-09-11). `sport`
-   names the SPORTS key a lane belongs to, which is what builds the `sportDays` map below. All eight
-   are DATA files written by the desk engine, so all eight go through the shape guard. */
+/* The nine day lanes, in the order every generator lists them. Football's three first, then the
+   four sports opened by the 2026-07-22 multi-sport pass, then basketball (2026-09-11) and baseball
+   (2026-12-03). `sport` names the SPORTS key a lane belongs to, which is what builds the `sportDays`
+   map below. All nine are DATA files written by the desk engine, so all go through the shape guard. */
 const DAY_LANES = [
   { name: "transferDays", file: "transferDays" },
   { name: "worldCupDays", file: "worldCupDays" },
@@ -71,6 +71,7 @@ const DAY_LANES = [
   { name: "tennisDays", file: "tennisDays", sport: "tennis" },
   { name: "golfDays", file: "golfDays", sport: "golf" },
   { name: "basketballDays", file: "basketballDays", sport: "basketball" },
+  { name: "baseballDays", file: "baseballDays", sport: "baseball" },
 ];
 
 /* Everything else a generator has ever needed off the same bundle, opt-in by key. A key names a
@@ -102,7 +103,7 @@ const EXTRAS = {
   longreadMd: { module: "lib/longreadMd.ts", kind: "code", line: `export { longreadHtml, longreadPlain, longreadParagraphs } from "./lib/longreadMd.ts";` },
   // src/lib/entryGates.ts (search plan week 4, 2026-10-11): the G1, G4, G5, G6 and G9 rules over
   // one day entry. Code, shared with the front page the same way readTime is.
-  entryGates: { module: "lib/entryGates.ts", kind: "code", line: `export { GATES_ENFORCE, indexDecision, sourceProblems, tierProblems, needsExpiry, isExpired, freshnessReasons, entrySources, chipLabel, entryTier } from "./lib/entryGates.ts";` },
+  entryGates: { module: "lib/entryGates.ts", kind: "code", line: `export { GATES_ENFORCE, SPORT_DESKS, isSportDesk, indexDecision, sourceProblems, tierProblems, needsExpiry, isExpired, freshnessReasons, entrySources, chipLabel, entryTier } from "./lib/entryGates.ts";` },
 };
 
 /* A day lane in the same shape as an EXTRAS entry. Every lane is engine-written DATA. */
@@ -167,9 +168,17 @@ async function bundleAndImport(entrySrc) {
    would silently overwrite the first page while the feed kept both, and a date carrying a slash
    or ".." would write outside the lane folder. The desk engine checks both before it commits,
    but a hand edit or any other writer does not pass through it, so the build stops here and
-   names the lane and the date. */
+   names the lane and the date.
+
+   Several entries a day (founder, D-2026-12-03a): a sport lane's entry may carry a `slug`, and its
+   page is then /<sport>/questions/<date>/<slug>/. Uniqueness is on date plus slug, so one day can
+   hold several slugged entries (and at most one without a slug, the old one-a-day URL). Football
+   lanes keep one entry a day and may not carry a slug: their URLs and their commit kinds are
+   unchanged. A slug is lowercase words joined by single hyphens, so it cannot climb out of the
+   date folder either. */
 const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
-export function assertLaneDates(laneName, entries) {
+export const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+export function assertLaneDates(laneName, entries, { slugs = false } = {}) {
   const seen = new Set();
   for (const entry of entries) {
     const date = entry && entry.date;
@@ -177,8 +186,20 @@ export function assertLaneDates(laneName, entries) {
     if (Number.isNaN(t) || new Date(t).toISOString().slice(0, 10) !== date) {
       throw new Error(`[day-data] ${laneName}: entry date ${JSON.stringify(date)} is not a YYYY-MM-DD calendar day`);
     }
-    if (seen.has(date)) throw new Error(`[day-data] ${laneName}: two entries share the date ${date}; the second would overwrite the first page`);
-    seen.add(date);
+    const slug = entry.slug;
+    if (slug !== undefined) {
+      if (!slugs) throw new Error(`[day-data] ${laneName}: entry ${date} carries a slug, and only the sport lanes take one`);
+      if (typeof slug !== "string" || !SLUG_RE.test(slug) || slug.length > 80) {
+        throw new Error(`[day-data] ${laneName}: entry ${date} slug ${JSON.stringify(slug)} is not lowercase words joined by hyphens`);
+      }
+    }
+    const key = `${date}/${slug ?? ""}`;
+    if (seen.has(key)) {
+      throw new Error(slug
+        ? `[day-data] ${laneName}: two entries on ${date} share the slug ${slug}; the second would overwrite the first page`
+        : `[day-data] ${laneName}: two entries share the date ${date}; the second would overwrite the first page`);
+    }
+    seen.add(key);
   }
 }
 
@@ -222,7 +243,7 @@ export async function loadDayData({ days = true, extras = [] } = {}) {
       // Copy before sorting: `mod` is the imported module namespace and its arrays are the
       // literals from src/data. Sorted here, once, so no caller has to remember to.
       const arr = [...mod[lane.name]].sort(byDateDesc);
-      assertLaneDates(lane.name, arr);
+      assertLaneDates(lane.name, arr, { slugs: Boolean(lane.sport) });
       out[lane.name] = arr;
       if (lane.sport) sportDays[lane.sport] = arr;
     }

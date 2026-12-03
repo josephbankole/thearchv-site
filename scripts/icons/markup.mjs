@@ -3,12 +3,12 @@
  * Two things live here because two builders need them and neither should import the other:
  * the alt text for each poster, and the 16px tab glyphs. No geometry, no file reads.
  *
- * THE TAB GLYPHS are the same six objects, drawn down to a few strokes on a 24-unit grid. They
+ * THE TAB GLYPHS are the same seven objects, drawn down to a few strokes on a 24-unit grid. They
  * are static inline SVG in the sport tab bar, in the link's own colour (currentColor), so hover
  * and the current-tab state colour them for free (the tennis ball alone also carries its felt
  * fill, see ICON_ONLY below). There is never a canvas in the tab bar: it
  * scrolls sideways, and six WebGL contexts in a guarded scroller is a risk with no reader benefit.
- * index.html carries a hand copy of the six; scripts/test/sport-icon.test.mjs fails if it drifts.
+ * index.html carries a hand copy of the seven; scripts/test/sport-icon.test.mjs fails if it drifts.
  *
  * Generic objects only. No crest, maker's mark, number or livery, here or in the meshes.
  */
@@ -19,6 +19,7 @@ export const SPORT_ICON_ALT = {
   tennis: "A tennis ball",
   golf: "A golf ball",
   basketball: "A basketball",
+  baseball: "A baseball with stitched seams",
 };
 
 /* ICON-ONLY COLOURS (founder, 21 Nov 2026). Optic yellow tennis felt is a colour the site's token
@@ -41,6 +42,8 @@ export const SPORT_GLYPHS = {
   tennis: `<circle cx="12" cy="12" r="9.25" fill="${ICON_ONLY["icon-tennis-felt"]}"/><path d="M5.3 5.6Q10.9 12 5.3 18.4M18.7 5.6Q13.1 12 18.7 18.4"/>`,
   golf: '<circle cx="12" cy="9.4" r="6.9"/><path d="M9.2 18.6h5.6M12 18.6v3.2"/><path stroke-width="1.9" d="M9.6 7.4h0M13 6.4h0M15.4 9h0M11.6 10h0M8.6 11h0M13.8 12.4h0M10.6 13.2h0"/>',
   basketball: `${BALL}<path d="M12 2.75v18.5M2.75 12h18.5M5.4 5.5Q9.3 12 5.4 18.5M18.6 5.5Q14.7 12 18.6 18.5"/>`,
+  // The two seams curving in from the edges, with a few stitch ticks across each (D-2026-12-03a).
+  baseball: `${BALL}<path d="M6.4 4.6Q10.6 12 6.4 19.4M17.6 4.6Q13.4 12 17.6 19.4"/><path stroke-width="1.2" d="M7.4 7.2l1.6-.7M8.3 10.4l1.7-.3M8.3 13.6l1.7.3M7.4 16.8l1.6.7M16.6 7.2l-1.6-.7M15.7 10.4l-1.7-.3M15.7 13.6l-1.7.3M16.6 16.8l-1.6.7"/>`,
 };
 
 export function sportGlyph(key) {

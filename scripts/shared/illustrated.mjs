@@ -13,6 +13,7 @@
    returns null and the caller renders no <img> at all. Never invent a face for a name that
    has no banked portrait — that is a canon rule, not a nicety. */
 import { readFileSync } from "node:fs";
+import { creditText, NO_CREDIT } from "./photo-credit.mjs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -124,6 +125,9 @@ export const playerInText = (text) => firstPlayerIn(text);
    serves the front page; the two read the same JSON, so change a matcher and change both. */
 export function entryArt(entry) {
   if (!entry) return null;
+  // 0. The entry's own Commons photograph (D-2026-12-03a): shown on the site with its credit; what
+  //    leaves the site is whatever the chain below would have drawn without it, or nothing.
+  if (entry.photo && entry.photo.src) return entryPhotoArt(entry.photo, shareArt(entryArt({ ...entry, photo: undefined })));
   if (entry.image) {
     const filed = {
       kind: "entry",
@@ -189,6 +193,25 @@ function photoArt(p, share) {
     credit: p.credit,
     licence: { ...p.licence },
     share,
+  };
+}
+
+/* An entry-level photograph (src/data/worldCupDays.ts EntryPhoto), in the same shape as a registry
+   photo. The credit is built from the licence the desk filed, by the one formula in
+   scripts/shared/photo-credit.mjs: none for CC0 and public domain. MIRRORED in src/render/illustrated.ts. */
+function entryPhotoArt(p, share) {
+  const l = { ...(p.licence || {}) };
+  return {
+    kind: "photo",
+    src: p.src,
+    square: p.square,
+    squareSize: 640,
+    alt: p.alt,
+    width: p.width,
+    height: p.height,
+    credit: NO_CREDIT(l.name) || !l.attribution ? "" : creditText(l),
+    licence: l,
+    share: share ?? null,
   };
 }
 

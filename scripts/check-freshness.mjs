@@ -18,7 +18,7 @@
 import { readFileSync, readdirSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { join, dirname, relative } from "node:path";
 import { fileURLToPath } from "node:url";
-import { SPORTS } from "./shared/page-shell.mjs";
+import { SPORTS, entrySeg } from "./shared/page-shell.mjs";
 import { loadDayData } from "./shared/day-data.mjs";
 import { torontoIso } from "./shared/entry-dates.mjs";
 import { glossaryEntries } from "./glossary-data.mjs";
@@ -33,22 +33,22 @@ try {
     await loadDayData({ extras: ["entryGates"] });
 
   const lanes = [
-    { base: "/desk/transfer/", days: transferDays },
-    { base: "/desk/world-cup/", days: worldCupDays },
-    { base: "/desk/leagues/", days: leaguesDays },
+    { base: "/desk/transfer/", days: transferDays, sport: "football" },
+    { base: "/desk/world-cup/", days: worldCupDays, sport: "football" },
+    { base: "/desk/leagues/", days: leaguesDays, sport: "football" },
   ];
   for (const sport of SPORTS) {
     if (sport.key === "football") continue;
-    for (const laneKey of sport.lanes) lanes.push({ base: `/${sport.urlBase}/${laneKey}/`, days: sportDays[sport.key] || [] });
+    for (const laneKey of sport.lanes) lanes.push({ base: `/${sport.urlBase}/${laneKey}/`, days: sportDays[sport.key] || [], sport: sport.key });
   }
 
   const overdue = [];
-  for (const { base, days } of lanes) {
+  for (const { base, days, sport } of lanes) {
     for (const e of days) {
       // Only pages that are indexable today are in scope: a page already noindex is not at risk.
       if (e.index === "noindex") continue;
       const reasons = freshnessReasons({ reviewBy: e.reviewBy, text: `${e.headline} ${e.dek} ${e.body}` }, TODAY);
-      if (reasons.length) overdue.push({ url: `${base}${e.date}/`, family: "dated", reasons, noindex: !indexDecision(e, TODAY).index });
+      if (reasons.length) overdue.push({ url: `${base}${entrySeg(e)}/`, family: "dated", reasons, noindex: !indexDecision(e, TODAY, sport).index });
     }
   }
 

@@ -14,7 +14,7 @@
 import { writeFileSync, statSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { byDateDesc, esc, escAttr, SPORTS, laneByFeedKey } from "./shared/page-shell.mjs";
+import { byDateDesc, esc, escAttr, SPORTS, laneByFeedKey, entrySeg } from "./shared/page-shell.mjs";
 import { loadDayData } from "./shared/day-data.mjs";
 import { sourcesAwareParagraph } from "./shared/source-links.mjs";
 import { publishedAt, rfc822, newest, torontoIso } from "./shared/entry-dates.mjs";
@@ -93,14 +93,14 @@ const items = lanes
   .flatMap(({ base, days }) => days.map((d) => ({ ...d, base })))
   // G1 (search plan week 4, 2026-10-11): a dated entry filed noindex is not syndicated, and nor is
   // a page on the staged retro noindex list (plan 1.2), which its article page renders noindex.
-  .filter((it) => isIndexable(it, `${it.base}${it.date}/`, TODAY, indexDecision))
+  .filter((it) => isIndexable(it, `${it.base}${entrySeg(it)}/`, TODAY, indexDecision))
   .concat(readItems)
   .sort(byDateDesc)
   .slice(0, MAX_ITEMS);
 
 // Daily entries live at <base>/<date>/; a long read carries its whole path on `path` because its
 // URL is slug-based, not date-based.
-const articleUrl = (it) => `${SITE}${it.path ?? `${it.base}${it.date}/`}`;
+const articleUrl = (it) => `${SITE}${it.path ?? `${it.base}${entrySeg(it)}/`}`;
 
 /* ---------- XML helpers ---------- */
 const xmlEsc = (s = "") =>
@@ -167,7 +167,7 @@ function ogAsset(it) {
   // route a daily entry whose card failed to render takes: no enclosure at all, never a
   // fabricated one.
   if (it.path) return null;
-  const rel = `${it.base}${it.date}/og.png`;
+  const rel = `${it.base}${entrySeg(it)}/og.png`;
   try {
     const bytes = statSync(join(OUT, ...rel.split("/").filter(Boolean))).size;
     return { url: `${SITE}${rel}`, type: "image/png", bytes };

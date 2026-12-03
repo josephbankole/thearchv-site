@@ -31,6 +31,7 @@ import { readFileSync, existsSync } from "node:fs";
 import { join, dirname, basename } from "node:path";
 import { fileURLToPath } from "node:url";
 import { PLAYERS, firstPlayerIn as firstNamed, playerNamed, aliasBlocked } from "./illustrated.mjs";
+import { creditText, NO_CREDIT } from "./photo-credit.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const PUBLIC = join(ROOT, "public");
@@ -118,11 +119,31 @@ export function appArt(entry) {
   return null;
 }
 
-/** The entry as the feed should carry it: app-grade art in `image`, or no `image` at all. */
+/** The entry as the feed should carry it: app-grade art in `image`, or no `image` at all. An
+    entry's own photograph (the `photo` object, D-2026-12-03a) leaves as the seven flat photo
+    fields below and wins over a registry photo; the object itself never reaches the feed, where
+    `photo` is the path string the app reads. */
 export function withAppArt(entry) {
-  const { image: _image, imageAlt: _alt, ...rest } = entry;
+  const { image: _image, imageAlt: _alt, photo: own, ...rest } = entry;
   const art = appArt(entry);
-  return art ? { ...rest, ...art, ...appPhoto(art.image) } : rest;
+  const base = art ? { ...rest, ...art, ...appPhoto(art.image) } : rest;
+  return own && typeof own === "object" && own.src ? { ...base, ...entryPhotoFields(own) } : base;
+}
+
+/** The seven app photo fields for an entry's own photograph, the same set appPhoto() gives for a
+    registry row. A photo filed with no illustration rides with no `image`: the app's share poster
+    then draws the house card, never the photo. */
+export function entryPhotoFields(p) {
+  const l = p.licence || {};
+  return {
+    photo: p.src,
+    photoSquare: p.square,
+    photoAlt: p.alt,
+    photoCredit: NO_CREDIT(l.name) || !l.attribution ? "" : creditText(l),
+    photoLicence: l.name,
+    photoLicenceUrl: l.url,
+    photoSource: l.source,
+  };
 }
 
 /* ---------- the photo fields (founder ruling, 21 Nov 2026; additive, all optional) ----------

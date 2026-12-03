@@ -261,7 +261,13 @@ for (const sport of NEW_SPORTS) {
   if (!existsSync(laneDir)) continue;
   for (const entry of readdirSync(laneDir)) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(entry)) continue;
-    targets.push([`answer: /${sport.urlBase}/${sport.lanes[0]}/${entry}/`, join(laneDir, entry, "index.html")]);
+    const dateDir = join(laneDir, entry);
+    // A date folder holds the one-a-day page (index.html), the slugged pages of a day with several
+    // entries (D-2026-12-03a, <date>/<slug>/index.html), or both.
+    if (existsSync(join(dateDir, "index.html"))) targets.push([`answer: /${sport.urlBase}/${sport.lanes[0]}/${entry}/`, join(dateDir, "index.html")]);
+    for (const sub of readdirSync(dateDir)) {
+      if (existsSync(join(dateDir, sub, "index.html"))) targets.push([`answer: /${sport.urlBase}/${sport.lanes[0]}/${entry}/${sub}/`, join(dateDir, sub, "index.html")]);
+    }
   }
 }
 

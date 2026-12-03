@@ -1,4 +1,4 @@
-/* scripts/icons/meshes.mjs — the six sport objects, built from arithmetic.
+/* scripts/icons/meshes.mjs — the seven sport objects, built from arithmetic.
  *
  * Each builder returns { mesh, pose, alt }. `pose` is the rest pose in degrees (yaw about the
  * object's upright axis, then a tilt toward the viewer): it is the frame the SVG poster shows,
@@ -124,6 +124,41 @@ function golf() {
   return { mesh: m, pose: { yaw: 10, tilt: 18 } };
 }
 
+/* ---------- baseball (D-2026-12-03a): a plain ball, the figure-eight seam and its stitches ----------
+   The seam is the same curve as the tennis ball's. The stitches are short slanted ticks across it,
+   in the accent ink, alternating direction so they read as the herringbone of a laced seam. No
+   league stamp, maker's mark or logo: a generic ball. */
+function baseball() {
+  const m = new Mesh("baseball");
+  const paper = m.slot("paper"), seam = m.slot("leather"), stitch = m.slot("spot");
+  m.begin("ball", { layer: 0 });
+  m.sphere(1, paper, 3);
+  m.begin("seam", { outline: false, layer: 1 });
+  const a = 0.72, b = 0.28, c = 2 * Math.sqrt(a * b), n = 120;
+  const curve = (t) => [a * Math.cos(t) + b * Math.cos(3 * t), c * Math.sin(2 * t), a * Math.sin(t) - b * Math.sin(3 * t)];
+  m.ribbon(Array.from({ length: n }, (_, i) => curve((i / n) * TAU)), 0.035, seam);
+  m.begin("stitches", { outline: false, layer: 2 });
+  const STITCHES = 54, LEN = 0.085, W = 0.022;
+  for (let i = 0; i < STITCHES; i++) {
+    const t0 = (i / STITCHES) * TAU;
+    const p = V.norm(curve(t0));
+    const tan = V.norm(V.sub(V.norm(curve(t0 + 1e-3)), V.norm(curve(t0 - 1e-3))));
+    const side = V.norm(V.cross(p, tan));
+    for (const dir of [1, -1]) {
+      // one tick each side of the seam, slanted along it: a V that opens along the seam
+      const mid = V.norm(V.add(p, V.mul(side, dir * LEN * 0.7)));
+      const along = V.norm(V.add(V.mul(side, dir), V.mul(tan, 0.6)));
+      const across = V.norm(V.cross(mid, along));
+      const e1 = V.add(mid, V.mul(along, -LEN / 2)), e2 = V.add(mid, V.mul(along, LEN / 2));
+      const q = [V.add(e1, V.mul(across, W / 2)), V.add(e1, V.mul(across, -W / 2)), V.add(e2, V.mul(across, -W / 2)), V.add(e2, V.mul(across, W / 2))]
+        .map((x) => { const u = V.norm(x); return m.vert(V.mul(u, 1.012), u, stitch); });
+      m.quad(q[0], q[1], q[2], q[3]);
+    }
+  }
+  m.end();
+  return { mesh: m, pose: { yaw: 30, tilt: 40 } };
+}
+
 /* ---------- American football ---------- */
 function nfl() {
   const m = new Mesh("nfl");
@@ -246,7 +281,7 @@ function f1() {
   return { mesh: m, pose: { yaw: -40, tilt: 24 }, fit: 1.12 };
 }
 
-export const BUILDERS = { football, nfl, f1, tennis, golf, basketball };
+export const BUILDERS = { football, nfl, f1, tennis, golf, basketball, baseball };
 export function buildSport(key) {
   const out = BUILDERS[key]();
   out.alt = SPORT_ICON_ALT[key];

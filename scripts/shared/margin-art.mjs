@@ -167,6 +167,24 @@ const FIELDS = {
       ci(240, 697, 53) + ln("M46 864V740A209 209 0 0 1 434 740V864", "", [610, 864]) + rc(170, 697, 140, 167) +
       ln("M205 818A35 35 0 0 1 275 818", "", [783, 818]) + ci(240, 818, 8, "b") + li(214, 829, 266, 829, "b");
   },
+  /* Baseball (D-2026-12-03a): a generic diamond, home plate at the foot, the outfield fence across
+     the top. Lines and bases only: no club's park, no wall dimensions, no marks. */
+  baseball() {
+    return (
+      // outfield fence and the warning track inside it
+      ln("M20 580C20 250 120 96 240 96C360 96 460 250 460 580") + ln("M44 556C44 270 134 128 240 128C346 128 436 270 436 556", "s") +
+      // foul lines out from home, and the foul poles
+      li(240, 800, 20, 580) + li(240, 800, 460, 580) + li(20, 580, 20, 548, "b") + li(460, 580, 460, 548, "b") +
+      // the infield: dirt arc, base paths, mound
+      ln("M148 689A95 95 0 0 1 332 689", "", [619, 689]) + ln("M240 800L330 710L240 620L150 710Z") + ci(240, 714, 11) + li(234, 714, 246, 714, "b") +
+      // the bases, second carrying the one accent
+      rc(324, 704, 12, 12, "b") + rc(144, 704, 12, 12, "b") + dot(240, 620, 4, true) +
+      // home plate, the batter's boxes and the catcher's box
+      ln("M232 796h16v6l-8 7l-8-7z", "b") + rc(206, 782, 18, 34) + rc(256, 782, 18, 34) + rc(226, 818, 28, 24, "s") +
+      // on-deck circles and the two dugouts, soft, outside the lines
+      ci(150, 836, 9, "s") + ci(330, 836, 9, "s") + rc(60, 760, 70, 16, "s") + rc(350, 760, 70, 16, "s")
+    );
+  },
 };
 
 /** Every sport key that has a drawing. The test holds this equal to SPORTS in page-shell.mjs. */

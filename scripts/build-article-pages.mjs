@@ -19,7 +19,7 @@ import {
   deskNav, masthead, footer, documentShell, ROBOTS_INDEXABLE, ROBOTS_NOINDEX_FOLLOW,
   cspMeta, scriptHash, extractScriptBody, MASTHEAD_SCRIPT_HASH, POSTHOG_SCRIPT_HASH,
   SPORTS, QUESTION_LANE_META, ORG_REF, ORG_NODE, DESK_BYLINE, DESK_DISCLOSURE, HOW_MADE_PATH,
-  appCtaBlock, APP_CTA_STYLES, sentenceDescription,
+  appCtaBlock, APP_CTA_STYLES, sentenceDescription, entrySeg
 } from "./shared/page-shell.mjs";
 import { publishedAt, modifiedAt, wasUpdated, dateFieldReport, torontoIso } from "./shared/entry-dates.mjs";
 import { isSourcesPara, sourcesAwareParagraph } from "./shared/source-links.mjs";
@@ -55,7 +55,7 @@ function evergreenLink(entry, where) {
 /* G7 forward link (plan 1.3): a dated page that a living story page collects says so at the top,
    above the standfirst. Its URL, text and index state do not change. */
 function forwardLine(section, entry) {
-  const stories = LIVING.storiesFor(section.base, entry.date);
+  const stories = LIVING.storiesFor(section.base, entrySeg(entry));
   if (!stories.length) return "";
   const links = stories.map((a) => `<a href="/answers/${escAttr(a.slug)}/">${esc(a.title)}</a>`).join(" · ");
   return `
@@ -160,7 +160,7 @@ function sourcesList(sources) {
 function expiryLine(entry, section) {
   if (!isExpired(entry, TODAY)) return "";
   const kind = section.laneKey === "questions" ? "answer" : "story";
-  const g = LIVING.evergreenTarget(entry.evergreen, `${section.base}${entry.date}/`);
+  const g = LIVING.evergreenTarget(entry.evergreen, `${section.base}${entrySeg(entry)}/`);
   const to = g
     ? `Current answer: <a href="${escAttr(g.href)}">${esc(g.title)}</a>`
     : `Latest: <a href="${escAttr(section.base)}">${esc(section.label)}</a>`;
@@ -444,19 +444,19 @@ function shareScriptTag(url, headline) {
      pages linked a homepage anchor rather than the lane. BreadcrumbList stays in the JSON-LD. */
 function render(entry, section, hasCard, hasWide, moreFrom, decision) {
   const lane = section; // section carries label/seoSuffix/anchor/base/sportKey/laneKey
-  // The Answer Desk lanes (NFL, F1, tennis, golf, basketball) file a question as the headline and
+  // The Answer Desk lanes (NFL, F1, tennis, golf, basketball, baseball) file a question as the headline and
   // its answer as the body. Those two facts drive the FAQPage block; the three football lanes file
   // news and take none.
   const faq = section.laneKey === "questions"
     ? { question: entry.headline, answer: questionAnswer(entry.dek, entry.body) }
     : null;
-  const url = `${SITE}${section.base}${entry.date}/`;
-  const ogImage = hasCard ? `${SITE}${section.base}${entry.date}/og.png` : `${SITE}/og.jpg`;
+  const url = `${SITE}${section.base}${entrySeg(entry)}/`;
+  const ogImage = hasCard ? `${SITE}${section.base}${entrySeg(entry)}/og.png` : `${SITE}/og.jpg`;
   // JSON-LD image array: both generated crops when they exist. og:image above deliberately
   // stays the single 1200x630 og.png (1.91:1 is the OG standard); the 16:9 variant is offered
   // to the parsers that read schema.org image arrays, not to the share scrapers.
   const schemaImages = hasCard
-    ? [ogImage, ...(hasWide ? [`${SITE}${section.base}${entry.date}/og-wide.png`] : [])]
+    ? [ogImage, ...(hasWide ? [`${SITE}${section.base}${entrySeg(entry)}/og-wide.png`] : [])]
     : [`${SITE}/og.jpg`];
   const xIntent = `https://x.com/intent/post?text=${encodeURIComponent(entry.headline)}&url=${encodeURIComponent(url)}&via=thearchvfc`;
   const shareScript = shareScriptTag(url, entry.headline);
@@ -495,7 +495,7 @@ function render(entry, section, hasCard, hasWide, moreFrom, decision) {
         <h2>More from ${esc(lane.label)}</h2>
         <ul class="more-list">
           ${moreFrom
-            .map((e) => `<li><a class="more-link" href="${section.base}${e.date}/"><span class="more-link__kicker">${esc(e.day)} · ${esc(longDate(e.date))}</span>${esc(e.headline)}</a></li>`)
+            .map((e) => `<li><a class="more-link" href="${section.base}${entrySeg(e)}/"><span class="more-link__kicker">${esc(e.day)} · ${esc(longDate(e.date))}</span>${esc(e.headline)}</a></li>`)
             .join("\n          ")}
         </ul>
         <a class="related__all" href="${section.base}">All ${esc(lane.label)} stories &rarr;</a>
@@ -542,7 +542,7 @@ function render(entry, section, hasCard, hasWide, moreFrom, decision) {
       </div>${figure}
       <div class="article__body">${expiryLine(entry, section)}${forwardLine(section, entry)}
         <p><strong>${esc(entry.dek)}</strong></p>
-        ${bodyHtml(entry.body, entrySources(entry))}${evergreenLink(entry, `${section.base}${entry.date}/`)}
+        ${bodyHtml(entry.body, entrySources(entry))}${evergreenLink(entry, `${section.base}${entrySeg(entry)}/`)}
       </div>
       ${appCtaBlock()}${moreLinks}
     </article>
@@ -567,13 +567,13 @@ const census = { noindex: [], warn: [], g4: [], g5: [], g6: [] };
 const decisions = new Map();
 for (const section of sections) {
   for (const entry of section.days) {
-    const id = `${section.base}${entry.date}/`;
+    const id = `${section.base}${entrySeg(entry)}/`;
     // Search plan item (a): a page on the staged retroactive list (plan 1.2) is noindex,follow
     // whatever its own fields say. It keeps its sitemap row below.
     const retro = retroNoindex(id);
     const d = retro
       ? { index: false, reasons: [`retro noindex batch ${retro.batch}, ${retro.date} (plan 1.2)`], warnOnly: false }
-      : indexDecision(entry, TODAY);
+      : indexDecision(entry, TODAY, section.sportKey);
     decisions.set(entry, d);
     if (!d.index) census.noindex.push(`${id} (${d.reasons.join("; ")})`);
     else if (d.reasons.length) census.warn.push(`${id} (${d.reasons.join("; ")})`);
@@ -612,7 +612,7 @@ for (const section of sections) {
   const lane = section;
   for (let i = 0; i < lane.days.length; i++) {
     const entry = lane.days[i];
-    const dir = join(OUT, ...relParts, entry.date);
+    const dir = join(OUT, ...relParts, ...entrySeg(entry).split("/"));
     mkdirSync(dir, { recursive: true });
 
     // Per-article OG cards, both crops; a failure never breaks the build, the page just keeps
@@ -651,8 +651,8 @@ for (const section of sections) {
     // A noindex page stays here with its real lastmod (G1, plan 1.2): pulling it would remove a
     // discovery path and slow the exclusion. A retro noindex page stays only until its batch's
     // sitemapUntil date (plan 1.2 rows have had their recrawl by then), then drops out.
-    if (retroInSitemap(`${section.base}${entry.date}/`, TODAY)) {
-      urls.push({ loc: `${SITE}${section.base}${entry.date}/`, lastmod: modifiedAt(entry), changefreq: "monthly", priority: "0.6" });
+    if (retroInSitemap(`${section.base}${entrySeg(entry)}/`, TODAY)) {
+      urls.push({ loc: `${SITE}${section.base}${entrySeg(entry)}/`, lastmod: modifiedAt(entry), changefreq: "monthly", priority: "0.6" });
     } else retroDropped++;
     count++;
   }
@@ -672,7 +672,7 @@ const RULE_START = "2026-09-11";
 const titleFlags = answerTitleFlags(
   sections
     .filter((s) => s.laneKey === "questions")
-    .flatMap((s) => s.days.filter((e) => e.date >= RULE_START).map((e) => ({ id: `${s.base}${e.date}/`, seoTitle: e.seoTitle }))),
+    .flatMap((s) => s.days.filter((e) => e.date >= RULE_START).map((e) => ({ id: `${s.base}${entrySeg(e)}/`, seoTitle: e.seoTitle }))),
 );
 if (titleFlags.missing.length) console.warn(`[build-article-pages] answer-title: ${titleFlags.missing.length} question page(s) with no seoTitle: ${titleFlags.missing.join(", ")}`);
 if (titleFlags.long.length) console.warn(`[build-article-pages] answer-title: seoTitle over 60 chars: ${titleFlags.long.join(", ")}`);

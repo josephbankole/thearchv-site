@@ -30,6 +30,34 @@ export interface DayEntry {
   expires?: string;     // G6: ISO date a time-bound headline stops being true.
   postExpiryImpressions?: number; // G6: impressions in the 30 days after `expires`, filed by the SEO run.
   reviewBy?: string;    // G9: ISO date the page must be re-checked by.
+  // Several entries a day (founder, D-2026-12-03a). OPTIONAL. A sport entry with a slug lives at
+  // /<sport>/questions/<date>/<slug>/; one without keeps /<sport>/questions/<date>/, so every URL
+  // already live is unchanged. Lowercase words joined by single hyphens; unique per lane and date.
+  // The commit script derives it from seoTitle or headline when the desk files none.
+  slug?: string;
+  // A free-licence Wikimedia Commons photograph for this one entry (21 Nov 2026 photo ruling).
+  // OPTIONAL. Shown with its credit on the article page and the cards, carried in the app feed's
+  // photo fields, and never in a share card, JSON-LD, RSS or a sitemap (scripts/check-photo-wall.mjs).
+  photo?: EntryPhoto;
+}
+
+// The 4:5 photo and its square crop sit on the photo shelf (public/photos/, public/photos/sq/),
+// uploaded by `archv-site-commit.mjs photo`. Licence fields as the registry's photo rows carry them
+// (scripts/data/illustrated.json): CC0, CC BY or CC BY-SA 2.0/3.0/4.0 only, never NC or ND.
+export interface EntryPhoto {
+  src: string;          // /photos/<stem>.webp, 960x1200
+  square: string;       // /photos/sq/<stem>.webp, 640x640
+  alt: string;          // plain description of what is in the frame
+  width: number;
+  height: number;
+  licence: {
+    name: string;        // "CC BY-SA 4.0", "CC BY 2.0", "CC0" (CC0 or CC BY / CC BY-SA 2.0, 3.0, 4.0 only)
+    url: string;         // the licence deed
+    source: string;      // the Commons file page, https://commons.wikimedia.org/wiki/File:...
+    attribution?: string; // required for CC BY and CC BY-SA: the creator as the file page asks
+    title?: string;       // the work's title, when a CC 2.0 or 3.0 file supplies one
+    copyright?: string;   // a copyright notice the file carries
+  };
 }
 
 // G4. `published` is the source article's own date, ISO.

@@ -24,7 +24,7 @@
 import { readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { SPORTS, esc, escAttr, longDate } from "./page-shell.mjs";
+import { SPORTS, esc, escAttr, longDate, entrySeg } from "./page-shell.mjs";
 import { loadDayData } from "./day-data.mjs";
 import { loadContentPages } from "./content-pages.mjs";
 import { torontoIso, fallbackPublished } from "./entry-dates.mjs";
@@ -71,7 +71,7 @@ export async function correctionsRows() {
 
   for (const lane of lanes) {
     for (const e of lane.days) {
-      const path = `${lane.base}${e.date}/`;
+      const path = `${lane.base}${entrySeg(e)}/`;
       const records = Array.isArray(e.corrections) ? e.corrections : [];
       for (const r of records) rows.push({ ...r, path, title: e.headline });
       for (const n of notesIn(e.body, e.date.slice(0, 4))) {

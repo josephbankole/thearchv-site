@@ -6,13 +6,13 @@
 // mirror in scripts/shared/page-shell.mjs (`SPORTS`), because those are plain .mjs modules that
 // cannot import a .ts at run time without bundling. If you change a value here, change it there
 // too. The shapes are deliberately identical so a diff is obvious.
-export type SportKey = 'football' | 'nfl' | 'f1' | 'tennis' | 'golf' | 'basketball';
+export type SportKey = 'football' | 'nfl' | 'f1' | 'tennis' | 'golf' | 'basketball' | 'baseball';
 
 export interface Sport {
   key: SportKey;
   label: string; // full name: 'Football', 'Formula 1'
   shortLabel: string; // tab text: 'F1' not 'Formula 1'
-  urlBase: string; // '' for football (site root), else 'nfl', 'f1', 'tennis', 'golf', 'basketball'
+  urlBase: string; // '' for football (site root), else 'nfl', 'f1', 'tennis', 'golf', 'basketball', 'baseball'
   order: number; // football = 0, always first
   live: boolean; // false = tab renders, section page holds until content
   lanes: string[]; // lane keys valid for this sport
@@ -25,6 +25,7 @@ export const sports: Sport[] = [
   { key: 'tennis', label: 'Tennis', shortLabel: 'Tennis', urlBase: 'tennis', order: 3, live: true, lanes: ['questions'] },
   { key: 'golf', label: 'Golf', shortLabel: 'Golf', urlBase: 'golf', order: 4, live: true, lanes: ['questions'] },
   { key: 'basketball', label: 'Basketball', shortLabel: 'Basketball', urlBase: 'basketball', order: 5, live: true, lanes: ['questions'] },
+  { key: 'baseball', label: 'Baseball', shortLabel: 'Baseball', urlBase: 'baseball', order: 6, live: true, lanes: ['questions'] },
 ];
 
 export const DEFAULT_SPORT: SportKey = 'football';

@@ -95,10 +95,13 @@ export function retroNoindex(path) {
    indexDecision (src/lib/entryGates.ts, passed in because this module never loads the TS data)
    says index. The feeds that advertise pages (feed.xml, news-sitemap.xml) use this so a page the
    article generator renders noindex,follow is never syndicated or sent to Google News. Does not
-   count as a render for retroNoindexReport. */
+   count as a render for retroNoindexReport. The sport is read off the path (/desk/... is
+   football, /<sport>/questions/... names its sport) so the D-2026-12-03a sport-desk rules in
+   entryGates.ts apply here exactly as they do on the page. */
+export const sportOfPath = (path) => (String(path).startsWith("/desk/") ? "football" : String(path).split("/")[1] || "football");
 export function isIndexable(entry, path, today, indexDecision) {
   if (LISTED.has(path)) return false;
-  return indexDecision(entry, today).index;
+  return indexDecision(entry, today, sportOfPath(path)).index;
 }
 
 /* Whether a site path keeps its sitemap.xml row on `today` (YYYY-MM-DD, Toronto). An unlisted path

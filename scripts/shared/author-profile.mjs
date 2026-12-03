@@ -16,7 +16,7 @@ import { fileURLToPath } from "node:url";
 import { loadDayData } from "./day-data.mjs";
 import {
   esc, escAttr, longDate, byDateDesc, cardArt, ORG_REF, PERSON_REF, AUTHOR_NAME, AUTHOR_SAMEAS,
-  LANE_META, SPORTS, QUESTION_LANE_META,
+  LANE_META, SPORTS, QUESTION_LANE_META, entrySeg
 } from "./page-shell.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
@@ -46,7 +46,7 @@ export const BIO = [
   `Joseph Bankole founded The ARCHV and runs it. He sets its rules and is the person answerable for what it publishes.`,
   `Most of what you read here is built by a system rather than typed out one entry at a time. The routine desks publish on a schedule. Automated writing tools draft each entry and apply the house voice, and nothing reaches the page without clearing the same checks: a trusted, named source on every claim of fact (the league's own record for NFL and Formula 1), every number re-read at the moment of publishing rather than the moment of drafting, and a dated freshness stamp. An entry that fails verification does not run. No person reads those entries before they go up, so they carry The ARCHV Desk byline and not his. Automating the routine work means the standard stops depending on how tired anyone is on a Tuesday.`,
   `His name goes on the rules: the standards, the corrections, and every call about what the archive will and will not carry. Someone has to be answerable for those.`,
-  `The subject is football history, mostly: transfers while the window is open, international football while it is on, the club season week by week, and an archive of 18 finals, ten of them World Cup finals from Mexico 1970 to MetLife 2026. The site also keeps question pages on the NFL, Formula 1, tennis, golf and basketball. No agency or match photographs and no kit designs; club crests appear only small, beside a team's name in tables and scores. A player's face on the site is either original illustration, published as editorial commentary, or a free-licence photograph, credited wherever its licence asks for one. That rule does not bend.`,
+  `The subject is football history, mostly: transfers while the window is open, international football while it is on, the club season week by week, and an archive of 18 finals, ten of them World Cup finals from Mexico 1970 to MetLife 2026. The site also keeps question pages on the NFL, Formula 1, tennis, golf, basketball and baseball. No agency or match photographs and no kit designs; club crests appear only small, beside a team's name in tables and scores. A player's face on the site is either original illustration, published as editorial commentary, or a free-licence photograph, credited wherever its licence asks for one. That rule does not bend.`,
 ];
 
 // The schema's Person.description. Humanizer-passed with the bio; keep it verbatim.
@@ -118,14 +118,14 @@ export async function deskWork() {
     ["world-cup", worldCupDays],
     ["leagues", leaguesDays],
   ]) {
-    for (const e of days) entries.push({ ...e, href: `/desk/${laneKey}/${e.date}/`, laneLabel: LANE_META[laneKey].label });
+    for (const e of days) entries.push({ ...e, href: `/desk/${laneKey}/${entrySeg(e)}/`, laneLabel: LANE_META[laneKey].label });
   }
   for (const sport of SPORTS) {
     if (sport.key === "football") continue;
     for (const laneKey of sport.lanes) {
       const laneLabel = `${sport.label} ${QUESTION_LANE_META[laneKey]?.label ?? laneKey}`;
       for (const e of SPORT_DAYS[sport.key] || []) {
-        entries.push({ ...e, href: `/${sport.urlBase}/${laneKey}/${e.date}/`, laneLabel });
+        entries.push({ ...e, href: `/${sport.urlBase}/${laneKey}/${entrySeg(e)}/`, laneLabel });
       }
     }
   }

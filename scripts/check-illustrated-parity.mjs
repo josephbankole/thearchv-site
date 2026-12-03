@@ -76,7 +76,19 @@ try {
 const KONE = "Koné";          // banked as the plain "Manu Kone"
 const GLADBACH = "Mönchengladbach";
 
+const DESK_PHOTO = {
+  src: "/photos/desk-baseball-2026-12-04-x.webp", square: "/photos/sq/desk-baseball-2026-12-04-x.webp", alt: "A pitcher", width: 960, height: 1200,
+  licence: { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0", source: "https://commons.wikimedia.org/wiki/File:X.jpg", attribution: "A. Person", copyright: "©X" },
+};
 const ENTRY_FIXTURES = [
+  {
+    name: "an entry's own photo wins, credited, sharing the illustration the chain finds (D-2026-12-03a)",
+    entry: { headline: "Leeds United hold Manchester United at Elland Road", dek: "", photo: DESK_PHOTO },
+  },
+  {
+    name: "an entry's own CC0 photo with no other art carries no credit and shares nothing",
+    entry: { headline: "Who leads the league?", dek: "", photo: { ...DESK_PHOTO, licence: { ...DESK_PHOTO.licence, name: "CC0" } } },
+  },
   {
     name: "diacritic headline matches the plainly-spelled banked portrait",
     entry: { headline: `Manu ${KONE} leaves Borussia ${GLADBACH}`, dek: "" },

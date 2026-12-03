@@ -51,9 +51,9 @@ const URL = `${SITE}${PATH}`;
 const TITLE = "About The ARCHV";
 // Both carried over from the old hand-built /about/ (its meta description and its og:description).
 const META_DESCRIPTION =
-  "The ARCHV is a verification-first illustrated sports publication: a daily archive of football, NFL, F1, tennis, golf and basketball, written plainly and drawn in its own house style. Founded by Joseph Bankole.";
+  "The ARCHV is a verification-first illustrated sports publication: a daily archive of football, NFL, F1, tennis, golf, basketball and baseball, written plainly and drawn in its own house style. Founded by Joseph Bankole.";
 const SOCIAL_DESCRIPTION =
-  "A verification-first illustrated sports publication. A daily archive of football, NFL, F1, tennis, golf and basketball, written plainly and drawn in its own house style.";
+  "A verification-first illustrated sports publication. A daily archive of football, NFL, F1, tennis, golf, basketball and baseball, written plainly and drawn in its own house style.";
 
 // The newest correction log rows show; any older ones sit inside one native <details> (never a
 // button plus a zero-height panel: see the long-reads rule in CLAUDE.md).
@@ -325,7 +325,7 @@ const html = `${documentShell({
         <h2>What we publish</h2>
         <p>Daily desk entries on the transfer market, international football and the league season,
         each short and written to be read once, without jargon or padding. The site also keeps
-        question pages on the NFL, Formula 1, tennis, golf and basketball, the long reads, a glossary,
+        question pages on the NFL, Formula 1, tennis, golf, basketball and baseball, the long reads, a glossary,
         and an archive of 18 finals, ten of them World Cup finals from Mexico 1970 to MetLife 2026.</p>
         <p>Everything reads free on the web. The same stories reach the iPhone app, which has no
         paywall and no in-app purchases. Its Buy Here buttons open our shop at shop.thearchv.ca.</p>

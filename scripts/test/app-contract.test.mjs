@@ -97,10 +97,12 @@ const FOOTBALL_URL_LANE = { transfer: "transfer", worldcup: "world-cup", leagues
 const SPORT_BY_KEY = new Map(SPORTS.filter((s) => s.key !== "football").map((s) => [s.key, s]));
 const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
 
-function expectedUrl(feed, date) {
-  if (FOOTBALL_URL_LANE[feed]) return `${SITE}/desk/${FOOTBALL_URL_LANE[feed]}/${date}/`;
+// A sport entry filed with a slug (D-2026-12-03a) lives one folder down: /<sport>/questions/<date>/<slug>/.
+// Football never carries one.
+function expectedUrl(feed, date, slug) {
+  if (FOOTBALL_URL_LANE[feed]) return slug ? null : `${SITE}/desk/${FOOTBALL_URL_LANE[feed]}/${date}/`;
   const sport = SPORT_BY_KEY.get(feed);
-  return sport ? `${SITE}/${sport.urlBase}/${sport.lanes[0]}/${date}/` : null;
+  return sport ? `${SITE}/${sport.urlBase}/${sport.lanes[0]}/${date}/${slug ? `${slug}/` : ""}` : null;
 }
 
 test("every file index.json lists exists at its path and carries the manifest's schema", () => {
@@ -126,7 +128,7 @@ test("every lane and sport feed has a lastUpdated and routes each entry to its o
     if (expectedUrl(name, "x") === null) { list.push(`${name}: not a football lane or a SPORTS key`); continue; }
     (feed.days || []).forEach((d, i) => {
       if (d.section !== name) list.push(`${name}.days[${i}].section: ${JSON.stringify(d.section)}, want "${name}"`);
-      if (d.url !== expectedUrl(name, d.date)) list.push(`${name}.days[${i}].url: ${JSON.stringify(d.url)}, want ${expectedUrl(name, d.date)}`);
+      if (d.url !== expectedUrl(name, d.date, d.slug)) list.push(`${name}.days[${i}].url: ${JSON.stringify(d.url)}, want ${expectedUrl(name, d.date, d.slug)}`);
     });
   }
   assertClean(list);
@@ -178,7 +180,8 @@ export function photoProblems(e, where) {
   if (e.photo != null) {
     if (!/^\/photos\/[a-z0-9-]+\.webp$/.test(e.photo)) out.push(`${where}.photo: not on the photo shelf: ${e.photo}`);
     if (!/^\/photos\/sq\/[a-z0-9-]+\.webp$/.test(e.photoSquare ?? "")) out.push(`${where}.photoSquare: not on the photo shelf`);
-    if (!e.image) out.push(`${where}: photo without its illustration in image`);
+    // A registry photo always rides beside its illustration. An entry's own photo (D-2026-12-03a)
+    // may have none, and then the app's share poster draws the house card; never the photo.
     // Only what the licence requires (26 Nov 2026): empty for CC0, else "Photo: …, <licence>, cropped".
     if (/^CC0\b/.test(e.photoLicence ?? "")) { if (e.photoCredit !== "") out.push(`${where}.photoCredit: a CC0 photo carries no credit`); }
     else if (!/^Photo: .+, CC BY(-SA)? [234]\.0, cropped$/.test(e.photoCredit ?? "")) out.push(`${where}.photoCredit: not a credit line`);

@@ -9,7 +9,7 @@ import { writeFileSync, mkdirSync, statSync, readFileSync, existsSync, readdirSy
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
-import { byDateDesc, LANE_META, SPORTS, laneByFeedKey, articlePath } from "./shared/page-shell.mjs";
+import { byDateDesc, LANE_META, SPORTS, laneByFeedKey, articlePath, entrySeg } from "./shared/page-shell.mjs";
 import { loadDayData } from "./shared/day-data.mjs";
 import { infogramEligible, infogramAlt, infogramRelPath } from "./shared/infogram.mjs";
 import { withAppArt } from "./shared/app-art.mjs";
@@ -117,7 +117,7 @@ for (const sport of SPORTS) {
   // Already newest-first out of day-data.mjs; .map returns a new array, so the shared one is
   // never touched.
   const days = (SPORT_RAW[sport.key] || [])
-    .map((d) => withAppArt({ ...feedFields(d), section: sport.key, sport: sport.key, url: `${SITE}/${sport.urlBase}/${laneKey}/${d.date}/` }));
+    .map((d) => withAppArt({ ...feedFields(d), section: sport.key, sport: sport.key, url: `${SITE}/${sport.urlBase}/${laneKey}/${entrySeg(d)}/` }));
   sportFeeds[sport.key] = { days, lastUpdated: newestOf(days) };
 }
 

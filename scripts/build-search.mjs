@@ -34,7 +34,7 @@ import { fileURLToPath } from "node:url";
 import {
   SITE, esc, escAttr, clampTitle, clampDescription, LANE_META, byDateDesc,
   masthead, footer, documentShell, ROBOTS_INDEXABLE,
-  cspMeta, MASTHEAD_SCRIPT_HASH, POSTHOG_SCRIPT_HASH, SPORTS, SPORT_DESK_COPY,
+  cspMeta, MASTHEAD_SCRIPT_HASH, POSTHOG_SCRIPT_HASH, SPORTS, SPORT_DESK_COPY, entrySeg
 } from "./shared/page-shell.mjs";
 import { loadContentPages } from "./shared/content-pages.mjs";
 import { glossaryEntries } from "./glossary-data.mjs";
@@ -83,7 +83,7 @@ for (const sport of SPORTS) {
 }
 for (const { label, base, days } of deskLanes) {
   for (const entry of [...days].sort(byDateDesc)) {
-    add(entry.headline, entry.dek, `${base}${entry.date}/`, label, entry.date);
+    add(entry.headline, entry.dek, `${base}${entrySeg(entry)}/`, label, entry.date);
   }
 }
 
@@ -128,6 +128,7 @@ const DESTINATIONS = [
   ["Tennis", SPORT_DESK_COPY.tennis.about, "/tennis/", "Desks"],
   ["Golf", SPORT_DESK_COPY.golf.about, "/golf/", "Desks"],
   ["Basketball", SPORT_DESK_COPY.basketball.about, "/basketball/", "Desks"],
+  ["Baseball", SPORT_DESK_COPY.baseball.about, "/baseball/", "Desks"],
   ["The finals", "World Cup finals from Mexico 1970 onwards, plus the men's and women's finals of 2026, one page each.", "/finals/", "Sections"],
   ["Manchester United, in depth", "Manchester United in long form, with the numbers attached.", "/united/", "Sections"],
   ["Football, explained", "The rules, the terms and the records, without the jargon.", "/explainers/", "Sections"],

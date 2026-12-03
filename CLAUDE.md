@@ -577,6 +577,32 @@ margins, that inks itself in as the page scrolls and is whole before the footer.
   `scripts/test/margin-art.test.mjs` (in `test:home`) fails the build if they drift, if a sport
   has no drawing, if a layer loses `aria-hidden` or `hidden`, or if a script appears.
 
+## Several entries a day on the sport desks, baseball, and the lifted pause (founder, D-2026-12-03a)
+
+- **Seven sports.** Baseball joined on 3 December 2026: `baseball` in both registries (src/data/sports.ts
+  and SPORTS in page-shell.mjs), src/data/baseballDays.ts (starts empty), /baseball/, /feed/baseball.json,
+  the tab and glyph (index.html hand copy included), public/sport-icons/baseball.glb and .svg built from
+  scripts/icons/meshes.mjs, and a diamond in margin-art.mjs. No league logo anywhere.
+- **Several entries a date.** A sport entry may carry `slug`. With one its page is
+  /<sport>/questions/<date>/<slug>/; without, /<sport>/questions/<date>/ as before, so no live URL moved.
+  Every generator builds a dated URL or folder through `entrySeg()` in page-shell.mjs, never from
+  `entry.date` alone. day-data.mjs checks uniqueness on date plus slug and refuses a slug on a football
+  lane. The commit script gives every new sport entry a slug. Feed entries carry `slug` (additive) and
+  their `url` includes it.
+- **The pause is lifted for the six sport desks** (nfl, f1, tennis, golf, basketball, baseball):
+  `indexDecision(e, today, sport)` in src/lib/entryGates.ts drops the G1 evidence check and the G6
+  post-expiry rule for them; G9 and an explicit desk `index: "noindex"` still hold; G4 and G5 still warn.
+  The commit script files them `index: "index"`, skips G2 and does not downgrade on G3. Football is
+  unchanged. Pass the sport key wherever indexDecision is called (isIndexable reads it off the path).
+  The six retro-noindex sport paths in scripts/data/retro-noindex.json were left alone: they are per-page
+  decisions, not the default.
+- **Entry photographs.** A sport entry may carry `photo` (EntryPhoto in worldCupDays.ts: src, square, alt,
+  width, height, licence). entryArt() in both readers puts it first, with its credit; what leaves the site
+  is whatever art the chain finds without it, or nothing. The feed maps it to the seven flat photo fields
+  (app-art.mjs entryPhotoFields), and a photo may ride without `image`. Files go up with
+  `archv-site-commit.mjs photo <image> <stem>`. The desk-facing spec is
+  fifa.archv/sports-desks/ENTRY-SCHEMA.md.
+
 ## The feed contract (the iOS app depends on this)
 
 `scripts/build-feed.mjs` runs after `vite build` and emits `dist/feed/*.json`,

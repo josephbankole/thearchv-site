@@ -6,8 +6,8 @@
  * (that script runs where this repo is not checked out, so it carries its own copy of the
  * regexes; keep the two in step).
  *
- *   G1  index decision. A new entry carries `index`: the commit script stamps "noindex" unless the
- *       desk asks for "index" with the evidence (`demand`, 300 or more words, a living page in
+ *   G1  index decision (football; the sport desks are exempt since D-2026-12-03a, see below). A new
+ *       entry carries `index`: the commit script stamps "noindex" unless the desk asks for "index" with the evidence (`demand`, 300 or more words, a living page in
  *       `evergreen`). An entry with no `index` field predates G1 and stays indexable; the staged
  *       retroactive pass under §1.2 starts on 27 October and is a separate change.
  *   G4  sources as deep links: `sources: [{ outlet, url, published }]`. The body keeps its
@@ -27,6 +27,17 @@
  * The one thing live from day one is the default itself, as canon D-2026-09-22d orders: an entry
  * filed with `index: "noindex"` renders noindex,follow, stays in sitemap.xml with its real
  * lastmod, and leaves the news sitemap and the RSS feed.
+ *
+ * SPORT DESKS, FOUNDER D-2026-12-03a (3 December 2026): the 22 September slim-down pause on dated
+ * sport pages is lifted in full for the six non-football desks (SPORT_DESKS below: NFL, Formula 1,
+ * tennis, golf, basketball, baseball). Their entries are indexed by default. G1's evidence check
+ * does not apply to them, and neither does the G6 post-expiry noindex; the commit script drops its
+ * G2 daily cap and G3 similarity downgrade for them too. G4 sources and G5 tier still apply as
+ * warnings, as for football, and G9 freshness still applies. A sport entry filed with an explicit
+ * `index: "noindex"` (the commit script no longer stamps one by default for these desks) still
+ * renders noindex,follow, and so does a page on the retroactive list. Football is unchanged.
+ * indexDecision() takes the SPORTS key as its third argument; with none it applies the football
+ * rules, so a caller that does not pass one can only be stricter, never looser.
  */
 import { wordCount } from './readTime';
 
@@ -173,8 +184,19 @@ export interface IndexDecision {
   warnOnly: boolean;
 }
 
-/** Whether a dated page is indexable. Never throws. */
-export function indexDecision(e: GateEntry, today: string): IndexDecision {
+/** The six non-football desks the D-2026-12-03a lift covers. Mirrored in
+ *  fifa.archv/scripts/archv-site-commit.mjs (SPORT_KINDS); keep the two in step. */
+export const SPORT_DESKS = ['nfl', 'f1', 'tennis', 'golf', 'basketball', 'baseball'];
+export const isSportDesk = (sport?: string): boolean => typeof sport === 'string' && SPORT_DESKS.includes(sport);
+
+/** Whether a dated page is indexable. Never throws. `sport` is the SPORTS key ("football", "nfl",
+ *  ...); the six sport desks follow the D-2026-12-03a rules in the header, everything else G1. */
+export function indexDecision(e: GateEntry, today: string, sport?: string): IndexDecision {
+  if (isSportDesk(sport)) {
+    if (e.index === 'noindex') return { index: false, reasons: ['filed noindex by the desk'], warnOnly: false };
+    // No G1 evidence and no G6 post-expiry rule for a sport desk; G9 still applies.
+    return withLaterRules(e, today, { index: true, reasons: [], warnOnly: false }, false);
+  }
   if (e.index === undefined) {
     // Pre-G1 entry: indexable, apart from the G6 and G9 rules, which apply to every page.
     return withLaterRules(e, today, { index: true, reasons: [], warnOnly: false });
@@ -184,9 +206,9 @@ export function indexDecision(e: GateEntry, today: string): IndexDecision {
   return withLaterRules(e, today, { index: true, reasons: missing, warnOnly: missing.length > 0 });
 }
 
-function withLaterRules(e: GateEntry, today: string, d: IndexDecision): IndexDecision {
+function withLaterRules(e: GateEntry, today: string, d: IndexDecision, g6 = true): IndexDecision {
   const reasons = [...d.reasons];
-  if (isExpired(e, today) && e.postExpiryImpressions === 0) reasons.push(`G6: expired ${e.expires}, 0 impressions in the 30 days after`);
+  if (g6 && isExpired(e, today) && e.postExpiryImpressions === 0) reasons.push(`G6: expired ${e.expires}, 0 impressions in the 30 days after`);
   for (const r of freshnessReasons({ reviewBy: e.reviewBy, text: `${e.headline} ${e.dek} ${e.body}` }, today)) reasons.push(`G9: ${r}`);
   if (!reasons.length) return d;
   return GATES_ENFORCE ? { index: false, reasons, warnOnly: false } : { index: d.index, reasons, warnOnly: true };
@@ -202,6 +224,15 @@ function withLaterRules(e: GateEntry, today: string, d: IndexDecision): IndexDec
   const thin = indexDecision({ ...base, index: 'index' }, '2026-10-11');
   if (!thin.reasons.length) fail('a thin index entry names what it lacks');
   if (GATES_ENFORCE ? thin.index || thin.warnOnly : !thin.index || !thin.warnOnly) fail('a thin index entry is noindex when enforced, a warning otherwise');
+  // D-2026-12-03a: a sport desk entry is indexable with no G1 evidence and past a G6 expiry;
+  // football is not; an explicit desk noindex and G9 still hold for the sport desks.
+  if (!indexDecision({ ...base, index: 'index' }, '2026-10-11', 'baseball').index) fail('a thin sport-desk entry is indexable');
+  if (indexDecision({ ...base, index: 'noindex' }, '2026-10-11', 'nfl').index) fail('a desk noindex still holds on a sport desk');
+  const expired = { ...base, expires: '2026-10-01', postExpiryImpressions: 0 };
+  if (!indexDecision(expired, '2026-10-11', 'golf').index) fail('G6 does not noindex a sport-desk entry');
+  if (indexDecision(expired, '2026-10-11', 'football').index !== !GATES_ENFORCE) fail('G6 still applies to football');
+  if (indexDecision({ ...base, reviewBy: '2026-10-01' }, '2026-10-11', 'tennis').index !== !GATES_ENFORCE) fail('G9 still applies to a sport desk');
+  if (thin.index !== indexDecision({ ...base, index: 'index' }, '2026-10-11', 'football').index) fail('football is unchanged by the sport key');
   if (entryTier({ ...base, body: 'X (RUMOUR).' }) !== 'rumour') fail('a (RUMOUR) body reads as rumour');
   if (chipLabel({ ...base, tier: 'confirmed', sources: [{ outlet: 'A', url: 'https://a.com/x' }, { outlet: 'B', url: 'https://b.com/y' }] })?.text !== 'Confirmed · 2 sources') fail('confirmed chip counts sources');
   if (chipLabel({ ...base, status: 'pending' }) !== null) fail('pending keeps its own chip');

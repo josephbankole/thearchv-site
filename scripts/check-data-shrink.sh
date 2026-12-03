@@ -65,7 +65,9 @@ tmp="$(mktemp -d "${TMPDIR:-/tmp}/data-shrink.XXXXXX")" || {
 trap 'rm -rf "$tmp"' EXIT
 fail=0
 
-count_dates() { grep -oE "date: [\"'][0-9-]+[\"']" "$1" | wc -l | tr -d ' '; }
+# `|| true` inside the group: an empty data file (baseballDays.ts starts empty, D-2026-12-03a) has
+# no match, grep exits 1, and under pipefail that killed the whole check with no message.
+count_dates() { { grep -oE "date: [\"'][0-9-]+[\"']" "$1" || true; } | wc -l | tr -d ' '; }
 count_slugs() { grep -cE '^[[:space:]]*slug: "' "$1" || true; }
 
 for f in $DATA_FILES; do

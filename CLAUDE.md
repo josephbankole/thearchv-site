@@ -601,11 +601,20 @@ This supersedes the front-page sections below wherever they disagree.
 - **The Premier League notice sits beside every Premier League logo** (`plNotice()` after the
   /tables/ title, and a caption the /scores/ client adds under its Premier League heading from
   `data-pl-notice`), and once on /about/#notices.
-- **/about/ keeps only the credits, the licence notices and the privacy policy** (with its own
-  Contact line and the /support/ link). Who makes it, how we verify, standards, corrections and the
-  log, getting in touch and the author profile are off it; the four redirect stubs still resolve to
-  /about/. The Organization JSON-LD lost its six policy URLs, the Person's url is josephbankole.ca,
-  and desk bylines lost the "How this desk works" link (the disclosure line stays on the page).
+- **/about/ holds the credits, the licence notices, Standards (#standards, #how-we-verify,
+  #how-made), Corrections with the log (#corrections, #report, #log) and the privacy policy**
+  (founder, 3 Dec 2026: legal minimum first, then "Restore both" the same day). Who makes it,
+  getting in touch and the author profile stay off it. Standards is short: desks report from ESPN
+  and other outlets in their own words, the lead fact carries a second independent named source,
+  photos are free-licence Wikimedia Commons with credit, corrections are dated and logged. No
+  betting line, no "not affiliated" line, no "original stylised artwork" line. /standards/ lands on
+  #standards, /corrections/ on #corrections. The Organization JSON-LD carries publishingPrinciples,
+  verificationFactCheckingPolicy, correctionsPolicy and actionableFeedbackPolicy (ORG_NODE and the
+  index.html hand copy); funding and masthead stay off. Desk and answer bylines link "How this desk
+  works" to HOW_MADE_PATH (/about/#standards). Every dated note paragraph ("Correction, <date>:",
+  also Update, Revised, Revision) links its label to /about/#log through `noteLinked()` in
+  scripts/shared/source-links.mjs; the archv-site-editor routine relies on those notes being
+  visible. The Person's url stays josephbankole.ca.
 
 ## Several entries a day on the sport desks, baseball, and the lifted pause (founder, D-2026-12-03a)
 

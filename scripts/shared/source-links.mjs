@@ -85,6 +85,14 @@ export const isSourcesPara = (p) => /^Sources?\s*:/i.test(p);
 // returns the inner HTML and nothing else.
 export const sourcesAwareParagraph = (p) => (isSourcesPara(p) ? linkSources(esc(p)) : esc(p));
 
+// Dated note paragraphs ("Correction, 22 September 2026: ...", also Update / Revised / Revision)
+// link their label to the corrections log on /about/ (founder, 3 Dec 2026: "Restore both").
+// Takes the paragraph's already-escaped HTML; the label itself carries no escapable characters.
+export const CORRECTIONS_LOG_PATH = "/about/#log";
+const NOTE_LABEL = /^((?:Correction|Update|Revised|Revision), \d{1,2} [A-Za-z]+(?: \d{4})?):/;
+export const noteLinked = (html) =>
+  String(html).replace(NOTE_LABEL, (_m, label) => `<a class="article__note-link" href="${CORRECTIONS_LOG_PATH}">${label}</a>:`);
+
 // tests-by-assertion, same convention as metaDescription in build-article-pages.mjs: a
 // regression fails the build, in whichever script imported this module first.
 (function selfTestSourceLinks() {
@@ -106,5 +114,12 @@ export const sourcesAwareParagraph = (p) => (isSourcesPara(p) ? linkSources(esc(
     .join("\n");
   if ((body.match(/<a /g) || []).length !== 1) {
     throw new Error("linkSources self-test: only the sources paragraph may be linkified");
+  }
+  const note = noteLinked("Correction, 22 September 2026: this page said 982 days.");
+  if (!note.startsWith('<a class="article__note-link" href="/about/#log">Correction, 22 September 2026</a>:')) {
+    throw new Error(`noteLinked self-test: expected the label linked to the log, got ${note}`);
+  }
+  if (noteLinked("United corrected course on 22 September.") !== "United corrected course on 22 September.") {
+    throw new Error("noteLinked self-test: an ordinary paragraph must pass through unchanged");
   }
 })();

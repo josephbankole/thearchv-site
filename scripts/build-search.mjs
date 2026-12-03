@@ -139,7 +139,9 @@ const DESTINATIONS = [
   ["Glossary", "Sixty-odd football terms, defined in a sentence each.", "/glossary/", "Football, explained"],
   ["Player duels", "Two players, the same stats, side by side.", "/duel/", "Games"],
   ["Daily archive game", "One historical player a day, four clues, five guesses.", "/guess/", "Games"],
-  ["About The ARCHV", "Photo credits, licence notices and the privacy policy.", "/about/", "About"],
+  ["About The ARCHV", "Photo credits, licence notices, standards, corrections and the privacy policy.", "/about/", "About"],
+  ["Standards", "How the desk sources an entry and credits its photos.", "/about/#standards", "About"],
+  ["Corrections", "Every correction the desk has made, dated and kept.", "/about/#corrections", "About"],
 ];
 for (const [title, dek, url, lane] of DESTINATIONS) add(title, dek, url, lane);
 

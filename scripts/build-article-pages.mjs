@@ -22,7 +22,7 @@ import {
   appCtaBlock, APP_CTA_STYLES, sentenceDescription, entrySeg
 } from "./shared/page-shell.mjs";
 import { publishedAt, modifiedAt, wasUpdated, dateFieldReport, torontoIso } from "./shared/entry-dates.mjs";
-import { isSourcesPara, sourcesAwareParagraph } from "./shared/source-links.mjs";
+import { isSourcesPara, sourcesAwareParagraph, noteLinked } from "./shared/source-links.mjs";
 import { entryArt, shareArt, photoCreditHtml } from "./shared/illustrated.mjs";
 import { pageCard } from "./shared/page-card.mjs";
 import { loadDayData } from "./shared/day-data.mjs";
@@ -137,7 +137,7 @@ function bodyHtml(text, sources = []) {
       if (list) return "";
       return `<p class="article__sources">${sourcesAwareParagraph(p)}</p>`;
     }
-    return `<p>${sourcesAwareParagraph(p)}</p>`;
+    return `<p>${noteLinked(sourcesAwareParagraph(p))}</p>`;
   }).filter(Boolean);
   if (list && !placed) html.push(list);
   return html.join("\n        ");
@@ -532,7 +532,7 @@ function render(entry, section, hasCard, hasWide, moreFrom, decision) {
     <article class="article">
       <p class="article__eyebrow">${esc(lane.label)} · ${esc(entry.day)}</p>
       <h1>${esc(entry.headline)}</h1>
-      <p class="article__byline">${esc(DESK_BYLINE)}</p>
+      <p class="article__byline">${esc(DESK_BYLINE)} · <a href="${escAttr(HOW_MADE_PATH)}">How this desk works</a></p>
       <p class="article__disclosure">${esc(DESK_DISCLOSURE)}</p>
       <p class="article__meta">${esc(longDate(entry.date))}${wasUpdated(entry) ? ` &middot; Updated ${esc(longDate(modifiedAt(entry).slice(0, 10)))}` : ""} &middot; ${esc(readLabel(entry.dek, entry.body))}</p>
       <div class="share" aria-label="Share this article">

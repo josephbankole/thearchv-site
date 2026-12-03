@@ -260,7 +260,9 @@ const schema = {
      card is derived from these three tiers by chipLabel() in src/lib/entryGates.ts. VERIFIED was
      printed on every entry, rumours included, so it went.
    - #how-made (search plan 3.2, Decision 1, approved 2026-09-23) names no model and no vendor.
-     The dated pages link to it from their byline ("How this desk works", HOW_MADE_PATH).
+     The dated pages link to #standards from their byline ("How this desk works", HOW_MADE_PATH).
+   - #standards and #corrections came back on 3 Dec 2026 (founder: "Restore both") after the
+     legal-minimum cut the same day. No betting line, no "not affiliated" line, no artwork line.
    - Privacy, "The website": the sentence after the fonts line used to say the partnerships form
      was delivered by Web3Forms. The form and Web3Forms left the site on 2026-10-13, so on
      2026-10-19 it was replaced with how partnership enquiries actually arrive, and the "Last
@@ -313,14 +315,16 @@ const html = `${documentShell({
       <p class="lane__eyebrow">About</p>
       <h1>About The ARCHV</h1>
 
-      <p class="lead">What the law asks this site to keep in one place: the credit for every
-      photograph whose licence asks for one, the Premier League's notice, and the privacy policy.</p>
+      <p class="lead">The credit for every photograph whose licence asks for one, the Premier
+      League's notice, how the desk checks its work, the corrections log, and the privacy policy.</p>
 
       <nav class="onpage" aria-labelledby="onpage-title">
         <p class="onpage__title" id="onpage-title">On this page</p>
         <ul class="onpage__list">
           <li><a href="#photo-credits">Photo credits</a></li>
           <li><a href="#notices">Licence notices</a></li>
+          <li><a href="#standards">Standards</a></li>
+          <li><a href="#corrections">Corrections</a></li>
           <li><a href="#privacy">Privacy policy</a></li>
         </ul>
       </nav>
@@ -334,6 +338,73 @@ const html = `${documentShell({
         <h2 id="notices">Licence notices</h2>
         <p>${PL_NOTICE}</p>
         <p>Every other logo and club crest on the site is a public-domain file, which needs no credit.</p>
+      </section>
+
+      <section class="about__section">
+        <h2 id="standards">Standards</h2>
+        <p>The sport desks report from ESPN and other outlets. Each entry is written in our own
+        words, and no outlet's text is copied into it.</p>
+
+        <h3 id="how-we-verify">How we verify</h3>
+        <p>The fact an entry leads on needs a second named source, independent of the first, before
+        it runs. The sources are named at the foot of every entry.</p>
+        <p>Photos come from Wikimedia Commons under free licences. Each one carries the credit its
+        licence asks for, under the photo and in the credits on this page.</p>
+
+        <h3 id="how-made">How the desk works</h3>
+        <p>Desk entries are drafted with automated writing tools, language models among them,
+        working from the sources each entry names. A draft that fails the checks above does not
+        run. No person reads a desk entry before it goes up, so those pages carry The ARCHV Desk as
+        their byline. Joseph Bankole sets the rules and answers for what the desks publish.</p>
+        <p>Corrections are dated on the page and listed in the <a href="#log">corrections log</a>.</p>
+      </section>
+
+      <section class="about__section">
+        <h2 id="corrections">Corrections</h2>
+        <p>The archive is a record, so it is not quietly rewritten. When a fact changes, or when we
+        get one wrong, the change is added to the piece and dated. The original wording stays where
+        it was.</p>
+
+        <h3>Corrections are appended, not swapped in</h3>
+        <p>A published entry is never silently edited. A change arrives as a dated addition at the
+        foot of the piece, or as a visible change of status on a transfer. The note reads like
+        this:</p>
+        <p class="example"><strong>Update, 4 July:</strong> the club confirmed the move the day
+        after this entry was filed.</p>
+        <p>A headline, the line beneath it or a judgment is never rewritten after publication
+        without saying so. You can read what we first said, and see what changed, on the same
+        page.</p>
+
+        <h3>Backfill is a different thing</h3>
+        <p>Backfill adds entries for days that have none. It is written from that day's sources and
+        describes what was known then, with no hindsight framing. A correction changes something
+        already published, and it always shows itself.</p>
+        <p>New lanes launch under their real publish date. Nothing is back-dated to make the archive
+        look older than it is.</p>
+
+        <h3>What gets corrected</h3>
+        <ul class="cases">
+          <li>A wrong score, date, name spelling, fee or attendance figure.</li>
+          <li>A story that resolved the other way after we published it.</li>
+          <li>A claim attributed to the wrong reporter or the wrong outlet.</li>
+          <li>A name left ambiguous because two players share it and the sentence never settled
+          which one we meant.</li>
+        </ul>
+
+        <h3 id="report">How to report an error</h3>
+        <p>Email <a href="mailto:partnerships@josephbankole.ca">partnerships@josephbankole.ca</a>.
+        Say which page you are reading, which line looks wrong, and what you believe the right
+        version is. A link to a source makes it quicker to check.</p>
+        <p>Anything that checks out is corrected on the page itself, with the date the note went
+        up.</p>
+
+        <h3 id="log">The corrections log</h3>
+        <p>Every correction, update and revision note on the site is listed here as well as on its
+        page, newest first, and each note on a page links back here. The list is rebuilt from the
+        pages each time the site is published. A correction quotes what the page said, then what is
+        right and where we checked it. An update or a revision adds to a page without saying it was
+        wrong, so its note appears as it stands.</p>
+        ${logHtml}
       </section>
 
       <section class="about__section">
@@ -550,7 +621,7 @@ reportCorrections(TAG, corrections, PATH);
    The script never contains "<!--" or "</script": verify-csp-pages.mjs strips HTML comments
    before hashing, so either would break its check. */
 const STUBS = [
-  { dir: "standards", title: "How we verify · The ARCHV", fallback: "how-we-verify", keep: ["how-made"],
+  { dir: "standards", title: "How we verify · The ARCHV", fallback: "standards", keep: ["how-we-verify", "how-made"],
     line: "How we verify is now part of the About page." },
   { dir: "corrections", title: "Corrections · The ARCHV", fallback: "corrections", keep: ["report", "log"],
     line: "Corrections are now part of the About page." },

@@ -94,8 +94,12 @@ export const ORG_NODE = {
   logo: { "@type": "ImageObject", url: `${SITE}/brand/archv-logo-512.png`, width: 512, height: 512 },
   image: `${SITE}/og.jpg`,
   founder: PERSON_REF,
-  // The six policy URLs (publishingPrinciples and the rest) went on 3 Dec 2026 with the About
-  // sections they pointed into (founder: /about/ keeps only what the law needs).
+  // The policy URLs point at the standards and corrections sections of /about/, restored on
+  // 3 Dec 2026 (founder: "Restore both"). Funding and masthead stay off; those sections are gone.
+  publishingPrinciples: `${SITE}/about/#standards`,
+  verificationFactCheckingPolicy: `${SITE}/about/#how-we-verify`,
+  correctionsPolicy: `${SITE}/about/#corrections`,
+  actionableFeedbackPolicy: `${SITE}/about/#report`,
   sameAs: null, // filled below, once ORG_SAMEAS is defined
 };
 
@@ -106,7 +110,7 @@ export const ORG_NODE = {
    /about/#how-made only, never on /shop/, /posters/, a pack page or a home store rail
    (D-2026-09-12k). /standards/#how-made, the old target, is a stub that carries the fragment. */
 export const DESK_BYLINE = "The ARCHV Desk";
-export const HOW_MADE_PATH = "/about/#how-made";
+export const HOW_MADE_PATH = "/about/#standards";
 export const DESK_DISCLOSURE =
   "Drafted with automated writing tools from the sources named on this page, and checked before it could publish.";
 

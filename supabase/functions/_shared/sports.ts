@@ -10,7 +10,7 @@
 // Football is the default everywhere: a token with no sport (every build shipped before this
 // field existed), an unknown key and the app's "All" tab all get the football lead, which is
 // exactly what every token got before per-sport pushes.
-export const SPORT_KEYS = ["football", "nfl", "f1", "tennis", "golf", "basketball"] as const;
+export const SPORT_KEYS = ["football", "nfl", "f1", "tennis", "golf", "basketball", "baseball"] as const;
 export type SportKey = typeof SPORT_KEYS[number];
 export const DEFAULT_SPORT: SportKey = "football";
 

@@ -61,7 +61,7 @@ const LOG_VISIBLE = 10;
 
 // The privacy policy's "Last updated" day. Change the policy, change this (the policy promises
 // the date moves with it). It renders the visible line and feeds the AboutPage dateModified.
-const PRIVACY_UPDATED = "2026-11-21";
+const PRIVACY_UPDATED = "2026-12-02";
 
 const PAGE_CSP = cspMeta({ scripts: [MASTHEAD_SCRIPT_HASH, POSTHOG_SCRIPT_HASH], posthog: true });
 
@@ -265,6 +265,13 @@ const schema = {
      deletion date for it. "How long we keep it" lists only periods a scheduled job enforces
      (retention_purge in 20261115200200 and the two prune jobs); apply those migrations before
      this page reaches main (scripts/deploy-preconditions.txt).
+   - Privacy, "YouTube videos" (2 Dec 2026, app 1.7): the paragraph covers the site's plain
+     nocookie iframe and the app's VideoPlayerSheet (IFrame Player API from youtube.com, nocookie
+     host, thearchv.ca base URL, non-persistent WKWebsiteDataStore) and the app's video_play,
+     video_open_youtube, video_channel_tap and video_error PostHog events. It meets YouTube API
+     Services Developer Policies III.A.2.b, c, f and g. III.A.2.h (revoke through Google's security
+     settings) applies only to Authorized Data, which needs OAuth; neither player uses OAuth, so
+     the page makes no such claim. If either player starts using OAuth, add it.
    - Sections the old pages repeated were kept once: the old About's "How the work is checked",
      "When we get it wrong" and "Who we answer to" summaries, the standards page's "Corrections
      are added, not hidden" and the corrections page's "How we check things first time" each
@@ -518,16 +525,25 @@ const html = `${documentShell({
         its own fonts, so your browser does not request them from anyone else. Partnership enquiries come by email to
         <a href="mailto:partnerships@josephbankole.ca">partnerships@josephbankole.ca</a>, and the
         site has no contact form.</p>
-        <p><strong>YouTube videos.</strong> The front page shows videos from our YouTube
-        channel. The thumbnails are our own copies, served from this site, so nothing is sent to
-        YouTube until you press play. When you do, the video loads from YouTube in its
-        privacy-enhanced mode (youtube-nocookie.com). From then on Google receives your IP
-        address and details of your device and browser, and may store data in your browser,
-        under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's
-        privacy policy</a>. Google may process that data outside Canada. YouTube may show its own
-        adverts in the player; we do not sell or choose them. A link that opens a video on
-        youtube.com takes you to YouTube itself. This site uses YouTube API Services, so by
-        playing a video here you agree to the
+        <p><strong>YouTube videos.</strong> The front page of this site, and the Home screen of
+        the app from version 1.7, show videos from our YouTube channel. The thumbnails are our own
+        copies, served from thearchv.ca, so nothing is sent to Google until you play a video. On
+        this site, pressing play loads YouTube's player in its privacy-enhanced mode
+        (youtube-nocookie.com). In the app, tapping a video opens the same privacy-enhanced player
+        in a panel, driven by YouTube's IFrame Player API, a script that loads from youtube.com at
+        the same moment. From then on Google receives your IP address (from which it can estimate
+        your rough location), details of your device and browser, and what you watch and do in the
+        player, under <a href="https://www.google.com/policies/privacy" target="_blank" rel="noopener noreferrer">Google's
+        Privacy Policy</a>. Google may process that data outside Canada. On this site, YouTube may
+        store data in your browser. In the app, the player has storage of its own, separate from
+        Safari, and none of it is kept once you close the player. YouTube may show its own adverts
+        in the player, on the site and in the app; we do not sell or choose them. The app also
+        sends PostHog an event when you play a video, with the video's YouTube id, whether it is a
+        Short and its position in the list. It sends another when you open a video or our channel
+        on YouTube, and another when a video fails to play. None of these events carries a video's
+        title. A link that opens a video on youtube.com, or the Open in YouTube button in the app,
+        takes you to YouTube itself. This site and the app use YouTube API Services, so by playing
+        a video on either you agree to the
         <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>.</p>
         <p>Android visitors to the <a href="/app/">app page</a> see a waitlist. Joining it
         stores your email address, your browser's user agent (the line of text that names

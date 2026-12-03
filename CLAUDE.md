@@ -577,6 +577,36 @@ margins, that inks itself in as the page scrolls and is whole before the footer.
   `scripts/test/margin-art.test.mjs` (in `test:home`) fails the build if they drift, if a sport
   has no drawing, if a layer loses `aria-hidden` or `hidden`, or if a script appears.
 
+## The landing page, /football/, the five-link footer and the legal-minimum About (founder, 3 Dec 2026)
+
+This supersedes the front-page sections below wherever they disagree.
+
+- **"/" is a landing page across every sport.** Top to bottom: the dark sport tab bar
+  (`.sportnav-wrap--dark`, `--ink` ground), the sports as tiles each with its live 3D object
+  (`sportTiles()` in page-shell.mjs, a wrapping grid, never a scroller; icon.js mounts each lazily),
+  the scores strip, the front (`renderFront()` in src/render/home.ts: the newest entry across every
+  football and sport desk as the lead, a column of four with thumbnails taking one per other sport
+  first, and eight Headlines), then video, the Dispatch, the shop and the Wire. Its h1 is the lead
+  headline. Transfer stories show here labelled Football.
+- **/football/ is a second Vite page, `football/index.html`,** with the scores strip and its
+  football icon, an h1 "Football", the desk links (Transfer Desk, Football Leagues, International
+  Football), the football lead (`renderLead(2)`) and the Desk Brief. `vite.config.ts` has two inputs
+  and one marker set per page; a missing or stray marker throws. `check-csp-hash.mjs` checks both
+  files. The old /football/ alias in build-sport-pages.mjs is gone. `sportRoot()` sends the Football
+  tab to /football/; football's `urlBase` stays "" because the feeds and the app key on it. No
+  football URL moved and there are no redirects. The masthead menu lists one Football link.
+- **Footer: About, RSS, X, LinkedIn, YouTube, nothing else,** on every page (`FOOTER_LINKS` in
+  page-shell.mjs; hand copies in both Vite pages; `scripts/test/footer.test.mjs` walks dist). The
+  taglines, LEGAL_LINE, the rights notices on long reads and RSS, and "© 2026 The ARCHV" are gone.
+- **The Premier League notice sits beside every Premier League logo** (`plNotice()` after the
+  /tables/ title, and a caption the /scores/ client adds under its Premier League heading from
+  `data-pl-notice`), and once on /about/#notices.
+- **/about/ keeps only the credits, the licence notices and the privacy policy** (with its own
+  Contact line and the /support/ link). Who makes it, how we verify, standards, corrections and the
+  log, getting in touch and the author profile are off it; the four redirect stubs still resolve to
+  /about/. The Organization JSON-LD lost its six policy URLs, the Person's url is josephbankole.ca,
+  and desk bylines lost the "How this desk works" link (the disclosure line stays on the page).
+
 ## Several entries a day on the sport desks, baseball, and the lifted pause (founder, D-2026-12-03a)
 
 - **Seven sports.** Baseball joined on 3 December 2026: `baseball` in both registries (src/data/sports.ts

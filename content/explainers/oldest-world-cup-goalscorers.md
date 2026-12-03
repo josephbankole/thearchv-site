@@ -43,4 +43,4 @@ Correction, 15 November 2026: this page said Oleg Salenko scored all six of Russ
 
 ---
 
-*Written by The ARCHV. Ages and dates verified against [FIFA.com](https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/oldest-goalscorers-history-all-time) and [Opta Analyst](https://theanalyst.com/articles/oldest-players-to-score-at-world-cup-fifa), cross-checked with [ESPN](https://www.espn.com/soccer/story/_/id/49003238/who-oldest-youngest-men-score-world-cup). Player illustrations across the site are original stylised artwork, not photographs.*
+*Written by The ARCHV. Ages and dates verified against [FIFA.com](https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/oldest-goalscorers-history-all-time) and [Opta Analyst](https://theanalyst.com/articles/oldest-players-to-score-at-world-cup-fifa), cross-checked with [ESPN](https://www.espn.com/soccer/story/_/id/49003238/who-oldest-youngest-men-score-world-cup).*

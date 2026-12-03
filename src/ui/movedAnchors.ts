@@ -19,7 +19,7 @@ const MOVED: Record<string, string> = {
   legends: '/legends/',
   'long-reads': '/reads/',
   faq: '/explainers/#glossary',
-  partnerships: '/about/#contact',
+  partnerships: '/about/',
 };
 
 export function initMovedAnchors(): void {

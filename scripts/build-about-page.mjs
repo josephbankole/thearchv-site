@@ -36,7 +36,9 @@ import {
   ROBOTS_NOINDEX_FOLLOW, cspMeta, scriptHash, MASTHEAD_SCRIPT_HASH, POSTHOG_SCRIPT_HASH,
   ORG_REF, ORG_NODE, AUTHOR_NAME, AUTHOR_PERSONAL_URL,
 } from "./shared/page-shell.mjs";
-import { photoCreditHtml } from "./shared/illustrated.mjs";
+import { photoCreditHtml, entryArt } from "./shared/illustrated.mjs";
+import { PL_NOTICE } from "./shared/logos.mjs";
+import { loadDayData } from "./shared/day-data.mjs";
 import { correctionsRows, correctionItem, correctionDay, reportCorrections } from "./shared/corrections-log.mjs";
 import {
   BIO, AUTHOR_ROLE, PERSON_NODE, portrait, deskWork, recentCard, linkList,
@@ -166,10 +168,19 @@ const photoRows = readData("illustrated.json").players
   .filter((p) => p.kind === "photo" && p.photo && p.credit)
   .sort((a, b) => a.name.localeCompare(b.name, "en-GB"));
 const photoItem = (p) => `<li>${esc(p.name)}: ${photoCreditHtml({ kind: "photo", credit: p.credit, licence: p.licence }, escAttr)}</li>`;
-const photoCreditsHtml = photoRows.length
+// Entry photographs (D-2026-12-03a): a sport desk entry's own Commons photo, credited under the
+// photo on its page and listed here too, so a small card picture of it is covered as well.
+const dayData = await loadDayData();
+const entryPhotoItems = Object.entries(dayData.sportDays)
+  .flatMap(([, days]) => days)
+  .filter((e) => e.photo && e.photo.src)
+  .map((e) => ({ e, art: entryArt(e) }))
+  .filter(({ art }) => art && art.credit)
+  .map(({ e, art }) => `<li>${esc(e.headline)}: ${photoCreditHtml(art, escAttr)}</li>`);
+const photoCreditsHtml = photoRows.length || entryPhotoItems.length
   ? `<h3 id="photo-credits">Photo credits</h3>
         <ul class="credits-list">
-${photoRows.map((p) => `          ${photoItem(p)}`).join("\n")}
+${[...photoRows.map(photoItem), ...entryPhotoItems].map((li) => `          ${li}`).join("\n")}
         </ul>`
   : "";
 
@@ -233,7 +244,6 @@ const schema = {
       dateModified,
     },
     ORG_NODE,
-    PERSON_NODE,
     {
       "@type": "BreadcrumbList",
       itemListElement: [
@@ -303,140 +313,34 @@ const html = `${documentShell({
       <p class="lane__eyebrow">About</p>
       <h1>About The ARCHV</h1>
 
-      <p class="lead">The ARCHV is a football publication that checks what it prints and draws
-      what it publishes. It files daily on the transfer market and international football, and regularly on the league season, in plain English. Faces are our own illustration, or a credited free-licence photograph where a current one exists.
-      Entries stay up, dated, in the order they were filed, which is what makes the site an
-      archive.</p>
+      <p class="lead">What the law asks this site to keep in one place: the credit for every
+      photograph whose licence asks for one, the Premier League's notice, and the privacy policy.</p>
 
       <nav class="onpage" aria-labelledby="onpage-title">
         <p class="onpage__title" id="onpage-title">On this page</p>
         <ul class="onpage__list">
-          <li><a href="#who">Who makes it</a></li>
-          <li><a href="#how-we-verify">How we verify</a></li>
-          <li><a href="#standards">Editorial standards</a></li>
-          <li><a href="#corrections">Corrections</a></li>
+          <li><a href="#photo-credits">Photo credits</a></li>
+          <li><a href="#notices">Licence notices</a></li>
           <li><a href="#privacy">Privacy policy</a></li>
-          <li><a href="#contact">Getting in touch</a></li>
-          <li><a href="#joseph-bankole">${esc(AUTHOR_NAME)}</a></li>
         </ul>
       </nav>
 
       <section class="about__section">
-        <h2>What we publish</h2>
-        <p>Daily desk entries on the transfer market, international football and the league season,
-        each short and written to be read once, without jargon or padding. The site also keeps
-        question pages on the NFL, Formula 1, tennis, golf, basketball and baseball, the long reads, a glossary,
-        and an archive of 18 finals, ten of them World Cup finals from Mexico 1970 to MetLife 2026.</p>
-        <p>Everything reads free on the web. The same stories reach the iPhone app, which has no
-        paywall and no in-app purchases. Its Buy Here buttons open our shop at shop.thearchv.ca.</p>
+        <h2 id="credits">Credits</h2>
+        ${creditsHtml || '<p id="photo-credits">No photograph on the site needs a credit at the moment.</p>'}
       </section>
 
       <section class="about__section">
-        <h2 id="who">Who makes it</h2>
-        <p>Joseph Bankole founded The ARCHV and sets its rules. The daily desk entries and question
-        pages are drafted with automated writing tools and published under the checks set out in
-        <a href="#how-made">how the daily desks are made</a>, which is why they carry The
-        ARCHV Desk as their byline. Joseph is the person answerable for everything the site
-        publishes. His <a href="#joseph-bankole">profile</a> below says more, and his own site is
-        <a href="https://josephbankole.ca">josephbankole.ca</a>.</p>
-      </section>
-
-      <section class="about__section">
-        <h2 id="how-we-verify">How we verify</h2>
-        <p>The ARCHV is a football-history publication. We treat the game's present the way we treat its past, by checking it before we publish. This page sets out how we decide what to run, and how confident we are when we run it.</p>
-
-        <h3>A trusted, named source before we publish</h3>
-        <p>Nothing goes up as fact without a trusted source, and the source is named on the page. Trusted means an established outlet or reporter, or the body itself on the record: a club, a league, UEFA or FIFA. On the NFL and Formula 1 desks, the league's own official record is that source. One trusted source is enough to publish a claim, a fee, a date or a scoreline. It is not always enough to call it confirmed, and the labels below say how firm each entry is. When two trusted sources disagree, we drop the number or name both.</p>
-
-        <h3>Breaking news: the REPORTED tier</h3>
-        <p>Transfer news moves faster than confirmation, and the best of it often breaks through one reporter. When a named journalist with a strong record breaks a story alone, we may run it marked REPORTED, with the reporter and outlet named every time.</p>
-        <p>REPORTED means one credible source and nothing more. It does not turn into confirmed because other sites have copied it. It hardens only when the club confirms, or a genuinely separate outlet reports the same thing.</p>
-
-        <h3>CONFIRMED, REPORTED and RUMOUR say what they mean</h3>
-        <p>Every desk entry carries a label that says how firm it is. CONFIRMED means the club or the body itself has said it on the record, or a second trusted outlet has reported it on its own. For NFL and Formula 1 results, the league's own official record is enough. REPORTED means one named reporter, named on the page. RUMOUR, used on the transfer desk only, means a link and not a move, however loudly it is being talked about. We do not blur the three to make a story sound bigger than it is. When we are not sure, the label says so.</p>
-
-        <h3 id="how-made">How the daily desks are made</h3>
-        <p>The daily desk entries and the question pages are drafted with automated writing tools, language models among them, working from the sources each entry names. Every draft goes through the same checks before it can publish: a named source for each fact, figures re-read against those sources at the moment of publishing, and a dated stamp. A draft that fails them does not run. No person reads a desk entry before it goes up, so those pages carry The ARCHV Desk as their byline rather than a name. Joseph Bankole sets these rules and answers for what the desks publish, and a piece he wrote himself carries his name.</p>
-      </section>
-
-      <section class="about__section">
-        <h2 id="standards">Editorial standards</h2>
-
-        <h3>The artwork, and the photographs we credit</h3>
-        <p>Club and match images on The ARCHV are original illustration, drawn in our own house style. A player, coach or driver is shown in a free-licence photograph where a recent one exists, credited wherever its licence asks for a credit, and in our own stylised drawing where it does not. The drawings are editorial commentary, never passed off as photos. Small club crests sit beside team names in our tables and scores, from public-domain files; they are the clubs' trade marks, shown to identify the team, and The ARCHV is not affiliated with any club. We use no kit designs and no agency photographs, and no competition marks apart from the Premier League logo, shown under its owner's terms beside the league's name. The video row on the front page is a further exception: its stills come from our own YouTube channel and show the people who present it.</p>
-
-        ${creditsHtml}
-
-        <h3>We answer to nobody in the game</h3>
-        <p>The ARCHV is independent. We are not affiliated with FIFA, or with any club, federation, league or competition. No governing body approves our copy and none pays for it. That independence is the point of the whole thing: it is what lets us call a rumour a rumour, and correct ourselves in public when we get it wrong.</p>
-
-        <h3>What you are promised</h3>
-        <ul class="promise">
-          <li>No betting, and no betting ads.</li>
-          <li>No account, on the site or in the app.</li>
-          <li>No paywall on the web.</li>
-          <li>One notification a day in the app, and no more than that.</li>
-        </ul>
-
-        <h3 id="funding">Who pays for it</h3>
-        <p>The only money The ARCHV takes comes from what it sells through its shop at
-        shop.thearchv.ca, and from paid subscriptions to the Dispatch newsletter,
-        which is paused. No club, league or
-        betting company pays for anything here.</p>
-      </section>
-
-      <section class="about__section">
-        <h2 id="corrections">Corrections</h2>
-        <p>The archive is a record, so it is not quietly rewritten. When a fact
-        changes, or when we get one wrong, the change is added to the piece and dated. The original
-        wording stays where it was.</p>
-
-        <h3>Corrections are appended, not swapped in</h3>
-        <p>A published entry is never silently edited. A change arrives as a dated addition at the
-        foot of the piece, or as a visible change of status on a transfer. The note reads like
-        this:</p>
-        <p class="example"><strong>Update, 4 July:</strong> the club confirmed the move the day
-        after this entry was filed.</p>
-        <p>Rewriting a headline, the line beneath it or a judgment after publication, without
-        saying so, is not allowed. You can read what we first said, and see what changed, on the
-        same page.</p>
-
-        <h3>Backfill is a different thing</h3>
-        <p>Backfill adds entries for days that have none. It is written from that day's sources and
-        describes what was known then, with no hindsight framing. A correction changes something
-        already published, and it always shows itself.</p>
-        <p>New lanes launch under their real publish date. Nothing is back-dated to make the archive
-        look older than it is.</p>
-
-        <h3>What gets corrected</h3>
-        <ul class="cases">
-          <li>A wrong score, date, name spelling, fee or attendance figure.</li>
-          <li>A story that resolved the other way after we published it.</li>
-          <li>A claim attributed to the wrong reporter or the wrong outlet.</li>
-          <li>A name left ambiguous because two footballers share it and the sentence never settled
-          which one we meant.</li>
-        </ul>
-
-        <h3 id="report">How to report an error</h3>
-        <p>Email <a href="mailto:partnerships@josephbankole.ca">partnerships@josephbankole.ca</a>.
-        Say which page you are reading and which line looks wrong, and what you believe the right
-        version is. A link to a source makes it quicker to check.</p>
-        <p>Anything that checks out is corrected on the page itself, with the date the note went
-        up.</p>
-
-        <h3 id="log">The corrections log</h3>
-        <p>Every correction, update and revision note on the site is listed here as well as on its
-        page, newest first. The list is rebuilt from the pages each time the site is published. A
-        correction quotes what the page said, then what is right and where we checked it. An update
-        or a revision adds to a page without saying it was wrong, so its note appears as it stands.</p>
-        ${logHtml}
+        <h2 id="notices">Licence notices</h2>
+        <p>${PL_NOTICE}</p>
+        <p>Every other logo and club crest on the site is a public-domain file, which needs no credit.</p>
       </section>
 
       <section class="about__section">
         <h2 id="privacy">Privacy policy</h2>
         <p class="updated">Last updated ${esc(longDate(PRIVACY_UPDATED))}</p>
 
-        <p>The ARCHV is an independent football publication. We publish an iOS app and this
+        <p>The ARCHV publishes an iOS app and this
         website. We run no ads of our own on either, there are no accounts, and we do not track you
         across other companies' apps or websites. This page says exactly what we do collect
         and which outside companies handle it for us, in plain words.</p>
@@ -613,32 +517,6 @@ const html = `${documentShell({
         message <a href="https://instagram.com/thearchvfc">@thearchvfc</a> on Instagram.
         For app help, see <a href="/support/">support</a>.</p>
 
-        <p class="disclaimer">The ARCHV is not affiliated with, endorsed by, or licensed by
-        FIFA, any club, federation, competition, or player.</p>
-      </section>
-
-      <section class="about__section">
-        <h2 id="contact">Getting in touch</h2>
-        <p>Write to <a href="mailto:partnerships@josephbankole.ca">partnerships@josephbankole.ca</a>.
-        Press and partnership enquiries reach the same inbox as corrections. If the question is
-        about the app, <a href="/support/">support</a> is the faster route.</p>
-      </section>
-
-      <section class="about__section author" id="joseph-bankole">
-        <div class="author__head">
-          <img class="author__portrait${portrait.real ? "" : " author__portrait--crest"}" src="${escAttr(portrait.src)}" alt="${escAttr(portrait.alt)}" width="120" height="120" loading="lazy" decoding="async" />
-          <div class="author__headtext">
-            <h2>${esc(AUTHOR_NAME)}</h2>
-            <p class="author__role">${esc(AUTHOR_ROLE)}</p>
-          </div>
-        </div>
-        <div class="author__bio">
-          ${BIO.map((p) => `<p>${esc(p)}</p>`).join("\n          ")}
-        </div>
-        <p class="author__elsewhere">Elsewhere: <a href="${escAttr(AUTHOR_PERSONAL_URL)}" rel="me noopener" target="_blank">${esc(AUTHOR_PERSONAL_URL.replace("https://", ""))}</a> · <a href="#how-we-verify">How we verify</a> · <a href="#corrections">Corrections policy</a></p>
-        ${recentBlock}
-        ${unitedBlock}
-        ${explainerBlock}
       </section>
     </article>
   </main>

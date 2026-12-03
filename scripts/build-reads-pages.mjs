@@ -62,7 +62,6 @@ for (const r of reads) {
 const INDEX_PATH = "/reads/";
 const INDEX_LEDE = "Long-form from the archive. The ownership structures, the academies, the accounting and the television money that decide what happens on the pitch, one subject at a time.";
 // The standing rights notice the article pages carry, kept byte-identical to that copy.
-const RIGHTS = "The ARCHV is an independent football-history publication, not affiliated with any governing body, league, club, or competition organiser. Club and competition names are referenced for editorial and historical commentary only and remain the property of their respective owners. Player illustrations are original stylised artwork, not photographs.";
 
 // House titles carry a closing full stop ("The collapse of the Galácticos."). It belongs on the
 // page, where it is the brand's punctuation; it reads as a typo in a browser tab and a search
@@ -176,7 +175,7 @@ function renderRead(read, hasCard = false) {
       <div class="article__body">
         ${paras(read.body)}
       </div>
-      <p class="article__rights">${esc(RIGHTS)}</p>${related}
+      ${related}
     </article>
   </main>
   ${footer()}

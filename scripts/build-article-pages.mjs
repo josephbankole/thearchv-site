@@ -532,7 +532,7 @@ function render(entry, section, hasCard, hasWide, moreFrom, decision) {
     <article class="article">
       <p class="article__eyebrow">${esc(lane.label)} · ${esc(entry.day)}</p>
       <h1>${esc(entry.headline)}</h1>
-      <p class="article__byline">${esc(DESK_BYLINE)} · <a href="${escAttr(HOW_MADE_PATH)}">How this desk works</a></p>
+      <p class="article__byline">${esc(DESK_BYLINE)}</p>
       <p class="article__disclosure">${esc(DESK_DISCLOSURE)}</p>
       <p class="article__meta">${esc(longDate(entry.date))}${wasUpdated(entry) ? ` &middot; Updated ${esc(longDate(modifiedAt(entry).slice(0, 10)))}` : ""} &middot; ${esc(readLabel(entry.dek, entry.body))}</p>
       <div class="share" aria-label="Share this article">

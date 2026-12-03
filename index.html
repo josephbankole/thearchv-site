@@ -98,15 +98,8 @@
             "founder": {
               "@type": "Person",
               "@id": "https://thearchv.ca/authors/joseph-bankole/#person",
-              "name": "Joseph Bankole",
-              "url": "https://thearchv.ca/about/#joseph-bankole"
+              "name": "Joseph Bankole"
             },
-            "publishingPrinciples": "https://thearchv.ca/about/#standards",
-            "verificationFactCheckingPolicy": "https://thearchv.ca/about/#how-we-verify",
-            "correctionsPolicy": "https://thearchv.ca/about/#corrections",
-            "actionableFeedbackPolicy": "https://thearchv.ca/about/#report",
-            "ownershipFundingInfo": "https://thearchv.ca/about/#funding",
-            "masthead": "https://thearchv.ca/about/#who",
             "sameAs": [
               "https://www.instagram.com/thearchvfc/",
               "https://www.instagram.com/thearchv.ca/",
@@ -176,7 +169,6 @@
       <a class="wordmark" href="/">
         <img class="wordmark__lockup" src="/brand/archv-horizontal-on-light.svg" width="270" height="49" alt="The ARCHV" />
       </a>
-      <p class="masthead__tagline">Football with no betting ads. Ever.</p>
       <div class="masthead__actions">
         <!-- Search affordance (phase 3). A visible destination rather than a panel item: the
              audit's finding was that a site called an archive had no way to search it, and a
@@ -194,16 +186,13 @@
         <nav class="masthead__panel" id="masthead-panel" aria-label="Primary" hidden>
           <a class="masthead__panel-link" href="/">Front page</a>
           <a class="masthead__panel-link" href="/scores/">Live scores</a>
-          <a class="masthead__panel-link" href="/desk/leagues/">Football Leagues</a>
-          <a class="masthead__panel-link" href="/desk/transfer/">Transfer Desk</a>
-          <a class="masthead__panel-link" href="/desk/world-cup/">International Football</a>
+          <a class="masthead__panel-link" href="/football/">Football</a>
           <a class="masthead__panel-link" href="/legends/">Legends</a>
           <a class="masthead__panel-link" href="/reads/">Long reads</a>
           <a class="masthead__panel-link" href="/explainers/">Football, explained</a>
           <a class="masthead__panel-link" href="/posters/">Posters</a>
           <a class="masthead__panel-link" href="/duel/">Player duels</a>
           <a class="masthead__panel-link" href="/guess/">Daily archive game</a>
-          <a class="masthead__panel-link" href="/about/#contact">Partner with us</a>
           <a class="masthead__panel-link" href="/feed.xml">RSS feed</a>
           <span class="masthead__panel-sep" role="separator"></span>
           <a class="masthead__panel-link" href="https://instagram.com/thearchvfc" target="_blank" rel="noopener noreferrer">Follow</a>
@@ -221,10 +210,10 @@
          The active-tab scroll-into-view is bundled (src/ui/sportTabs.ts), never inline.
          The last tab is Shop (2026-11-24), a pasted copy of shopTab() in page-shell.mjs, held in
          step by scripts/test/sport-icon.test.mjs. -->
-    <div class="sportnav-wrap sportnav-wrap--home">
+    <div class="sportnav-wrap sportnav-wrap--home sportnav-wrap--dark">
       <nav class="sportnav" aria-label="Sports">
         <div class="sportnav__row">
-          <a class="sportnav__link" href="/" aria-current="page"><svg class="sportnav__glyph" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.25"/><path fill="currentColor" d="M12 8.2l3.6 2.6-1.4 4.3H9.8l-1.4-4.3z"/><path d="M12 8.2V3M15.6 10.8l4.9-1.6M14.2 15.1l3 4.1M9.8 15.1l-3 4.1M8.4 10.8L3.5 9.2"/></svg>Football</a>
+          <a class="sportnav__link" href="/football/"><svg class="sportnav__glyph" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.25"/><path fill="currentColor" d="M12 8.2l3.6 2.6-1.4 4.3H9.8l-1.4-4.3z"/><path d="M12 8.2V3M15.6 10.8l4.9-1.6M14.2 15.1l3 4.1M9.8 15.1l-3 4.1M8.4 10.8L3.5 9.2"/></svg>Football</a>
           <a class="sportnav__link" href="/nfl/"><svg class="sportnav__glyph" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.3 19.7C2.8 12.6 7.8 4.9 19.7 4.3c1.5 7.1-3.5 14.8-15.4 15.4z"/><path d="M9.4 14.6l5.2-5.2M10 12.6l1.4 1.4M11.6 11l1.4 1.4M13.2 9.4l1.4 1.4"/></svg>NFL</a>
           <a class="sportnav__link" href="/f1/"><svg class="sportnav__glyph" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6.6" cy="16.2" r="2.9"/><circle cx="17.6" cy="16.6" r="2.5"/><path d="M2.4 8.2h3.8M3.4 8.2v5.2M3.4 13.2h4.2l2.6-3.4h2.6l1.9 3 6.5 2.5M9.9 16.4h4.9M20.3 18.2h2.4"/></svg>F1</a>
           <a class="sportnav__link" href="/tennis/"><svg class="sportnav__glyph" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.25" fill="#D3E03C"/><path d="M5.3 5.6Q10.9 12 5.3 18.4M18.7 5.6Q13.1 12 18.7 18.4"/></svg>Tennis</a>
@@ -237,77 +226,55 @@
     </div>
 
     <main id="top">
-      <!-- LIVE SCORES STRIP (2026-10-13, founder: "live scores across the top of the page, plus a
-           visible link to go to the scores page"). The link is server-rendered and never leaves:
-           it is pinned outside the scrolling track, so it is visible with the feed empty, failed
-           or slow. The match list is filled in the browser by src/components/scoresStrip.ts from
-           the public archv-scores/1 feed (the same one /scores/ reads); nothing from the feed is
-           rendered at build time, so this HTML never goes stale. Text only, no crests. -->
+      <!-- THE LANDING PAGE (founder, 3 Dec 2026). "/" is the front door to every sport; football's
+           own page is /football/. Top to bottom: the sports, each with its 3D object and a link to
+           its section; the live scores strip; the lead, a column of stories and the Headlines,
+           across every sport's newest entries; then video, the Dispatch, the shop and the Wire.
+           Every block is server-rendered by the archv-home-ssr plugin (vite.config.ts). -->
+      <section class="sportsbar" aria-labelledby="sportsbar-title">
+        <div class="wrap">
+          <h2 class="visually-hidden" id="sportsbar-title">Sports</h2>
+          <!--archv:sports-->
+        </div>
+      </section>
+
+      <!-- LIVE SCORES STRIP (2026-10-13). The "All scores" link is server-rendered and pinned
+           outside the scrolling track; src/components/scoresStrip.ts fills the track from the
+           public archv-scores/1 feed. -->
       <section class="scores-strip" id="scores-strip" aria-label="Live scores">
         <div class="wrap scores-strip__inner">
-          <!-- The football, live (2026-11-21). The five other sports carry their icon beside the h1 of
-               their own page; football's page is this one, and this strip is its football scores.
-               Same markup as sportIcon() in scripts/shared/page-shell.mjs, minus the script tag:
-               src/main.ts imports /sport-icons/icon.js, so the one hashed bootstrap is still the
-               only inline script. It sits OUTSIDE the scrolling track, never inside it. -->
-          <span class="sport-icon sport-icon--strip" data-sport-icon="football" data-src="/sport-icons/football.glb"><img class="sport-icon__poster" src="/sport-icons/football.svg" width="40" height="40" alt="A football with dark and light panels" decoding="async"></span>
           <a class="scores-strip__all" href="/scores/">All scores <span aria-hidden="true">&rarr;</span></a>
           <ul class="scores-strip__track" id="scores-strip-track" aria-label="Matches" tabindex="0" hidden></ul>
         </div>
       </section>
 
-      <!-- VIDEO (founder, 2026-11-21: the latest long-form videos and the latest Shorts from the
-           YouTube channel, directly below the live scores strip, playable on the site). Rendered
-           at build time by renderHomeVideos() in scripts/videos/lib.mjs from the committed
-           snapshot scripts/data/videos.json; the marker becomes the whole <section> or nothing.
-           Every card is a plain link to YouTube with our own copy of the thumbnail, so nothing
-           reaches Google until the visitor presses play. src/components/videos.ts (bundled)
-           turns a click into the player; frame-src in the CSP above names its one origin. -->
-      <!--archv:videos-->
-
-      <!-- LEAD. The front-page lead story is the newest entry across the three football desks,
-           rendered at build time, so it is in the HTML a crawler and a no-JS reader both get. -->
-      <section class="lead" aria-label="Lead story">
-        <div class="wrap lead__grid">
-          <!--archv:lead-->
-        </div>
+      <!-- THE FRONT: the lead with its picture, a column of stories with thumbnails, and the
+           Headlines list, across every sport. renderFront() in src/render/home.ts. -->
+      <section class="front" aria-label="Top stories">
+        <!--archv:front-->
       </section>
 
-      <!-- THE WIRE (founder, 2026-10-28). The day's Wire edition as a static list, one headline per
-           source, server-rendered by renderHomeWire() in scripts/wire/lib/home.mjs. The marker
-           becomes the whole <section> or nothing, so no empty block ships when the edition is
-           more than seven days old. Not the old marquee removed on 2026-09-12. -->
-      <!--archv:wire-->
+      <!-- VIDEO (2026-11-21): renderHomeVideos() in scripts/videos/lib.mjs, the whole <section>
+           or nothing. Plain links to YouTube with our own thumbnails; src/components/videos.ts
+           turns a click into the player (frame-src in the CSP above names its one origin). -->
+      <!--archv:videos-->
 
-      <!-- LONG READS. The three newest essays, server-rendered by renderReads() in
-           src/render/home.ts. Replaced "Today at the desk" on 2026-10-13 (founder: it repeated the
-           football leagues). -->
+      <!-- THE DISPATCH: the three newest long reads, renderReads() in src/render/home.ts. -->
       <section class="homereads" aria-labelledby="homereads-title">
         <div class="wrap homereads__inner">
           <!--archv:reads-->
         </div>
       </section>
 
-      <!-- THE DESK BRIEF. Moved from a side rail to its own full-width block on 2026-10-13, when the
-           three desk bands it sat beside came off the front page. The desks themselves are one tap
-           away: the masthead menu lists all three, and #football-leagues, #transfer-desk and
-           #world-cup still resolve (src/ui/movedAnchors.ts sends them to the desk pages). -->
-      <section class="brief" aria-label="The desk brief">
-        <div class="wrap">
-          <!--archv:brief-->
-        </div>
-      </section>
-
-      <!-- THE SHOP (founder, 25 Nov 2026: the stale archive section came off for the seasonal range,
-           linked to the shop). Four product tiles from https://shop.thearchv.ca, each linking to its
-           product page, with a link to the whole range and one to /posters/. renderCovers() in
-           src/render/home.ts fills the section from scripts/data/seasonal-tiles.json (the tiles
-           carrying a `home` order), and build-feed.mjs publishes the same four, title and lede as
-           /feed/home-covers.json for the app: rotate the season there, not here. The id stays
-           "archive" because older links (/start/, shares) land on /#archive. -->
+      <!-- THE SHOP (2026-11-25): four seasonal tiles from shop.thearchv.ca, renderCovers(). The id
+           stays "archive" because older links land on /#archive. -->
       <section class="archive" id="archive">
         <!--archv:covers-->
       </section>
+
+      <!-- THE WIRE (2026-10-28): the day's edition as a static list, renderHomeWire() in
+           scripts/wire/lib/home.mjs, the whole <section> or nothing. -->
+      <!--archv:wire-->
     </main>
 
     <footer class="footer">
@@ -319,33 +286,16 @@
             <img class="footer__lockup" src="/brand/archv-stacked-on-light.svg" width="256" height="64" alt="The ARCHV" loading="lazy" decoding="async" />
           </a>
         </div>
-        <nav class="footer__cta" aria-label="Follow the archive" data-stagger>
-          <a class="btn btn--gold" href="https://instagram.com/thearchvfc" target="_blank" rel="noopener noreferrer" data-follow>Follow on Instagram</a>
-          <a class="btn btn--ghost" href="https://apps.apple.com/app/id6786508653">Download the app</a>
-          <a class="btn btn--ghost" href="https://shop.thearchv.ca" data-shop="footer">Shop</a>
-          <a class="btn btn--ghost" href="/about/#contact">Partner with us</a>
-        </nav>
-        <!-- One links row since 2026-10-20 (founder, "fewer sections"): the trust row folded into
-             the one About link, the glossary into Football, explained, and the two podcast links
-             gave way to one YouTube link. footer() in scripts/shared/page-shell.mjs and the footers
-             in build-content.mjs and build-day-pages.mjs carry the same About and YouTube links;
-             change one, change them all. -->
-        <nav class="footer__links" aria-label="More" data-stagger>
-          <a href="/desk/transfer/">Transfer Desk</a>
-          <a href="/duel/">Player duels</a>
-          <a href="/guess/">Daily archive game</a>
-          <a href="/finals/">The finals</a>
-          <a href="/explainers/">Football, explained</a>
+        <!-- Five links and nothing else (founder, 3 Dec 2026). FOOTER_LINKS in
+             scripts/shared/page-shell.mjs is the list; scripts/test/footer.test.mjs holds this
+             hand copy, the one in football/index.html and the built pages to it. -->
+        <nav class="footer__links" aria-label="Footer">
           <a href="/about/">About</a>
           <a href="/feed.xml">RSS</a>
           <a href="https://x.com/thearchvfc" target="_blank" rel="noopener noreferrer">X</a>
           <a href="https://www.linkedin.com/company/thearchvfc/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           <a href="https://www.youtube.com/@thearchvca" target="_blank" rel="noopener noreferrer">YouTube</a>
         </nav>
-        <p class="footer__tag">Sports history, illustrated. No gambling ads, ever.</p>
-        <p class="footer__legal">
-          The ARCHV is an independent football-history publication. Team and league names and logos are trade marks of their owners, shown for identification in news reporting; The ARCHV is independent and not affiliated with or endorsed by any club, league or governing body. Player illustrations are original stylised artwork, published as editorial commentary. <a href="/about/#photo-credits">Photo credits</a>. © Copyright The Football Association Premier League Limited, 2016. © 2026 The ARCHV. All original artwork and writing are our own.
-        </p>
       </div>
     </footer>
 

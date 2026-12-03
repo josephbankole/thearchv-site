@@ -144,7 +144,9 @@ const targets = [
     [`sport section: /${s.urlBase}/`, join(DIST, s.urlBase, "index.html")],
     [`sport lane: /${s.urlBase}/${s.lanes[0]}/`, join(DIST, s.urlBase, s.lanes[0], "index.html")],
   ]),
-  ["football alias: /football/", join(DIST, "football", "index.html")],
+  // /football/ (3 Dec 2026) is the landing page's sibling, built by Vite with the same one hashed
+  // bootstrap; it replaced the courtesy alias that used to stand here.
+  ["football: /football/", join(DIST, "football", "index.html")],
   // Player duels (build-duel-pages.mjs) and the daily archive game (build-archive-game.mjs).
   // Both carry a per-page inline script on top of the shared masthead and PostHog pair: the duel
   // share row embeds its own URL and the game embeds the whole puzzle set, so neither hash is

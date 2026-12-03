@@ -15,12 +15,9 @@ import { marginArt } from "./margin-art.mjs";
 import { THIRD_PARTY_LOGOS, PL_NOTICE, COMP_LOGO_CSS } from "./logos.mjs";
 import { TEAM_CREST_CSS } from "./crests.mjs";
 
-/* The footer legal line, one source for every static footer (footer() here, and the hand-built
-   footers in build-content.mjs and build-day-pages.mjs; index.html carries a hand copy). The
-   trade-mark sentence and the Premier League notice follow the founder's logo ruling of 21 Nov
-   2026: the notice goes with every use of the Premier League logo, so it rides on the
-   THIRD_PARTY_LOGOS switch in logos.mjs. */
-export const LEGAL_LINE = `The ARCHV is an independent football-history publication. Team and league names and logos are trade marks of their owners, shown for identification in news reporting; The ARCHV is independent and not affiliated with or endorsed by any club, league or governing body. Player illustrations are original stylised artwork. <a href="/about/#photo-credits">Photo credits</a>. ${THIRD_PARTY_LOGOS ? `${PL_NOTICE} ` : ""}© 2026 The ARCHV.`;
+/* The footer legal line was removed on 3 Dec 2026 (founder: footer to About, RSS, X, LinkedIn and
+   YouTube only; /about/ keeps only what the law needs). The Premier League notice now sits beside
+   each Premier League logo (plNotice() in logos.mjs) and on /about/. */
 
 export const SITE = "https://thearchv.ca";
 export const POSTHOG_KEY = "phc_kg8nXCp4TJMcRjBQAVZTQoubijYWeBRMHU9PHYgiUagm";
@@ -54,10 +51,11 @@ export const SHOP_URL = "https://shop.thearchv.ca";
 // (scripts/build-about-page.mjs), so AUTHOR_URL is /about/#joseph-bankole and the old author URL
 // is a redirect stub. josephbankole.ca is NOT dropped: it stays in AUTHOR_SAMEAS below, so the two
 // profiles remain linked as one entity. Change these here and every generated page follows.
+// 3 Dec 2026: the profile section left /about/ (founder: keep only what the law needs), so the
+// Person's url is josephbankole.ca again.
 export const AUTHOR_NAME = "Joseph Bankole";
-export const AUTHOR_PATH = "/about/#joseph-bankole";
-export const AUTHOR_URL = `${SITE}${AUTHOR_PATH}`;
 export const AUTHOR_PERSONAL_URL = "https://josephbankole.ca";
+export const AUTHOR_URL = AUTHOR_PERSONAL_URL;
 // The Person's sameAs: the profiles OFF this site that are the same man. The on-site profile
 // (/about/#joseph-bankole) is the Person's url, so it is not repeated in its own sameAs (search
 // plan 3.6, 2026-09-27). Order is stable so the JSON-LD diff stays readable.
@@ -96,12 +94,8 @@ export const ORG_NODE = {
   logo: { "@type": "ImageObject", url: `${SITE}/brand/archv-logo-512.png`, width: 512, height: 512 },
   image: `${SITE}/og.jpg`,
   founder: PERSON_REF,
-  publishingPrinciples: `${SITE}/about/#standards`,
-  verificationFactCheckingPolicy: `${SITE}/about/#how-we-verify`,
-  correctionsPolicy: `${SITE}/about/#corrections`,
-  actionableFeedbackPolicy: `${SITE}/about/#report`,
-  ownershipFundingInfo: `${SITE}/about/#funding`,
-  masthead: `${SITE}/about/#who`,
+  // The six policy URLs (publishingPrinciples and the rest) went on 3 Dec 2026 with the About
+  // sections they pointed into (founder: /about/ keeps only what the law needs).
   sameAs: null, // filled below, once ORG_SAMEAS is defined
 };
 
@@ -434,7 +428,9 @@ export const DEFAULT_SPORT = "football";
 export const NO_SPORT = null;
 export const sportByKey = (key) => SPORTS.find((s) => s.key === key) || SPORTS[0];
 // URL root for a sport: "/" for football (it lives at the site root), "/<urlBase>/" otherwise.
-export const sportRoot = (sport) => (sport.urlBase ? `/${sport.urlBase}/` : "/");
+// Football's section is /football/ since 3 Dec 2026 (founder: "/" became a landing page across all
+// sports). Its urlBase stays "" because the feeds and the app key on it; only the tab moved.
+export const sportRoot = (sport) => (sport.urlBase ? `/${sport.urlBase}/` : "/football/");
 
 // Lane metadata for the new sports' single Question Desk lane. Football keeps LANE_META above
 // (untouched, so its deskNav output stays byte-identical). One shared definition, mapped to
@@ -570,6 +566,20 @@ export function sportIcon(key, { size = 96, modifier = "", script = true, versio
   return script ? `${span}<script type="module" src="/sport-icons/icon.js${v("icon.js")}"></script>` : span;
 }
 
+/* ---------- the landing page's sport tiles (founder, 3 Dec 2026) ----------
+   "All sports as tabs, each with its 3D model", top of "/". A wrapping grid, never a sideways
+   scroller (trap 3, and icon.js refuses to start inside one), one tile per sport: the live icon
+   (lazy: icon.js waits for the tile to come into view before it fetches a mesh, and the SVG poster
+   is all a reader gets until then) and a plain link to the sport's section under it. The icon is
+   not inside the link, so a drag that turns the object never follows a link. No script tag: the
+   landing page's bundle imports icon.js. */
+export function sportTiles() {
+  const tiles = SPORTS.map((s) => `<li class="sporttile">${sportIcon(s.key, { size: 72, modifier: "sport-icon--tile", script: false })}<a class="sporttile__link" href="${sportRoot(s)}">${esc(s.shortLabel)}</a></li>`).join("\n        ");
+  return `<ul class="sporttiles" aria-label="Sports">
+        ${tiles}
+      </ul>`;
+}
+
 /* ---------- card art (phase 2B) ----------
    The one place this page family turns a desk entry into an <img>. Resolution order lives in
    entryArt() in scripts/shared/illustrated.mjs (filed image, then a banked player portrait named
@@ -658,16 +668,13 @@ export function masthead(currentSportKey = DEFAULT_SPORT) {
       <nav class="masthead__panel" id="masthead-panel" aria-label="Primary" hidden>
         <a class="masthead__panel-link" href="/">Front page</a>
         <a class="masthead__panel-link" href="/scores/">Live scores</a>
-        <a class="masthead__panel-link" href="/desk/leagues/">Football Leagues</a>
-        <a class="masthead__panel-link" href="/desk/transfer/">Transfer Desk</a>
-        <a class="masthead__panel-link" href="/desk/world-cup/">International Football</a>
+        <a class="masthead__panel-link" href="/football/">Football</a>
         <a class="masthead__panel-link" href="/legends/">Legends</a>
         <a class="masthead__panel-link" href="/reads/">Long reads</a>
         <a class="masthead__panel-link" href="/explainers/">Football, explained</a>
         <a class="masthead__panel-link" href="/posters/">Posters</a>
         <a class="masthead__panel-link" href="/duel/">Player duels</a>
         <a class="masthead__panel-link" href="/guess/">Daily archive game</a>
-        <a class="masthead__panel-link" href="/about/#contact">Partner with us</a>
         <a class="masthead__panel-link" href="/feed.xml">RSS feed</a>
         <span class="masthead__panel-sep" role="separator"></span>
         <a class="masthead__panel-link" href="https://instagram.com/thearchvfc" target="_blank" rel="noopener noreferrer">Follow</a>
@@ -708,30 +715,21 @@ export function masthead(currentSportKey = DEFAULT_SPORT) {
   </script>`;
 }
 
-// The footer's one links row (2026-10-20, founder: "fewer sections"). The trust row and
-// trustLinks() are gone: How we verify, Standards, Corrections, Privacy, Contact and the author
-// profile are all sections of /about/ (scripts/build-about-page.mjs), so the footer carries one
-// About link. The glossary sits inside Football, explained (/explainers/#glossary), and the one
-// outbound video link is YouTube. The hand-built footers in index.html, build-content.mjs and
-// build-day-pages.mjs carry the same About and YouTube links; change one, change them all.
+// The footer (founder, 3 Dec 2026): five links and nothing else. About, RSS, X, LinkedIn and
+// YouTube. The taglines, the legal paragraph and every other link came off. FOOTER_LINKS is the
+// one list; index.html, football/index.html, build-content.mjs and build-day-pages.mjs carry it
+// too (the two .html files as hand copies, checked by scripts/test/footer.test.mjs).
+export const FOOTER_LINKS = `<a href="/about/">About</a>
+        <a href="/feed.xml">RSS</a>
+        <a href="https://x.com/thearchvfc" target="_blank" rel="noopener noreferrer">X</a>
+        <a href="https://www.linkedin.com/company/thearchvfc/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.youtube.com/@thearchvca" target="_blank" rel="noopener noreferrer">YouTube</a>`;
 export function footer() {
   return `<footer class="footer">
     <div class="wrap">
-      <nav class="footer__links" aria-label="Social">
-        <a href="https://instagram.com/thearchvfc" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="https://x.com/thearchvfc" target="_blank" rel="noopener noreferrer">X</a>
-        <a href="https://www.youtube.com/@thearchvca" target="_blank" rel="noopener noreferrer">YouTube</a>
-        <a href="${APP_STORE_URL}">App</a>
-        <a href="${SHOP_URL}" data-shop="footer">Shop</a>
-        <a href="/">Home</a>
-        <a href="/duel/">Duels</a>
-        <a href="/guess/">Daily Archive</a>
-        <a href="/feed.xml">RSS</a>
-        <a href="/explainers/">Football, explained</a>
-        <a href="/about/">About</a>
+      <nav class="footer__links" aria-label="Footer">
+        ${FOOTER_LINKS}
       </nav>
-      <p class="footer__tag">Sports history, illustrated. No gambling ads, ever.</p>
-      <p class="footer__legal">${LEGAL_LINE}</p>
     </div>
   </footer>`;
 }

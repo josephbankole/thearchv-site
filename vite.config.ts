@@ -1,5 +1,5 @@
 import { defineConfig, type Plugin } from 'vite';
-import { renderLead, renderBrief, renderReads, renderCovers } from './src/render/home';
+import { renderLead, renderBrief, renderReads, renderCovers, renderFront } from './src/render/home';
 // The Wire's own loaders, shared with /wire/ and the sport strips (scripts/wire/). loadDaily()
 // reads scripts/data/daily/wire.json and works out the edition date in the Wire's time zone
 // (WIRE_TODAY and WIRE_DATA_DIR pin both for a test build, as on /wire/).
@@ -9,6 +9,7 @@ import { loadDaily } from './scripts/wire/lib/content.mjs';
 // build time (scripts/videos/lib.mjs). The build never touches the network.
 import { renderHomeVideos, loadVideos } from './scripts/videos/lib.mjs';
 import { marginArt } from './scripts/shared/margin-art.mjs';
+import { sportTiles } from './scripts/shared/page-shell.mjs';
 
 /* Server-render the front page at build time (phase 2A).
 
@@ -29,32 +30,42 @@ function archvHome(): Plugin {
     name: 'archv-home-ssr',
     transformIndexHtml: {
       order: 'pre',
-      handler(html) {
-        const blocks: Record<string, () => string> = {
-          // Margin art (founder, 2026-11-21): two aria-hidden layers of inline SVG, no script.
-          '<!--archv:margin-art-->': () => marginArt('football'),
-          // The video block (founder, 2026-11-21), directly under the scores strip. The whole
-          // <section>, or '' when there is no snapshot or nothing in it.
-          '<!--archv:videos-->': () => renderHomeVideos(loadVideos()),
-          '<!--archv:lead-->': renderLead,
-          // The Wire block (founder, 2026-10-28), between the lead and the Dispatch. The renderer
-          // returns the whole <section> or '' when there is no edition from the last 7 days.
-          '<!--archv:wire-->': () => {
-            const { wire, today } = loadDaily();
-            return renderHomeWire(wire, today);
-          },
-          '<!--archv:reads-->': renderReads,
-          '<!--archv:brief-->': renderBrief,
-          '<!--archv:covers-->': renderCovers,
+      handler(html, ctx) {
+        const wire = () => {
+          const { wire: w, today } = loadDaily();
+          return renderHomeWire(w, today);
         };
+        // Two pages since 3 Dec 2026 (founder): "/" is the landing page across every sport and
+        // /football/ holds the old front page's football half. Each page has its own marker set,
+        // and a marker that page should carry and does not is still a thrown error.
+        const football = /(^|\/)football\/index\.html$/.test(ctx.path);
+        const blocks: Record<string, () => string> = football
+          ? {
+              '<!--archv:margin-art-->': () => marginArt('football'),
+              '<!--archv:lead-->': () => renderLead(2),
+              '<!--archv:brief-->': renderBrief,
+            }
+          : {
+              '<!--archv:margin-art-->': () => marginArt('football'),
+              '<!--archv:sports-->': sportTiles,
+              '<!--archv:front-->': renderFront,
+              // The whole <section>, or '' when there is no snapshot or nothing in it.
+              '<!--archv:videos-->': () => renderHomeVideos(loadVideos()),
+              '<!--archv:reads-->': renderReads,
+              '<!--archv:covers-->': renderCovers,
+              // The whole <section>, or '' when there is no edition from the last 7 days.
+              '<!--archv:wire-->': wire,
+            };
         let out = html;
         for (const [marker, render] of Object.entries(blocks)) {
           if (!out.includes(marker)) {
             // A silently missing block is the failure mode this whole pass exists to remove.
-            throw new Error(`[archv-home-ssr] index.html is missing the marker ${marker}`);
+            throw new Error(`[archv-home-ssr] ${ctx.path} is missing the marker ${marker}`);
           }
           out = out.split(marker).join(render());
         }
+        const left = out.match(/<!--archv:[a-z-]+-->/);
+        if (left) throw new Error(`[archv-home-ssr] ${ctx.path} carries ${left[0]}, which this page does not render`);
         return out;
       },
     },
@@ -71,6 +82,8 @@ export default defineConfig({
     cssMinify: true,
     sourcemap: false,
     rollupOptions: {
+      // The landing page and the football page (3 Dec 2026), one bundle between them.
+      input: { main: 'index.html', football: 'football/index.html' },
       output: {
         // Keep GSAP in its own chunk so first paint never waits on the motion layer. `three`
         // used to sit alongside it; the WebGL hero went with the front-page rebuild, so naming

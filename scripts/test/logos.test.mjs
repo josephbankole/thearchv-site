@@ -5,10 +5,10 @@ import assert from "node:assert/strict";
 import { mkdtempSync, mkdirSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { plLogo, PL_LOGO, PL_NOTICE, THIRD_PARTY_LOGOS } from "../shared/logos.mjs";
+import { plLogo, plNotice, PL_LOGO, PL_NOTICE, THIRD_PARTY_LOGOS } from "../shared/logos.mjs";
 import { renderTableBlock } from "../wire/lib/render.mjs";
 import { checkDist, checkFiles } from "../check-logos.mjs";
-import { LEGAL_LINE } from "../shared/page-shell.mjs";
+import { footer } from "../shared/page-shell.mjs";
 
 const LOGO = PL_LOGO.src;
 
@@ -20,11 +20,13 @@ test("plLogo: one unaltered img with real alt and explicit size, or nothing with
   assert.equal(plLogo({ enabled: false }), "");
 });
 
-test("the footer legal line carries the trade-mark sentence, and the notice while the switch is on", () => {
-  assert.match(LEGAL_LINE, /Team and league names and logos are trade marks of their owners, shown for identification in news reporting/);
-  assert.match(LEGAL_LINE, /not affiliated with or endorsed by any club, league or governing body/);
-  assert.equal(LEGAL_LINE.includes(PL_NOTICE), THIRD_PARTY_LOGOS);
-  assert.ok(!/—/.test(LEGAL_LINE), "no em dash");
+test("the footer is five links and no legal text; the notice rides beside the logo instead (3 Dec 2026)", () => {
+  const f = footer();
+  const hrefs = [...f.matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
+  assert.deepEqual(hrefs, ["/about/", "/feed.xml", "https://x.com/thearchvfc", "https://www.linkedin.com/company/thearchvfc/", "https://www.youtube.com/@thearchvca"]);
+  assert.ok(!f.includes(PL_NOTICE) && !/trade mark|gambling|betting|© 2026/i.test(f));
+  assert.equal(plNotice({ enabled: true }), `<p class="comp-notice">${PL_NOTICE}</p>`);
+  assert.equal(plNotice({ enabled: false }), "");
 });
 
 const block = (over) => ({ id: "pl-table", kind: "standings", league: "premier-league", title: "Premier League table", asOf: "2026-11-20", columns: [], rows: [], emptyText: "No table yet.", source: { attribution: "Test source" }, ...over });
@@ -32,7 +34,8 @@ const block = (over) => ({ id: "pl-table", kind: "standings", league: "premier-l
 test("the Premier League table title, and only it, takes the logo", () => {
   const pl = renderTableBlock(block());
   assert.equal(pl.includes(LOGO), THIRD_PARTY_LOGOS);
-  if (THIRD_PARTY_LOGOS) assert.match(pl, /<h3 class="tblock__title" id="tblock-title-pl-table"><img class="comp-logo" [^>]+>Premier League table<\/h3>/);
+  if (THIRD_PARTY_LOGOS) assert.match(pl, /<h3 class="tblock__title" id="tblock-title-pl-table"><img class="comp-logo" [^>]+>Premier League table<\/h3>\s*<p class="comp-notice">/);
+  assert.equal(pl.includes(PL_NOTICE), THIRD_PARTY_LOGOS, "the notice sits beside the logo");
   for (const other of [block({ id: "ucl", league: "champions-league", title: "Champions League: league phase" }), block({ id: "nfl", league: "nfl", title: "NFL standings" }), block({ id: "mu", kind: "fixtures", league: undefined, title: "Premier League fixtures" })]) {
     assert.ok(!renderTableBlock(other).includes("/logos/"), other.id);
   }

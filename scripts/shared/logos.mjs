@@ -18,7 +18,9 @@
      competition. Never in navigation, mastheads, section identity, the Wire, posters, storefront
      tiles, og or share cards, app feeds, or near the poster strip.
    - The line "© Copyright The Football Association Premier League Limited, 2016." goes with every
-     use: it is in the footer legal line of every page-shell page and in index.html.
+     use. Since 3 Dec 2026 it sits directly beside each logo as a small caption (plNotice() here,
+     and the same caption built by the /scores/ client), and once more on /about/. The footer
+     legal line that used to carry it is gone (founder: footer to five links).
 
    Club crests and other leagues are a later pass (Wikimedia Commons files only, per the same
    ruling). Formula 1, NBA and WNBA logos stay off: their own pages require a written licence. */
@@ -46,5 +48,14 @@ export function plLogo({ lazy = true, enabled = THIRD_PARTY_LOGOS } = {}) {
   return `<img class="comp-logo" src="${l.src}" alt="${l.alt}" width="${l.width}" height="${l.height}"${lazy ? ' loading="lazy"' : ""} decoding="async" />`;
 }
 
-/* The CSS for .comp-logo, shared by pageStyles() and the /scores/ page. */
-export const COMP_LOGO_CSS = `.comp-logo { display: inline-block; height: 24px; width: auto; vertical-align: -5px; margin-right: .45em; }`;
+/* The licence notice as a caption for directly beside a logo: one small line, or '' when the
+   switch is off. Every call site that draws plLogo() draws this right after the heading. */
+export function plNotice({ enabled = THIRD_PARTY_LOGOS } = {}) {
+  if (!enabled) return "";
+  return `<p class="comp-notice">${PL_NOTICE}</p>`;
+}
+
+/* The CSS for .comp-logo and .comp-notice, shared by pageStyles() and the /scores/ page. The
+   notice is a caption, not a label: small, muted (the readable muted token), never the accent. */
+export const COMP_LOGO_CSS = `.comp-logo { display: inline-block; height: 24px; width: auto; vertical-align: -5px; margin-right: .45em; }
+.comp-notice { margin: .15rem 0 .5rem; font-size: .75rem; line-height: 1.35; color: var(--ink-muted, #4C5176); }`;

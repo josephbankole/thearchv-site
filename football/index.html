@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="apple-itunes-app" content="app-id=6786508653" />
+
+    <title>Football: Transfers, Leagues and International Football · The ARCHV</title>
+    <meta name="description" content="The ARCHV football desks: the Transfer Desk, the leagues and international football, every story filed with its sources, plus live scores and the Desk Brief." />
+    <meta name="author" content="The ARCHV" />
+    <!-- max-image-preview:large is what lets Google Discover and Google Images use the full-size
+         illustration rather than a thumbnail; without a robots meta the default is the thumbnail.
+         Every indexable page family on the site carries the same directive (2026-08-04). -->
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <link rel="canonical" href="https://thearchv.ca/football/" />
+    <meta name="theme-color" content="#F4F1EA" />
+    <meta name="google-site-verification" content="_B_-X8W_yayn2TBLrrYkiolQcRNHZl93C00ZJts0iT0" />
+    <meta name="p:domain_verify" content="4cda1b5a84d48f03aac1bfefc3f034dd" />
+    <!-- PostHog (public client key, safe to commit). Read by src/analytics.ts; reaches the CI build since .env is gitignored. -->
+    <meta name="posthog-key" content="phc_kg8nXCp4TJMcRjBQAVZTQoubijYWeBRMHU9PHYgiUagm" />
+    <meta name="posthog-host" content="https://us.i.posthog.com" />
+
+    <!-- Open Graph / social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="The ARCHV" />
+    <meta property="og:title" content="Football · The ARCHV" />
+    <meta property="og:description" content="The Transfer Desk, the leagues and international football, with live scores and the Desk Brief." />
+    <meta property="og:url" content="https://thearchv.ca/football/" />
+    <meta property="og:image" content="https://thearchv.ca/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Football · The ARCHV" />
+    <meta name="twitter:description" content="The Transfer Desk, the leagues and international football, with live scores and the Desk Brief." />
+    <meta name="twitter:image" content="https://thearchv.ca/og.jpg" />
+
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="alternate" type="application/rss+xml" title="The ARCHV" href="/feed.xml" />
+
+    <!-- Anton, the headline face: self-hosted latin subset, preloaded because the front-page
+         lead headline is the largest thing above the fold. font-display: swap in src/style.css. -->
+    <link rel="preload" href="/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+    <!-- Content Security Policy. GitHub Pages cannot send headers, so this meta is the ceiling.
+         If the domain is fronted by a CDN (Cloudflare), promote these to real response headers
+         and add frame-ancestors + HSTS.
+         2026-10-13: connect-src names the Supabase storage host for the live scores strip
+         (src/components/scoresStrip.ts reads live/scores.json from it) and nowhere else; the
+         Web3Forms host left with the partnership form, so form-action is 'self' alone. The strip's
+         client is bundled, not inline, so the one hashed bootstrap script below is still the only
+         inline script on the page.
+         2026-11-21: frame-src names https://www.youtube-nocookie.com, the one origin the video
+         block's click-to-load player frames (src/components/videos.ts). Nothing loads from it
+         until a visitor presses play. img-src is unchanged: the thumbnails are our own copies.
+         scripts/verify-csp-pages.mjs fails the build if the block ships without this origin. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-gp+sIviDDDveuyXkLvtRB/8hAT+jYRlYmNN/PsY3/CI=' https://us-assets.i.posthog.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://fpsfnhjxczzyqurzbqpt.supabase.co https://us.i.posthog.com https://us-assets.i.posthog.com; form-action 'self'; base-uri 'self'; object-src 'none'; frame-src https://www.youtube-nocookie.com" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+    <!-- JSON-LD: the football section as a CollectionPage (3 Dec 2026). The Organization and
+         WebSite nodes live on "/", the landing page; this page points at them by @id. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CollectionPage",
+            "@id": "https://thearchv.ca/football/#page",
+            "url": "https://thearchv.ca/football/",
+            "name": "Football",
+            "description": "The ARCHV football desks: the Transfer Desk, the leagues and international football.",
+            "inLanguage": "en-GB",
+            "isPartOf": { "@id": "https://thearchv.ca/#website" },
+            "publisher": { "@id": "https://thearchv.ca/#org" },
+            "breadcrumb": {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "The ARCHV", "item": "https://thearchv.ca/" },
+                { "@type": "ListItem", "position": 2, "name": "Football", "item": "https://thearchv.ca/football/" }
+              ]
+            }
+          }
+        ]
+      }
+    </script>
+
+    <!-- Early bootstrap: flag JS, reduced-motion and mobile before first paint.
+         Allowed via the CSP hash above. Keep this byte-stable. -->
+    <script>(function(){var e=document.documentElement;e.classList.add('js');try{if(matchMedia('(prefers-reduced-motion: reduce)').matches)e.classList.add('reduced-motion');if(matchMedia('(max-width: 900px), (pointer: coarse)').matches)e.classList.add('is-mobile');}catch(x){}})();</script>
+
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+
+  <body>
+    <a class="skip" href="#top">Skip to content</a>
+    <!-- Margin art, "Field lines" (2026-11-21): the pitch, split across the two side margins,
+         inked in by scroll with CSS alone. Filled at build time from scripts/shared/margin-art.mjs;
+         styles in src/style.css. Decorative, aria-hidden, shown from 1420px wide. -->
+    <!--archv:margin-art-->
+
+    <!-- ================= FRONT PAGE CHROME (phase 2A, 2026-08-09) =================
+         Masthead and sport tabs. The dateline strip above the masthead and the wire ticker
+         below the tabs were removed on 2026-09-12 (site declutter): the dateline repeated the
+         "Today at the desk" date, and the wire repeated nine stories the brief and
+         the today strip already carry, with a hidden duplicate track that held focusable links.
+         Their markers, renderers and CSS went with them. The hamburger panel's links are phase 1's
+         (thirteen internal destinations above the rule since 2026-10-13, the outbound three below it) and this
+         markup is the reference copy: masthead() in scripts/shared/page-shell.mjs and the
+         hand-built copy in scripts/build-content.mjs mirror it. Three copies, no shared
+         import — change one, change all three. The gold slot is the app download since
+         2026-10-12 (it was "Subscribe to the Dispatch" until the Dispatch paused), and it
+         absorbed the plain "App" link so the panel lists the App Store once. "Quick answers"
+         (/glossary/) became "Football, explained" (/explainers/) on 2026-10-20: the glossary now
+         sits inside that section (founder). -->
+    <header class="masthead">
+      <!-- The horizontal lockup (identity approved 29 Nov 2026), an SVG file with outlined type.
+           The link takes its name from the image's alt (no aria-label), so the two can never
+           disagree (Lighthouse label-content-name-mismatch, 2026-09-12). -->
+      <a class="wordmark" href="/">
+        <img class="wordmark__lockup" src="/brand/archv-horizontal-on-light.svg" width="270" height="49" alt="The ARCHV" />
+      </a>
+      <div class="masthead__actions">
+        <!-- Search affordance (phase 3). A visible destination rather than a panel item: the
+             audit's finding was that a site called an archive had no way to search it, and a
+             search buried behind a hamburger is the same finding one click deeper. -->
+        <a class="masthead__search" href="/search/" aria-label="Search the archive">
+          <svg class="masthead__search-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="6.8" cy="6.8" r="4.9" fill="none" stroke="currentColor" stroke-width="1.7" /><path d="M10.5 10.5 L14.4 14.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" /></svg>
+          <span class="masthead__search-label">Search</span>
+        </a>
+        <div class="masthead__menu">
+        <button type="button" class="masthead__toggle" id="masthead-toggle" aria-expanded="false" aria-controls="masthead-panel" aria-label="Menu">
+          <span class="masthead__toggle-bar"></span>
+          <span class="masthead__toggle-bar"></span>
+          <span class="masthead__toggle-bar"></span>
+        </button>
+        <nav class="masthead__panel" id="masthead-panel" aria-label="Primary" hidden>
+          <a class="masthead__panel-link" href="/">Front page</a>
+          <a class="masthead__panel-link" href="/scores/">Live scores</a>
+          <a class="masthead__panel-link" href="/football/">Football</a>
+          <a class="masthead__panel-link" href="/legends/">Legends</a>
+          <a class="masthead__panel-link" href="/reads/">Long reads</a>
+          <a class="masthead__panel-link" href="/explainers/">Football, explained</a>
+          <a class="masthead__panel-link" href="/posters/">Posters</a>
+          <a class="masthead__panel-link" href="/duel/">Player duels</a>
+          <a class="masthead__panel-link" href="/guess/">Daily archive game</a>
+          <a class="masthead__panel-link" href="/feed.xml">RSS feed</a>
+          <span class="masthead__panel-sep" role="separator"></span>
+          <a class="masthead__panel-link" href="https://instagram.com/thearchvfc" target="_blank" rel="noopener noreferrer">Follow</a>
+          <a class="masthead__panel-link masthead__panel-link--gold" href="https://apps.apple.com/app/id6786508653">Download the app</a>
+          <a class="masthead__panel-link" href="https://shop.thearchv.ca" data-shop="masthead">Shop</a>
+        </nav>
+        </div>
+      </div>
+    </header>
+    <div class="mast-rule" aria-hidden="true"></div>
+
+    <!-- Sport tab row (multi-sport, 2026-07-22). Markup, hrefs and aria-current are unchanged
+         from the navy build: these routes are the section keys the feeds and the app resolve
+         against, so nothing here may be renamed. Only the styling moved to the white ground.
+         The active-tab scroll-into-view is bundled (src/ui/sportTabs.ts), never inline.
+         The last tab is Shop (2026-11-24), a pasted copy of shopTab() in page-shell.mjs, held in
+         step by scripts/test/sport-icon.test.mjs. -->
+    <div class="sportnav-wrap sportnav-wrap--home">
+      <nav class="sportnav" aria-label="Sports">
+        <div class="sportnav__row">
+          <a class="sportnav__link" href="/football/" aria-current="page"><svg class="sportnav__glyph" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.25"/><path fill="currentColor" d="M12 8.2l3.6 2.6-1.4 4.3H9.8l-1.4-4.3z"/><path d="M12 8.2V3M15.6 10.8l4.9-1.6M14.2 15.1l3 4.1M9.8 15.1l-3 4.1M8.4 10.8L3.5 9.2"/></svg>Football</a>
+          <a class="sportnav__link" href="/nfl/"><svg class="sportnav__glyph" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.3 19.7C2.8 12.6 7.8 4.9 19.7 4.3c1.5 7.1-3.5 14.8-15.4 15.4z"/><path d="M9.4 14.6l5.2-5.2M10 12.6l1.4 1.4M11.6 11l1.4 1.4M13.2 9.4l1.4 1.4"/></svg>NFL</a>
+          <a class="sportnav__link" href="/f1/"><svg class="sportnav__glyph" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6.6" cy="16.2" r="2.9"/><circle cx="17.6" cy="16.6" r="2.5"/><path d="M2.4 8.2h3.8M3.4 8.2v5.2M3.4 13.2h4.2l2.6-3.4h2.6l1.9 3 6.5 2.5M9.9 16.4h4.9M20.3 18.2h2.4"/></svg>F1</a>
+          <a class="sportnav__link" href="/tennis/"><svg class="sportnav__glyph" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.25" fill="#D3E03C"/><path d="M5.3 5.6Q10.9 12 5.3 18.4M18.7 5.6Q13.1 12 18.7 18.4"/></svg>Tennis</a>
+          <a class="sportnav__link" href="/golf/"><svg class="sportnav__glyph" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="9.4" r="6.9"/><path d="M9.2 18.6h5.6M12 18.6v3.2"/><path stroke-width="1.9" d="M9.6 7.4h0M13 6.4h0M15.4 9h0M11.6 10h0M8.6 11h0M13.8 12.4h0M10.6 13.2h0"/></svg>Golf</a>
+          <a class="sportnav__link" href="/basketball/"><svg class="sportnav__glyph" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.25"/><path d="M12 2.75v18.5M2.75 12h18.5M5.4 5.5Q9.3 12 5.4 18.5M18.6 5.5Q14.7 12 18.6 18.5"/></svg>Basketball</a>
+          <a class="sportnav__link" href="/baseball/"><svg class="sportnav__glyph" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.25"/><path d="M6.4 4.6Q10.6 12 6.4 19.4M17.6 4.6Q13.4 12 17.6 19.4"/><path stroke-width="1.2" d="M7.4 7.2l1.6-.7M8.3 10.4l1.7-.3M8.3 13.6l1.7.3M7.4 16.8l1.6.7M16.6 7.2l-1.6-.7M15.7 10.4l-1.7-.3M15.7 13.6l-1.7.3M16.6 16.8l-1.6.7"/></svg>Baseball</a>
+          <a class="sportnav__link sportnav__link--shop" href="https://shop.thearchv.ca" data-shop="tab"><svg class="sportnav__glyph" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5.2 8h13.6l-1.1 12.1a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9z"/><path d="M9 10.5V7a3 3 0 0 1 6 0v3.5"/></svg>Shop</a>
+        </div>
+      </nav>
+    </div>
+
+    <main id="top">
+      <!-- FOOTBALL (founder, 3 Dec 2026). The old front page's football half moved here when "/"
+           became a landing page across all sports: the live scores strip with the football icon,
+           the three football desks (the Transfer Desk lives here, beside the leagues and
+           international football), the day's football lead and the Desk Brief. -->
+      <section class="scores-strip" id="scores-strip" aria-label="Live scores">
+        <div class="wrap scores-strip__inner">
+          <!-- The football, live. Same markup as sportIcon() in scripts/shared/page-shell.mjs,
+               minus the script tag: src/main.ts imports /sport-icons/icon.js. Outside the
+               scrolling track, never inside it. -->
+          <span class="sport-icon sport-icon--strip" data-sport-icon="football" data-src="/sport-icons/football.glb"><img class="sport-icon__poster" src="/sport-icons/football.svg" width="40" height="40" alt="A football with dark and light panels" decoding="async"></span>
+          <a class="scores-strip__all" href="/scores/">All scores <span aria-hidden="true">&rarr;</span></a>
+          <ul class="scores-strip__track" id="scores-strip-track" aria-label="Matches" tabindex="0" hidden></ul>
+        </div>
+      </section>
+
+      <section class="footballhead">
+        <div class="wrap">
+          <p class="breadcrumb footballhead__crumb"><a href="/">The ARCHV</a> / Football</p>
+          <h1 class="footballhead__title">Football</h1>
+          <nav class="desknav footballhead__desks" aria-label="The football desks">
+            <a class="desknav__link" href="/desk/transfer/">Transfer Desk</a>
+            <a class="desknav__link" href="/desk/leagues/">Football Leagues</a>
+            <a class="desknav__link" href="/desk/world-cup/">International Football</a>
+          </nav>
+        </div>
+      </section>
+
+      <!-- LEAD. The newest entry across the three football desks, rendered at build time. -->
+      <section class="lead" aria-label="Lead story">
+        <div class="wrap lead__grid">
+          <!--archv:lead-->
+        </div>
+      </section>
+
+      <!-- THE DESK BRIEF: the three football desks, one entry from each in turn, newest first. -->
+      <section class="brief" aria-label="The desk brief">
+        <div class="wrap">
+          <!--archv:brief-->
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer__top">
+          <!-- Named by its content, as the masthead wordmark is: the stacked lockup's alt (no
+               aria-label to fall out of step with it). Identity approved 29 Nov 2026. -->
+          <a class="footer__brand" href="/">
+            <img class="footer__lockup" src="/brand/archv-stacked-on-light.svg" width="256" height="64" alt="The ARCHV" loading="lazy" decoding="async" />
+          </a>
+        </div>
+        <!-- Five links and nothing else (founder, 3 Dec 2026). FOOTER_LINKS in
+             scripts/shared/page-shell.mjs is the list; scripts/test/footer.test.mjs holds this
+             hand copy, the one in football/index.html and the built pages to it. -->
+        <nav class="footer__links" aria-label="Footer">
+          <a href="/about/">About</a>
+          <a href="/feed.xml">RSS</a>
+          <a href="https://x.com/thearchvfc" target="_blank" rel="noopener noreferrer">X</a>
+          <a href="https://www.linkedin.com/company/thearchvfc/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://www.youtube.com/@thearchvca" target="_blank" rel="noopener noreferrer">YouTube</a>
+        </nav>
+      </div>
+    </footer>
+
+  </body>
+</html>

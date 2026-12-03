@@ -46,7 +46,7 @@ import {
   cspMeta, scriptHash, extractScriptBody, MASTHEAD_SCRIPT_HASH, POSTHOG_SCRIPT_HASH,
 } from "./shared/page-shell.mjs";
 import { scoresClientSource } from "./shared/scores-script.mjs";
-import { plLogo, PL_LOGO, COMP_LOGO_CSS } from "./shared/logos.mjs";
+import { plLogo, PL_LOGO, PL_NOTICE, COMP_LOGO_CSS } from "./shared/logos.mjs";
 import { TEAM_CREST_CSS } from "./shared/crests.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -256,7 +256,7 @@ const html = `${documentShell({
       <noscript>
         <p class="scores__noscript">The scores need JavaScript, which is off in this browser.</p>
       </noscript>
-      <div class="scores" id="scores"${plLogo() ? ` data-pl-logo="${PL_LOGO.src}" data-pl-logo-alt="${PL_LOGO.alt}" data-pl-logo-w="${PL_LOGO.width}" data-pl-logo-h="${PL_LOGO.height}"` : ""}>
+      <div class="scores" id="scores"${plLogo() ? ` data-pl-logo="${PL_LOGO.src}" data-pl-logo-alt="${PL_LOGO.alt}" data-pl-logo-w="${PL_LOGO.width}" data-pl-logo-h="${PL_LOGO.height}" data-pl-notice="${PL_NOTICE}"` : ""}>
         <p class="scores__note">Loading scores.</p>
       </div>
       <p class="scores__foot">Scores, ratings, lineups and team stats from API-Football.</p>

@@ -1,10 +1,10 @@
-/* build-sport-pages.mjs — the section fronts for the new sports (NFL, Formula 1, Tennis, Golf)
-   plus the /football/ courtesy alias. Deliberately a lighter template than the football homepage
+/* build-sport-pages.mjs — the section fronts for the non-football sports. (/football/ was a
+   courtesy alias written here until 3 Dec 2026; it is a real Vite page now, football/index.html.) Deliberately a lighter template than the football homepage
    (no WebGL hero, no poster archive): a section header, editorial holding copy while a desk is
    still empty, a Question Desk lane row, and a day rail per lane once entries exist. Runs after
    `vite build` (see package.json "build"); the same page shell as the lane and article pages so
    the masthead, sport tab row, footer and brand styles never drift. Football keeps every existing
-   URL; this script adds no football content beyond the aliased homepage stub at /football/. */
+   URL; this script adds no football content. */
 import { writeFileSync, mkdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -115,40 +115,8 @@ function renderSection(sport) {
 `;
 }
 
-// /football/ courtesy alias: catches anyone who guesses the symmetric URL. Canonical points at /
-// so it never competes with the real homepage for ranking, and a meta refresh (not a script, so
-// no CSP hash) sends a human straight there. GitHub Pages cannot 301, so a soft alias is the only
-// option; the canonical neutralises the SEO cost. Deliberately NOT in the sitemap.
-function renderFootballAlias() {
-  const home = `${SITE}/`;
-  return `<!doctype html>
-<html lang="en-GB">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="apple-itunes-app" content="app-id=6786508653" />
-  <meta http-equiv="refresh" content="0; url=/" />
-  <title>Football · The ARCHV</title>
-  <meta name="description" content="Football lives at the front door of The ARCHV. Redirecting you there now." />
-  <link rel="canonical" href="${home}" />
-  <meta name="robots" content="noindex,follow" />
-  <meta name="theme-color" content="#F4F1EA" />
-  ${cspMeta({})}
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-  ${RSS_LINK}
-  <style>
-    body { margin: 0; background: #F4F1EA; color: #1E223D; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; display: flex; min-height: 100vh; align-items: center; justify-content: center; text-align: center; }
-    a { color: #B23109; }
-  </style>
-</head>
-<body>
-  <main>
-    <p>Football is the front door of The ARCHV. <a href="/">Continue to the home page</a>.</p>
-  </main>
-</body>
-</html>
-`;
-}
+// /football/ is a real page since 3 Dec 2026 (football/index.html, built by Vite with the landing
+// page), so the courtesy alias that used to be written here is gone.
 
 /* ---------- write pages ---------- */
 let count = 0;
@@ -160,8 +128,4 @@ for (const sport of SPORTS) {
   count++;
 }
 
-const footballDir = join(OUT, "football");
-mkdirSync(footballDir, { recursive: true });
-writeFileSync(join(footballDir, "index.html"), renderFootballAlias());
-
-console.log(`[build-sport-pages] wrote ${count} sport section page(s) + /football/ alias to ${OUT}`);
+console.log(`[build-sport-pages] wrote ${count} sport section page(s) to ${OUT}`);

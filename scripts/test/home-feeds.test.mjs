@@ -111,13 +111,14 @@ test("no built page or feed links Etsy at all (founder, 3 Dec 2026: \"Remove Ets
   assert.deepEqual(etsyProblems(DIST).filter((p) => p.what === "links etsy.com"), []);
 });
 
-test("the Wire block, when the build has an edition, sits before the Dispatch and is calm", () => {
+test("the Wire block, when the build has an edition, closes the landing page after the shop, and is calm", () => {
   const page = html();
   assert.ok(!page.includes("<!--archv:wire-->"), "wire marker left unreplaced");
   const wire = page.indexOf('<section class="wire wire--home"');
   if (wire < 0) return; // no edition in the last 7 days: the block renders nothing, by design
-  const reads = page.indexOf('<section class="homereads"');
-  assert.ok(reads > wire, "the Wire block must come before the Dispatch block");
+  // Founder, 3 Dec 2026: video, the Dispatch, the shop, then the Wire.
+  const shop = page.indexOf('<section class="archive"');
+  assert.ok(shop > 0 && wire > shop, "the Wire block must come after the shop block");
   const block = page.slice(wire, page.indexOf("</section>", wire));
   assert.ok(!/<img\b/i.test(block), "no images in the Wire");
   assert.ok(block.includes('<p class="wire__more"><a href="/wire/">The Wire page</a></p>'));
@@ -129,7 +130,7 @@ test("the Wire block, when the build has an edition, sits before the Dispatch an
 
 /* ---------- the video block and its feed (2026-11-21) ---------- */
 
-test("the video block sits directly after the scores strip and before the lead", () => {
+test("the video block sits directly after the front (lead, stories, Headlines) and before the Dispatch", () => {
   const page = html();
   assert.ok(!page.includes("<!--archv:videos-->"), "videos marker left unreplaced");
   const data = loadVideos({ log: () => {} });
@@ -139,11 +140,10 @@ test("the video block sits directly after the scores strip and before the lead",
     return;
   }
   assert.ok(block > 0, "video block missing");
-  const strip = page.indexOf('<section class="scores-strip"');
-  const stripEnd = page.indexOf("</section>", strip) + "</section>".length;
-  // Nothing but white space and comments between the end of the strip and the block.
-  assert.equal(page.slice(stripEnd, block).replace(/<!--[\s\S]*?-->/g, "").trim(), "");
-  assert.ok(page.indexOf('<section class="lead"') > block, "the lead must come after the video block");
+  // Founder, 3 Dec 2026: sports, scores, the front, then video, the Dispatch, the shop, the Wire.
+  const front = page.indexOf('<section class="front"');
+  assert.ok(front > page.indexOf('<section class="scores-strip"') && block > front, "the video block comes after the front");
+  assert.ok(page.indexOf('<section class="homereads"') > block, "the Dispatch must come after the video block");
 });
 
 test("every video card is a plain link to YouTube with our own thumbnail, and nothing loads from YouTube", () => {

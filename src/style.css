@@ -956,3 +956,89 @@ section { padding-block: clamp(5rem, 12vh, 10rem); }
 .brief__list a:hover b { color: var(--accent-ink); }
 .brief__list time { display: block; margin-bottom: 0.25rem; font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-ink); }
 .brief__list b { font-weight: 500; font-size: 0.98rem; line-height: 1.4; color: var(--ink); }
+
+/* ---------- the landing page (founder, 3 Dec 2026) ----------
+   "/" is the front door to every sport; football's own page is /football/ (football/index.html).
+   Shape after the founder's reference: a dark bar of sport tabs at the top, the sports with their
+   3D objects, the live scores, then a big lead on the left with its picture, a column of smaller
+   stories with thumbnails, and a Headlines list on the right. The house tokens throughout: the
+   dark bar is --ink as a ground with --bg text (13.78:1), never a new hue.
+   Trap 3: nothing here scrolls sideways except the tab bar, which keeps its overflow-y guard, and
+   nothing is transformed at rest. */
+.sportnav-wrap--dark { background: var(--ink); border-bottom-color: var(--ink); }
+.sportnav-wrap--dark .sportnav__link,
+.sportnav-wrap--dark .sportnav__link--shop { color: var(--rule); }
+.sportnav-wrap--dark .sportnav__link:hover,
+.sportnav-wrap--dark .sportnav__link--shop:hover { color: var(--bg); }
+.sportnav-wrap--dark .sportnav__link:focus-visible { outline-color: var(--bg); }
+
+/* The sports, each with its object. A wrapping grid, never a scroller (icon.js refuses to start
+   inside one). Seven tiles: one row from 900px, four then three on a phone. */
+/* padding-block: 0 for the same reason as .lead: the global section rhythm is for long-form bands. */
+.sportsbar { padding-block: 0; border-bottom: 1px solid var(--rule); }
+.front__headlines, .front__column { padding-block: 0; }
+.sporttiles { list-style: none; margin: 0; padding: 1.25rem 0 1rem; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 0.5rem 0.75rem; }
+@media (max-width: 899px) { .sporttiles { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.sporttile { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; min-width: 0; }
+.sport-icon--tile { width: 72px; height: 72px; }
+@media (max-width: 640px) { .sport-icon--tile { width: 56px; height: 56px; } }
+.sporttile__link {
+  font-family: var(--grotesque); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--ink); text-align: center; padding: 0.35rem 0.25rem;
+  min-height: 44px; display: inline-flex; align-items: center;
+}
+@media (max-width: 640px) { .sporttiles { gap: 0.25rem 0.25rem; } .sporttile__link { font-size: 0.7rem; letter-spacing: 0.02em; padding-inline: 0; } }
+.sporttile__link:hover { color: var(--accent-ink); }
+.sporttile__link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* The front: lead, column, Headlines. */
+.front { padding-block: 0; border-bottom: 1px solid var(--rule); }
+.front__grid { display: grid; grid-template-columns: 1fr; gap: 2rem; padding-block: 2rem 2.5rem; }
+@media (min-width: 720px) {
+  .front__grid { grid-template-columns: 1.15fr 1fr; }
+  .front__lead { grid-column: 1 / -1; }
+}
+@media (min-width: 1024px) {
+  .front__grid { grid-template-columns: minmax(0, 2.1fr) minmax(0, 1.25fr) minmax(0, 1fr); gap: 2.25rem; }
+  .front__lead { grid-column: auto; }
+  .front__column { border-left: 1px solid var(--rule); padding-left: 2.25rem; }
+  .front__headlines { border-left: 1px solid var(--rule); padding-left: 2.25rem; }
+}
+.front__leadart { margin: 0 0 1.1rem; }
+.front__leadart img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; background: var(--bg-sunken); }
+.front__leadart--photo img { object-fit: cover; object-position: center 22%; }
+.front__leadart figcaption { margin-top: 0.4rem; font-size: 0.75rem; line-height: 1.4; color: var(--ink-muted); }
+.front__leadart figcaption a { color: var(--ink-muted); text-decoration: underline; }
+.front__kicker { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: baseline; margin: 0 0 0.45rem; font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-muted); }
+.front__sport { font-weight: 700; color: var(--accent-ink); }
+.front__leadtitle { margin: 0 0 0.7rem; font-family: var(--serif); font-weight: 600; font-size: clamp(1.75rem, 3.4vw, 2.6rem); line-height: 1.1; letter-spacing: -0.015em; color: var(--ink); }
+.front__leadtitle a { color: inherit; }
+.front__leadtitle a:hover { color: var(--accent-ink); }
+.front__dek { margin: 0 0 0.8rem; font-family: var(--serif); font-size: 1.1rem; line-height: 1.5; color: var(--ink-soft); max-width: 60ch; }
+.front__byline { margin: 0; font-size: 0.8rem; color: var(--ink-muted); }
+.front__stories { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.front__story + .front__story { border-top: 1px solid var(--rule); }
+.front__story a { display: flex; gap: 0.9rem; align-items: flex-start; padding-block: 0.9rem; color: var(--ink); }
+.front__story:first-child a { padding-top: 0; }
+.front__story a:hover .front__storytitle { color: var(--accent-ink); }
+.front__thumb { flex: 0 0 auto; width: 96px; height: 96px; object-fit: cover; background: var(--bg-sunken); border-radius: 2px; }
+@media (max-width: 400px) { .front__thumb { width: 72px; height: 72px; } }
+.front__storytext { display: flex; flex-direction: column; min-width: 0; }
+.front__storytitle { font-family: var(--serif); font-weight: 600; font-size: 1.08rem; line-height: 1.3; overflow-wrap: anywhere; }
+.front__headlines-title { margin: 0 0 0.8rem; font-family: var(--display); font-weight: 400; font-size: 1.35rem; line-height: 1.1; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink); }
+.front__headlines-list { list-style: none; margin: 0; padding: 0; }
+.front__headlines-list li + li { border-top: 1px solid var(--rule-soft); }
+.front__headlines-list a { display: block; padding-block: 0.7rem; color: var(--ink); }
+.front__headlines-list a:hover .front__headline { color: var(--accent-ink); }
+.front__headline { display: block; font-family: var(--serif); font-weight: 500; font-size: 1rem; line-height: 1.35; overflow-wrap: anywhere; }
+.front__headlines-list .front__kicker { margin-bottom: 0.2rem; }
+
+/* /football/: the section head above the football lead. */
+.footballhead { padding-block: 0; border-bottom: 1px solid var(--rule); }
+.footballhead .wrap { padding-block: 1.5rem 1.1rem; }
+.footballhead__crumb { margin: 0 0 0.5rem; font-size: 0.875rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-muted); }
+.footballhead__crumb a { color: var(--ink-muted); }
+.footballhead__title { margin: 0 0 0.8rem; font-family: var(--display); font-weight: 400; font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1; text-transform: uppercase; color: var(--ink); }
+.footballhead__desks { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
+.footballhead__desks .desknav__link { font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-soft); padding-block: 0.6rem; min-height: 44px; display: inline-flex; align-items: center; }
+.footballhead__desks .desknav__link:hover { color: var(--accent-ink); }

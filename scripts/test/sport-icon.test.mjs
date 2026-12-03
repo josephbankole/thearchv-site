@@ -10,7 +10,7 @@ import { join } from "node:path";
 import { ROOT, readGlb, tokens, RAMPS, TOKEN_NAMES } from "../icons/lib.mjs";
 import { SPORT_ICON_ALT, SPORT_GLYPHS, sportGlyph, ICON_ONLY } from "../icons/markup.mjs";
 import { GLB_CAP, SVG_CAP, SPORT_ICON_KEYS, generate } from "../build-sport-icons.mjs";
-import { SPORTS, sportIcon, sportNav, shopTab, SHOP_URL } from "../shared/page-shell.mjs";
+import { SPORTS, sportIcon, sportNav, shopTab, sportTiles, SHOP_URL } from "../shared/page-shell.mjs";
 
 const DIR = join(ROOT, "public", "sport-icons");
 const KEYS = SPORTS.map((s) => s.key);
@@ -128,16 +128,28 @@ test("the tab bar carries a static glyph per sport and never a canvas or an icon
   }
 });
 
-test("index.html is in step: the same six glyphs in the tab bar, the football mount outside the scroller", () => {
-  const html = readFileSync(join(ROOT, "index.html"), "utf8").replace(/<!--[\s\S]*?-->/g, "");
-  const nav = html.match(/<nav class="sportnav"[\s\S]*?<\/nav>/)[0];
-  for (const s of SPORTS) assert.ok(nav.includes(`${sportGlyph(s.key)}${s.shortLabel}</a>`), `${s.key} tab is out of step with sportNav()`);
-  assert.ok(!/data-sport-icon/.test(nav));
+test("index.html and football/index.html are in step: the glyphs in the tab bar, no icon inside a scroller", () => {
+  for (const file of ["index.html", join("football", "index.html")]) {
+    const html = readFileSync(join(ROOT, file), "utf8").replace(/<!--[\s\S]*?-->/g, "");
+    const nav = html.match(/<nav class="sportnav"[\s\S]*?<\/nav>/)[0];
+    for (const s of SPORTS) assert.ok(nav.includes(`${sportGlyph(s.key)}${s.shortLabel}</a>`), `${file}: ${s.key} tab is out of step with sportNav()`);
+    assert.ok(nav.includes('href="/football/"'), `${file}: the Football tab goes to /football/`);
+    assert.ok(!/data-sport-icon/.test(nav));
+    const track = html.match(/<ul class="scores-strip__track"[\s\S]*?<\/ul>/)[0];
+    assert.ok(!/data-sport-icon/.test(track), "never inside the scrolling track");
+  }
+  // /football/ keeps the football at the head of its scores strip.
+  const football = readFileSync(join(ROOT, "football", "index.html"), "utf8").replace(/<!--[\s\S]*?-->/g, "");
   const mount = sportIcon("football", { size: 40, modifier: "sport-icon--strip", script: false, versioned: false });
-  assert.ok(html.includes(mount), "the homepage football mount is out of step with sportIcon()");
-  assert.equal(html.match(/data-sport-icon=/g).length, 1, "one live icon on the homepage");
-  const track = html.match(/<ul class="scores-strip__track"[\s\S]*?<\/ul>/)[0];
-  assert.ok(!/data-sport-icon/.test(track), "never inside the scrolling track");
+  assert.ok(football.includes(mount), "the /football/ mount is out of step with sportIcon()");
+  assert.equal(football.match(/data-sport-icon=/g).length, 1, "one live icon on /football/");
+  // The landing page: one tile per sport from sportTiles(), a wrapping list, no script tag.
+  const tiles = sportTiles();
+  assert.equal(tiles.match(/data-sport-icon=/g).length, SPORTS.length);
+  assert.ok(!/<script/.test(tiles));
+  for (const s of SPORTS) assert.ok(tiles.includes(`href="${s.urlBase ? `/${s.urlBase}/` : "/football/"}"`), s.key);
+  const landing = readFileSync(join(ROOT, "index.html"), "utf8");
+  assert.ok(landing.includes("<!--archv:sports-->"));
 });
 
 test("the Shop tab ends the row in both copies, is never current and carries no transform", () => {

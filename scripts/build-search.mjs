@@ -129,6 +129,7 @@ const DESTINATIONS = [
   ["Golf", SPORT_DESK_COPY.golf.about, "/golf/", "Desks"],
   ["Basketball", SPORT_DESK_COPY.basketball.about, "/basketball/", "Desks"],
   ["Baseball", SPORT_DESK_COPY.baseball.about, "/baseball/", "Desks"],
+  ["Football", "The Transfer Desk, the leagues and international football, with live scores and the Desk Brief.", "/football/", "Desks"],
   ["The finals", "World Cup finals from Mexico 1970 onwards, plus the men's and women's finals of 2026, one page each.", "/finals/", "Sections"],
   ["Manchester United, in depth", "Manchester United in long form, with the numbers attached.", "/united/", "Sections"],
   ["Football, explained", "The rules, the terms and the records, without the jargon.", "/explainers/", "Sections"],
@@ -136,12 +137,9 @@ const DESTINATIONS = [
   ["The Legends", "One football great per entry, drawn in the house style.", "/legends/", "Sections"],
   ["Long reads", "Long-form from the archive: ownership, academies, accounting and television money.", "/reads/", "Sections"],
   ["Glossary", "Sixty-odd football terms, defined in a sentence each.", "/glossary/", "Football, explained"],
-  ["Editorial standards", "The sourcing rule, the correction policy and what the desk will not publish.", "/about/#standards", "About"],
   ["Player duels", "Two players, the same stats, side by side.", "/duel/", "Games"],
   ["Daily archive game", "One historical player a day, four clues, five guesses.", "/guess/", "Games"],
-  ["Joseph Bankole", "The founder of The ARCHV and the person answerable for what it publishes.", "/about/#joseph-bankole", "About"],
-  ["About The ARCHV", "What the archive is, who runs it, and how to reach it.", "/about/", "About"],
-  ["Corrections", "Every correction the desk has made, dated and kept.", "/about/#corrections", "About"],
+  ["About The ARCHV", "Photo credits, licence notices and the privacy policy.", "/about/", "About"],
 ];
 for (const [title, dek, url, lane] of DESTINATIONS) add(title, dek, url, lane);
 

@@ -8,7 +8,7 @@
    is the feed's own URL, escaped for the attribute and otherwise untouched. A renderer with
    nothing to show returns '' so no empty section ever ships. */
 import { esc, escAttr } from "../../shared/page-shell.mjs";
-import { plLogo } from "../../shared/logos.mjs";
+import { plLogo, plNotice } from "../../shared/logos.mjs";
 import { crestImg } from "../../shared/crests.mjs";
 import { SOURCES, SPORT_KEYS, currentEdition, blockVisible, daysBetween, rankOne, upcomingRows } from "./schema.mjs";
 
@@ -184,7 +184,8 @@ export function renderTableBlock(b, { compact = false, today } = {}) {
   else if (b.kind === "event") inner = renderEventRows(b);
   else inner = renderMatchRows(b);
   return `<section class="tblock" id="tblock-${escAttr(b.id)}" aria-labelledby="tblock-title-${escAttr(b.id)}">
-      <h3 class="tblock__title" id="tblock-title-${escAttr(b.id)}">${titleLogo(b)}${esc(b.title)}</h3>
+      <h3 class="tblock__title" id="tblock-title-${escAttr(b.id)}">${titleLogo(b)}${esc(b.title)}</h3>${titleLogo(b) ? `
+      ${plNotice()}` : ""}
       ${inner}
       ${blockFooter(b)}
     </section>`;

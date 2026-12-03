@@ -149,7 +149,7 @@ function render(a, items, index) {
     <article class="article">
       <p class="article__eyebrow">${a.kind === "story" ? "Running story" : "Living answer"}</p>
       <h1>${esc(a.title)}</h1>
-      <p class="article__byline">${esc(DESK_BYLINE)} · <a href="${escAttr(HOW_MADE_PATH)}">How this desk works</a></p>
+      <p class="article__byline">${esc(DESK_BYLINE)}</p>
       <p class="article__meta">Last updated ${esc(longDate(String(a.updated).slice(0, 10)))}</p>
       <div class="article__body">
         <p><strong>${esc(a.dek)}</strong></p>${latestLine}${answerBody}

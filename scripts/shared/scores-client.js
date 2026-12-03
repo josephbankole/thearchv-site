@@ -272,6 +272,11 @@
         title.insertBefore(logo, title.firstChild);
       }
       sec.appendChild(title);
+      // The licence notice goes directly beside every use of the logo (3 Dec 2026): a small caption
+      // under the heading, its text from the build (data-pl-notice), never from the feed.
+      if (k === 'premier-league' && plLogoSrc && root.getAttribute('data-pl-notice')) {
+        sec.appendChild(h('p', 'comp-notice', root.getAttribute('data-pl-notice')));
+      }
       var list = null, lastDay = '';
       g.items.forEach(function (m) {
         var d = new Date(m.kickoff);

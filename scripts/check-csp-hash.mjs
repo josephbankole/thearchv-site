@@ -11,7 +11,9 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const INDEX_HTML = join(ROOT, "index.html");
+// Two Vite pages since 3 Dec 2026: the landing page and /football/. Each carries the same one
+// inline bootstrap and its own CSP meta, and both are checked the same way.
+for (const INDEX_HTML of [join(ROOT, "index.html"), join(ROOT, "football", "index.html")]) {
 
 const html = readFileSync(INDEX_HTML, "utf8");
 
@@ -69,4 +71,5 @@ if (!cspTokens.includes(computedToken)) {
   process.exit(1);
 }
 
-console.log(`[check-csp-hash] OK: inline bootstrap script matches CSP script-src hash (${computedToken}).`);
+console.log(`[check-csp-hash] OK: ${INDEX_HTML.slice(ROOT.length + 1)}: inline bootstrap script matches CSP script-src hash (${computedToken}).`);
+}

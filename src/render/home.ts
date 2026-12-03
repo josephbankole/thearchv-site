@@ -31,6 +31,13 @@ import { entrySources } from '../lib/entryGates';
 import { transferDays } from '../data/transferDays';
 import { worldCupDays } from '../data/worldCupDays';
 import { entryArt, photoCreditHtml } from './illustrated';
+import { nflDays } from '../data/nflDays';
+import { f1Days } from '../data/f1Days';
+import { tennisDays } from '../data/tennisDays';
+import { golfDays } from '../data/golfDays';
+import { basketballDays } from '../data/basketballDays';
+import { baseballDays } from '../data/baseballDays';
+import { sports } from '../data/sports';
 /* The lead photo is a 160px circle (2026-11-26, load time): a phone at 2x takes the 320px thumb
    (about 10 KB) and only a 3x screen takes the 640px square. Thumbs for public/photos/sq/ are made
    by scripts/build-thumbs.mjs (the photos/sq shelf), so every photo row has them. */
@@ -159,7 +166,7 @@ function leadSources(entry: DayEntry): string {
    stale line, never a wrong "today". */
 
 /* ---------- the lead ---------- */
-export function renderLead(): string {
+export function renderLead(level: 1 | 2 = 1): string {
   const items = allItems();
   const top = items[0];
   if (!top) return '';
@@ -196,7 +203,7 @@ export function renderLead(): string {
   // would have held an empty right-hand column the width of the deleted panel.
   return `<div class="lead__main">
         <span class="kicker">${esc(lane.label)} &middot; ${esc(longDate(entry.date))}</span>
-        <h1 class="lead__title"><a href="${esc(url)}" data-desk-card data-lane="${esc(lane.key)}" data-date="${esc(entry.date)}" data-day="${esc(entry.day)}">${esc(entry.headline)}</a></h1>
+        <h${level} class="lead__title"><a href="${esc(url)}" data-desk-card data-lane="${esc(lane.key)}" data-date="${esc(entry.date)}" data-day="${esc(entry.day)}">${esc(entry.headline)}</a></h${level}>
         <p class="lead__dek">${esc(entry.dek)}</p>
         <p class="lead__meta"><span>Filed by <b>${esc(lane.desk)}</b></span>${leadSources(entry)}<span><b>${esc(readLabel(entry.dek, entry.body))}</b></span></p>
         <p class="lead__cta"><a class="btn-solid" href="${esc(url)}">Read the story</a><a class="btn-ghost" href="/desk/${esc(lane.urlLane)}/">Every ${esc(lane.label)} story</a></p>
@@ -341,4 +348,142 @@ export function renderCovers(): string {
             <a class="archive__covers-all" href="/posters/">See all the posters</a>
           </p>
         </div>`;
+}
+
+/* ---------- the landing page (founder, 3 Dec 2026) ----------
+   "/" became a landing page across every sport, separate from football, which moved to /football/
+   (football/index.html, the old front page's lead and Desk Brief). The layout follows the shape the
+   founder pointed at (a big lead on the left with its picture, a column of smaller stories with
+   thumbnails, a Headlines list on the right) in the ARCHV's own type and tokens.
+
+   One pool: every football desk entry and every sport desk entry, newest first (publishedAt when
+   the desk stamped it, else the date). The lead is the newest. The column takes the newest entry of
+   each other sport in turn, so a reader sees more than one sport even on a day only football
+   filed. Headlines is the next newest across the pool. Transfer stories count as football here:
+   the transfer desk lives under /football/ (founder, 3 Dec 2026). Every URL is the entry's own
+   canonical page, slug included (entrySeg in page-shell.mjs, mirrored below). */
+interface FrontItem {
+  entry: DayEntry;
+  sport: string; // the sport key
+  label: string; // "Football" or the sport's label
+  desk: string; // the desk line under it
+  url: string;
+  feedKey: string; // the feed key (leagues / transfer / worldcup, or the sport key), for analytics
+}
+
+const sportLabel = (key: string): string => sports.find((s) => s.key === key)?.label ?? key;
+// MIRRORED from entrySeg() in scripts/shared/page-shell.mjs.
+const entrySeg = (e: DayEntry): string => (e.slug ? `${e.date}/${e.slug}` : e.date);
+const SPORT_DAYS: [string, DayEntry[]][] = [
+  ['nfl', nflDays],
+  ['f1', f1Days],
+  ['tennis', tennisDays],
+  ['golf', golfDays],
+  ['basketball', basketballDays],
+  ['baseball', baseballDays],
+];
+const stamp = (e: DayEntry): string => e.publishedAt ?? `${e.date}T00:00:00`;
+const newestFirst = (a: FrontItem, b: FrontItem): number =>
+  a.entry.date < b.entry.date ? 1 : a.entry.date > b.entry.date ? -1 : stamp(a.entry) < stamp(b.entry) ? 1 : stamp(a.entry) > stamp(b.entry) ? -1 : 0;
+
+export function frontPool(): FrontItem[] {
+  const out: FrontItem[] = [];
+  for (const lane of LANES) {
+    for (const entry of lane.days) out.push({ entry, sport: 'football', label: 'Football', desk: lane.label, url: articleUrl(lane, entry), feedKey: lane.key });
+  }
+  for (const [key, days] of SPORT_DAYS) {
+    for (const entry of days) out.push({ entry, sport: key, label: sportLabel(key), desk: 'Question Desk', url: `/${key}/questions/${entrySeg(entry)}/`, feedKey: key });
+  }
+  return out.sort(newestFirst);
+}
+
+// The picture for a card: a photograph's square crop (its 320px thumb), a drawn portrait, or a
+// club badge; null when the chain finds nothing (then the card prints no image at all).
+function cardPicture(item: FrontItem, size: number): string {
+  const art = entryArt(item.entry);
+  if (!art) return '';
+  const src = art.kind === 'photo' ? leadPhotoSrc(art.square ?? art.src) : art.src;
+  return `<img class="front__thumb" src="${esc(src)}" alt="${esc(art.alt)}" width="${size}" height="${size}" loading="lazy" decoding="async" />`;
+}
+
+function frontLead(item: FrontItem): string {
+  const art = entryArt(item.entry);
+  let figure = '';
+  if (art && art.kind === 'photo') {
+    const credit = photoCreditHtml(art, esc);
+    figure = `<figure class="front__leadart front__leadart--photo">
+          <img src="${esc(art.src)}" alt="${esc(art.alt)}" width="${art.width}" height="${art.height}" loading="eager" fetchpriority="high" decoding="async" />
+          ${credit ? `<figcaption>${credit}</figcaption>` : ''}
+        </figure>`;
+  } else if (art && art.kind !== 'club') {
+    figure = `<figure class="front__leadart">
+          <img src="${esc(art.src)}" alt="${esc(art.alt)}" width="${art.width || 600}" height="${art.height || 600}" loading="eager" fetchpriority="high" decoding="async" />
+          <figcaption>Original ARCHV illustration.</figcaption>
+        </figure>`;
+  }
+  const e = item.entry;
+  return `<article class="front__lead">
+        ${figure}
+        <p class="front__kicker"><span class="front__sport">${esc(item.label)}</span> ${esc(item.desk)}</p>
+        <h1 class="front__leadtitle"><a href="${esc(item.url)}" data-desk-card data-lane="${esc(item.feedKey)}" data-date="${esc(e.date)}" data-day="${esc(e.day)}">${esc(e.headline)}</a></h1>
+        <p class="front__dek">${esc(e.dek)}</p>
+        <p class="front__byline">The ARCHV Desk &middot; <time datetime="${esc(e.date)}">${esc(longDate(e.date))}</time> &middot; ${esc(readLabel(e.dek, e.body))}</p>
+      </article>`;
+}
+
+export function renderFront(): string {
+  const pool = frontPool();
+  const lead = pool[0];
+  if (!lead) return '';
+  // The column: the newest entry from each sport other than the lead's, then the newest left over,
+  // up to four, newest first.
+  const used = new Set<DayEntry>([lead.entry]);
+  const column: FrontItem[] = [];
+  const seenSport = new Set<string>([lead.sport]);
+  for (const item of pool) {
+    if (column.length === 4) break;
+    if (used.has(item.entry) || seenSport.has(item.sport)) continue;
+    column.push(item);
+    used.add(item.entry);
+    seenSport.add(item.sport);
+  }
+  for (const item of pool) {
+    if (column.length === 4) break;
+    if (used.has(item.entry)) continue;
+    column.push(item);
+    used.add(item.entry);
+  }
+  column.sort(newestFirst);
+  const headlines = pool.filter((i) => !used.has(i.entry)).slice(0, 8);
+
+  const colHtml = column
+    .map(
+      (i) => `<li class="front__story"><a href="${esc(i.url)}">
+            ${cardPicture(i, 96)}
+            <span class="front__storytext">
+              <span class="front__kicker"><span class="front__sport">${esc(i.label)}</span> <time datetime="${esc(i.entry.date)}">${esc(shortDate(i.entry.date))}</time></span>
+              <span class="front__storytitle">${esc(i.entry.headline)}</span>
+            </span>
+          </a></li>`,
+    )
+    .join('\n          ');
+  const headHtml = headlines
+    .map(
+      (i) => `<li><a href="${esc(i.url)}"><span class="front__kicker"><span class="front__sport">${esc(i.label)}</span> <time datetime="${esc(i.entry.date)}">${esc(shortDate(i.entry.date))}</time></span><span class="front__headline">${esc(i.entry.headline)}</span></a></li>`,
+    )
+    .join('\n            ');
+  return `<div class="wrap front__grid">
+      ${frontLead(lead)}
+      <section class="front__column" aria-label="More stories">
+        <ul class="front__stories">
+          ${colHtml}
+        </ul>
+      </section>
+      <aside class="front__headlines" aria-labelledby="front-headlines-title">
+        <h2 class="front__headlines-title" id="front-headlines-title">Headlines</h2>
+        <ol class="front__headlines-list">
+            ${headHtml}
+        </ol>
+      </aside>
+    </div>`;
 }

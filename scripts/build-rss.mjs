@@ -29,12 +29,6 @@ const MAX_ITEMS = 30;
 // approved 2026-09-23; this replaces the 2026-07-21 named-author byline for automated pages).
 const DESK_CREATOR = "The ARCHV Desk";
 const READ_CREATOR = "The ARCHV";
-// The standing rights notice. On the site it is the footer's legal line (article pages carried a
-// separate article__rights box until the 2026-09-12 declutter). Syndicated full text travels away
-// from the site, so it carries the notice with it. Kept byte-identical to the old page copy.
-const RIGHTS =
-  "The ARCHV is an independent football-history publication, not affiliated with any governing body, league, club, or competition organiser. Club and competition names are referenced for editorial and historical commentary only and remain the property of their respective owners. Player illustrations are original stylised artwork, not photographs.";
-
 /* ---------- the typed day data, through scripts/shared/day-data.mjs (the one loader for
    src/data/*.ts; the lanes arrive sorted newest-first, the essays in committed order) ---------- */
 const {
@@ -189,7 +183,6 @@ function contentHtml(entry, img) {
   const parts = [`<p><strong>${esc(entry.dek)}</strong></p>`];
   if (img) parts.push(`<figure><img src="${escAttr(img.url)}" alt="${escAttr(img.alt)}" /></figure>`);
   parts.push(absoluteLinks(entry.html ?? bodyHtml(entry.body)));
-  parts.push(`<p>${esc(RIGHTS)}</p>`);
   return parts.filter(Boolean).join("\n");
 }
 

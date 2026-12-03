@@ -5,7 +5,7 @@
 import { writeFileSync, mkdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { APP_STORE_URL, SHOP_URL, scriptHash, extractScriptBody, cspMeta, documentShell, ROBOTS_INDEXABLE, clampTitle, answerTitle, clampDescription, longDate, esc, escAttr, ORG_REF, ORG_NODE, LEGAL_LINE } from "./shared/page-shell.mjs";
+import { APP_STORE_URL, SHOP_URL, scriptHash, extractScriptBody, cspMeta, documentShell, ROBOTS_INDEXABLE, clampTitle, answerTitle, clampDescription, longDate, esc, escAttr, ORG_REF, ORG_NODE, FOOTER_LINKS } from "./shared/page-shell.mjs";
 // The frontmatter parser and the content/ walk moved to shared/content-pages.mjs on 2026-08-09,
 // so scripts/build-section-pages.mjs enumerates each section's children from the same parse that
 // builds the pages. Behaviour here is unchanged: same filter, same order, same objects.
@@ -293,16 +293,13 @@ function render(p, allPages) {
       <nav class="masthead__panel" id="masthead-panel" aria-label="Primary" hidden>
         <a class="masthead__panel-link" href="/">Front page</a>
         <a class="masthead__panel-link" href="/scores/">Live scores</a>
-        <a class="masthead__panel-link" href="/desk/leagues/">Football Leagues</a>
-        <a class="masthead__panel-link" href="/desk/transfer/">Transfer Desk</a>
-        <a class="masthead__panel-link" href="/desk/world-cup/">International Football</a>
+        <a class="masthead__panel-link" href="/football/">Football</a>
         <a class="masthead__panel-link" href="/legends/">Legends</a>
         <a class="masthead__panel-link" href="/reads/">Long reads</a>
         <a class="masthead__panel-link" href="/explainers/">Football, explained</a>
         <a class="masthead__panel-link" href="/posters/">Posters</a>
         <a class="masthead__panel-link" href="/duel/">Player duels</a>
         <a class="masthead__panel-link" href="/guess/">Daily archive game</a>
-        <a class="masthead__panel-link" href="/about/#contact">Partner with us</a>
         <a class="masthead__panel-link" href="/feed.xml">RSS feed</a>
         <span class="masthead__panel-sep" role="separator"></span>
         <a class="masthead__panel-link" href="https://instagram.com/thearchvfc" target="_blank" rel="noopener noreferrer">Follow</a>
@@ -326,20 +323,9 @@ function render(p, allPages) {
   </main>
   <footer class="footer">
     <div class="wrap">
-      <nav class="footer__links" aria-label="Social">
-        <a href="https://instagram.com/thearchvfc" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="https://x.com/thearchvfc" target="_blank" rel="noopener noreferrer">X</a>
-        <a href="https://www.youtube.com/@thearchvca" target="_blank" rel="noopener noreferrer">YouTube</a>
-        <a href="${APP_STORE_URL}">App</a>
-        <a href="${SHOP_URL}" data-shop="footer">Shop</a>
-        <a href="/">Home</a>
-        <a href="/duel/">Duels</a>
-        <a href="/guess/">Daily Archive</a>
-        <a href="/feed.xml">RSS</a>
-        <a href="/about/">About</a>
+      <nav class="footer__links" aria-label="Footer">
+        ${FOOTER_LINKS}
       </nav>
-      <p class="footer__tag">Sports history, illustrated. No gambling ads, ever.</p>
-      <p class="footer__legal">${LEGAL_LINE}</p>
     </div>
   </footer>
 </body>
@@ -422,6 +408,8 @@ const EXTRA_URLS = [
   // entry is silently skipped by the loop below. The /football/ alias is deliberately NOT here:
   // it is noindex and canonical to /, so it must stay out of the sitemap. The new sports' lane
   // fronts (/nfl/questions/ etc.) are appended later by build-lane-pages.mjs, same as football's.
+  // /football/ (3 Dec 2026): the football section, the old front page's football half.
+  { loc: "/football/", lastmod: HOME_LASTMOD, changefreq: "daily", priority: "0.8" },
   { loc: "/nfl/", changefreq: "daily", priority: "0.7" },
   { loc: "/f1/", changefreq: "daily", priority: "0.7" },
   { loc: "/tennis/", changefreq: "daily", priority: "0.7" },

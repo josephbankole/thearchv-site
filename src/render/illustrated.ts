@@ -172,7 +172,7 @@ interface EntryPhotoIn {
 // in scripts/shared/illustrated.mjs.
 function entryPhotoArt(p: EntryPhotoIn, share: EntryArt | null): EntryArt {
   const l = { ...p.licence };
-  const noCredit = /^(CC0|Public domain)\b/i.test(String(l.name ?? '')) || !l.attribution;
+  const noCredit = /^(CC0|Public domain)\b|^© The ARCHV$/i.test(String(l.name ?? '')) || !l.attribution;
   const who = `${l.title ? `“${l.title}” by ` : ''}${l.attribution}${l.copyright ? `, ${l.copyright}` : ''}`;
   return {
     kind: 'photo',

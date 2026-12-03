@@ -18,7 +18,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { renderCard, artPng } from "./shared/card-brand.mjs";
+import { renderCard, artPng, lockupOnDark } from "./shared/card-brand.mjs";
 import { LANE_META } from "./shared/page-shell.mjs";
 import { loadDayData } from "./shared/day-data.mjs";
 import { infogramTree, infogramEligible, INFOGRAM_W, INFOGRAM_H } from "./shared/infogram.mjs";
@@ -55,15 +55,16 @@ const INFOGRAM_FONTS = [
 /* ---------- portraits: every card gets a face ----------
    The heads bank (public/heads/*.webp) goes through artPng() in shared/card-brand.mjs, which the
    OG and duel cards use too, and is inlined as a data URI. NO WHITE FLATTEN HERE, unlike those:
-   these are navy story cards and the alpha has to survive. Falls back to our own crest so a card
-   is never faceless, which is the whole point of making it mandatory. Cached because the crest is
+   these are navy story cards and the alpha has to survive. Falls back to our own monogram so a card
+   is never faceless, which is the whole point of making it mandatory. Cached because the monogram is
    reused across most entries and re-encoding it every time would slow the build for nothing.
    A conversion failure returns null and the card simply renders as it did before: this must
    never break the build, so the swallow stays here rather than inside artPng. */
 const PUBLIC = join(ROOT, "public");
 // The ink colourway on purpose: these story cards are a founder-approved navy poster format and
-// are deliberately NOT on the white system, so the crest that goes on them is the paper-on-ink
-// monogram, not the ink-on-paper one every page-facing surface uses.
+// are deliberately NOT on the white system, so the fallback that goes on them is the on-dark
+// monogram (cream A, yellow bar, identity of 29 Nov 2026), which build-crest.mjs writes to this
+// legacy file name from scripts/brand/identity-2026-11-29/archv-monogram-on-dark.svg.
 const CREST = join(PUBLIC, "brand", "crest-badge-ink@512.png");
 const portraitCache = new Map();
 
@@ -89,8 +90,12 @@ async function portraitFor(entry) {
   return toDataUri(CREST);
 }
 
+// The header mark: the on-dark horizontal lockup, rasterised once from the committed master.
+// 38px tall at 1080 wide (founder, 2 Dec 2026: the new identity replaces the typed wordmark).
+const LOCKUP = lockupOnDark(38);
+
 function renderInfogram(entry, laneLabel, portrait) {
-  return renderCard(infogramTree({ entry, laneLabel, portrait }), {
+  return renderCard(infogramTree({ entry, laneLabel, portrait, lockup: LOCKUP }), {
     width: INFOGRAM_W,
     height: INFOGRAM_H,
     fonts: INFOGRAM_FONTS,

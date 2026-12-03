@@ -850,7 +850,10 @@ decompressed from the very woff2 the site serves. Keep them static, and never po
 at `public/fonts/`. The art on a card comes from the same `entryArt()` chain the page uses;
 sharp converts webp to PNG on the way in because satori and resvg cannot read webp.
 The 1080x1350 infogram story cards (`scripts/shared/infogram.mjs`) are deliberately still
-navy: they are a founder-approved poster format, not a share preview of a page.
+navy: they are a founder-approved poster format, not a share preview of a page. Since 2 Dec 2026
+their header draws the horizontal ON-DARK lockup (cream and yellow) from the committed master,
+through `lockupOnDark()` in `card-brand.mjs`, in place of the old typed "THE ARCHV." (founder:
+"i dont want to see the old logo anymore on the app"; the app's reader shows these cards).
 
 Legacy day pages keep `/og.jpg` — they
 are noindex and not worth the render time. Article pages also carry a share row
@@ -1153,7 +1156,8 @@ legends wall and the long reads, re-arted the share cards to match, and swept th
 hard-coded navy out of the generators. What it did NOT do, and what a later pass should pick
 up: the ARCHV badge set is three clubs, which is why a card about Newcastle United gets no
 mark. The infogram story cards are still navy, and that is deliberate rather than outstanding
-(a founder-approved poster format, not a share preview of a page). **The crest is DONE as of
+(a founder-approved poster format, not a share preview of a page); their header has carried the
+on-dark horizontal lockup since 2 Dec 2026. **The crest is DONE as of
 2026-08-09 — see the crest section below.**
 
 ## The identity of 29 November 2026 (supersedes the crest below)
@@ -1180,9 +1184,16 @@ Never redraw the mark in this repo; make a missing size or colourway in the kit 
 - Share cards: `wordmark()` in `card-brand.mjs` returns the horizontal lockup as a PNG data URI
   (master read in `scripts/shared/brand-lockup.mjs`, so the satori guard test still holds).
   `public/og.jpg` is the kit's link-preview image, converted by `npm run og` (`make-og.mjs`).
-- Not changed on purpose: the navy infogram story cards keep their own "THE ARCHV." header type
-  (a founder-approved poster format); their fallback crest is the new on-dark monogram. The
-  `/lab/` landing page's letter-by-letter wordmark animation and its room text are untouched.
+- Infogram story cards (founder, 2 Dec 2026: "i dont want to see the old logo anymore on the
+  app"; this supersedes the 29 Nov note that they kept their own type): the header draws the
+  horizontal ON-DARK lockup, `lockupOnDark(38)` in `card-brand.mjs` rasterising
+  `archv-horizontal-on-dark.svg` (read in `brand-lockup.mjs`) to a PNG data URI that
+  `build-infograms.mjs` passes into `infogramTree()`, so `infogram.mjs` stays free of the render
+  stack and the satori guard test still holds. The lane label stands on the lockup's baseline.
+  The navy poster format itself stays, and the fallback portrait is the on-dark monogram
+  (`crest-badge-ink@512.png`, built from `archv-monogram-on-dark.svg`).
+- Not changed on purpose: the `/lab/` landing page's letter-by-letter wordmark animation and its
+  room text are untouched.
 
 ## The crest, and the one rule about it (2026-08-09; superseded 29 Nov 2026, see above)
 

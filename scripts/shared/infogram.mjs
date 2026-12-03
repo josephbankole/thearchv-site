@@ -11,7 +11,8 @@
    build-feed stays lean — the heavy render stack lives in build-infograms.mjs alone.
 
    The visual language reproduces the three founder-approved mocks in fifa.archv/infogram-mocks/
-   (rendered by render-mocks.mjs): navy field + radial gradient, quiet THE ARCHV wordmark, thin
+   (rendered by render-mocks.mjs): navy field + radial gradient, the on-dark horizontal lockup
+   (identity of 29 Nov 2026, replacing the mocks' typed THE ARCHV wordmark on 2 Dec 2026), thin
    gold rules, a Fraunces headline, a mono facts row, thearchv.ca footer. This is the "clean
    branded story card" variant of P1's approved template set: it composes ONLY the entry's own
    verified fields (headline, dek, status, date, lane) — no generative image model, no invented
@@ -101,36 +102,45 @@ function metaRow(label, value) {
 }
 
 // The satori JSX-object tree for one story card. Pure: given an entry + lane, returns the tree;
-// the caller renders it to SVG→PNG. Reproduces the mock chrome (wordmark + kicker header, gold
+// the caller renders it to SVG→PNG. Reproduces the mock chrome (lockup + kicker header, gold
 // rules, Fraunces hero headline, mono facts row, thearchv.ca footer).
-export function infogramTree({ entry, laneLabel, portrait }) {
+export function infogramTree({ entry, laneLabel, portrait, lockup }) {
   const eyebrow = `${entry.day} · ${longDate(entry.date)}`.toUpperCase();
 
+  // The header carries the identity of 29 Nov 2026: the horizontal ON-DARK lockup (cream type,
+  // yellow bar and THE), drawn from the committed master, never as live type (founder, 2 Dec 2026:
+  // "i dont want to see the old logo anymore on the app"; the app's reader shows these cards). It
+  // replaced the typed "THE ARCHV." wordmark. The caller (build-infograms.mjs) rasterises the
+  // master through lockupOnDark() in card-brand.mjs and passes { src, width, height, baseline } in,
+  // because this module stays free of the render stack. Rows are bottom-aligned and the lane label
+  // is lifted by the lockup's baseline offset, so the label stands on the same line as ARCHV.
+  // No lockup passed means no mark at all, never the old type.
+  const LABEL_SIZE = 22;
+  const labelDescent = Math.round(LABEL_SIZE * 0.135); // Inter Tight baseline above a lineHeight:1 box's bottom
+  const lockupEl = lockup
+    ? {
+        type: "img",
+        props: {
+          src: lockup.src,
+          width: lockup.width,
+          height: lockup.height,
+          style: { display: "flex", width: lockup.width, height: lockup.height },
+        },
+      }
+    : el({ display: "flex" }, []);
   const header = el(
-    { display: "flex", alignItems: "baseline", justifyContent: "space-between", marginBottom: 8 },
+    { display: "flex", alignItems: "flex-end", justifyContent: "space-between", marginBottom: 8 },
     [
-      el({ display: "flex", alignItems: "baseline" }, [
-        el(
-          {
-            color: "rgba(242,234,211,.62)",
-            fontFamily: "Inter Tight",
-            fontWeight: 600,
-            fontSize: 22,
-            letterSpacing: 5,
-            marginRight: 10,
-          },
-          "THE"
-        ),
-        el({ color: INFOGRAM_CREAM, fontFamily: "Fraunces", fontWeight: 600, fontSize: 30 }, "ARCHV"),
-        el({ color: INFOGRAM_GOLD, fontFamily: "Fraunces", fontWeight: 600, fontSize: 30 }, "."),
-      ]),
+      lockupEl,
       el(
         {
           color: INFOGRAM_GOLD,
           fontFamily: "Inter Tight",
           fontWeight: 600,
-          fontSize: 22,
+          fontSize: LABEL_SIZE,
+          lineHeight: 1,
           letterSpacing: 3.5,
+          marginBottom: lockup ? Math.max(0, Math.round(lockup.baseline - labelDescent)) : 0,
         },
         String(laneLabel).toUpperCase()
       ),
@@ -141,7 +151,8 @@ export function infogramTree({ entry, laneLabel, portrait }) {
   // between equal spacers — the same hero-centred balance the mocks use for their big number,
   // so a card with no hero figure reads as deliberate composition rather than top-loaded text.
   // Mandatory portrait (founder call 2026-07-21). Every card carries a face: the entry's own
-  // illustrated headshot when the desk attached one, otherwise our OWN crest. Never a photo,
+  // illustrated headshot when the desk attached one, otherwise our OWN monogram (the on-dark
+  // bar-and-A of 29 Nov 2026, via crest-badge-ink@512.png). Never a photo,
   // never a club mark - the same imagery rule the iOS app follows. The caller prepares the data
   // URI (satori cannot read webp, and this module stays pure so build-feed can import it without
   // pulling in sharp).

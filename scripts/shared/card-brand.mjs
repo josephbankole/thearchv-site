@@ -28,7 +28,13 @@ import { fileURLToPath } from "node:url";
 import satori from "satori";
 import { Resvg } from "@resvg/resvg-js";
 import sharp from "sharp";
-import { LOCKUP_MARKUP, LOCKUP_RATIO } from "./brand-lockup.mjs";
+import {
+  LOCKUP_MARKUP,
+  LOCKUP_RATIO,
+  LOCKUP_ON_DARK_MARKUP,
+  LOCKUP_ON_DARK_RATIO,
+  LOCKUP_BASELINE_FROM_BOTTOM,
+} from "./brand-lockup.mjs";
 
 const FONTS_DIR = join(dirname(fileURLToPath(import.meta.url)), "..", "fonts");
 
@@ -80,6 +86,23 @@ export function wordmark(size = 34) {
     lockupPng.set(height, `data:image/png;base64,${Buffer.from(png).toString("base64")}`);
   }
   return { type: "img", props: { src: lockupPng.get(height), width, height, style: { display: "flex", width, height } } };
+}
+
+/** The on-dark horizontal lockup (cream and yellow) for the navy infogram story cards, as a PNG
+    data URI plus its drawn size at `height` px, and `baseline`: how far the ARCHV baseline sits
+    above the image's bottom edge, in px, so the card can line live type up with it. Same route as wordmark(): resvg rasterises the
+    committed master at 3x and the PNG rides into satori, never the SVG itself. Returned as data
+    rather than a satori node because scripts/shared/infogram.mjs builds the tree and must stay
+    free of the render stack (build-feed imports it); build-infograms.mjs passes this in. */
+const onDarkPng = new Map();
+export function lockupOnDark(height = 38) {
+  const h = Math.round(height);
+  const width = Math.round(h * LOCKUP_ON_DARK_RATIO);
+  if (!onDarkPng.has(h)) {
+    const png = new Resvg(LOCKUP_ON_DARK_MARKUP, { fitTo: { mode: "height", value: h * 3 } }).render().asPng();
+    onDarkPng.set(h, `data:image/png;base64,${Buffer.from(png).toString("base64")}`);
+  }
+  return { src: onDarkPng.get(h), width, height: h, baseline: h * LOCKUP_BASELINE_FROM_BOTTOM };
 }
 
 /* ---------- the render pipeline ----------

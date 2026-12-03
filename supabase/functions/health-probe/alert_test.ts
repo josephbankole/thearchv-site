@@ -101,3 +101,14 @@ Deno.test("the dead-man ping fails only when an alert went unheard", () => {
   assertEquals(pingUrl(base, { alerted: [], mailFailed: ["site"], fallback: "failed" }), "https://hc-ping.example/abc/fail");
   assertEquals(pingUrl(base, { alerted: [], mailFailed: ["site"], fallback: "not-configured" }), "https://hc-ping.example/abc/fail");
 });
+
+Deno.test("a quiet failure never emails and never takes a slot (3 Dec 2026)", async () => {
+  const { deps, slots, mails } = fakeDeps({});
+  const out = await dispatchAlerts(
+    [{ check: "jb-news", detail: "late", quiet: true }, fail("site")],
+    NOW, deps, SIX_H,
+  );
+  assertEquals(mails, ["ARCHV health: site failing"]);
+  assertEquals(out.alerted, ["site"]);
+  assertEquals(Object.keys(slots), ["site"]);
+});

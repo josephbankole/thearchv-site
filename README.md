@@ -72,15 +72,17 @@ verified entries under the one trusted, named source rule (canon D-2026-10-23a).
 - `src/data/transferDays.ts` — Transfer Desk daily wrap-ups
 - `src/data/worldCupDays.ts` — World Cup daily wrap-ups (`DayEntry` shape; set `status: 'verified'` once filled)
 
-## Commerce — Etsy prints (Printful)
+## Commerce — shop.thearchv.ca (Printful)
 
 Since 25 Nov 2026 the homepage's last section shows four products from the seasonal range on our
 Shopify store, https://shop.thearchv.ca (fulfilled by Printful), from `scripts/data/seasonal-tiles.json`.
 `/posters/` shows the posters still on sale: the four skyline final posters, linked to their
 shop.thearchv.ca product pages. Fourteen Etsy listings were deactivated that day, the five
 Manchester United Women Etsy listings were already unavailable, and nothing links any of them.
-`src/data/posters.ts` lists the same four for the app's poster feed, `/feed/posters.json`. No fake
-links ship.
+`src/data/posters.ts` lists the same four for the app's poster feed, `/feed/posters.json`. Since
+3 Dec 2026 (founder: "Remove Etsy") shop.thearchv.ca is the only shop: no built page and no feed
+links Etsy, which `scripts/check-no-etsy.mjs` checks at the end of `npm run build`, once every
+page is written. No fake links ship.
 
 ## Player headshots — brand illustrations only
 
@@ -101,8 +103,9 @@ the partnerships section.
 ## Asset / IP decisions baked in
 
 - **Manchester United posters only.** The `/finals/` pages are history pages with no poster image,
-  and nothing on the site links to the World Cup finals bundle on Etsy. `scripts/build-content.mjs`
-  renders a figure only when a page sets `posterImage`, and it has no default Etsy link to fall back on.
+  and nothing on the site links Etsy. `scripts/build-content.mjs` renders a figure only when a page
+  sets `posterImage`, with no default shop link; a `posterShop` link renders only when it is a
+  shop.thearchv.ca product page.
 - **No player likenesses on the site.** The third-party player renders are not ours to publish.
   The Transfer Desk is a typographic treatment instead. Keep any future player art editorial,
   never beside the partnerships section.

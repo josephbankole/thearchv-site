@@ -218,8 +218,8 @@ function render(p, allPages) {
   if (!related.length) related = allPages.filter((x) => x.slug !== p.slug);
   related = related.slice(0, 6);
   // No finals page sets posterImage since 2026-10-12 (the site carries only the Manchester United
-  // posters). The caption deliberately has no default Etsy link: the old fallback pointed at the
-  // World Cup finals bundle (listing 4517536632), which holds pre-redesign art and must not return.
+  // posters). The caption deliberately has no default shop link: the old fallback pointed at the
+  // World Cup finals bundle (listing 4517536632), which held pre-redesign art and must not return.
   const fig = p.posterImage ? `
         <figure class="article__fig">
           <img src="${escAttr(p.posterImage)}" alt="${escAttr(p.posterAlt || p.title)}" width="1080" height="1350" loading="eager" />
@@ -230,10 +230,13 @@ function render(p, allPages) {
           <p class="qa-label">Quick answer</p>
           <p>${inline(p.quickAnswer)}</p>
         </div>` : "";
-  const shop = p.posterEtsy ? `
+  // A page may link its poster's product page with `posterShop`. Only a product page on our own
+  // shop renders (founder, 3 Dec 2026: "Remove Etsy"), in the same window like every Shop link.
+  const posterShop = typeof p.posterShop === "string" && /^https:\/\/shop\.thearchv\.ca\/products\/[a-z0-9-]+$/.test(p.posterShop) ? p.posterShop : "";
+  const shop = posterShop ? `
         <div class="shopcta">
           <p>Own the ${esc(p.eyebrow || p.title)} print.</p>
-          <a class="btn btn--gold" href="${escAttr(p.posterEtsy)}" target="_blank" rel="noopener noreferrer">Buy the poster</a>
+          <a class="btn btn--gold" href="${escAttr(posterShop)}" data-shop>Buy the poster</a>
         </div>` : "";
   const rel = related.length ? `
         <nav class="related" aria-label="${escAttr(meta.more)}">

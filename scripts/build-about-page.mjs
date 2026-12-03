@@ -328,7 +328,7 @@ const html = `${documentShell({
         question pages on the NFL, Formula 1, tennis, golf and basketball, the long reads, a glossary,
         and an archive of 18 finals, ten of them World Cup finals from Mexico 1970 to MetLife 2026.</p>
         <p>Everything reads free on the web. The same stories reach the iPhone app, which has no
-        paywall and no in-app purchases. Its Buy Here buttons open our shop at shop.thearchv.ca, or our Etsy shop on older versions of the app.</p>
+        paywall and no in-app purchases. Its Buy Here buttons open our shop at shop.thearchv.ca.</p>
       </section>
 
       <section class="about__section">
@@ -380,7 +380,7 @@ const html = `${documentShell({
 
         <h3 id="funding">Who pays for it</h3>
         <p>The only money The ARCHV takes comes from what it sells through its shop at
-        shop.thearchv.ca and its Etsy shop, and from paid subscriptions to the Dispatch newsletter,
+        shop.thearchv.ca, and from paid subscriptions to the Dispatch newsletter,
         which is paused. No club, league or
         betting company pays for anything here.</p>
       </section>
@@ -504,7 +504,7 @@ const html = `${documentShell({
           leave it, with the page address and the page that sent you.</li>
           <li><strong>On the front page.</strong> How far down you scroll (25, 50, 75 and 100
           per cent), which sections come into view, and clicks on links to the App Store, our
-          shop, our Etsy shop, Instagram and our long reads. A long read click records the link's
+          shop, Instagram and our long reads. A long read click records the link's
           address and its text.</li>
           <li><strong>On story pages.</strong> A tap on the share, post to X or copy link
           buttons, with the story's address.</li>

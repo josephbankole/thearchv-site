@@ -265,17 +265,13 @@ console.log(
    and committed by the daily desk job; this is hand-curated shop merch, a different lifecycle).
    Deliberately NOT folded into the `feeds` loop above so the existing feed files and
    index.json manifest/buildHash stay byte-identical to before this feed existed. */
-// The storefront's shopUrl (the app's Buy Here) is our own shop since 2026-11-25, and so is every
-// storefront item. Checked against both app builds that day (Models.swift / AppConfig.swift at
+// Every purchase link in every feed is our own shop, https://shop.thearchv.ca (founder, 3 Dec 2026:
+// "Remove Etsy"). Checked against both app builds on 2026-11-25 (Models.swift / AppConfig.swift at
 // v1.6.2 and at v1.6.3): StorefrontFeed decodes shopUrl as a plain URL in both, so any https URL
-// decodes. 1.6.3 trusts etsy.com and shop.thearchv.ca. 1.6.2 trusts etsy.com only: its Buy Here
-// falls back to the built-in Etsy shop link (ArchiveView.shopURL) and its storefront drops every
-// item whose link is off Etsy, so the shelf is simply not drawn there. Nothing crashes either way.
+// decodes. 1.6.3 trusts shop.thearchv.ca purchase links. 1.6.2 trusts etsy.com only: its Buy Here
+// falls back to its own built-in link and its storefront drops every item whose link is off Etsy,
+// so the shelf is simply not drawn there. Nothing crashes either way.
 const STOREFRONT_SHOP_URL = "https://shop.thearchv.ca";
-// home-covers.json keeps the Etsy shop as its shopUrl on purpose: both app builds label that link
-// "All prints in the Etsy shop" (home.covers.shop), so pointing it at shop.thearchv.ca would put
-// the wrong name on it. Move it with the app build that renames the label.
-const ETSY_SHOP_URL = "https://thearchvca.etsy.com";
 const storefrontItemsRaw = JSON.parse(
   readFileSync(join(ROOT, "scripts", "storefront-items.json"), "utf8")
 );
@@ -322,9 +318,10 @@ console.log(`[build-feed] storefront feed → ${OUT}/storefront.json (${storefro
    field src/render/home.ts renders the homepage's four from, so the site and the app rotate
    together from one edit and a deploy, with no app build; the feed's title and lede are that
    file's too. Outside the `feeds` loop, like storefront, so index.json and its buildHash do not
-   move. `url` is the product page on https://shop.thearchv.ca. 1.6.3 opens it; 1.6.2 trusts Etsy
-   links only, so its trust filter drops all four and Home draws no covers section at all (no crash,
-   no empty shelf). width and height are read from each webp's own header: a home tile that is not
+   move. `url` is the product page on https://shop.thearchv.ca, and so is `shopUrl` since 3 Dec 2026.
+   1.6.3 opens them, though it still draws its own built-in label on the shopUrl link until the next
+   app build renames it; 1.6.2's trust filter drops all four items and Home draws no covers section
+   at all (no crash, no empty shelf). width and height are read from each webp's own header: a home tile that is not
    900x675 fails the build, and one whose image is missing under public/ is skipped with a log line. */
 const HOME_COVERS_SCHEMA = "archv-home-covers/1";
 const HOME_COVERS_MAX = 4;
@@ -374,7 +371,7 @@ for (const t of seasonal.tiles.filter((t) => Number.isInteger(t.home)).sort((a, 
 const homeCovers = {
   schema: HOME_COVERS_SCHEMA,
   lastUpdated,
-  shopUrl: ETSY_SHOP_URL,
+  shopUrl: STOREFRONT_SHOP_URL,
   title: seasonal.title,
   lede: seasonal.lede,
   items: homeCoverItems,

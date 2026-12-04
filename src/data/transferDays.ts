@@ -16,6 +16,7 @@ export const transferDays: DayEntry[] = [
     image: "/heads/hd/bruno-fernandes.webp",
     imageAlt: "Bruno Fernandes, illustrated by The ARCHV.",
     seoTitle: "Bruno Fernandes contract: talks stall on wages, says Romano",
+    photo: {"src":"/photos/transfer-2026-10-07-bruno-fernandes.webp","square":"/photos/sq/transfer-2026-10-07-bruno-fernandes.webp","alt":"Bruno Fernandes in Manchester United's home shirt during the 4-4 draw with Bournemouth at Old Trafford, December 2025","width":960,"height":1200,"licence":{"name":"CC BY 3.0","url":"https://creativecommons.org/licenses/by/3.0","source":"https://commons.wikimedia.org/wiki/File:Bruno_Fernandes_00-07-14.16.png","attribution":"AFC Bournemouth (YouTube)"}},
   },
   {
     date: "2026-09-16",
@@ -27,6 +28,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-09-16T06:16:46-04:00",
     seoTitle: "JJ Gabriel could join an EU club at 16 on an Irish passport",
     evergreen: "transfer-request",
+    photo: {"src":"/photos/transfer-2026-09-16-old-trafford.webp","square":"/photos/sq/transfer-2026-09-16-old-trafford.webp","alt":"Old Trafford, Manchester United's home ground, seen from the Stretford End","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_2.jpg","attribution":"Joris van Rooden"}},
   },
   {
     date: "2026-09-15",
@@ -38,6 +40,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-09-15T17:30:04-04:00",
     seoTitle: "JJ Gabriel, 15, has asked to leave Manchester United",
     evergreen: "transfer-request",
+    photo: {"src":"/photos/transfer-2026-09-15-old-trafford.webp","square":"/photos/sq/transfer-2026-09-15-old-trafford.webp","alt":"Old Trafford, Manchester United's home ground, seen from the Stretford End","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_2.jpg","attribution":"Joris van Rooden"}},
   },
   {
     date: "2026-09-09",
@@ -49,6 +52,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-09-09T06:33:08-04:00",
     updatedAt: "2026-09-09T07:49:30-04:00",
     corrections: [{"at":"2026-09-09T07:49:30-04:00","kind":"correction","was":"Lewis Hall was still a Manchester United target, on Ben Jacobs' reporting","now":"Hall agreeing a new long-term contract with Newcastle United","source":"Newcastle United; PA","prior":{"headline":"Ben Jacobs stands by the Lewis Hall reporting, and David Ornstein puts a second left-back in front of Manchester United","dek":"The window shut without a left-back and the reporting has not settled. Jacobs expects urgency in January. Ornstein has named Adrien Truffert of AFC Bournemouth at around sixty million.","body":"Manchester United closed the summer window without signing a senior left-back, and two days later the reporting on what happens next is pulling in opposite directions.\n\nBen Jacobs, on The United Stand, was direct about the target United did not sign: \"I stand by my information on Lewis Hall. Despite suggestions he is not a Man Utd target, he is, according to my information.\" Jacobs also expects urgency in January, with a centre-forward and a left-back among the deals United could negotiate early. Carried by Yahoo Sports, with football365 and TeamTalk on the January framing. RUMOUR.\n\nThe counter-reporting is not quiet either. football365 and The Hard Tackle both have United declining to move for a left-back in January and waiting until next summer instead. Newcastle United wanted more than sixty million pounds for Hall in the summer and United did not pay it.\n\nDavid Ornstein has since put a different name in front of the same problem. In an Athletic question and answer he raised Adrien Truffert, the 24-year-old AFC Bournemouth left-back, as \"one that I don't think anyone has really mentioned yet\", at a value he is hearing of around sixty million pounds and with a deal more likely next summer than in January. Carried by CaughtOffside and Yahoo Sports. RUMOUR.\n\nWhat is settled is the summer business itself. Andrey Santos, Youri Tielemans and Carlos Baleba rebuilt the midfield, Karl Darlow arrived free from Leeds United as the backup goalkeeper, and Tynan Thompson, 18, cost eight million pounds from Tottenham Hotspur. Ornstein's reading of why the left-back was not added is that there is no unlimited flow of cash for Michael Carrick to spend. Reported on TNT Sports and carried by football365 and Yahoo Sports."}}],
+    photo: {"src":"/photos/transfer-2026-09-09-lewis-hall.webp","square":"/photos/sq/transfer-2026-09-09-lewis-hall.webp","alt":"Lewis Hall warming up before Newcastle United's match at Fulham in November 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Lewis_Hall_07112026_(2).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-09-08",
@@ -59,6 +63,7 @@ export const transferDays: DayEntry[] = [
     body: "Manchester United open their Champions League league phase against Sabah at Old Trafford on Thursday 10 September at 19:00 UTC, per manutd.com and UEFA. Luke Shaw is still the only recognised left-back at the club.\n\nDavid Ornstein, speaking on TNT Sports and carried by football365 and Yahoo Sports, has given the club's reasoning. There is no \"unlimited flow of cash\" for Michael Carrick to spend, and Manchester United had to work inside a budget. The midfield rebuild took what there was. Ornstein also reports that the criticism inside and around the club has settled on Jason Wilcox, the director of football, who pushed Lewis Hall's name through recruitment meetings and did not land him. CONFIRMED, on Ornstein's reporting.\n\nThe money went to the middle of the pitch. Andrey Santos, Youri Tielemans and Carlos Baleba all arrived to rebuild the midfield, Karl Darlow came free from Leeds United, and Tottenham Hotspur took 8 million pounds for the 18-year-old winger Tynan Thompson. Five arrivals: three midfielders, a goalkeeper and a winger. No senior left-back.\n\nThe Lewis Hall move did not happen because Newcastle United did not want it to. They held firm and the reported asking price was above 60 million pounds, per football365 and SI.com, which is the figure that stopped it rather than any change of mind at Old Trafford.\n\nThe January position is what has changed since the 2 September entry on this desk. The reporting since the window closed, from football365, TeamTalk and Football Insider, says Manchester United do not intend to sign a left-back in January and that no January deal is expected; the interest in Hall is parked rather than abandoned, and Wilcox's recruitment staff are said to be assessing Joaquin Seys of Club Brugge, David Raum of RB Leipzig and Myles Lewis-Skelly of Arsenal instead. REPORTED, and this desk labels it tier-two: these are aggregator outlets rather than a named tier-one correspondent, and none of the three names has been confirmed by the club or by Ornstein, Fabrizio Romano or Ben Jacobs. Treat the shortlist as unsettled.\n\nManchester United were drawn against Bayern Munich, Atletico Madrid, Roma, Sporting CP, RB Leipzig, Villarreal, Sabah and Como when the league phase was made up in Monaco on 27 August, per UEFA and Sky Sports. Eight opponents, four at home and four away, and one recognised left-back to cover them, with the winter window now reported as no help. Manchester United drew 2-2 at Everton in Premier League matchweek 3 on Sunday 6 September.\n\nSources: manutd.com and UEFA.com (Manchester United v Sabah, Thursday 10 September 2026, 19:00 UTC, Old Trafford; the eight league-phase opponents); Sky Sports fixture listing 577612 and Goal.com preview (the same fixture and the Everton result); David Ornstein on TNT Sports, carried by football365 and Yahoo Sports (the \"unlimited flow of cash\" quote, the budget constraint, the criticism of Jason Wilcox, and the summer incomings); football365 and SI.com (Newcastle United holding firm on Lewis Hall above 60 million pounds); football365, TeamTalk and Football Insider (no January left-back deal expected, the Hall interest parked, and the Seys, Raum and Lewis-Skelly assessment); UEFA and Sky Sports, 27 August 2026 (the Monaco draw).",
     status: "verified",
     publishedAt: "2026-09-08T19:45:57-04:00",
+    photo: {"src":"/photos/transfer-2026-09-08-luke-shaw.webp","square":"/photos/sq/transfer-2026-09-08-luke-shaw.webp","alt":"Luke Shaw on the ball for Manchester United at Old Trafford in 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Luke_Shaw,_2026.jpg","attribution":"Bennyglo"}},
   },
   {
     date: "2026-09-04",
@@ -68,6 +73,7 @@ export const transferDays: DayEntry[] = [
     body: "Manchester United have registered 25 players on their UEFA Champions League List A for the 2026/27 league phase, and neither Kobbie Mainoo nor Leny Yoro is among them. UEFA's own Manchester United squad page carries the 25 names, and the same 25 were printed by the Manchester Evening News (Ross Jackson, 4 September 2026) and by 101 Great Goals (Cian Cheesbrough, 4 September 2026).\n\nNeither player has been dropped from the squad. Both were born after 1 January 2005, and the Manchester Evening News sets out the rule that applies to them: a player born on or after that date who has been eligible at the club for two consecutive years since turning 15 is added to List B automatically, without a submission. 101 Great Goals records that List B carries no limit on the number of players and can be added to through the season. Both Kobbie Mainoo and Leny Yoro are therefore available for the league phase.\n\nThe registered 25, per UEFA and the Manchester Evening News. Goalkeepers: Senne Lammens, Karl Darlow, Tom Heaton and Dermot Mee. Defence: Diogo Dalot, Noussair Mazraoui, Matthijs de Ligt, Harry Maguire, Lisandro Martinez, Patrick Dorgu, Luke Shaw and Ayden Heaven. Midfield: Bruno Fernandes, Mason Mount, Manuel Ugarte, Andrey Santos, Youri Tielemans and Carlos Baleba. Forwards: Marcus Rashford, Matheus Cunha, Joshua Zirkzee, Amad, Bryan Mbeumo, Benjamin Sesko and Tynan Thompson.\n\nAll three of the summer's midfield signings are on the list. Sky Sports printed Andrey Santos at 50 million pounds and Youri Tielemans at 35 million pounds on 15 July 2026. Al Jazeera printed Carlos Baleba at 70 million pounds on 25 August 2026, the same day ESPN reported the deal at 65 million pounds plus 5 million in add-ons; the highest figure a named source printed leads here.\n\nThe league phase begins on 8 to 10 September, per Sky Sports (27 August 2026) and UEFA. The draw was made in Monaco on Thursday 27 August, with Manchester United drawn from Pot 2 alongside Aston Villa, and Arsenal, Liverpool and Manchester City in Pot 1. Each club plays eight opponents, four at home and four away.\n\nBefore any of that, Everton host Manchester United at 14:00 on Sunday 6 September in Premier League matchweek 3.",
     status: "verified",
     publishedAt: "2026-09-04T07:09:47-04:00",
+    photo: {"src":"/photos/transfer-2026-09-04-old-trafford.webp","square":"/photos/sq/transfer-2026-09-04-old-trafford.webp","alt":"Old Trafford, Manchester United's home ground, seen from the Stretford End","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_2.jpg","attribution":"Joris van Rooden"}},
   },
   {
     date: "2026-09-02",
@@ -77,6 +83,7 @@ export const transferDays: DayEntry[] = [
     body: "Manchester United signed three midfielders this summer and filled neither of the two positions Michael Carrick was asked about all window. The English transfer window closed at 23:00 BST on Tuesday 1 September. The one that decides the autumn closes tonight.\n\nUEFA's Regulations of the UEFA Champions League 2026/27 set the List A deadline at 23:59 CET on 2 September 2026, covering every match from the first in the league phase up to and including the final. Twenty-five players maximum. At least two goalkeepers. Eight locally trained, of whom no more than four may be association-trained rather than club-trained. A player signed after 1 September is ineligible for the whole league phase, so tonight's sheet is the squad until the winter window opens.\n\nThe three arrivals are all registerable and all midfielders. Carlos Baleba came from Brighton and Hove Albion for 65 million pounds guaranteed plus 5 million in add-ons on a five-year deal, per Sky Sports News on 25 August and ESPN. Andrey Santos came from Chelsea in July for a fee ESPN put in the region of 48 million pounds plus a further 2 million. Youri Tielemans came from Aston Villa for 35 million, the figure that triggered a release clause in his contract. The Manchester Evening News, in Jack Flintham's 2 September piece, puts the whole summer outlay at 152 million pounds and notes that Cristian Orozco arrived for an undisclosed fee with compensation still owed to Swansea City for goalkeeper Kit Margetson.\n\nNeither of the two stated priorities landed. Ben Jacobs reported on 1 September that Manchester United enquired about Manchester City's Rayan Ait-Nouri after a third party offered him, and that talks ended because City would only move him with an obligation to buy attached. Jacobs also reported advanced talks for Leicester City's Louis Page, around 15 million pounds, collapsing. Both stand as REPORTED on a single named reporter.\n\nThe forward line is where the window doubles back on itself. Joshua Zirkzee, Marcus Rashford and Manuel Ugarte all stayed. Fabrizio Romano reported on 30 August that Zirkzee himself turned down Fiorentina's 5 million euro loan carrying a 30 million euro option, and on 1 September that Manchester United rejected an Everton loan on deadline day; Laurie Whitwell of The Athletic gave the club's stated reason as not enough time to source a replacement. Samuel Luckhurst, now at The Sun, wrote on 1 September that the failure to move Rashford or Zirkzee has effectively blocked a new forward coming in. That is one named correspondent drawing a causal line, not a club statement.\n\nFor scale, the Manchester Evening News has newly promoted Ipswich Town spending 171 million pounds against Manchester United's 152 million. Ipswich Town then lost 5-2 at Old Trafford on 30 August, which is either a rebuttal or beside the point depending on which half of the season is being argued about.\n\nManchester United are tenth after two matches, beaten 2-0 at Hull City on 22 August and 5-2 winners over Ipswich Town on 30 August. Everton away on Sunday 6 September, then Sabah of Baku at Old Trafford on Thursday 10 September for matchday one of the league phase, then Manchester City at home on Sunday 13 September. The list goes in tonight and nothing arrives after it.\n\nSources: UEFA, Regulations of the UEFA Champions League 2026/27, Article 31 (the 23:59 CET 2 September List A deadline and the squad composition rules); Sky Sports News, 25 August 2026, and ESPN (Carlos Baleba, 65 million plus 5 million, five years); ESPN, 13 July 2026 (Andrey Santos, in the region of 48 million plus 2 million); Sky Sports and ESPN (Youri Tielemans, 35 million release clause); Manchester Evening News, Jack Flintham, 2 September 2026 (the 152 million total, the Orozco and Margetson caveats, the Ipswich Town comparison); Ben Jacobs, GiveMeSport, 1 September 2026 (Rayan Ait-Nouri and Louis Page); Fabrizio Romano, 30 August and 1 September 2026 (the Fiorentina structure, the Everton rejection); Laurie Whitwell, The Athletic, 1 September 2026 (the club's stated reason); Samuel Luckhurst, The Sun, 1 September 2026 (the blocked forward); Sky Sports, 23 August 2026, and NBC Sports, 22 August 2026 (Hull City 2 Manchester United 0); ESPN and NBC Sports (Manchester United 5 Ipswich Town 2); ESPN standings and Goal.com, 21 August 2026 (league position and September fixture dates).",
     status: "verified",
     publishedAt: "2026-09-02T06:40:39-04:00",
+    photo: {"src":"/photos/transfer-2026-09-02-michael-carrick.webp","square":"/photos/sq/transfer-2026-09-02-michael-carrick.webp","alt":"Michael Carrick after Middlesbrough's match at Millwall in April 2025","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Michael_Carrick_12042025_(5).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-09-01",
@@ -87,6 +94,7 @@ export const transferDays: DayEntry[] = [
     body: "The Premier League summer window closes at 23:00 BST on Tuesday 1 September, per the Premier League's own deadline-day page of 30 August 2026, which also sets out the two-hour grace period for a club that files a deal sheet before the deadline. Serie A closes at 19:00 BST, per ESPN. Manchester United can still be selling at 22:00 tonight. Juventus will have stopped buying three hours earlier. REPORTED, per Gianluca Di Marzio of Sky Sport Italia on 31 August 2026: Juventus have made an official offer of roughly a 2.5m euro loan fee with a 30m euro buy option, against a Manchester United valuation of 35m euros for the combined package. The move is conditional on Juventus first moving Jonathan David to Atletico Madrid. REPORTED, per Fabrizio Romano on 31 August 2026: Fiorentina had offered a 5m euro loan fee and the same 30m euro buy option, which adds up to the 35m euros Manchester United are asking, and Zirkzee turned it down. Simon Stone of the BBC then reported that move dead, with Fiorentina going to Beto instead. Manchester United signed Zirkzee from Bologna in July 2024, paying above his 40m euro release clause to spread the payments across three years, per ESPN and Sky Sports, on a contract to 2029 with an option for a further twelve months. One outgoing has been confirmed and announced by the club: Toby Collyer to West Bromwich Albion permanently, an initial 3m pounds rising to 7.6m with a 40 per cent sell-on clause.",
     status: "verified",
     publishedAt: "2026-09-01T06:22:18-04:00",
+    photo: {"src":"/photos/transfer-2026-09-01-old-trafford.webp","square":"/photos/sq/transfer-2026-09-01-old-trafford.webp","alt":"Old Trafford, Manchester United's home ground, seen from the Stretford End","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_2.jpg","attribution":"Joris van Rooden"}},
   },
   {
     date: "2026-08-31",
@@ -97,6 +105,7 @@ export const transferDays: DayEntry[] = [
     body: "Manchester United had a route out for Joshua Zirkzee and the player closed it. Fabrizio Romano reported on Monday 31 August that Fiorentina sent Manchester United a proposal worth a 5 million euro loan fee plus a 30 million euro buy option, and that Zirkzee turned the move down. REPORTED, one named reporter, and neither club has put anything on the record.\n\nWhat followed is the part that keeps the file open. Romano says Juventus contacted Manchester United on Sunday night about the same player, and that their interest depends on Jonathan David leaving Turin first. That makes a Zirkzee exit conditional on a transfer at another club in another country, with a day of the window left. Fiorentina, meanwhile, have moved on: Sky Sports reported Everton's Beto travelling to Tuscany for a medical.\n\nOne piece of business did finish. Manchester United confirmed on Saturday that Toby Collyer has joined West Bromwich Albion permanently. The fee starts at 3 million pounds and rises to 7.6 million with add-ons tied to promotion, European qualification and England recognition, and Manchester United keep a 40 per cent sell-on clause and a buy-back option. That is the highest figure a named source has printed and it is the one this desk leads on.\n\nThe left-back file has not moved since Sunday. Manchester United enquired about Ian Maatsen of Aston Villa, carried independently by Pete O'Rourke on 29 August and by Sky Sports News reporter Danyal Khan on 30 August, and Villa's answer is a new contract rather than a price. Lewis Hall, Alejandro Balde, David Raum and Jorge Salinas have all been discussed at some point this summer and none of them has become a signing. Luke Shaw is still the only natural left-back at the club.\n\nThe deadline is fixed. The Premier League window closes at 11pm on Tuesday 1 September, with a two-hour grace period for clubs that lodge a deal sheet in time, a return to the later close after two summers of 7pm deadlines. Manchester United beat Ipswich Town 5-2 on Sunday with a Bruno Fernandes hat-trick, which changes the mood and not the squad list.\n\nSources: Fabrizio Romano, 31 August 2026, on X and via Yardbarker and Sports Mole (the Fiorentina proposal and its terms, Zirkzee's refusal, the Juventus approach and the Jonathan David condition); Ben Knapton, Sports Mole, 31 August 2026 (the Collyer confirmation and the 7.6 million pound ceiling); the Manchester United club announcement, 30 August 2026, via The Peoples Person (the permanent move, the 3 million pound initial fee, the 40 per cent sell-on and the buy-back); Sky Sports, 31 August 2026 (Fiorentina turning to Beto); Pete O'Rourke, 29 August 2026, via Football365 and Roundtable, and Danyal Khan, Sky Sports News, 30 August 2026, via TeamTalk (the Maatsen enquiry and Aston Villa's response); Callum Foy, Roundtable, 30 August 2026 (Hall, Balde, Raum and Salinas, and the empty left-back slot); Sky Sports transfer-window dates, 15 June 2026, and ESPN, 31 August 2026 (the 11pm Tuesday deadline and the two-hour grace period); Sky Sports and NBC Sports, 30 August 2026 (Manchester United 5-2 Ipswich Town).",
     status: "verified",
     publishedAt: "2026-08-31T06:27:22-04:00",
+    photo: {"src":"/photos/transfer-2026-08-31-old-trafford.webp","square":"/photos/sq/transfer-2026-08-31-old-trafford.webp","alt":"Old Trafford, Manchester United's home ground, seen from the Stretford End","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_2.jpg","attribution":"Joris van Rooden"}},
   },
   {
     date: "2026-08-30",
@@ -106,6 +115,7 @@ export const transferDays: DayEntry[] = [
     body: "Manchester United asked Aston Villa about Ian Maatsen, and the answer coming back is a contract offer aimed at keeping him. Sky Sports News reporter Danyal Khan reported on Sunday morning that United explored the left-back's availability, that Villa do not intend to sell, and that new terms are set to be presented soon. The enquiry itself stands on two independent reporters: Pete O'Rourke carried it on Friday 29 August, Khan on Sunday.\n\nMaatsen is 24, a Netherlands international, and signed to 2030 after his 37.5 million pound move from Chelsea in the summer of 2024. That contract is the whole negotiation. A club holding a 24-year-old on a deal with four years left, and offering him improved terms anyway, is a club setting the price rather than taking one. No fee has been printed by a named reporter, and this desk does not invent one.\n\nThe rest of the left-back board reads like a list of doors already shut. Lewis Hall was the first choice, and Newcastle United would not sell, with the pursuit parked until next summer per David Ornstein's reporting. Alejandro Balde told Barcelona he wants to stay and fight for his place, per Fabrizio Romano on 26 August. Ben Jacobs reported the same day that three names had been offered to the club: Jorge Salinas, David Raum and Myles Lewis-Skelly. Romano's Saturday line was that the club want a cheaper, experienced option rather than a premium deal, which sits awkwardly against a market where the sellable names keep declining to be sold.\n\nThe football arrives before any resolution. Manchester United host Ipswich Town at Old Trafford at 16:30 BST today, winless after the 2-0 defeat at Hull City, and the window closes on Tuesday 1 September. Whoever the club field at left-back this afternoon, the position's future is still being negotiated somewhere else.\n\nSources: Sky Sports News reporter Danyal Khan, 30 August 2026, via TeamTalk (the enquiry, Villa's refusal, the planned contract offer); Pete O'Rourke, 29 August 2026, via Football365 (the enquiry, Maatsen's 2030 contract and 2024 fee); Fabrizio Romano, 29 August 2026, via Football365 (the cheaper, experienced-option preference), and 26 August 2026 (Balde staying at Barcelona); Ben Jacobs, 26 August 2026, via FootballFanCast (Salinas, Raum and Lewis-Skelly offered); David Ornstein via Yahoo Sports (Lewis Hall unlikely this window, Newcastle United not selling); Goal.com and Al Jazeera previews, 29 August 2026 (kick-off, team news, the Hull City result).",
     status: "verified",
     publishedAt: "2026-08-30T06:19:35-04:00",
+    photo: {"src":"/photos/transfer-2026-08-30-old-trafford.webp","square":"/photos/sq/transfer-2026-08-30-old-trafford.webp","alt":"Old Trafford, Manchester United's home ground, seen from the Stretford End","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_2.jpg","attribution":"Joris van Rooden"}},
   },
   {
     date: "2026-08-29",
@@ -115,6 +125,7 @@ export const transferDays: DayEntry[] = [
     body: "Fabrizio Romano put a rare word on Manchester United's last weekend of the window. \"I can guarantee to you that Manchester United are still looking for a solution at left-back,\" he said on his YouTube channel on Friday 28 August, carried by football365 and Yahoo Sports, adding that he expects a busy final few days and that a short-term signing in the shape of the 2023 Sergio Reguilon loan is one live route. REPORTED, and nothing is agreed with any club.\n\nThe names now on the table came in rather than went out. Ben Jacobs reports that Manchester United have been offered three left-backs: David Raum of RB Leipzig, Jorge Salinas of Racing Santander and Myles Lewis-Skelly of Arsenal, with Raum viewed as the most likely of the three. Raum is 28, the Leipzig captain, a Germany international at the 2026 World Cup, and his contract runs to 2027. FootballTransfers reports a deal could be done for about 34 million pounds.\n\nThe two doors that shut this week stay shut. Alejandro Balde told Barcelona he wants to stay and fight for his place, per Fabrizio Romano and ESPN on 26 August, and Newcastle United's head coach Matthias Jaissle answered the Lewis Hall question on camera on 23 August with \"No chance! No chance!\", carried by Goal and football365.\n\nThe receipt behind the scramble: 148 million pounds up front on midfielders this window, per football365's tally, split across Andrey Santos, Carlos Baleba and Youri Tielemans, with BBC Sport's Simon Stone putting the total summer outlay at 153 million. Baleba, confirmed on 25 August at 65 million plus 5 million in add-ons, is not expected back from his ankle injury until mid-September, per Sky Sports News.\n\nIpswich Town visit Old Trafford on Sunday at 16:30 BST, and the window shuts on Tuesday 1 September. Whoever plays left-back this weekend was already at the club in July.\n\nSources: Fabrizio Romano, 28 August 2026, via football365 and Yahoo Sports (the guarantee quote, the busy finish, the Reguilon-style route); Ben Jacobs, via FootballFanCast and football365, 28 August 2026 (Raum, Salinas and Lewis-Skelly offered, Raum most likely); FootballTransfers (Raum contract to 2027, the 34 million pound figure); Fabrizio Romano and ESPN, 26 August 2026 (Balde staying, as recorded in the 27 August entry); Goal and football365, 23 to 24 August 2026 (the Jaissle exchange); football365 (the 148 million pound midfield tally); Simon Stone, BBC Sport, 21 August 2026 (153 million total); Sky Sports and Sky Sports News, 25 August 2026 (Baleba fee structure, the ankle injury and mid-September return); manutd.com and premierleague.com (Manchester United v Ipswich Town, Sunday 30 August, 16:30 BST).",
     status: "verified",
     publishedAt: "2026-08-29T06:26:01-04:00",
+    photo: {"src":"/photos/transfer-2026-08-29-david-raum.webp","square":"/photos/sq/transfer-2026-08-29-david-raum.webp","alt":"David Raum playing for Germany against Ecuador at the 2026 FIFA World Cup","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:David_Raum_Ecuador_v_Germany_25_June_2026-239.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-08-28",
@@ -125,6 +136,7 @@ export const transferDays: DayEntry[] = [
     body: "Fiorentina have made a formal bid for Joshua Zirkzee. Fabrizio Romano reported the offer on Thursday 27 August: an initial loan carrying a fee around 5 million euros with a buy option, and talks with the player's camp described as advanced. Yahoo Sports carried the same story with the structure as a loan to the end of the season, an agreement not yet close, and optimism on both sides that it lands before the window closes on Tuesday 1 September.\n\nThe context on Fiorentina's end is Moise Kean. Como are pushing to sign him, and Zirkzee is the replacement Fiorentina want leading their line if he goes. So one striker deal in Italy is waiting on another, which is partly why nothing is signed yet.\n\nManchester United paid Bologna 36.5 million pounds for Zirkzee in July 2024 on a five-year contract with an option for a sixth. A 5 million euro loan fee against that outlay reads thin on its own, which is what the buy option is for: the loan is the exit, the option sets the price of it.\n\nRomano also reports that Manchester United will step up their search for a striker if Zirkzee leaves. The one name attached so far sits at rumour tier: TeamTalk links Igor Matanovic of SC Freiburg, who scored 11 Bundesliga goals last season. No named reporter has put a bid on record for anyone.\n\nSunday is the home opener against Ipswich Town at Old Trafford, where Carlos Baleba could make his debut after Tuesday's 65 million pound move from Brighton and Hove Albion was completed. The window shuts two days after that.\n\nSources: Fabrizio Romano, 27 August 2026, via The Peoples Person and utdreport (the formal bid, the loan-plus-option structure, the striker search stepping up); Yahoo Sports, 27 August 2026 (season-long loan shape, agreement not close, deadline optimism, the Kean-to-Como context); The Hard Tackle, 27 August 2026 (Fiorentina advancing talks, Kean context); TeamTalk via football365 and LiveScore, 27 August 2026 (the Matanovic link, rumour tier); Sky Sports, July 2024 (the 36.5 million pound fee and contract length); manutd.com and ESPN, 25 August 2026 (the Baleba completion).",
     status: "verified",
     publishedAt: "2026-08-28T06:21:08-04:00",
+    photo: {"src":"/photos/transfer-2026-08-28-old-trafford.webp","square":"/photos/sq/transfer-2026-08-28-old-trafford.webp","alt":"Old Trafford, Manchester United's home ground, seen from the Stretford End","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_2.jpg","attribution":"Joris van Rooden"}},
   },
   {
     date: "2026-08-27",
@@ -135,6 +147,7 @@ export const transferDays: DayEntry[] = [
     body: "Alejandro Balde has told Barcelona he wants to stay and fight for his place. Fabrizio Romano reported the decision on Wednesday 26 August, adding that only a big proposal from a top European club would change the picture before Deadline Day, and that Manchester United asked about conditions without ever sending a bid.\n\nESPN's reporting from the same day matches. Barcelona will not force the 22-year-old out, and Manchester United's preferred structure was a loan carrying an option to buy rather than an obligation. Balde was left out of Barcelona's squad for Sunday's 5-0 win over Elche, and Hansi Flick said he told the player it was better that he cleared his mind while the speculation ran. The omission had read like a door opening; Balde has now shut it.\n\nThe alternative routes are no better. David Ornstein reports that a Lewis Hall move this window is unlikely, that Newcastle United are not selling, and that Manchester United plan to return for him next summer. Michael Carrick has said the club will stay active to Deadline Day, which is Tuesday 1 September. Staying active and signing somebody are different things, and nobody has printed a name with a medical booked.\n\nWednesday also produced the Carabao Cup third-round draw. Manchester United host Brighton and Hove Albion at Old Trafford in the weeks commencing 7 and 14 September, one day after the clubs completed the 65 million pound Carlos Baleba transfer, so the first reunion arrives inside a month. Elsewhere in the round, Liverpool drew Tottenham Hotspur at Anfield and Ipswich Town host Arsenal.\n\nIpswich Town come to Old Trafford first, in the Premier League on Sunday at 16:30 BST, with Manchester United winless after the 2-0 defeat at Hull City. Whoever starts at left-back on Sunday may be the answer for the rest of the season, whether the club meant it that way or not.\n\nSources: Fabrizio Romano, 26 August 2026, via football365 and The Peoples Person (Balde informing Barcelona he stays, no bid sent, the big-proposal caveat); ESPN, 26 August 2026 (Barcelona not forcing a sale, the loan-with-option preference, the Elche squad omission and Hansi Flick's remarks); David Ornstein via Yahoo Sports (Lewis Hall unlikely this window, Newcastle United not selling); Yahoo Sports and FootballTransfers (Michael Carrick on staying active to the 1 September deadline); ESPN and Yahoo Sports, 26 August 2026 (Carabao Cup third-round draw: Manchester United v Brighton and Hove Albion, Liverpool v Tottenham Hotspur, Ipswich Town v Arsenal, ties in the weeks commencing 7 and 14 September); ESPN match page, 22 August 2026 (Hull City 2 Manchester United 0); premierleague.com fixture amendments (Manchester United v Ipswich Town, Sunday 30 August, 16:30 BST).",
     status: "verified",
     publishedAt: "2026-08-27T06:27:58-04:00",
+    photo: {"src":"/photos/transfer-2026-08-27-camp-nou.webp","square":"/photos/sq/transfer-2026-08-27-camp-nou.webp","alt":"Inside the Camp Nou, FC Barcelona's home stadium, with empty stands and the pitch","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(8).JPG","attribution":"Kolforn"}},
   },
   {
     date: "2026-08-26",
@@ -144,6 +157,7 @@ export const transferDays: DayEntry[] = [
     body: "Manchester United confirmed the signing of Carlos Baleba from Brighton and Hove Albion on Tuesday 25 August. The fee is 65 million pounds plus 5 million in possible add-ons, per the Associated Press, on a five-year contract with an option for a sixth year. \"It is an incredible feeling to join the club of my dreams,\" Baleba said in the announcement, carried by the Associated Press and ESPN. He is the third midfield signing of the window, after Youri Tielemans and Andrey Santos.\n\nWhat remains open is the left-back position, and the live name is Alejandro Balde. Barcelona left him out of their squad for Sunday's 5-0 win over Elche, and Hansi Flick said he told the Spain international it was better that he \"cleared his mind\" amid transfer speculation. ESPN's sources report that Manchester United are monitoring Balde and have held talks with his agent Jorge Mendes, and that Flick wants a face-to-face meeting with the player before any decision on his future. Fabrizio Romano has also reported the Mendes contact.\n\nNo fee is agreed anywhere. Barcelona value Balde at around 30 million pounds and do not want another loan, per football365 and TeamTalk, while Manchester United would prefer a temporary deal. No bid has been reported by any named source, and this desk records the whole file as REPORTED rather than agreed.\n\nThe Lewis Hall route has closed for this window. David Ornstein reports a move now looks unlikely, with Newcastle United holding their player, and football365 reports that Manchester United plan to return for Hall next summer. Ben Jacobs says he stands by his information that Hall is a target.\n\nMichael Carrick has said Manchester United will stay active to deadline day. That is Tuesday 1 September, six days away.\n\nSources: Manchester United's confirmation as reported by the Associated Press via The Washington Post, 25 August 2026 (fee structure, contract length, the Baleba quote); ESPN, 25 August 2026 (confirmation of the signing; the Balde monitoring, the Jorge Mendes talks and the Flick meeting, attributed to ESPN's sources); ESPN and Barcelona's post-match coverage, 23 to 25 August 2026 (Balde left out against Elche, Flick's \"cleared his mind\" line); football365 and TeamTalk, 25 August 2026 (Barcelona's 30 million pound valuation, the no-loan stance, the plan to revisit Lewis Hall next summer); David Ornstein via Yahoo Sports, 25 August 2026 (a Hall move this window unlikely); Ben Jacobs (stands by Hall as a target); Yahoo Sports and FootballTransfers (Carrick on staying active to 1 September).",
     status: "verified",
     publishedAt: "2026-08-26T06:19:47-04:00",
+    photo: {"src":"/photos/transfer-2026-08-26-carlos-baleba.webp","square":"/photos/sq/transfer-2026-08-26-carlos-baleba.webp","alt":"Carlos Baleba of Brighton and Hove Albion before the match at Fulham in January 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Carlos_Baleba_24012026_(2).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-08-25",
@@ -153,6 +167,7 @@ export const transferDays: DayEntry[] = [
     body: "Manchester United released their squad numbers for the 2026-27 season on 22 August, and the most expensive midfielder of their summer is not on the graphic.\n\nCarlos Baleba is 22, a Cameroon international, and he has joined from Brighton and Hove Albion. Fabrizio Romano reported the agreement on 21 August and the exchange of signed documents on 23 August. David Ornstein reported the same package independently: 65m pounds up front plus 5m pounds in add-ons, a total of 70m pounds, with a sell-on clause going back to Brighton and Hove Albion. The contract runs five years, to the summer of 2031, with an option to extend to 2032.\n\nSo the answer to the graphic is a calendar rather than a snub. The squad list went out on the 22nd, the documents were signed on the 23rd, and a player who has not signed cannot be given a number. He had been granted permission to travel for his medical that weekend.\n\nThe number that did move is the 9. Marcus Rashford has it, free since Rasmus Hojlund joined Napoli.\n\nThat shirt has a thin recent record at Old Trafford. The last Manchester United number 9 to win a Premier League Golden Boot was Dimitar Berbatov in 2010-11, with 20 goals, shared with Carlos Tevez, and three hat-tricks along the way. Nobody has done it in the shirt since. Robin van Persie won Manchester United's most recent Golden Boot in 2012-13 wearing 20. Rashford's own best Premier League return is 17, reached in 2022-23 and matching his 2019-20 season.\n\nBaleba is the third midfielder of the window, after Youri Tielemans and Andrey Santos, and he arrives injured. Ankle ligament damage picked up in a Brighton and Hove Albion pre-season friendly against Strasbourg has kept him out, and no return date has been reported.\n\nThe left-back position is still open. David Ornstein now reports a move for Lewis Hall of Newcastle United as unlikely, with Newcastle holding on to the player. Ben Jacobs says he stands by his information that Hall is a target. Alejandro Balde of Barcelona has been reported as the alternative, on single-source reporting attributed to its outlet rather than confirmed. Michael Carrick has said Manchester United will stay active until deadline day, which is 1 September.\n\nSources: Fabrizio Romano via CaughtOffside, 21 and 23 August 2026 (the agreement, the 65m plus 5m structure, the sell-on clause, the exchanged documents); David Ornstein via Yahoo Sports and football365, 19 to 23 August 2026 (the same package independently, the Lewis Hall position); Yahoo Sports and Read Man Utd, 23 August 2026 (the medical, the five-year contract to 2031 with an option to 2032, the ankle ligament injury); FootballTransfers and Last Word on Sports, 22 August 2026 (the published squad numbers, Marcus Rashford at 9, Rasmus Hojlund to Napoli); Sunday Guardian Live (Baleba absent from the squad graphic); the 2010-11 Premier League season record and Novinite (Berbatov's 20 goals and the shared Golden Boot); NBC Sports and Statista (Rashford's 17-goal seasons).",
     status: "verified",
     publishedAt: "2026-08-25T06:20:57-04:00",
+    photo: {"src":"/photos/transfer-2026-08-25-carlos-baleba.webp","square":"/photos/sq/transfer-2026-08-25-carlos-baleba.webp","alt":"Carlos Baleba of Brighton and Hove Albion before the match at Fulham in January 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Carlos_Baleba_24012026_(2).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-08-24",
@@ -162,6 +177,7 @@ export const transferDays: DayEntry[] = [
     body: "Manchester United went into this window looking for a left-back to compete with Luke Shaw, per Sky Sports and ESPN. They have not signed one, and on Sunday the most direct route closed in public.\n\nAsked by Peter Schmeichel whether Lewis Hall could join Manchester United, Newcastle United's head coach Matthias Jaissle answered twice. \"No chance! No chance!\" The exchange came after Newcastle United's 2-2 draw with Liverpool and was carried by Goal and by football365, the latter quoting Fabrizio Romano's account that Jaissle had \"definitely closed the door\".\n\nThe alternative is Alejandro Balde. Barcelona named 23 players for their La Liga opener at Elche on 23 August and Balde was not among them, with Gerard Martin and Eric Garcia in the defensive group instead. Romano says Manchester United \"are in a conversation\" with Barcelona and that the club are \"open to selling Balde in case of a good proposal\", while adding that the player is not pushing to leave. ESPN reported on 23 August that Balde is open to a move. Two named outlets, two readings of the same player, and this desk records it CONTESTED rather than picking one.\n\nEverything else Manchester United have done this summer sits in other positions. Andrey Santos and Youri Tielemans cost a combined £85m, Karl Darlow arrived free from Leeds United, and Carlos Baleba came from Brighton and Hove Albion. Antonee Robinson at Fulham has been on the list since June, per Sky Sports, and David Raum at RB Leipzig has been offered to the club, RUMOUR, reported by talkSPORT's Ben Jacobs.\n\nMichael Carrick put it plainly on 13 August, in a quote carried by both Sky Sports and ESPN: \"We always want to improve. We want more, we need more.\" The window shuts on 1 September 2026.\n\nSources: Goal, 23 August 2026 (Jaissle's \"No chance! No chance!\" in answer to Peter Schmeichel, after the 2-2 draw with Liverpool); football365, Joe Williams, 24 August 2026 (Fabrizio Romano on Jaissle closing the door, on the Barcelona conversation and on Balde not pushing to leave); ESPN, 23 August 2026 (Balde open to a Manchester United move); Goal and Barca Blaugranes, 23 August 2026 (Barcelona's 23-man squad list for Elche, Balde omitted); Sky Sports and ESPN, 13 August 2026 (Carrick quote, the Santos and Tielemans £85m combined outlay, Darlow free from Leeds United, the left-back search and Antonee Robinson); football365 (Ben Jacobs on David Raum being offered); Sky Sports and ESPN (1 September 2026 deadline).",
     status: "verified",
     publishedAt: "2026-08-24T06:20:16-04:00",
+    photo: {"src":"/photos/transfer-2026-08-24-lewis-hall.webp","square":"/photos/sq/transfer-2026-08-24-lewis-hall.webp","alt":"Lewis Hall in Newcastle United kit before the match at Fulham in November 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Lewis_Hall_07112026_(4).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-08-23",
@@ -171,6 +187,7 @@ export const transferDays: DayEntry[] = [
     body: "Manchester United have completed the signing of Carlos Baleba from Brighton and Hove Albion. Fabrizio Romano reported on the morning of 23 August that the two clubs had exchanged and signed all documents, and called the deal confirmed.\n\nThe structure was printed two days earlier by two other named reporters. David Ornstein at The Athletic and Simon Stone at BBC Sport both put it at 65 million pounds guaranteed with a further 5 million in add-ons, taking the maximum to 70 million. Brighton negotiated a sell-on clause. ESPN reported the same fee on the same day.\n\nThat is a long way down from where Brighton started. ESPN reported that Manchester United were quoted more than 100 million pounds for Baleba last summer. Stone put Manchester United's summer spending, after this deal, at 153 million pounds.\n\nBaleba is 22, a Cameroon international, and he joined Brighton from Lille in 2023 on a contract that ran to 2028. He has not played a competitive match since pre-season. Goal reported that he is recovering from an ankle ligament injury picked up on Brighton's training camp, which kept him out of their Conference League qualifier.\n\nHe is the third central midfielder Manchester United have signed this summer. Youri Tielemans arrived from Aston Villa for a reported 35 million pounds and Andrey Santos from Chelsea for a reported 50 million. Casemiro left as a free agent. Manchester United confirmed in July that Manuel Ugarte had surgery on a knee ligament he ruptured with Uruguay at the World Cup, and he is expected to miss most of the season.\n\nThe signing lands the morning after Hull City beat Manchester United 2-0 at the MKM Stadium on the opening day of the Premier League season.\n\nSources: Fabrizio Romano, 23 August 2026, via Caught Offside (documents exchanged and signed, 65 million plus 5 million, sell-on clause); David Ornstein, The Athletic, 21 August 2026, via Goal (65 million guaranteed plus 5 million in add-ons, medical scheduled, ankle ligament injury, Conference League qualifier missed); Simon Stone, BBC Sport, 21 August 2026, via Yahoo Sports (initial 65 million, up to 70 million, sell-on clause, summer spending of 153 million); ESPN, 21 August 2026 (agreed fee, more than 100 million quoted last summer); Premier League official, 22 August 2026 (fixture list); Opta Analyst, 22 August 2026 (Hull City 2 Manchester United 0).",
     status: "verified",
     publishedAt: "2026-08-23T06:24:08-04:00",
+    photo: {"src":"/photos/transfer-2026-08-23-carlos-baleba.webp","square":"/photos/sq/transfer-2026-08-23-carlos-baleba.webp","alt":"Carlos Baleba of Brighton and Hove Albion before the match at Fulham in January 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Carlos_Baleba_24012026_(2).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-08-22",
@@ -180,6 +197,7 @@ export const transferDays: DayEntry[] = [
     body: "Manchester United have agreed a fee for Carlos Baleba, and on the morning their season starts he is at a medical rather than at the MKM Stadium.\n\nFabrizio Romano reported on 21 August that the deal is £65m plus £5m in add-ons, on a five-year contract with an option for a sixth. David Ornstein, reporting the same day, put the deal at £70m including bonuses and added that Brighton and Hove Albion have negotiated a sell-on clause. Two independent named reporters, the same total, no club announcement. That is CONFIRMED by this desk's standard, and it is still not a signing.\n\nThe sell-on clause comes from Ornstein alone, named on the claim, and is filed here as reported rather than settled.\n\nThis is the second attempt at the same player. Romano reported that Manchester United agreed personal terms with Baleba in the 2025 window and that Brighton and Hove Albion refused to sell. On 8 August this year Romano reported that Baleba was pushing to leave and had Manchester United as his one destination, with Liverpool also credited with interest. Brighton and Hove Albion held their price through June and July. They have now taken £70m and granted permission for the medical.\n\nThe fee does not buy a player for this month. Baleba picked up an ankle problem early in pre-season, and reporting on 20 August put him two to three weeks from fitness. That pushes a first appearance into September, and the Manchester City fixture on 13 September is the earliest date anyone has put a name to. It is a projection off a fitness estimate, not a club statement, and this desk carried a later return date from the Evening Standard on 20 August. The two readings differ on the week and agree on the month.\n\nBaleba would be the third midfielder Manchester United have signed this window, after Youri Tielemans from Aston Villa and Andrey Santos from Chelsea. Michael Carrick picks a midfield at Hull City today, and none of it is affected by the fee agreed overnight.\n\nSources: Fabrizio Romano, 21 August 2026, via the Evening Standard's report by Tashan Deniran-Alleyne (£65m plus £5m in add-ons, verbal agreement between the clubs, five-year contract with an option for a sixth, medical booked for the weekend, permission to travel granted); David Ornstein, The Athletic, 21 August 2026 (deal worth £70m including bonuses, sell-on clause included); Fabrizio Romano, 8 August 2026 (Baleba pushing for the move, Manchester United his one destination, Liverpool interest, personal terms agreed in the 2025 window and Brighton and Hove Albion refusing to sell); reporting of 20 August 2026 on the ankle injury and a two-to-three-week timeline, with 13 September named as the earliest possible debut; prior verified desk entry, 20 August 2026 (the Evening Standard's late-September return date).",
     status: "verified",
     publishedAt: "2026-08-22T06:27:30-04:00",
+    photo: {"src":"/photos/transfer-2026-08-22-carlos-baleba.webp","square":"/photos/sq/transfer-2026-08-22-carlos-baleba.webp","alt":"Carlos Baleba of Brighton and Hove Albion before the match at Fulham in January 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Carlos_Baleba_24012026_(2).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-08-20",
@@ -189,6 +207,7 @@ export const transferDays: DayEntry[] = [
     body: "Manchester United must register Carlos Baleba by midday on Friday 21 August for him to be eligible at Hull City the following day, per the Evening Standard on 19 August. The deadline is real. The debut is not.\n\nREPORTED, meaning named reporters attributed in the sentence. David Ornstein of The Athletic has Manchester United's offer at around 60m pounds plus 5m in add-ons, a package of about 65m, and reports that Brighton and Hove Albion consider it below what they would sell for, with talks described as amicable and continuing. Fabrizio Romano reports an official bid worth more than 70m euros plus 6m in add-ons, no club to club agreement, and a fresh proposal being prepared to close inside 24 to 48 hours. Both reporters agree on the part that matters: Brighton and Hove Albion have not said yes.\n\nThe player's position has not changed in a year. Romano reports that Baleba agreed personal terms with Manchester United in August 2025 and that Brighton and Hove Albion shut the door at the time, and that those terms still stand. That is one reporter, attributed, and it is not a club statement.\n\nThe fitness picture is the part the fee talk has been talking over. Baleba damaged ankle ligaments in pre-season training and has not played a Brighton and Hove Albion friendly since; The Athletic reported the injury on 6 August, when he was already a doubt for the start of the season. The Evening Standard reported on 19 August that he is not expected back until late September, and put a realistic first appearance at Tottenham Hotspur on 10 October.\n\nTwo readings sit side by side and this desk is not tidying them into one. Ornstein has the injury as not considered serious and not expected to keep him out long term. The Evening Standard has the return date in late September. Six weeks out is not a long-term injury and it is also not this month, so both can be true and the practical answer is the same either way.\n\nBaleba would be Manchester United's fourth signing of the summer, after Andrey Santos from Chelsea, Youri Tielemans from Aston Villa and Karl Darlow. Hull City v Manchester United kicks off at the MKM Stadium at 12:30 on Saturday 22 August, the earliest match of the opening round, verified against the Premier League's own fixture list and Sky Sports.\n\nSo the question Manchester United are answering this week is not whether Carlos Baleba is worth 65m pounds. It is whether a midfielder who arrives in August and plays in October fixes a season or lengthens a squad list.",
     status: "verified",
     publishedAt: "2026-08-20T06:26:30-04:00",
+    photo: {"src":"/photos/transfer-2026-08-20-carlos-baleba.webp","square":"/photos/sq/transfer-2026-08-20-carlos-baleba.webp","alt":"Carlos Baleba of Brighton and Hove Albion before the match at Fulham in January 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Carlos_Baleba_24012026_(2).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-08-19",
@@ -198,6 +217,7 @@ export const transferDays: DayEntry[] = [
     body: "David Ornstein reported for The Athletic on 19 August that Manchester United are closing in on a deal for Carlos Baleba, the 22-year-old Brighton and Hove Albion midfielder, with an offer worth about £60m plus £5m in add-ons. Ornstein wrote that the proposal sits under Brighton's valuation and that talks between the clubs have stayed amicable. Sky Sports reported the same morning that the two clubs are close to full agreement, and that Baleba has agreed personal terms on a five-year contract running to the summer of 2031. Nothing is signed and neither club has put a word on the record, so this is labelled REPORTED here, on Ornstein and Sky Sports, both named on the claim. Sky Sports also reported that Baleba is recovering from an ankle ligament injury picked up in pre-season, and that he is not expected to be out long. The midfield he would join has already been rebuilt once this summer. Andrey Santos came from Chelsea for £50m, £48m guaranteed and £2m in add-ons, with Chelsea keeping a 10 per cent sell-on, and Youri Tielemans arrived alongside him. Michael Carrick said last week that the squad still needs reinforcements. Manchester United open the Premier League season away at Hull City on Saturday at 12:30.",
     status: "verified",
     publishedAt: "2026-08-19T06:15:32-04:00",
+    photo: {"src":"/photos/transfer-2026-08-19-carlos-baleba.webp","square":"/photos/sq/transfer-2026-08-19-carlos-baleba.webp","alt":"Carlos Baleba of Brighton and Hove Albion before the match at Fulham in January 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Carlos_Baleba_24012026_(2).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-08-18",
@@ -207,6 +227,7 @@ export const transferDays: DayEntry[] = [
     body: "Bruno Fernandes has entered the last year of his Manchester United contract, with the club holding an option to extend by a further year, per Sky Sports on 18 August. The same report put the club position plainly: he is not for sale at any price. Fabrizio Romano said the same day that Fernandes is untouchable and that the player is more than happy to stay. Two independent reporters, no gap between them. The release clause that once let clubs outside England move for him was set at 57m pounds and has now expired, per Sky Sports, which leaves the price entirely with Manchester United. Sky Sports also points back to a 100m pound approach from Al Hilal last December, which did not move him. Galatasaray are the club in the room. Sky Sports reported that the Turkish side are ready to bid and that no formal offer has arrived, and Romano added that Galatasaray, European clubs and Saudi clubs all tried in June. That leaves the bid itself in the rumour tier until one is lodged. Fernandes broke the Premier League record for assists in a single season last term and was named Premier League Player of the Year, per Sky Sports. He is 31. Manchester United open the season away at Hull City on Saturday 22 August at 12:30.",
     status: "verified",
     publishedAt: "2026-08-18T17:15:15-04:00",
+    photo: {"src":"/photos/transfer-2026-08-18-bruno-fernandes.webp","square":"/photos/sq/transfer-2026-08-18-bruno-fernandes.webp","alt":"Bruno Fernandes in Manchester United's home shirt during the 4-4 draw with Bournemouth at Old Trafford, December 2025","width":960,"height":1200,"licence":{"name":"CC BY 3.0","url":"https://creativecommons.org/licenses/by/3.0","source":"https://commons.wikimedia.org/wiki/File:Bruno_Fernandes_00-07-14.16.png","attribution":"AFC Bournemouth (YouTube)"}},
   },
   {
     date: "2026-08-17",
@@ -218,6 +239,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-08-17T06:39:12-04:00",
     image: "/heads/hall.webp",
     imageAlt: "Lewis Hall, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-08-17-lewis-hall.webp","square":"/photos/sq/transfer-2026-08-17-lewis-hall.webp","alt":"Lewis Hall warming up before Newcastle United's match at Fulham in November 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Lewis_Hall_07112026_(3).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-08-16",
@@ -227,6 +249,7 @@ export const transferDays: DayEntry[] = [
     body: "Manchester United have spent £85m on midfielders this summer and have not signed a left back. Andrey Santos arrived from Chelsea for £50m. Youri Tielemans followed from Aston Villa for £35m, the fee triggering a release clause, on a five-year deal, CONFIRMED by Sky Sports on 15 July and ESPN on 14 July. Karl Darlow signed the same week on two years plus a one-year option, fee undisclosed, per ESPN. Left back and midfield were the two stated priorities. One of them has been shopped.\n\nRate the rest by how well it is sourced rather than by how likely it feels.\n\nCONFIRMED, meaning two independent named sources: Tielemans, and nothing else on the current board.\n\nREPORTED, meaning one named reporter attributed in the sentence: Marcus Rashford staying, per Fabrizio Romano on 9 August, who said Manchester United feel there are \"concrete, strong, likely chances\" of it. Lewis Hall, per Ben Jacobs on 3 July: \"I stand by my information on Lewis Hall. Despite suggestions he is not a Man Utd target, he is, according to my information.\" Jacobs put Hall's market valuation at £40-45m; TeamTalk reported on 13 July that Manchester United remained determined at around £60m, and Hall is contracted to Newcastle United until 2029. Alex Scott, per David Ornstein via TeamTalk on 13 July, with INEOS said to \"love\" the Bournemouth midfielder and an £80m valuation attached.\n\nOne midfielder the club were linked with has already gone elsewhere. Elliot Anderson joined Manchester City from Nottingham Forest on 24 July for £116m, five years plus a twelve-month option, per Sky Sports, which also reported he had been a Manchester United target this summer.\n\nThe window shuts on 1 September. Manchester United open the season at Hull City on Saturday 22 August at 12:30, per ESPN, with Luke Shaw, Tyrell Malacia and Patrick Dorgu the left back options on the day.",
     status: "verified",
     publishedAt: "2026-08-16T06:26:28-04:00",
+    photo: {"src":"/photos/transfer-2026-08-16-lewis-hall.webp","square":"/photos/sq/transfer-2026-08-16-lewis-hall.webp","alt":"Lewis Hall warming up before Newcastle United's match at Fulham in November 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Lewis_Hall_07112026_(1).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-08-14",
@@ -238,6 +261,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-08-14T06:21:33-04:00",
     image: "/heads/rashford.webp",
     imageAlt: "Marcus Rashford, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-08-14-marcus-rashford.webp","square":"/photos/sq/transfer-2026-08-14-marcus-rashford.webp","alt":"Marcus Rashford with England before the match against Panama at the 2026 FIFA World Cup","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Panama_27_June_26-047.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-08-13",
@@ -247,6 +271,7 @@ export const transferDays: DayEntry[] = [
     body: "The left-back chase that ran the length of Manchester United's summer ended this week without a bid. David Ornstein of The Athletic reports that Newcastle United's determination to keep Lewis Hall only increased after Eddie Howe's departure, and he does not expect the England left-back to join. Fabrizio Romano carries the same message from Newcastle United: Hall is not leaving.\n\nThe new name is David Raum. TEAMtalk reports that Manchester United have spoken with the RB Leipzig captain, that he would be happy to move to Old Trafford and compete with Luke Shaw, and that his release clause stands at £34m. He is inside the final year of his contract, which is why Manchester United believe a deal closer to £30m is possible. ESPN's daily transfer roundup carried the interest the same day.\n\nRaum is 28, a Germany international, and finished 2025/26 with 30 Bundesliga appearances, 3 goals and 7 assists, per the Bundesliga's official player records. Leipzig can hold their captain for the nineteen days left in the window, or sell him in the only one where he still carries a fee.\n\nHe is not the only file open. Ben Jacobs reports that Manchester United are assessing Joaquin Seys of Club Brugge, with Arsenal ahead in that race, and a third midfielder remains on the agenda after Youri Tielemans and Andrey Santos, per Fabrizio Romano.\n\nThe last time Newcastle United put any number on Lewis Hall, Sky Sports reported it north of £60m. No bid for David Raum has been reported.\n\nSources: TEAMtalk (Raum talks, release clause, player stance); The Athletic, David Ornstein (Hall expectation, window priorities); Fabrizio Romano (Newcastle United stance, third midfielder); Ben Jacobs (Joaquin Seys assessment); Sky Sports (Hall price, 11 August); Bundesliga official records (2025/26 appearances).",
     status: "verified",
     publishedAt: "2026-08-13T06:27:18-04:00",
+    photo: {"src":"/photos/transfer-2026-08-13-lewis-hall.webp","square":"/photos/sq/transfer-2026-08-13-lewis-hall.webp","alt":"Lewis Hall in Newcastle United kit before the match at Fulham in November 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Lewis_Hall_07112026_(4).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-08-12",
@@ -259,6 +284,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-08-12T06:19:16-04:00",
     image: "/heads/hall.webp",
     imageAlt: "Lewis Hall, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-08-12-lewis-hall.webp","square":"/photos/sq/transfer-2026-08-12-lewis-hall.webp","alt":"Lewis Hall warming up before Newcastle United's match at Fulham in November 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Lewis_Hall_07112026_(3).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-08-11",
@@ -271,6 +297,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-08-11T17:13:00-04:00",
     image: "/heads/hall.webp",
     imageAlt: "Lewis Hall, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-08-11-lewis-hall.webp","square":"/photos/sq/transfer-2026-08-11-lewis-hall.webp","alt":"Lewis Hall in Newcastle United kit before the match at Fulham in November 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Lewis_Hall_07112026_(4).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-08-10",
@@ -282,6 +309,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-08-10T06:17:35-04:00",
     image: "/heads/scott.webp",
     imageAlt: "Brand-illustrated portrait of AFC Bournemouth midfielder Alex Scott in the ARCHV navy and gold house style.",
+    photo: {"src":"/photos/transfer-2026-08-10-alex-scott.webp","square":"/photos/sq/transfer-2026-08-10-alex-scott.webp","alt":"Alex Scott in AFC Bournemouth's red and black kit during a Premier League match at Fulham in May 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Alex_Scott_09052026_(1).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-08-09",
@@ -292,6 +320,7 @@ export const transferDays: DayEntry[] = [
     body: "The reporting on Lewis Hall has moved, and Manchester United have not.\n\nOn 3 August, David Ornstein had Hall as Michael Carrick's first-choice left-back target, signed to compete with Luke Shaw. This week Ornstein's position is that the move looks unlikely, because Newcastle United intend to hold on to him. That is the same reporter changing his read inside a week, which is worth more attention than a new name appearing.\n\nFabrizio Romano has not moved. His line is that the deal is approved inside Old Trafford and that an opening bid of around 60m pounds is being prepared. Romano's own caveat is that Newcastle United will make it complicated. The Athletic reported this week that Newcastle United are privately insisting Hall will not leave this summer.\n\nSo the two best-sourced reporters on this story agree the interest is real and disagree on whether it survives. Neither has reported a bid actually being lodged. Ben Jacobs had no club-to-club contact as of 3 August, and nothing since has said otherwise. Status: REPORTED, one named reporter on the fee, with a named counter.\n\nThe 60m pound figure is the highest a named source has printed. Transfermarkt market values are estimates and do not set it.\n\nA second name is genuinely contested. Italian outlets report Manchester United have opened talks for the Juventus winger Francisco Conceicao, and the player's agent has acknowledged an approach. Fabrizio Romano says the opposite, that as of today he does not see Manchester United working on Conceicao. Both camps are named here because neither can be dismissed. Status: CONTESTED.\n\nWhat is settled is the midfield. Andrey Santos joined from Chelsea for 50m pounds, 48m guaranteed plus 2m in add-ons, with Chelsea keeping a 10 per cent sell-on and the contract running to June 2031. Youri Tielemans joined from Aston Villa for 35m pounds over five years after a release clause was activated. Karl Darlow signed. Casemiro left on a free. Ornstein says a third midfielder is still wanted.\n\nThat is 85m pounds spent on two midfielders, and a left-back who is still Newcastle United's player.\n\nThe window closes at 23:00 BST on Tuesday 1 September 2026.\n\nSources: David Ornstein, via TeamTalk and Yardbarker, on the priority areas, the third midfielder and the changed read on Hall; Fabrizio Romano, via Goal and TeamTalk, on the approved deal and the 60m pound opening bid; The Athletic on Newcastle United's private position; Ben Jacobs on the absence of club-to-club contact; Sky Sports and Manchester United's own announcements on Andrey Santos and Youri Tielemans; The Week, 3 August 2026, on Romano's Conceicao denial; readmanutd, 1 August 2026, on the agent acknowledging an approach.",
     status: "verified",
     publishedAt: "2026-08-09T06:22:34-04:00",
+    photo: {"src":"/photos/transfer-2026-08-09-lewis-hall.webp","square":"/photos/sq/transfer-2026-08-09-lewis-hall.webp","alt":"Lewis Hall warming up before Newcastle United's match at Fulham in November 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Lewis_Hall_07112026_(1).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-08-08",
@@ -301,6 +330,7 @@ export const transferDays: DayEntry[] = [
     body: "Manchester United confirmed on 7 August that Altay Bayindir has joined Celta Vigo on a season-long loan, with an option for the Spanish club to make the move permanent. The club's own announcement is the primary source, and ESPN, Goal, Yahoo Sports and The Peoples Person all carried it the same day.\n\nThe terms are the part worth reading twice. Celta Vigo cover Bayindir's salary for the full season. Manchester United continue to receive performance-related bonuses. Goal reports the permanent option at around 4m euros next summer, and reports that Manchester United have written a sell-on percentage into the deal so they keep a share of any future resale. The option figure comes from one named outlet rather than two, so it is filed here as REPORTED rather than confirmed.\n\nCount what that structure does. The wages leave the books. The bonus income stays. A price is fixed in advance if Celta Vigo decide they want him permanently. And if he is sold on after that, Manchester United are still in the deal. Four separate hedges on a goalkeeper the club had already decided against, which is tidier work than Manchester United usually get credit for in this market.\n\nThe less flattering reading is available too, and it is just as accurate. An option in the region of 4m euros is Manchester United accepting that a senior goalkeeper is now worth roughly what a squad player earns. The paperwork is good. The reason the paperwork was needed is not.\n\nThe squad arithmetic explains the timing. Bayindir never made the shirt his own at Old Trafford. Karl Darlow arrived from Leeds United on a free this summer, a signing reported by both David Ornstein and Fabrizio Romano, which left Manchester United carrying three senior goalkeepers for one place. Goal described Bayindir as the third goalkeeper being moved out. He goes to Vigo under Claudio Giraldez to play, which is what he actually needed.\n\nWhat it does not do is address the two gaps David Ornstein has named as Manchester United's priorities this week: left-back and midfield. Manchester United play Paris Saint-Germain in a pre-season friendly in Gothenburg today, then Leeds United at Croke Park on 12 August and AC Milan in Wroclaw on 15 August, before the season opens away at Hull City on 22 August.\n\nSources: Manchester United official announcement (7 August); ESPN; Goal (loan terms, option figure and sell-on); Yahoo Sports; The Peoples Person. Darlow's signing per David Ornstein and Fabrizio Romano. Fixtures per the Premier League fixture list and Manchester United official.",
     status: "verified",
     publishedAt: "2026-08-08T06:22:36-04:00",
+    photo: {"src":"/photos/transfer-2026-08-08-old-trafford.webp","square":"/photos/sq/transfer-2026-08-08-old-trafford.webp","alt":"Old Trafford, Manchester United's home ground, seen from the Stretford End","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_2.jpg","attribution":"Joris van Rooden"}},
   },
   {
     date: "2026-08-07",
@@ -310,6 +340,7 @@ export const transferDays: DayEntry[] = [
     body: "Manchester United have completed the signing of Cristian Orozco. The club's statement, carried by Sports Mole on 6 August and by Goal on 7 August, describes an 18-year-old midfielder joining from Fortaleza CEIF of the Colombian Categoria Primera A.\n\nThe interesting part is the calendar. Both outlets report that the deal was agreed in principle late last year, roughly nine months before the announcement. Nothing went wrong in the negotiation. FIFA's Article 19 restricts international transfers of players under 18, the exemptions are narrow, and a 17-year-old moving from Colombia to England does not meet any of them. So a completed agreement sat still until he had a birthday.\n\nManchester United once had a route around this. While the United Kingdom was inside the European Union the exemption applied, and in the summer of 2020 the club recruited Alejandro Garnacho, Willy Kambwala, Marc Jurado, Alvaro Fernandez and Radek Vitek from Europe in a single window. The withdrawal completed that year and the route closed behind them. Colombia was never covered by the exemption at all.\n\nNo fee has been disclosed. One aggregator has printed 850,000 pounds; neither the club nor the two outlets carrying its statement give a number, so this desk is not printing one.\n\nOrozco made five first-team appearances for Fortaleza last season. Goal reports that he captained Colombia at the FIFA Under-17 World Cup. Sports Mole expects him to feature for the Under-21s rather than the senior squad, and quotes him, via ESPN Colombia, saying his strengths are his physicality and his technique.\n\nTwo other things moved. Altay Bayindir is joining Celta Vigo on a season-long loan, with the Spanish club paying his salary in full and holding an option to buy in the region of 4m euros, subject to appearance clauses. Goal and ESPN both report the structure, and Fabrizio Romano has said the medical was authorised. Manchester United paid Fenerbahce 4.3m pounds for him in 2023, per BBC Sport, so the option would return roughly what he cost.\n\nAnd on Lewis Hall, David Ornstein has said he does not expect the move to Manchester United to happen, per TeamTalk and Football365. That is a harder line than the position reported earlier in the week and it points the same way as Newcastle United's own public stance. Ornstein names midfield and left-back as the club's two priority areas, which leaves the second one open.",
     status: "verified",
     publishedAt: "2026-08-07T06:29:00-04:00",
+    photo: {"src":"/photos/transfer-2026-08-07-old-trafford.webp","square":"/photos/sq/transfer-2026-08-07-old-trafford.webp","alt":"Old Trafford, Manchester United's home ground, seen from the Stretford End","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_2.jpg","attribution":"Joris van Rooden"}},
   },
   {
     date: "2026-08-06",
@@ -320,6 +351,7 @@ export const transferDays: DayEntry[] = [
     body: "Two things changed on the Lewis Hall story yesterday, and both of them point the same way.\n\nThe first is David Ornstein. Speaking on 5 August, The Athletic reporter said he does not expect Hall to be coming to Manchester United, adding that there is clearly some interest but that Newcastle United will be determined to keep hold of him. Until yesterday the loudest voices on this were Fabrizio Romano, who reported on 1 August that Hall is on the Manchester United list and internally approved, and Graeme Bailey of TEAMtalk, who reported the price. Ornstein is the first of the three to say plainly that he thinks it does not happen.\n\nThe second is that Newcastle United now have a manager. Matthias Jaissle was announced as head coach on 5 August, replacing Eddie Howe, who resigned in July after nearly five years. Jaissle is 38. He won back to back Austrian titles with RB Salzburg, then went to Al Ahli in the Saudi Pro League in 2023 and won the Asian Champions League twice. Newcastle United paid compensation reported at more than 9 million pounds and signed him to a four year deal. He met the squad at the pre-season camp in La Manga.\n\nThat matters to this story because of how Newcastle United have framed Hall since. Bailey reported on 4 August that they view Hall as one of the cornerstones of Jaissle's new project and have no intention of entertaining offers in this window. He put the threshold at a fee in excess of 62 million pounds, above the 60 million pound valuation reported elsewhere, and said the club are currently refusing to discuss a valuation at all.\n\nThe counter-argument is in Bailey's own reporting. Newcastle United have held this line before, on Alexander Isak, on Sandro Tonali and on Bruno Guimaraes, and sold anyway. Anthony Gordon, Tonali and Guimaraes have all left this summer. A club that has lost three senior players and its manager inside one window has said no before and changed its mind.\n\nWhere it actually stands: Ben Jacobs reports Manchester United have made initial enquiries and that no club to club contact has taken place. Hall is 21 and under contract until 2029. Newcastle United signed him from Chelsea for 28 million pounds, on loan first and then permanently.\n\nManchester United have spent this summer on midfield. Andrey Santos cost 50 million pounds from Chelsea, 48 million guaranteed plus 2 million in add-ons, on a contract to June 2031. Youri Tielemans cost 35 million pounds after Manchester United met his Aston Villa release clause. Ornstein has named midfield and left-back as the two priorities. Only one of them has been solved, and the reporter who named the list is now the one saying the second will not be.",
     status: "verified",
     publishedAt: "2026-08-06T06:25:09-04:00",
+    photo: {"src":"/photos/transfer-2026-08-06-lewis-hall.webp","square":"/photos/sq/transfer-2026-08-06-lewis-hall.webp","alt":"Lewis Hall warming up before Newcastle United's match at Fulham in November 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Lewis_Hall_07112026_(3).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-08-05",
@@ -332,6 +364,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-08-05T06:25:16-04:00",
     image: "/heads/hall.webp",
     imageAlt: "Lewis Hall, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-08-05-lewis-hall.webp","square":"/photos/sq/transfer-2026-08-05-lewis-hall.webp","alt":"Lewis Hall in Newcastle United kit before the match at Fulham in November 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Lewis_Hall_07112026_(4).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-08-04",
@@ -344,6 +377,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-08-04T06:39:52-04:00",
     image: "/heads/rashford.webp",
     imageAlt: "Brand-illustrated portrait of Manchester United forward Marcus Rashford in the ARCHV navy and gold house style.",
+    photo: {"src":"/photos/transfer-2026-08-04-marcus-rashford.webp","square":"/photos/sq/transfer-2026-08-04-marcus-rashford.webp","alt":"Marcus Rashford with England before the match against Panama at the 2026 FIFA World Cup","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Panama_27_June_26-047.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-08-03",
@@ -355,6 +389,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-08-03T06:28:50-04:00",
     image: "/heads/hall.webp",
     imageAlt: "Lewis Hall, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-08-03-iliman-ndiaye.webp","square":"/photos/sq/transfer-2026-08-03-iliman-ndiaye.webp","alt":"Iliman Ndiaye on the ball for Senegal against France at the 2026 FIFA World Cup","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Iliman_Ndiaye_France_v_Senegal_16_June_2026-492.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-08-02",
@@ -366,6 +401,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-08-02T06:58:55-04:00",
     image: "/heads/santos.webp",
     imageAlt: "Brand-illustrated portrait of Manchester United midfielder Andrey Santos in the ARCHV navy and gold house style.",
+    photo: {"src":"/photos/transfer-2026-08-02-andrey-santos.webp","square":"/photos/sq/transfer-2026-08-02-andrey-santos.webp","alt":"Andrey Santos warming up in RC Strasbourg training kit before a Ligue 1 match against Saint-Étienne in November 2024","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Santos_asse_rcsa_2425.jpg","attribution":"Paté kroute"}},
   },
   {
     date: "2026-08-01",
@@ -377,6 +413,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-08-01T06:37:43-04:00",
     image: "/heads/hall.webp",
     imageAlt: "Brand-illustrated portrait of Lewis Hall, the Newcastle United left-back linked with Manchester United.",
+    photo: {"src":"/photos/transfer-2026-08-01-lewis-hall.webp","square":"/photos/sq/transfer-2026-08-01-lewis-hall.webp","alt":"Lewis Hall warming up before Newcastle United's match at Fulham in November 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Lewis_Hall_07112026_(1).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-07-31",
@@ -388,6 +425,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-07-31T06:28:52-04:00",
     image: "/heads/hall.webp",
     imageAlt: "Illustrated portrait of Newcastle United and England left-back Lewis Hall in the ARCHV navy and gold house style.",
+    photo: {"src":"/photos/transfer-2026-07-31-lewis-hall.webp","square":"/photos/sq/transfer-2026-07-31-lewis-hall.webp","alt":"Lewis Hall warming up before Newcastle United's match at Fulham in November 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Lewis_Hall_07112026_(1).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-07-30",
@@ -397,6 +435,7 @@ export const transferDays: DayEntry[] = [
     body: "Manchester United are not being outbid for Iliman Ndiaye. They have not bid at all, and the reason sits inside their own squad.\n\nFabrizio Romano reports that Manchester United appreciate the Everton forward but are not moving, because of the situation of Marcus Rashford. The order matters: one signing is waiting on one sale, and until Rashford's future is settled the club will not sanction a marquee winger.\n\nRashford is back at Old Trafford because Barcelona chose not to keep him. They held a permanent option worth roughly 30m euro and let it lapse, having agreed a deal for Anthony Gordon instead. ESPN report that Manchester United will not agree a second loan and would only entertain a permanent sale. A 40m pound clause that once applied to every club bar Manchester City and Liverpool expired on 15 July, so there is no longer a fixed price on him.\n\nNdiaye is 26, a Senegal international, and Everton's best attacking player. He scored six and assisted three in 34 Premier League appearances last season, mostly from the right after Jack Grealish arrived on loan, and won Everton's Goal of the Season for a solo run at Sunderland. He joined from Olympique Marseille in July 2024 and is contracted until June 2029.\n\nEverton would rather extend that contract than sell. Romano's read on the fee is that Ndiaye will be really expensive, and that for Everton he is a crucial player. The figure being discussed is around 70m pounds.\n\nManchester United are also not alone. Aston Villa spoke to Everton a few weeks ago, per Romano, and Al-Hilal are reported to have opened talks this week, although no named reporter has attached themselves to that one yet.\n\nSo the position is awkward rather than hopeless. Manchester United have spent 83m pounds on midfielders this window, on Youri Tielemans at 35m and Andrey Santos at 48m. The winger is the job still open, and the man blocking it is already on the wage bill.",
     status: "verified",
     publishedAt: "2026-07-30T06:56:41-04:00",
+    photo: {"src":"/photos/transfer-2026-07-30-iliman-ndiaye.webp","square":"/photos/sq/transfer-2026-07-30-iliman-ndiaye.webp","alt":"Iliman Ndiaye on the ball for Senegal against France at the 2026 FIFA World Cup","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Iliman_Ndiaye_France_v_Senegal_16_June_2026-475.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-07-29",
@@ -406,6 +445,7 @@ export const transferDays: DayEntry[] = [
     body: "AS Roma have until Friday 31 July to raise roughly 50m euros in player sales. That figure is not a preference. It comes from the settlement agreement they signed with UEFA after breaching financial rules in 2021-22, and Manu Kone is the most valuable asset they can move to meet it.\n\nManchester United know all of this. They have known it for a fortnight. They have agreed personal terms with Kone in principle and they have spoken to his representatives. What they have not done is contact AS Roma.\n\nFabrizio Romano put it plainly on 26 July. Manchester United spoke to the agents, he reported, but they are yet to reach out to AS Roma because they have not decided which player they want as their defensive midfielder. That is the whole story in one sentence. The block is not the fee and it is not the player's willingness. It is that Manchester United have not finished making up their minds.\n\nThe shortlist is still four or five names deep. Aurelien Tchouameni and Eduardo Camavinga at Real Madrid, Carlos Baleba at Brighton, Alex Scott and Tyler Adams at Bournemouth. Kone sits among them rather than above them, which is a strange place for a player whose selling club is under a deadline nobody else on that list is under.\n\nDavid Ornstein called Kone a great market opportunity for Manchester United on 15 July. Two weeks later the opportunity is still open, which tells you either that Manchester United do not share his reading, or that they do and have not acted on it.\n\nThere is a second thread worth naming carefully. La Gazzetta dello Sport report that Marcus Rashford could be written into the deal to bring AS Roma's price down. That is one outlet, and it is worth treating as one outlet. AS Roma are reported to want around 60m euros with Manchester United closer to 50m, and Rashford's wages are the reason a loan with a contribution would suit AS Roma better than an outright purchase.\n\nThere is also competition. Atletico Madrid, Chelsea and Al-Ahli have all been credited with interest, though none of them have moved either.\n\nWhat happens by Friday is now a question about AS Roma more than about Manchester United. A club that has to sell, and a buyer in no hurry, is not a negotiation. It is a countdown. If nobody bids, Kone reports back to Trigoria for pre-season as an AS Roma player and the Italian club has a hole in its accounts it has to fill somewhere else.",
     status: "verified",
     publishedAt: "2026-07-29T02:05:13-04:00",
+    photo: {"src":"/photos/transfer-2026-07-29-manu-kon.webp","square":"/photos/sq/transfer-2026-07-29-manu-kon.webp","alt":"Manu Koné on the ball for France against Spain at the 2026 FIFA World Cup","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Manu_Kone_France_v_Spain_7.24.26-221.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-07-28",
@@ -416,6 +456,7 @@ export const transferDays: DayEntry[] = [
     body: "Sergio Valentin reported on 26 July that Jose Mourinho has told Eduardo Camavinga he will have a very hard time getting minutes at Real Madrid next season. That is one reporter's line, carried since by Get Spanish Football News and Radio Marca, and Real Madrid have said nothing publicly. What sits underneath it is less disputed. Camavinga had a poor 2025-26 and Real Madrid want to cut the squad before they buy anyone, which Marca has reported for weeks. Defensa Central put the asking price at about 60 million euros.\n\nManchester United got there first. Fabrizio Romano reported on 23 July that they had spoken to Camavinga's representatives to understand where he stood, which is contact with the player's side rather than an approach to Real Madrid. Camavinga's own position has not moved. He is contracted to 2029, he does not want to leave, and he means to fight for the place. A club that wants to sell and a player who will not go is a slow summer, not a deal.\n\nJoshua Zirkzee's exit has a shape now, and two versions of how close it is. Juventus want him on loan with an option to buy at about 35 million euros. Sun Sport report the talks are advanced. Sky Sport Italia call the process difficult and complex and say it is nowhere near done. Juventus have no Champions League money this season, Zirkzee's wages are a separate obstacle, and Randal Kolo Muani is still their first choice. They cannot carry both.\n\nRoma's deadline is Friday. They want Manu Kone sold by 31 July to satisfy a UEFA settlement agreement, and Manchester United have still not put an offer to them. Corriere dello Sport reported an agreement in principle on personal terms with Kone's representatives. Roma want about 60 million euros, Manchester United are ready at about 50 million. Romano's line has not shifted in a fortnight: contacts with the agents, nothing club to club. Three days left.",
     status: "verified",
     publishedAt: "2026-07-28T17:30:40-04:00",
+    photo: {"src":"/photos/transfer-2026-07-28-old-trafford.webp","square":"/photos/sq/transfer-2026-07-28-old-trafford.webp","alt":"Old Trafford, Manchester United's home ground, seen from the Stretford End","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_2.jpg","attribution":"Joris van Rooden"}},
   },
   {
     date: "2026-07-26",
@@ -426,6 +467,7 @@ export const transferDays: DayEntry[] = [
     body: "Roma have put a date on it. They want Manu Kone sold by 31 July to meet the terms of a UEFA settlement agreement that runs to the end of the month, and the offer they have been waiting for has not arrived. Manchester United have agreed personal terms with Kone's representatives and are ready to go to about 50 million euros. Roma want around 60 million. Fabrizio Romano's position has not moved: there have been contacts with the agents, no bid to Roma, and no club-to-club talks. Kone is 25 and reached the World Cup semi-finals with France.\n\nA thread that looked shut is open again. Samuel Luckhurst reports that Manchester United made a fresh enquiry for Aurelien Tchouameni on 23 July, and Real Madrid have never formally announced the contract extension that was supposed to end this. Luckhurst's line is that the agreement is not settled between all parties. No fee has been agreed and no fee has been verified, whatever the aggregators are running this morning.\n\nAlex Scott is getting more expensive, not less. Bournemouth have rejected a bid of 64 million pounds from Chelsea, first reported by Ben Jacobs, and value him at about 80 million. Scott has turned down a new contract but is under contract until 2028, and Bournemouth expect to keep him either way. David Ornstein says Manchester United love the player and that Bournemouth are not open to selling at any price. United have not made a formal bid.\n\nLewis Hall wants Old Trafford and the fee is the argument. Newcastle would open at 65 to 70 million pounds. Ben Jacobs puts his market value at 40 to 45 million. Hall is reported ready to ask for the move face to face if he is not promised a first-choice role, though he has not lodged a request, and Newcastle are preparing a new contract with a significant rise instead. Joshua Zirkzee has approved a move to Juventus, who want a loan. United want 35 to 40 million euros, or a loan with an option to buy. That gap is the whole negotiation, and it is the same one that killed the January talks.\n\nElsewhere. David Ornstein and Mario Cortegana report that Real Madrid are working to sign Rodri from Manchester City, with no talks between the clubs yet and Real proceeding on the basis that he arrives this summer. Ben Jacobs says City are bracing for an offer. Arsenal are still exploring a move for Vinicius Junior with no club-to-club contact. Michael Olise is staying at Bayern Munich: sporting director Christoph Freund dismissed the Real Madrid links in public, and Olise has filed no request.",
     status: "verified",
     publishedAt: "2026-07-26T06:18:00-04:00",
+    photo: {"src":"/photos/transfer-2026-07-26-manu-kon.webp","square":"/photos/sq/transfer-2026-07-26-manu-kon.webp","alt":"Manu Koné on the ball for France against Spain at the 2026 FIFA World Cup","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Manu_Kone_France_v_Spain_7.24.26-221.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-07-25",
@@ -435,6 +477,7 @@ export const transferDays: DayEntry[] = [
     body: "Alex Scott rejected a second Bournemouth contract offer, which looked like the opening United needed. It has not worked out that way. Bournemouth now want at least 70 million pounds, with one report putting their message closer to 93 million euros, and United are said to be willing to go to about 40 million. Reporting has shifted from United leading the race to United being priced out of it. Bournemouth reached Europe for the first time in the club's history last season and expect to keep him whether he signs or runs down his current deal. David Ornstein has said INEOS love the player, which is not the same as being able to buy him. Scott is 22 and cost 25 million pounds from Bristol City in 2023. Arsenal and Chelsea are still circling.",
     status: "verified",
     publishedAt: "2026-07-25T01:27:40-04:00",
+    photo: {"src":"/photos/transfer-2026-07-25-alex-scott.webp","square":"/photos/sq/transfer-2026-07-25-alex-scott.webp","alt":"Alex Scott smiling outside Craven Cottage after Bournemouth's match at Fulham in May 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Alex_Scott_09052026_(5).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-07-24",
@@ -446,6 +489,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-07-24T00:56:10-04:00",
     image: "/heads/kone.webp",
     imageAlt: "Manu Kone, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-07-24-manu-kon.webp","square":"/photos/sq/transfer-2026-07-24-manu-kon.webp","alt":"Manu Koné on the ball for France against Spain at the 2026 FIFA World Cup","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Manu_Kone_France_v_Spain_7.24.26-200.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-07-23",
@@ -456,6 +500,7 @@ export const transferDays: DayEntry[] = [
     body: "Manchester United have a new midfield name. United and Newcastle have both opened talks with the representatives of Hugo Larsson, the Sweden midfielder at Eintracht Frankfurt. Frankfurt have set an asking price of about 50 million euros and are relaxed, with Larsson under contract until 2029 and no pressure to sell. United want him as their third midfield signing after Andrey Santos and Youri Tielemans. Newcastle's interest is tied to Bruno Guimaraes, who could leave for Arsenal. Larsson is 22 and joined Frankfurt from Malmo in 2023 for around 9 million euros. He is reported to be open to a move. There is no bid yet.",
     status: "verified",
     publishedAt: "2026-07-23T01:29:48-04:00",
+    photo: {"src":"/photos/transfer-2026-07-23-old-trafford.webp","square":"/photos/sq/transfer-2026-07-23-old-trafford.webp","alt":"Old Trafford, Manchester United's home ground, seen from the Stretford End","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_2.jpg","attribution":"Joris van Rooden"}},
   },
   {
     date: "2026-07-22",
@@ -468,6 +513,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-07-22T04:35:39-04:00",
     image: "/heads/hall.webp",
     imageAlt: "Lewis Hall, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-07-22-lewis-hall.webp","square":"/photos/sq/transfer-2026-07-22-lewis-hall.webp","alt":"Lewis Hall in Newcastle United kit before the match at Fulham in November 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Lewis_Hall_07112026_(4).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-07-21",
@@ -480,6 +526,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-07-21T02:03:24-04:00",
     image: "/heads/kone.webp",
     imageAlt: "Manu Kone, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-07-21-manu-kon.webp","square":"/photos/sq/transfer-2026-07-21-manu-kon.webp","alt":"Manu Koné on the ball for France against Spain at the 2026 FIFA World Cup","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Manu_Kone_France_v_Spain_7.24.26-200.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-07-20",
@@ -492,6 +539,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-07-20T06:08:30-04:00",
     image: "/heads/kone.webp",
     imageAlt: "Manu Kone, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-07-20-manu-kon.webp","square":"/photos/sq/transfer-2026-07-20-manu-kon.webp","alt":"Manu Koné on the ball for France against Paraguay at the 2026 FIFA World Cup","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Manu_Kone_France_v_Paraguay_4_July_2026-101.jpg","attribution":"Bryan Berlin"}},
   },
   {
     date: "2026-07-19",
@@ -502,6 +550,7 @@ export const transferDays: DayEntry[] = [
     body: "Manchester United have made their position on Amad Diallo plain. Fabrizio Romano reports that the winger's representatives were told in June that United have no intention of selling this summer, and that the answer has not changed since. AC Milan are keen. Newcastle and Brighton have both looked. United see Amad as a starter rather than a player to cash in on while they rebuild the midfield. He is under contract until 2030, and the club hold an option for a further year. Elsewhere the desk is quiet before the final. There is still no formal bid at Roma for Manu Kone. Lewis Hall wants the move to Old Trafford, and Newcastle are resisting. Cristian Orozco waits to be announced.",
     status: "verified",
     publishedAt: "2026-07-19T05:55:10-04:00",
+    photo: {"src":"/photos/transfer-2026-07-19-old-trafford.webp","square":"/photos/sq/transfer-2026-07-19-old-trafford.webp","alt":"Old Trafford, Manchester United's home ground, seen from the Stretford End","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_2.jpg","attribution":"Joris van Rooden"}},
   },
   {
     date: "2026-07-18",
@@ -514,6 +563,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-07-18T06:01:06-04:00",
     image: "/heads/kone.webp",
     imageAlt: "Manu Kone, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-07-18-manu-kon.webp","square":"/photos/sq/transfer-2026-07-18-manu-kon.webp","alt":"Manu Koné on the ball for France against Paraguay at the 2026 FIFA World Cup","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Manu_Kone_France_v_Paraguay_4_July_2026-101.jpg","attribution":"Bryan Berlin"}},
   },
   {
     date: "2026-07-17",
@@ -526,6 +576,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-07-17T06:09:19-04:00",
     image: "/heads/camavinga.webp",
     imageAlt: "Eduardo Camavinga, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-07-17-old-trafford.webp","square":"/photos/sq/transfer-2026-07-17-old-trafford.webp","alt":"Old Trafford, Manchester United's home ground, seen from the Stretford End","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_2.jpg","attribution":"Joris van Rooden"}},
   },
   {
     date: "2026-07-16",
@@ -536,6 +587,7 @@ export const transferDays: DayEntry[] = [
     body: "With Andrey Santos and Youri Tielemans signed and settled, Manchester United's midfield search has moved to its next name. Fabrizio Romano and David Ornstein both point to Roma's Manu Kone, a defensive midfielder United have sounded out through his agents, though no bid has reached Roma yet. Real Madrid's Eduardo Camavinga is weighed as an alternative for the holding role. Both are RUMOUR for now. Alex Scott has cooled: Bournemouth have told United they will not sell before the window shuts, and United will not meet the 80 million pound valuation. Cristian Orozco's announcement is still expected next week. The two big deals are done. The next one is only starting.",
     status: "verified",
     publishedAt: "2026-07-16T06:00:52-04:00",
+    photo: {"src":"/photos/transfer-2026-07-16-manu-kon.webp","square":"/photos/sq/transfer-2026-07-16-manu-kon.webp","alt":"Manu Koné on the ball for France against Spain at the 2026 FIFA World Cup","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Manu_Kone_France_v_Spain_7.24.26-221.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-07-15",
@@ -548,6 +600,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-07-15T05:00:00-04:00",
     image: "/heads/youri-tielemans.webp",
     imageAlt: "Youri Tielemans, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-07-15-youri-tielemans.webp","square":"/photos/sq/transfer-2026-07-15-youri-tielemans.webp","alt":"Old Trafford, Manchester United's home ground, seen from the Stretford End","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_2.jpg","attribution":"Joris van Rooden"}},
   },
   {
     date: "2026-07-14",
@@ -560,6 +613,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-07-14T05:58:10-04:00",
     image: "/heads/andrey-santos.webp",
     imageAlt: "Andrey Santos, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-07-14-andrey-santos.webp","square":"/photos/sq/transfer-2026-07-14-andrey-santos.webp","alt":"Andrey Santos warming up in RC Strasbourg training kit before a Ligue 1 match against Saint-Étienne in November 2024","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Santos_asse_rcsa_2425.jpg","attribution":"Paté kroute"}},
   },
   {
     date: "2026-07-13",
@@ -570,6 +624,7 @@ export const transferDays: DayEntry[] = [
     body: "Cristian Orozco turns eighteen today, which is the whole point. International rules would not let United register the Colombian midfielder before it. The medical is done, he is in Manchester, and the club are set to confirm the move from Fortaleza, their first official signing of the summer. He goes into the Under-21s rather than out on loan. The other news is worse. Aurelien Tchouameni has agreed a new Real Madrid deal to 2031, ending a pursuit United were willing to spend over a hundred million euros on, with a conversation with Jose Mourinho reported as the thing that settled it. Ederson is off too, collapsed after extra medical checks. Andrey Santos still waits on his unveiling, number seventeen already his.",
     status: "verified",
     publishedAt: "2026-07-13T06:33:25-04:00",
+    photo: {"src":"/photos/transfer-2026-07-13-aur-lien-tchouam-ni.webp","square":"/photos/sq/transfer-2026-07-13-aur-lien-tchouam-ni.webp","alt":"Aurélien Tchouaméni with France at the 2026 FIFA World Cup, against Morocco","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Aurelien_Tchouameni_France_v_Morocco_9_July_2026-135.jpg","attribution":"Bryan Berlin"}},
   },
   {
     date: "2026-07-12",
@@ -582,6 +637,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-07-12T06:20:33-04:00",
     image: "/heads/santos.webp",
     imageAlt: "Andrey Santos, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-07-12-andrey-santos.webp","square":"/photos/sq/transfer-2026-07-12-andrey-santos.webp","alt":"Andrey Santos warming up in RC Strasbourg training kit before a Ligue 1 match against Saint-Étienne in November 2024","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Santos_asse_rcsa_2425.jpg","attribution":"Paté kroute"}},
   },
   {
     date: "2026-07-11",
@@ -594,6 +650,7 @@ export const transferDays: DayEntry[] = [
     body: "Andrey Santos has signed his Manchester United contract, a fifty million pound deal for the Chelsea and Brazil midfielder with the club announcement still to come. It is the clean half of United's week. The other half is messier. Fabrizio Romano reported Ederson has failed his medical and that the move is off, pointing to a long-term knee issue. United's own sources deny it, insisting Ederson remains a live process alongside Santos and Darlow. Nobody is settling that one yet. Elsewhere Alex Scott stays stuck, Bournemouth refusing to sell, and Cristian Orozco edges toward a thirteenth of July unveiling on his eighteenth birthday.",
     status: "verified",
     publishedAt: "2026-07-11T05:58:11-04:00",
+    photo: {"src":"/photos/transfer-2026-07-11-andrey-santos.webp","square":"/photos/sq/transfer-2026-07-11-andrey-santos.webp","alt":"Andrey Santos warming up in RC Strasbourg training kit before a Ligue 1 match against Saint-Étienne in November 2024","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Santos_asse_rcsa_2425.jpg","attribution":"Paté kroute"}},
   },
   {
     date: "2026-07-10",
@@ -604,6 +661,7 @@ export const transferDays: DayEntry[] = [
     body: "Andrey Santos put pen to paper on his Manchester United contract this Friday, wrapping up a week of medicals and personal-terms talks. Five years, through to 2031, forty eight million pounds guaranteed plus two million in add-ons, and Chelsea kept a ten percent sell-on. United haven't put the announcement out yet, that's coming on their own schedule, but the deal is done. Second name off United's midfield shopping list to go from agreement to signature this week.",
     status: "verified",
     publishedAt: "2026-07-10T05:00:00-04:00",
+    photo: {"src":"/photos/transfer-2026-07-10-andrey-santos.webp","square":"/photos/sq/transfer-2026-07-10-andrey-santos.webp","alt":"Andrey Santos warming up in RC Strasbourg training kit before a Ligue 1 match against Saint-Étienne in November 2024","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Santos_asse_rcsa_2425.jpg","attribution":"Paté kroute"}},
   },
   {
     date: "2026-07-09",
@@ -614,6 +672,7 @@ export const transferDays: DayEntry[] = [
     body: "United's summer midfield rebuild took its next real step. Andrey Santos, the twenty two year old Brazil international, was given the green light for a medical and flew to Manchester to finalise personal terms on a deal worth around fifty million pounds, add ons included. Chelsea keep a ten percent sell on clause. The contract on offer runs to 2031. It is not signed yet, so the desk keeps it at agreed rather than done, but every step this week has pointed the same way. Elsewhere, the Alex Scott pursuit sits where it has sat for a fortnight. Bournemouth still will not sell, United still will not walk away, and Aurelien Tchouameni is gone, a fresh Real Madrid contract closing that door for good.",
     status: "verified",
     publishedAt: "2026-07-09T05:00:00-04:00",
+    photo: {"src":"/photos/transfer-2026-07-09-andrey-santos.webp","square":"/photos/sq/transfer-2026-07-09-andrey-santos.webp","alt":"Andrey Santos warming up in RC Strasbourg training kit before a Ligue 1 match against Saint-Étienne in November 2024","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Santos_asse_rcsa_2425.jpg","attribution":"Paté kroute"}},
   },
   {
     date: "2026-07-08",
@@ -625,6 +684,7 @@ export const transferDays: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-07-08T06:45:44-04:00",
     updatedAt: "2026-07-08T22:23:22-04:00",
+    photo: {"src":"/photos/transfer-2026-07-08-alex-scott.webp","square":"/photos/sq/transfer-2026-07-08-alex-scott.webp","alt":"Alex Scott in AFC Bournemouth's red and black kit during a Premier League match at Fulham in May 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Alex_Scott_09052026_(1).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-07-07",
@@ -637,6 +697,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-07-07T17:16:24-04:00",
     image: "/heads/tchouameni.webp",
     imageAlt: "Aurelien Tchouameni, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-07-07-andrey-santos.webp","square":"/photos/sq/transfer-2026-07-07-andrey-santos.webp","alt":"Andrey Santos warming up in RC Strasbourg training kit before a Ligue 1 match against Saint-Étienne in November 2024","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Santos_asse_rcsa_2425.jpg","attribution":"Paté kroute"}},
   },
   {
     date: "2026-07-06",
@@ -649,6 +710,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-07-06T05:00:00-04:00",
     image: "/heads/tchouameni.webp",
     imageAlt: "Aurelien Tchouameni, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-07-06-alex-scott.webp","square":"/photos/sq/transfer-2026-07-06-alex-scott.webp","alt":"Alex Scott in AFC Bournemouth's red and black kit during a Premier League match at Fulham in May 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Alex_Scott_09052026_(1).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-07-05",
@@ -661,6 +723,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-07-05T05:00:00-04:00",
     image: "/heads/tchouameni.webp",
     imageAlt: "Aurelien Tchouameni, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-07-05-alex-scott.webp","square":"/photos/sq/transfer-2026-07-05-alex-scott.webp","alt":"Alex Scott smiling outside Craven Cottage after Bournemouth's match at Fulham in May 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Alex_Scott_09052026_(5).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-07-04",
@@ -673,6 +736,7 @@ export const transferDays: DayEntry[] = [
     publishedAt: "2026-07-04T05:00:00-04:00",
     image: "/heads/tchouameni.webp",
     imageAlt: "Aurelien Tchouameni, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-07-04-aur-lien-tchouam-ni.webp","square":"/photos/sq/transfer-2026-07-04-aur-lien-tchouam-ni.webp","alt":"Aurélien Tchouaméni with France at the 2026 FIFA World Cup, against Morocco","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Aurelien_Tchouameni_France_v_Morocco_9_July_2026-135.jpg","attribution":"Bryan Berlin"}},
   },
   {
     date: "2026-07-03",
@@ -686,6 +750,7 @@ export const transferDays: DayEntry[] = [
     updatedAt: "2026-07-07T18:21:04-04:00",
     image: "/heads/anderson.webp",
     imageAlt: "Elliot Anderson, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-07-03-elliot-anderson.webp","square":"/photos/sq/transfer-2026-07-03-elliot-anderson.webp","alt":"Elliot Anderson striking the ball for England against Panama at the 2026 FIFA World Cup","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Elliot_Anderson_England_v_Panama_27_June_26-075.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-07-02",
@@ -699,6 +764,7 @@ export const transferDays: DayEntry[] = [
     updatedAt: "2026-07-07T18:20:09-04:00",
     image: "/heads/anderson.webp",
     imageAlt: "Elliot Anderson, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-07-02-elliot-anderson.webp","square":"/photos/sq/transfer-2026-07-02-elliot-anderson.webp","alt":"Elliot Anderson striking the ball for England against Panama at the 2026 FIFA World Cup","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Elliot_Anderson_England_v_Panama_27_June_26-075.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-07-01",
@@ -712,6 +778,7 @@ export const transferDays: DayEntry[] = [
     updatedAt: "2026-07-04T07:05:23-04:00",
     image: "/heads/ederson.webp",
     imageAlt: "Ederson, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-07-01-old-trafford.webp","square":"/photos/sq/transfer-2026-07-01-old-trafford.webp","alt":"Old Trafford, Manchester United's home ground, seen from the Stretford End","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_2.jpg","attribution":"Joris van Rooden"}},
   },
   {
     date: "2026-06-30",
@@ -723,6 +790,7 @@ export const transferDays: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-06-30T05:00:00-04:00",
     updatedAt: "2026-07-04T07:05:23-04:00",
+    photo: {"src":"/photos/transfer-2026-06-30-mateus-fernandes.webp","square":"/photos/sq/transfer-2026-06-30-mateus-fernandes.webp","alt":"Mateus Fernandes on the ball for Portugal against the United States in March 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Mateus_Fernandes_USMNT_v_Portugal_Mar_31_2026-253.jpg","attribution":"Bryan Berlin"}},
   },
   {
     date: "2026-06-28",
@@ -734,6 +802,7 @@ export const transferDays: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-06-28T05:00:00-04:00",
     updatedAt: "2026-07-04T07:05:23-04:00",
+    photo: {"src":"/photos/transfer-2026-06-28-sander-berge.webp","square":"/photos/sq/transfer-2026-06-28-sander-berge.webp","alt":"Sander Berge playing for Fulham against Newcastle United in November 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Sander_Berge_07112026_(1).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-06-29",
@@ -745,6 +814,7 @@ export const transferDays: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-06-29T05:00:00-04:00",
     updatedAt: "2026-07-04T07:05:23-04:00",
+    photo: {"src":"/photos/transfer-2026-06-29-michael-carrick.webp","square":"/photos/sq/transfer-2026-06-29-michael-carrick.webp","alt":"Michael Carrick after Middlesbrough's match at Millwall in April 2025","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Michael_Carrick_12042025_(5).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-06-27",
@@ -756,6 +826,7 @@ export const transferDays: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-06-27T05:00:00-04:00",
     updatedAt: "2026-07-04T07:05:23-04:00",
+    photo: {"src":"/photos/transfer-2026-06-27-old-trafford.webp","square":"/photos/sq/transfer-2026-06-27-old-trafford.webp","alt":"Old Trafford, Manchester United's home ground, seen from the Stretford End","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_2.jpg","attribution":"Joris van Rooden"}},
   },
   {
     date: "2026-06-26",
@@ -767,6 +838,7 @@ export const transferDays: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-06-26T05:00:00-04:00",
     updatedAt: "2026-07-04T07:05:23-04:00",
+    photo: {"src":"/photos/transfer-2026-06-26-old-trafford.webp","square":"/photos/sq/transfer-2026-06-26-old-trafford.webp","alt":"Old Trafford, Manchester United's home ground, seen from the Stretford End","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_2.jpg","attribution":"Joris van Rooden"}},
   },
   {
     date: "2026-06-25",
@@ -778,6 +850,7 @@ export const transferDays: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-06-25T05:00:00-04:00",
     updatedAt: "2026-07-04T07:05:23-04:00",
+    photo: {"src":"/photos/transfer-2026-06-25-felix-nmecha.webp","square":"/photos/sq/transfer-2026-06-25-felix-nmecha.webp","alt":"Felix Nmecha playing for Germany against Ecuador at the 2026 FIFA World Cup","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Felix_Nmecha_Ecuador_v_Germany_25_June_2026-172.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-06-24",
@@ -791,6 +864,7 @@ export const transferDays: DayEntry[] = [
     updatedAt: "2026-07-04T07:05:23-04:00",
     image: "/heads/fernandes.webp",
     imageAlt: "Mateus Fernandes, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-06-24-old-trafford.webp","square":"/photos/sq/transfer-2026-06-24-old-trafford.webp","alt":"Old Trafford, Manchester United's home ground, seen from the Stretford End","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_2.jpg","attribution":"Joris van Rooden"}},
   },
   {
     date: "2026-06-23",
@@ -804,6 +878,7 @@ export const transferDays: DayEntry[] = [
     updatedAt: "2026-07-04T07:05:23-04:00",
     image: "/heads/rashford.webp",
     imageAlt: "Marcus Rashford, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-06-23-marcus-rashford.webp","square":"/photos/sq/transfer-2026-06-23-marcus-rashford.webp","alt":"Marcus Rashford playing for England against Panama at the 2026 FIFA World Cup","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Panama_27_June_26-087.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-06-22",
@@ -817,6 +892,7 @@ export const transferDays: DayEntry[] = [
     updatedAt: "2026-07-04T07:05:23-04:00",
     image: "/heads/rashford.webp",
     imageAlt: "Marcus Rashford, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-06-22-marcus-rashford.webp","square":"/photos/sq/transfer-2026-06-22-marcus-rashford.webp","alt":"Marcus Rashford playing for England against Panama at the 2026 FIFA World Cup","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Panama_27_June_26-087.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-06-21",
@@ -827,6 +903,7 @@ export const transferDays: DayEntry[] = [
     body: "A quiet Sunday for Manchester United, louder elsewhere. United's position is unchanged, two midfielders wanted with Mateus Fernandes the lead name, Casemiro and Ugarte set to go, and Marcus Rashford still to be sold, with Bayern Munich interested but unconvinced on wages. All of it LINKED, none of it done. The cleaner story belonged to Real Madrid, who have handed Antonio Rudiger a one-year contract extension, per ESPN, keeping the Germany defender at the Bernabeu. United will hope their own week brings a first signature rather than another round of names. The window is young. The pressure at Old Trafford is not.",
     status: "verified",
     publishedAt: "2026-06-21T05:00:00-04:00",
+    photo: {"src":"/photos/transfer-2026-06-21-antonio-r-diger.webp","square":"/photos/sq/transfer-2026-06-21-antonio-r-diger.webp","alt":"Antonio Rüdiger directing play for Germany against Ecuador at the 2026 FIFA World Cup","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Antonio_Rudiger_Ecuador_v_Germany_25_June_2026-260.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-06-20",
@@ -838,6 +915,7 @@ export const transferDays: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-06-20T05:00:00-04:00",
     updatedAt: "2026-07-04T07:05:23-04:00",
+    photo: {"src":"/photos/transfer-2026-06-20-marcus-rashford.webp","square":"/photos/sq/transfer-2026-06-20-marcus-rashford.webp","alt":"Marcus Rashford playing for England against Panama at the 2026 FIFA World Cup","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Panama_27_June_26-087.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-06-19",
@@ -851,6 +929,7 @@ export const transferDays: DayEntry[] = [
     updatedAt: "2026-07-04T07:05:23-04:00",
     image: "/heads/fernandes.webp",
     imageAlt: "Mateus Fernandes, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-06-19-mateus-fernandes.webp","square":"/photos/sq/transfer-2026-06-19-mateus-fernandes.webp","alt":"Mateus Fernandes on the ball for Portugal against the United States in March 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Mateus_Fernandes_USMNT_v_Portugal_Mar_31_2026-253.jpg","attribution":"Bryan Berlin"}},
   },
   {
     date: "2026-06-18",
@@ -864,6 +943,7 @@ export const transferDays: DayEntry[] = [
     updatedAt: "2026-07-04T07:05:23-04:00",
     image: "/heads/rashford.webp",
     imageAlt: "Marcus Rashford, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-06-18-marcus-rashford.webp","square":"/photos/sq/transfer-2026-06-18-marcus-rashford.webp","alt":"Marcus Rashford with England before the match against Panama at the 2026 FIFA World Cup","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Panama_27_June_26-047.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-06-17",
@@ -877,6 +957,7 @@ export const transferDays: DayEntry[] = [
     updatedAt: "2026-07-04T07:05:23-04:00",
     image: "/heads/rashford.webp",
     imageAlt: "Marcus Rashford, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-06-17-marcus-rashford.webp","square":"/photos/sq/transfer-2026-06-17-marcus-rashford.webp","alt":"Marcus Rashford playing for England against Panama at the 2026 FIFA World Cup","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Panama_27_June_26-087.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-06-16",
@@ -890,6 +971,7 @@ export const transferDays: DayEntry[] = [
     updatedAt: "2026-07-04T07:05:23-04:00",
     image: "/heads/baleba.webp",
     imageAlt: "Carlos Baleba, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-06-16-mateus-fernandes.webp","square":"/photos/sq/transfer-2026-06-16-mateus-fernandes.webp","alt":"Mateus Fernandes on the ball for Portugal against the United States in March 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Mateus_Fernandes_USMNT_v_Portugal_Mar_31_2026-253.jpg","attribution":"Bryan Berlin"}},
   },
   {
     date: "2026-06-15",
@@ -903,6 +985,7 @@ export const transferDays: DayEntry[] = [
     updatedAt: "2026-07-04T07:05:23-04:00",
     image: "/heads/rashford.webp",
     imageAlt: "Marcus Rashford, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-06-15-marcus-rashford.webp","square":"/photos/sq/transfer-2026-06-15-marcus-rashford.webp","alt":"Marcus Rashford playing for England against Panama at the 2026 FIFA World Cup","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Panama_27_June_26-087.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-06-14",
@@ -916,6 +999,7 @@ export const transferDays: DayEntry[] = [
     updatedAt: "2026-07-04T07:05:23-04:00",
     image: "/heads/fernandes.webp",
     imageAlt: "Mateus Fernandes, illustrated by The ARCHV.",
+    photo: {"src":"/photos/transfer-2026-06-14-mateus-fernandes.webp","square":"/photos/sq/transfer-2026-06-14-mateus-fernandes.webp","alt":"Mateus Fernandes on the ball for Portugal against the United States in March 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Mateus_Fernandes_USMNT_v_Portugal_Mar_31_2026-253.jpg","attribution":"Bryan Berlin"}},
   },
   {
     date: '2026-06-13', day: 'Saturday',

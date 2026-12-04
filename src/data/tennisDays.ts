@@ -8,6 +8,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const tennisDays: DayEntry[] = [
   {
+    date: "2026-12-04",
+    slug: "sinner-out-of-2027-australian-open-knee-surgery",
+    day: "Friday",
+    headline: "Is Jannik Sinner playing the 2027 Australian Open?",
+    dek: "No: Tennis Australia says Jannik Sinner will miss the January tournament after surgery on his right knee and is looking ahead to returning in 2028.",
+    body: "Jannik Sinner will not play the 2027 Australian Open. On 26 November 2026, Melbourne time, Tennis Australia chief executive Andrew Abdo confirmed that the world No. 2 will miss the year's first Grand Slam, which starts at Melbourne Park on 17 January, while he recovers from surgery on his right knee. ESPN, carrying the Associated Press report, and Sky Sports both published Abdo's statement.\n\n\"We've been in regular touch with Jannik's team and they've confirmed he won't be joining us for the AO in January following his recent surgery,\" Abdo said. He added that Sinner is looking forward to coming back for the 2028 tournament. A day earlier, the Australian Open's own account on X had hinted at the news, telling the 25-year-old Italian it would miss him this summer.\n\nSinner announced the operation on Tuesday 24 November and called it minor. In a statement carried by Sky Sports, he said months of treatment without surgery had brought some early progress before the knee stopped responding, and that the procedure was to improve the condition of his iliotibial band, the strip of tissue that runs down the outside of the thigh. Knee trouble had already ended his 2026 season early.\n\nHe has not played a match since he defended his Wimbledon title in July. While he was out, Alexander Zverev passed him at the top of the ATP rankings and finished the year as No. 1. Earlier in November, speaking in Milan, Sinner said he had to respect the recovery protocols because rushing could cause \"more serious problems\".\n\nMelbourne is where his Grand Slam record starts. He won his first major there in 2024, beating Daniil Medvedev in five sets, and defended the title in 2025 by beating Zverev in the final.\n\nTennis Australia gave no date for his return to the tour. Abdo said only that the tournament hoped to see him back on court soon. The 2027 Australian Open begins on 17 January without him.\n\nSources: ESPN (Associated Press), Sky Sports",
+    status: "verified",
+    publishedAt: "2026-12-04T08:31:05-05:00",
+    index: "index",
+    photo: {"src":"/photos/tennis-2026-12-04-sinner-australian-open-2027.webp","square":"/photos/sq/tennis-2026-12-04-sinner-australian-open-2027.webp","alt":"Jannik Sinner holding the Wimbledon trophy on Centre Court, photographed 12 July 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Jannik_Sinner_Wimbledon_2026_trophy_(cropped).jpg","attribution":"Daniel Cooper"}},
+    seoTitle: "Jannik Sinner out of 2027 Australian Open after knee surgery",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/tennis/story/_/id/50599895/jannik-sinner-missing-2027-australian-open-rehab-knee","published":"2026-11-25"},{"outlet":"Sky Sports","url":"https://www.skysports.com/tennis/news/12110/13616625/jannik-sinner-to-miss-australian-open-former-world-no-1-wont-play-first-grand-slam-of-2027-after-knee-surgery","published":"2026-11-26"}],
+    tier: "confirmed",
+    expires: "2027-01-31",
+  },
+  {
     date: "2026-09-22",
     day: "Tuesday",
     headline: "Why are the United States out of the Davis Cup?",

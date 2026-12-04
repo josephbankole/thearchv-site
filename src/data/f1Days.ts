@@ -8,6 +8,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const f1Days: DayEntry[] = [
   {
+    date: "2026-12-04",
+    slug: "abu-dhabi-grand-prix-2026-start-time",
+    day: "Friday",
+    headline: "What time does the 2026 Abu Dhabi Grand Prix start?",
+    dek: "The race starts at 8:00 a.m. Eastern on Sunday 6 December, 5:00 p.m. at Yas Marina Circuit, and qualifying is at 9:00 a.m. Eastern on Saturday.",
+    body: "The 2026 Abu Dhabi Grand Prix starts at 8:00 a.m. Eastern on Sunday 6 December. That is 5:00 p.m. at Yas Marina Circuit and 1:00 p.m. in London, according to the Formula1.com session schedule and ESPN. It is round 23 of 23 and the last race of the Formula 1 season, 58 laps under the lights.\n\nQualifying is on Saturday 5 December at 9:00 a.m. Eastern, 6:00 p.m. local time. Final practice runs earlier that morning, at 5:30 a.m. Eastern. Max Verstappen set the pace for Red Bull in Friday's first practice, ESPN reported, and second practice started at 8:00 a.m. Eastern on Friday.\n\nFurther west the alarm goes off earlier. The race starts at 6:00 a.m. Mountain time in Edmonton and Calgary and at 5:00 a.m. Pacific in Vancouver and Los Angeles.\n\nIn the United States every session streams on Apple TV through its new F1 channel, ESPN reports. In the United Kingdom, Sky Sports F1 shows qualifying and the race live, and Channel 4 has free-to-air highlights.\n\nBoth titles were settled weeks ago. Kimi Antonelli clinched the drivers' championship for Mercedes at the Mexico City Grand Prix, and Mercedes sealed the constructors' title a week later in Brazil, per ESPN. Sunday still decides third place among the drivers, where George Russell leads Lewis Hamilton by seven points and Lando Norris by eight in the Formula1.com standings, and third among the teams, where Red Bull and McLaren arrive level on 456 points.\n\nYas Marina has hosted more season finales than any other circuit, ESPN notes, including the title deciders of 2010, 2014, 2016, 2021 and 2025. Verstappen won here last year, the day Norris took his first championship by finishing third.\n\nLights out is 8:00 a.m. Eastern on Sunday.\n\nSources: Formula1.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-04T08:13:26-05:00",
+    index: "index",
+    photo: {"src":"/photos/f1-2026-12-04-abu-dhabi-grand-prix-2026-start-time.webp","square":"/photos/sq/f1-2026-12-04-abu-dhabi-grand-prix-2026-start-time.webp","alt":"Floodlights over Yas Marina Circuit and the North Grandstand in Abu Dhabi, photographed 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:North_Grandstand_at_the_Yas_Marina_circuit_in_Abu_Dhabi.jpg","attribution":"TravelPhotosNL"}},
+    seoTitle: "Abu Dhabi Grand Prix 2026 start time: 8am ET Sunday",
+    sources: [{"outlet":"Formula1.com","url":"https://www.formula1.com/en/racing/2026/united-arab-emirates","published":"2026-12-04"},{"outlet":"ESPN","url":"https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions","published":"2026-12-04"}],
+    tier: "confirmed",
+    expires: "2026-12-06",
+  },
+  {
     date: "2026-09-22",
     day: "Tuesday",
     headline: "Why are Formula 1 races getting shorter in 2027?",

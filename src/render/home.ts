@@ -471,7 +471,9 @@ export function renderFront(): string {
     .join('\n          ');
   const headHtml = headlines
     .map(
-      (i) => `<li><a href="${esc(i.url)}"><span class="front__kicker"><span class="front__sport">${esc(i.label)}</span> <time datetime="${esc(i.entry.date)}">${esc(shortDate(i.entry.date))}</time></span><span class="front__headline">${esc(i.entry.headline)}</span></a></li>`,
+      // Each headline carries its photo's square thumb, like the column (founder, 4 Dec 2026:
+      // "headline article photos are not showing on home").
+      (i) => `<li><a href="${esc(i.url)}">${cardPicture(i, 64)}<span class="front__headtext"><span class="front__kicker"><span class="front__sport">${esc(i.label)}</span> <time datetime="${esc(i.entry.date)}">${esc(shortDate(i.entry.date))}</time></span><span class="front__headline">${esc(i.entry.headline)}</span></span></a></li>`,
     )
     .join('\n            ');
   return `<div class="wrap front__grid">

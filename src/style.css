@@ -1018,7 +1018,9 @@ section { padding-block: clamp(5rem, 12vh, 10rem); }
 }
 .front__leadart { margin: 0 0 1.1rem; }
 .front__leadart img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; background: var(--bg-sunken); }
-.front__leadart--photo img { object-fit: cover; object-position: center 22%; }
+/* Anchored to the top (founder, 4 Dec 2026): the 4:5 photo shows at 4:3 or 3:2 here, and a lower
+   anchor cut off heads that sit near the top of the frame. */
+.front__leadart--photo img { object-fit: cover; object-position: center top; }
 .front__leadart figcaption { margin-top: 0.4rem; font-size: 0.75rem; line-height: 1.4; color: var(--ink-muted); }
 .front__leadart figcaption a { color: var(--ink-muted); text-decoration: underline; }
 .front__kicker { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: baseline; margin: 0 0 0.45rem; font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-muted); }
@@ -1040,7 +1042,9 @@ section { padding-block: clamp(5rem, 12vh, 10rem); }
 .front__headlines-title { margin: 0 0 0.8rem; font-family: var(--display); font-weight: 400; font-size: 1.35rem; line-height: 1.1; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink); }
 .front__headlines-list { list-style: none; margin: 0; padding: 0; }
 .front__headlines-list li + li { border-top: 1px solid var(--rule-soft); }
-.front__headlines-list a { display: block; padding-block: 0.7rem; color: var(--ink); }
+.front__headlines-list a { display: flex; gap: 0.75rem; align-items: flex-start; padding-block: 0.7rem; color: var(--ink); }
+.front__headlines-list .front__thumb { width: 64px; height: 64px; }
+.front__headtext { display: flex; flex-direction: column; min-width: 0; }
 .front__headlines-list a:hover .front__headline { color: var(--accent-ink); }
 .front__headline { display: block; font-family: var(--serif); font-weight: 500; font-size: 1rem; line-height: 1.35; overflow-wrap: anywhere; }
 .front__headlines-list .front__kicker { margin-bottom: 0.2rem; }

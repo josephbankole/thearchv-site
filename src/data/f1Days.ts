@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const f1Days: DayEntry[] = [
   {
     date: "2026-12-04",
+    slug: "who-will-finish-third-2026-f1-drivers-championship",
+    day: "Friday",
+    headline: "Who will finish third in the 2026 Formula 1 drivers' championship?",
+    dek: "George Russell holds third on 282 points going into the Abu Dhabi Grand Prix, seven ahead of Lewis Hamilton and eight ahead of Lando Norris; second already belongs to Max Verstappen.",
+    body: "Third place in the 2026 Formula 1 drivers' championship goes to George Russell, Lewis Hamilton or Lando Norris, and the Abu Dhabi Grand Prix on Sunday 6 December decides it. Russell has 282 points for Mercedes after 22 rounds, Hamilton has 275 for Ferrari and Norris, the 2025 champion, has 274 for McLaren, per the Formula1.com standings.\n\nThe top two are fixed. Kimi Antonelli clinched the title for Mercedes in Mexico City with four races to spare and has 427 points. Verstappen is second on 316 for Red Bull, 34 clear of Russell, and there is no sprint in Abu Dhabi, so 25 points for the win is the most anyone can add.\n\nRussell only has to keep the other two close. Hamilton must outscore him by eight points on Sunday to pass him; a seven-point swing would leave them level, and a tie goes to the driver with more wins. Russell has three this season to Hamilton's one, his Barcelona win in June, according to Formula1.com's race results. Norris also has three wins, so he needs nine points more than Russell to go clear, and an eight-point swing would send the tie to a count of second places. So if Russell finishes second, a win is not enough for either of them, which is also ESPN's reading of the table.\n\nRussell arrives after more bad luck in Qatar on 29 November, where he finished second behind Antonelli after his car was damaged, ESPN reported. Hamilton, speaking in Qatar about the last weeks of the season, said: \"I just can't wait for it to end.\"\n\nThird place also brings a black-tie evening. The top three are expected at the FIA prize-giving, held this year in Shanghai, ESPN reports, which is why fourth has a running joke attached to it in the paddock.\n\nQualifying is at 9:00 a.m. Eastern on Saturday and the race starts at 8:00 a.m. Eastern on Sunday.\n\nThe same weekend settles third among the teams. Red Bull and McLaren arrive level on 456 points, and Red Bull sits ahead on race wins, four to three.\n\nSources: Formula1.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-04T08:13:34-05:00",
+    index: "index",
+    photo: {"src":"/photos/f1-2026-12-04-who-will-finish-third-2026-f1-drivers-championship.webp","square":"/photos/sq/f1-2026-12-04-who-will-finish-third-2026-f1-drivers-championship.webp","alt":"George Russell driving his Mercedes at the 2024 British Grand Prix at Silverstone","width":960,"height":1200,"licence":{"name":"CC BY-SA 2.0","url":"https://creativecommons.org/licenses/by-sa/2.0","source":"https://commons.wikimedia.org/wiki/File:George_Russell_(53837544922).jpg","attribution":"Peter Menzel"}},
+    seoTitle: "Russell, Hamilton or Norris: who finishes third in F1 2026",
+    sources: [{"outlet":"Formula1.com","url":"https://www.formula1.com/en/results/2026/drivers","published":"2026-12-04"},{"outlet":"ESPN","url":"https://www.espn.com/f1/story/_/id/50662024/lewis-hamilton-george-russell-lando-norris-formula-1-abu-dhabi-grand-prix","published":"2026-12-02"}],
+    tier: "confirmed",
+    expires: "2026-12-06",
+  },
+  {
+    date: "2026-12-04",
     slug: "abu-dhabi-grand-prix-2026-start-time",
     day: "Friday",
     headline: "What time does the 2026 Abu Dhabi Grand Prix start?",

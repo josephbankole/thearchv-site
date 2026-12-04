@@ -7,6 +7,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const leaguesDays: DayEntry[] = [
   {
+    date: "2026-12-04",
+    day: "Friday",
+    headline: "Is Coventry City at Old Trafford already a must-win for Mauricio Pochettino?",
+    dek: "Manchester United, 19th with one home win all season, host Coventry City, 14th with one away win, on Saturday 5 December at 15:00 UK.",
+    body: "Manchester United have won one Premier League game at Old Trafford this season, 5-2 against Ipswich Town on 30 August. Coventry City have won one of their six away league games. The two meet at Old Trafford on Saturday 5 December, kick-off 15:00 UK, with Mauricio Pochettino still looking for his first win in charge.\n\nManchester United are 19th on 8 points from 13 games, one point above Crystal Palace at the bottom and one behind Sunderland in 18th. Ipswich Town, 17th, have 12. Coventry City are 14th on 15, seven points clear of United, and they are the only side in the division without a draw this season: five wins, eight defeats.\n\nAt Old Trafford, United have won one, drawn two and lost three, conceding 15 goals in six games, and the last two home games finished 4-4 against Aston Villa and 0-4 against Brentford. Across the league they have conceded 29, the second most in the Premier League behind Crystal Palace's 32, and 14 of those came in the last four games. Pochettino's four matches so far are three league defeats, against Liverpool, Brentford and Newcastle United, and a 2-2 draw at Sporting CP in the Champions League.\n\nCoventry City travel badly. They have scored three and conceded 13 in six away league games, and won once.\n\nTeam news, from the club on 3 December: Harry Maguire is available again after serving his one-match ban at Newcastle United. Carlos Baleba, Manuel Ugarte, Marcus Rashford and Benjamin Šeško are all sidelined through injury. For Coventry City, Caleb Yirenkyi could be available again, Haji Wright has been ruled out and Taiwo Awoniyi looks unlikely to be fit. Pochettino's pre-match press conference was set for 14:00 GMT on Friday.\n\nIn the FA Cup semi-final at Wembley on 21 April 2024, Manchester United led Coventry City 3-0. Coventry drew 3-3, had an extra-time winner ruled out for offside, and lost 4-2 on penalties.\n\nSources: Manchester United (manutd.com), Premier League, API-Football league data",
+    status: "verified",
+    publishedAt: "2026-12-04T06:28:50-05:00",
+    index: "noindex",
+    photo: {"src":"/photos/leagues-2026-12-04-manchester-united-v-coventry.webp","square":"/photos/sq/leagues-2026-12-04-manchester-united-v-coventry.webp","alt":"Mauricio Pochettino, photographed 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_USMNT_v_Belgium_Mar_28_2026-3.jpg","attribution":"Bryan Berlin"}},
+    seoTitle: "Manchester United v Coventry City team news: Maguire back",
+    sources: [{"outlet":"Manchester United","url":"https://www.manutd.com/en/news/early-team-news-for-coventry-clash","published":"2026-12-03"},{"outlet":"Premier League","url":"https://www.premierleague.com/en/clubs/9/coventry-city/overview"}],
+    tier: "confirmed",
+    expires: "2026-12-05",
+  },
+  {
     date: "2026-12-02",
     day: "Wednesday",
     headline: "Jason Wilcox leaves Manchester United, and ESPN and Sky Sports split on who comes next",

@@ -1061,8 +1061,11 @@ section { padding-block: clamp(5rem, 12vh, 10rem); }
   .front__lead .front__byline { margin-top: auto; padding-top: 0.6rem; }
   .front__leadtitle { font-size: clamp(1.6rem, 2.2vw, 2.1rem); }
   .front__leadart img { aspect-ratio: 3 / 2; }
-  .front__stories, .front__headlines-list { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-between; }
-  .front__story:last-child a, .front__headlines-list li:last-child a { padding-bottom: 0; }
+  .front__stories { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-between; }
+  /* Headlines pack to the top (founder, 4 Dec 2026: "there is a lot of empty space"). Three
+     headlines stretched to the column's bottom line left gaps of about 130px between them. */
+  .front__headlines-list { display: flex; flex-direction: column; justify-content: flex-start; }
+  .front__story:last-child a { padding-bottom: 0; }
 }
 
 /* /football/: the section head above the football lead. */

@@ -10,6 +10,21 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-04",
+    slug: "klay-thompson-passes-ray-allen-third-career-3-pointers",
+    day: "Friday",
+    headline: "Where does Klay Thompson rank on the NBA's all-time 3-pointers list?",
+    dek: "Third: Klay Thompson passed Ray Allen with his 2,974th career 3-pointer on 3 December, leaving only Stephen Curry and James Harden ahead of him.",
+    body: "Klay Thompson is third on the NBA's all-time list for made 3-pointers. The Miami Heat guard passed Ray Allen on Thursday 3 December 2026, during a 125-121 home win over the Washington Wizards.\n\nHe made it hard on himself first. Thompson missed his first seven 3-point attempts, tied Allen early in the third quarter, then took a handoff from Bam Adebayo and hit from the right wing with 7:16 left in the period. That was his 2,974th career 3-pointer, one more than Allen's 2,973. He finished with 18 points and three 3-pointers as Miami came back from 16 points down.\n\n\"I was a little nervous. I haven't been that nervous in a long time,\" Thompson said in his on-court interview after the game, as reported by ESPN and NBA.com.\n\nOnly two players have made more. Stephen Curry, his former Golden State Warriors teammate, leads with 4,291. James Harden of the Cleveland Cavaliers is second; he passed Allen for that place on 17 November 2024. Allen had been in the top three for nearly 21 years, since he went past Glen Rice on 20 December 2005, and held first place until Curry took it on 14 December 2021.\n\nAllen played for Miami late in his career and hit the 3-pointer that saved the Heat in the 2013 NBA Finals against the San Antonio Spurs. \"To do it in the building that Ray won a championship in,\" Thompson said, \"it's incredible.\"\n\nThompson is in his 14th season. He won four titles in 11 seasons with Golden State, spent two years with the Dallas Mavericks, and signed a two-year deal with Miami after the Mavericks bought out his contract in the summer.\n\nHe needs 26 more for 3,000. The Heat's next game is on Monday 7 December, away to the Indiana Pacers.\n\nSources: ESPN, NBA.com",
+    status: "verified",
+    publishedAt: "2026-12-04T07:40:01-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-04-klay-thompson-passes-ray-allen.webp","square":"/photos/sq/basketball-2026-12-04-klay-thompson-passes-ray-allen.webp","alt":"Kaseya Center in Miami before a Miami Heat game, photographed 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Kaseya_Center_prior_to_a_Miami_Heat_game_during_the_2024-25_season.jpg","attribution":"Gatorfan252525"}},
+    seoTitle: "Klay Thompson passes Ray Allen for third in career 3s",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50680914/klay-thompson-passes-ray-allen-3rd-career-3-pointers","published":"2026-12-04"},{"outlet":"NBA.com","url":"https://www.nba.com/news/klay-thompson-passes-ray-allen-3-pointers-made","published":"2026-12-04"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-04",
     slug: "kings-fire-doug-christie-mike-woodson-interim",
     day: "Friday",
     headline: "Why did the Sacramento Kings fire Doug Christie?",

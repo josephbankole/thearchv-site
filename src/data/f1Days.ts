@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const f1Days: DayEntry[] = [
   {
+    date: "2026-12-05",
+    slug: "is-abu-dhabi-verstappens-last-race-with-gianpiero-lambiase",
+    day: "Saturday",
+    headline: "Is the Abu Dhabi Grand Prix Max Verstappen's last race with Gianpiero Lambiase?",
+    dek: "Yes. Sunday's race at Yas Marina is the last for Verstappen and the race engineer he has had since 2016, who has signed for McLaren; Tom Hart takes over the radio in 2027.",
+    body: "The Abu Dhabi Grand Prix on Sunday 6 December 2026 is the last race Max Verstappen will run with Gianpiero Lambiase as his race engineer at Red Bull, ESPN reported on 3 December. They started together at the 2016 Spanish Grand Prix, which Verstappen won on his Red Bull debut, and won four drivers' championships together, from 2021 to 2024.\n\nLambiase is going to McLaren as chief racing officer, reporting to team principal Andrea Stella. McLaren announced the move on 9 April and said he would arrive when his Red Bull contract ends, \"no later than 2028\", according to the statement published by Formula1.com. Red Bull said the same day that he would leave when that contract expires in 2028. ESPN reported that the two teams have discussed bringing his start forward to early 2027. No date has been made public.\n\nRed Bull needed two people to replace him. Tom Hart becomes Verstappen's race engineer. He joined Red Bull as a placement student in 2012 and has been a performance engineer on Verstappen's side of the garage since 2020, Formula1.com reported, so he was in the garage for all four titles. Hart had agreed to join Williams earlier this year before Red Bull negotiated the move's reversal, Formula1.com said, citing Autosport. The other half of Lambiase's job, head of racing, goes to Tom McCullough, recruited from Aston Martin, ESPN reported.\n\nThe handover is already under way. Hart was on the radio for Verstappen's win at the Las Vegas Grand Prix, and has stood in at several races late in the season, according to both outlets.\n\nVerstappen kept his own summary short on Thursday. \"He's not only my race engineer, but he's also my friend,\" he said, ESPN reported.\n\nThe final race starts at 17:00 local time, 08:00 Eastern, on Sunday. Verstappen was fourth in final practice, 0.253 seconds behind McLaren's Lando Norris.\n\nSources: ESPN, Formula1.com",
+    status: "verified",
+    publishedAt: "2026-12-05T08:15:24-05:00",
+    index: "index",
+    photo: {"src":"/photos/f1-2026-12-05-verstappen-lambiase-last-race.webp","square":"/photos/sq/f1-2026-12-05-verstappen-lambiase-last-race.webp","alt":"Max Verstappen driving his Red Bull at the 2026 Italian Grand Prix at Monza","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Verstappen_Italian_Grand_Prix_2026.jpg","attribution":"Gzzz"}},
+    seoTitle: "Abu Dhabi is Verstappen's last race with Gianpiero Lambiase",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/f1/story/_/id/50675225/max-verstappen-gianpiero-lambiase-red-bull-abu-dhabi-grand-prix","published":"2026-12-03"},{"outlet":"Formula1.com","url":"https://www.formula1.com/en/latest/article/max-verstappens-race-engineer-gianpiero-lambiase-to-leave-red-bull-in-2028.5QVkhqOu9rWXJGMEyPFD81","published":"2026-04-09"}],
+    tier: "reported",
+  },
+  {
     date: "2026-12-04",
     slug: "who-will-finish-third-2026-f1-drivers-championship",
     day: "Friday",

@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const tennisDays: DayEntry[] = [
   {
+    date: "2026-12-05",
+    slug: "italy-beat-spain-2-1-to-win-the-2026-davis-cup",
+    day: "Saturday",
+    headline: "Who won the 2026 Davis Cup?",
+    dek: "Italy, for a fourth straight year: the hosts beat Spain 2-1 in Bologna on 29 November, with Lorenzo Musetti and Andrea Vavassori winning the deciding doubles against Carlos Alcaraz and Marcel Granollers.",
+    body: "Italy won the 2026 Davis Cup on Sunday 29 November, beating Spain 2-1 in the final in Bologna. It is Italy's fourth title in a row and its fifth in all, and it came down to the deciding doubles rubber: Lorenzo Musetti and Andrea Vavassori beat Carlos Alcaraz and Marcel Granollers 6-2, 7-5.\n\nAFP reports that no nation had won four Davis Cups in a row since the United States took five straight from 1968 to 1972. Italy did it without Jannik Sinner, the world number 2, who was injured and has since been ruled out of the 2027 Australian Open.\n\nMusetti, ranked 27th, opened the final by beating Rafael Jodar, ranked 10th, 6-7 (4), 6-2, 6-1 in three hours and two minutes. Jodar won the first set in a tiebreak after stopping at 5-6 to have his right ankle taped. Musetti trailed 2-0 in the second set, then won 12 of the next 13 games.\n\nAlcaraz levelled the final for Spain by beating Flavio Cobolli 6-2, 7-6 (4). He was broken serving for the match and recovered in the tiebreak. It was his 16th straight singles win, a run that took in his titles in Vienna, Paris and at the ATP Finals.\n\nLess than half an hour later Alcaraz was back on court for the doubles alongside Granollers. Italy broke twice to take the first set. Spain had a set point in the second, which Granollers could not return off a big Musetti second serve, and on Italy's first match point Vavassori served an ace out wide.\n\nMusetti carried the week. He went 5-0 in Bologna, three wins in singles and two in doubles with Vavassori, per AFP. He arrived with a Davis Cup record of 2-5 in singles and 1-2 in doubles. Vavassori won all three of his doubles matches. AFP puts Italy's Davis Cup winning streak at 17 matches.\n\nFor Alcaraz, a seven-time Grand Slam champion who had called the Davis Cup one of his priorities after missing the 2025 finals through injury, the season ended on a doubles loss. \"This one hurts a lot. I'm not going to lie,\" Alcaraz said, per AFP.\n\nSpain reached the final by beating Austria 2-0 in the quarter-finals and Britain in the semi-finals. Italy beat the Czech Republic 2-1 in its semi-final, again through Musetti and Vavassori in the doubles.\n\nThe next big date is the 2027 Australian Open in January, and Sinner will miss it while he rehabilitates his knee.\n\nSources: ESPN (with The Associated Press), Al Jazeera (AFP)",
+    status: "verified",
+    publishedAt: "2026-12-05T08:30:03-05:00",
+    index: "index",
+    photo: {"src":"/photos/tennis-2026-12-05-italy-win-2026-davis-cup.webp","square":"/photos/sq/tennis-2026-12-05-italy-win-2026-davis-cup.webp","alt":"Lorenzo Musetti of Italy on court at the 2026 Cincinnati Open","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Lorenzo_Musetti_Cincinnati_Open_2026.jpg","attribution":"Navin75"}},
+    seoTitle: "Italy beat Spain 2-1 to win the 2026 Davis Cup",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/tennis/story/_/id/50638016/alcaraz-bid-first-davis-cup-ends-loss-champions-italy","published":"2026-11-29"},{"outlet":"Al Jazeera","url":"https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win","published":"2026-11-30"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-04",
     slug: "sinner-out-of-2027-australian-open-knee-surgery",
     day: "Friday",

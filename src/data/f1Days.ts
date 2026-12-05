@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const f1Days: DayEntry[] = [
   {
     date: "2026-12-05",
+    slug: "red-bull-or-mclaren-third-2026-f1-constructors-championship",
+    day: "Saturday",
+    headline: "Will Red Bull or McLaren finish third in the 2026 Formula 1 constructors' championship?",
+    dek: "They are level on 456 points before the Abu Dhabi Grand Prix. Red Bull holds third on four wins to McLaren's three, so the team that scores more on Sunday takes it.",
+    body: "Third place in the 2026 Formula 1 constructors' championship will be settled between Red Bull and McLaren at the Abu Dhabi Grand Prix on Sunday 6 December. Both teams have 456 points after 22 of the 23 rounds, according to the Formula1.com standings. Red Bull is listed third because it has won four races this season to McLaren's three, ESPN reported.\n\nWhichever team's two cars score more points at Yas Marina on Sunday finishes third, and the race starts at 08:00 Eastern. If they end level on points, the tie goes to the team with more wins.\n\nESPN put the value of each place in the constructors' standings at roughly $8-9 million in the following year's prize payments.\n\nMcLaren has outscored Red Bull at each of the last two rounds, ESPN reported, and Lando Norris topped both Friday's second practice and Saturday's final practice. Oscar Piastri was third in the final session. For Red Bull, Max Verstappen was fourth, 0.253 seconds off Norris, and said afterwards that his car would not turn; Isack Hadjar was sixth.\n\nMercedes clinched its ninth constructors' title in Brazil and has 709 points. Ferrari secured second in Qatar and has 531. Racing Bulls sits fifth on 116, 29 points clear of Alpine.\n\nThe other live fight is for seventh. Haas leads Audi by two points, 31 to 29, and Audi has taken nine points out of that gap over the last four races, ESPN reported.\n\nSources: Formula1.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-05T08:15:26-05:00",
+    index: "index",
+    photo: {"src":"/photos/f1-2026-12-05-red-bull-mclaren-third.webp","square":"/photos/sq/f1-2026-12-05-red-bull-mclaren-third.webp","alt":"Lando Norris driving his McLaren in qualifying at the 2026 Chinese Grand Prix","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_McLaren_-_Lando_Norris_-_Qualifying.jpg","attribution":"Liauzh"}},
+    seoTitle: "Red Bull v McLaren for third: 2026 F1 constructors' table",
+    sources: [{"outlet":"Formula1.com","url":"https://www.formula1.com/en/results/2026/team"},{"outlet":"ESPN","url":"https://www.espn.com/f1/story/_/id/50662024/lewis-hamilton-george-russell-lando-norris-formula-1-abu-dhabi-grand-prix","published":"2026-12-05"}],
+    tier: "confirmed",
+    expires: "2026-12-06",
+  },
+  {
+    date: "2026-12-05",
     slug: "is-abu-dhabi-verstappens-last-race-with-gianpiero-lambiase",
     day: "Saturday",
     headline: "Is the Abu Dhabi Grand Prix Max Verstappen's last race with Gianpiero Lambiase?",

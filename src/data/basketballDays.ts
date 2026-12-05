@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const basketballDays: DayEntry[] = [
   {
+    date: "2026-12-05",
+    slug: "spurs-hawks-reach-2026-nba-cup-semifinals",
+    day: "Saturday",
+    headline: "Who is in the NBA Cup semifinals after Friday's quarterfinals?",
+    dek: "The San Antonio Spurs beat the Dallas Mavericks 129-122 and the Atlanta Hawks beat the Philadelphia 76ers 107-98, and the last two places are decided on Saturday night.",
+    body: "The San Antonio Spurs and the Atlanta Hawks are the first two teams into the 2026 NBA Cup semifinals. On Friday 4 December the Spurs won 129-122 away to the Dallas Mavericks behind 40 points from Victor Wembanyama, and the Hawks came from behind to beat the Philadelphia 76ers 107-98 in Atlanta, NBA.com and ESPN reported.\n\nThe Dallas game was sold as Wembanyama against Cooper Flagg, two No. 1 draft picks, and neither man ducked it. Flagg scored 38 points with seven rebounds and eight assists. Daniel Gafford added a career-high 32 and made three 3-pointers; NBA.com noted he had made both of his two career attempts before the night, and ESPN that three was more than he had made in his whole career.\n\nSan Antonio's supporting cast decided it. Dylan Harper scored 31, De'Aaron Fox had a triple-double of 19 points, 10 rebounds and 13 assists, and Stephon Castle hit two 3-pointers in the fourth quarter to stop a Mavericks run, according to both outlets. The Spurs reached the semifinals for the second year running; NBA.com recalled that they lost last season's final to the New York Knicks.\n\nAtlanta's win was slower to arrive. The Hawks trailed by double digits in the second half before their defence took the game over, and Philadelphia scored 16 points in the fourth quarter. Aaron Wiggins scored 18 in that quarter on his own. Jalen Johnson finished with 23 points, nine rebounds and six assists, Nickeil Alexander-Walker added 21, and LeBron James led the 76ers with 28. The Hawks lost Luguentz Dort early with a left shoulder injury, which ESPN described as a contusion.\n\nThe other two quarterfinals are on Saturday 5 December, both on Prime Video: the Boston Celtics at the Detroit Pistons at 7:30 p.m. ET, then the Memphis Grizzlies at the Portland Trail Blazers at 10 p.m. ET. ESPN reported that Detroit has ruled out Cade Cunningham. The Hawks play the Celtics-Pistons winner and the Spurs play the Grizzlies-Trail Blazers winner.\n\nNBA.com says the semifinals are next Tuesday, 8 December, in the home arenas of the higher-seeded teams, while ESPN lists them for 8 and/or 9 December. The final is on Friday 11 December at Hinkle Fieldhouse in Indianapolis.\n\nSources: NBA.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-05T07:40:08-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-05-spurs-hawks-nba-cup-semifinals.webp","square":"/photos/sq/basketball-2026-12-05-spurs-hawks-nba-cup-semifinals.webp","alt":"Victor Wembanyama of the San Antonio Spurs dribbling at the 2025 NBA Cup in Las Vegas, December 2025","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg","attribution":"Daiei Onoguchi"}},
+    seoTitle: "Spurs and Hawks reach the 2026 NBA Cup semifinals",
+    sources: [{"outlet":"NBA.com","url":"https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4","published":"2026-12-05"},{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates","published":"2026-12-05"}],
+    tier: "confirmed",
+    expires: "2026-12-11",
+  },
+  {
     date: "2026-12-04",
     slug: "suns-trade-jalen-green-to-pelicans-for-dejounte-murray",
     day: "Friday",

@@ -88,6 +88,7 @@ export const worldCupDays: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-10-02T06:13:54-04:00",
     seoTitle: "Denmark 2-4 Portugal: Bruno Fernandes sets up two",
+    photo: {"src":"/photos/worldcup-2026-10-02-cristiano-ronaldo-walked-out-of-the-portugal-camp-and-two-ma.webp","square":"/photos/sq/worldcup-2026-10-02-cristiano-ronaldo-walked-out-of-the-portugal-camp-and-two-ma.webp","alt":"Cristiano Ronaldo playing for Portugal against Croatia at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-087.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-09-29",
@@ -98,6 +99,7 @@ export const worldCupDays: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-09-29T17:11:41-04:00",
     seoTitle: "Czechia 0-2 England: Gordon and Kane win it in Prague",
+    photo: {"src":"/photos/worldcup-2026-09-29-england-lost-at-wembley-then-went-to-prague-against-ten-men.webp","square":"/photos/sq/worldcup-2026-09-29-england-lost-at-wembley-then-went-to-prague-against-ten-men.webp","alt":"Harry Kane warming up for England before the World Cup match against Ghana, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Ghana_23_June_2026-024.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-09-28",
@@ -108,6 +110,7 @@ export const worldCupDays: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-09-28T07:48:42-04:00",
     seoTitle: "Norway 1-2 Portugal: Ramos wins it, Ronaldo unused",
+    photo: {"src":"/photos/worldcup-2026-09-28-portugal-left-ronaldo-on-the-bench-in-oslo-and-won-anyway.webp","square":"/photos/sq/worldcup-2026-09-28-portugal-left-ronaldo-on-the-bench-in-oslo-and-won-anyway.webp","alt":"Bruno Fernandes in Manchester United's home shirt during the 4-4 draw with Bournemouth at Old Trafford, December 2025","width":960,"height":1200,"licence":{"name":"CC BY 3.0","url":"https://creativecommons.org/licenses/by/3.0","source":"https://commons.wikimedia.org/wiki/File:Bruno_Fernandes_00-07-14.16.png","attribution":"AFC Bournemouth (YouTube)"}},
   },
   {
     date: "2026-09-27",
@@ -118,6 +121,7 @@ export const worldCupDays: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-09-27T10:06:02-04:00",
     seoTitle: "Spain beat England 3-2 at Wembley in the Nations League",
+    photo: {"src":"/photos/worldcup-2026-09-27-harry-kane-hit-the-crossbar-from-the-spot-at-2-1-up-and-spai.webp","square":"/photos/sq/worldcup-2026-09-27-harry-kane-hit-the-crossbar-from-the-spot-at-2-1-up-and-spai.webp","alt":"Harry Kane before England's World Cup match against Ghana, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Ghana_23_June_2026-067.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-09-25",
@@ -130,6 +134,7 @@ export const worldCupDays: DayEntry[] = [
     image: "/heads/hd/haaland.webp",
     imageAlt: "Illustrated portrait of Erling Haaland",
     seoTitle: "Erling Haaland scores his 64th Norway goal in 56 games",
+    photo: {"src":"/photos/worldcup-2026-09-25-erling-haaland-passes-ronaldo-and-zlatan-ibrahimovic-with-hi.webp","square":"/photos/sq/worldcup-2026-09-25-erling-haaland-passes-ronaldo-and-zlatan-ibrahimovic-with-hi.webp","alt":"Bruno Fernandes in Manchester United's home shirt during the 4-4 draw with Bournemouth at Old Trafford, December 2025","width":960,"height":1200,"licence":{"name":"CC BY 3.0","url":"https://creativecommons.org/licenses/by/3.0","source":"https://commons.wikimedia.org/wiki/File:Bruno_Fernandes_00-07-14.16.png","attribution":"AFC Bournemouth (YouTube)"}},
   },
   {
     date: "2026-09-24",
@@ -140,6 +145,7 @@ export const worldCupDays: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-09-24T06:23:21-04:00",
     seoTitle: "Spain play Korea DPR in the U-20 Women's World Cup final",
+    photo: {"src":"/photos/worldcup-2026-09-24-the-team-that-knocked-canada-out-is-one-win-from-a-title-nob.webp","square":"/photos/sq/worldcup-2026-09-24-the-team-that-knocked-canada-out-is-one-win-from-a-title-nob.webp","alt":"Aerial view of the LKS stadium in Lodz, Poland, 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Lodz_stadion_LKS.jpg","attribution":"Kapitel"}},
   },
   {
     date: "2026-09-22",
@@ -152,6 +158,7 @@ export const worldCupDays: DayEntry[] = [
     updatedAt: "2026-09-22T22:36:41-04:00",
     corrections: [{"at":"2026-09-22T22:36:41-04:00","kind":"correction","was":"\"Korea DPR\", four times, including the page title; \"in the 92nd minute and the 96th\".","now":"DPR Korea, the form the AFC and FIFA use and the one the 21 September page uses. The second goal came a few minutes after the first: Concacaf has the 96th minute, the AFC two minutes after the 92nd.","source":"AFC; FIFA; Concacaf."}],
     seoTitle: "DPR Korea beat Canada 2-0 in the U-20 Women's World Cup",
+    photo: {"src":"/photos/worldcup-2026-09-22-canada-went-out-of-the-under-20-world-cup-with-four-shots-an.webp","square":"/photos/sq/worldcup-2026-09-22-canada-went-out-of-the-under-20-world-cup-with-four-shots-an.webp","alt":"Aerial view of the Stadion Miejski in Lodz, Poland, 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:1._Stadion_Miejski_w_%C5%81odzi.jpg","attribution":"Stevenlodz"}},
   },
   {
     date: "2026-09-21",
@@ -164,6 +171,7 @@ export const worldCupDays: DayEntry[] = [
     updatedAt: "2026-09-22T22:36:41-04:00",
     corrections: [{"at":"2026-09-22T22:36:41-04:00","kind":"correction","was":"\"Canada led the U-20 World Cup quarter-final into injury time, then lost it in four minutes\"; \"This was Canada's third quarter-final, after 2004 and 2014.\"; \"Ho Kyong in the 96th\".","now":"Canada never led. DPR Korea won 2-0 and the match was goalless until the 92nd minute. It was Canada's fourth quarter-final, after 2002, 2004 and 2014. The 96th minute for the second goal is Concacaf's count. The AFC puts it two minutes after the 92nd-minute opener, and the page now gives both.","source":"Concacaf and AFC match reports; Canada Soccer; Wikipedia."}],
     seoTitle: "Canada out of U-20 Women's World Cup, 2-0 to DPR Korea",
+    photo: {"src":"/photos/worldcup-2026-09-21-canada-held-dpr-korea-goalless-into-injury-time-then-lost-th.webp","square":"/photos/sq/worldcup-2026-09-21-canada-held-dpr-korea-goalless-into-injury-time-then-lost-th.webp","alt":"Pitch and main stand of the LKS stadium in Lodz, Poland, 2017","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Stadion_Miejski_w_%C5%81odzi_-_Stadion_%C5%81KS_%C5%81%C3%B3d%C5%BA_i_Budowlani_%C5%81%C3%B3d%C5%BA_S.A.jpg","attribution":"Stadion Miejski w Łodzi"}},
   },
   {
     date: "2026-09-20",
@@ -174,6 +182,7 @@ export const worldCupDays: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-09-20T18:49:21-04:00",
     seoTitle: "Kaylee Hunter hat-trick: Canada beat France 3-1 at the U-20s",
+    photo: {"src":"/photos/worldcup-2026-09-20-kaylee-hunter-scored-three-against-france-in-42-minutes-and.webp","square":"/photos/sq/worldcup-2026-09-20-kaylee-hunter-scored-three-against-france-in-42-minutes-and.webp","alt":"Kaylee Hunter in a Canada jacket before Canada v Argentina, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Kaylee_Hunter_Canada_v_Argentina_Mar_7_2026-54.jpg","attribution":"Bryan Berlin"}},
   },
   {
     date: "2026-07-29",
@@ -183,6 +192,7 @@ export const worldCupDays: DayEntry[] = [
     body: "Malawi had never played a match at the Women's Africa Cup of Nations before Tuesday night. Their first one was against Nigeria, the defending champions and the most successful national team on the continent. Malawi won it 3-1.\n\nTemwa Chawinga scored the country's first goal at the competition, set up by Ireen Khumalo. Six minutes later Tabitha Chawinga made it two, from an assist by Sabina Thom. Rasheedat Ajibade pulled one back from the penalty spot and gave the Super Falcons about forty minutes of hope. In the 95th minute Temwa Chawinga scored again to finish her brace and the match.\n\nTwo of the three goals came from sisters. Temwa and Tabitha Chawinga have both spent their careers making this argument in other people's leagues. On Tuesday they made it in a Malawi shirt, at a tournament their country had never reached, against the holders.\n\nIt was Malawi's first win at the Women's Africa Cup of Nations and their first goal in it. Both arrived in the same ninety minutes.\n\nFor Nigeria the problem is the calendar rather than the scoreline alone. Group C also contains Zambia and Egypt, so the margin for error a favourite usually carries into a group has gone in one match.\n\nThe wider tournament is in Morocco. Group A is the hosts with Algeria, Senegal and Kenya. Group B is South Africa, Ivory Coast, Burkina Faso and Tanzania, and that group has already produced its own upset, with Tanzania beating South Africa 2-1 and Ivory Coast marking a first appearance in twelve years by putting four past Burkina Faso. Group D is Ghana, Cameroon, Mali and Cape Verde.\n\nTwo groups, two results that were not supposed to happen, inside the opening round of fixtures. The growth of African women's football usually gets described in terms of investment and infrastructure, which is true and which is dull. This is what it looks like on a scoreboard.",
     status: "verified",
     publishedAt: "2026-07-29T02:05:22-04:00",
+    photo: {"src":"/photos/worldcup-2026-07-29-malawi-beat-nigeria-3-1-on-their-womens-africa-cup-of-nation.webp","square":"/photos/sq/worldcup-2026-07-29-malawi-beat-nigeria-3-1-on-their-womens-africa-cup-of-nation.webp","alt":"Temwa Chawinga of Kansas City Current, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Temwa_Chawinga_Gotham_FC_v_KC_Current_15_November_2026-158-259_(cropped).jpg","attribution":"Bryan Berlin"}},
   },
   {
     date: "2026-07-28",
@@ -192,6 +202,7 @@ export const worldCupDays: DayEntry[] = [
     body: "Tanzania beat South Africa 2-1 on 27 July in the opening round of Group B at the Women's Africa Cup of Nations in Morocco. South Africa won this tournament in 2022 and arrived as one of the sides expected to reach the last four. They start with nothing.\n\nIvory Coast were the other result of the day. They had not played at a Women's Africa Cup of Nations for 12 years, and they beat Burkina Faso 4-1 in their first match back. Tanzania and Ivory Coast lead the group on three points each, and South Africa and Burkina Faso have a fortnight to fix it.\n\nThe hosts had set the tone the day before. Morocco beat Kenya 4-0 in the opening match, Ibtissam Jraidi scoring twice with Sakina Ouzraoui and Meriem Atiq adding the others. Algeria had beaten Senegal 2-0 earlier that day, so Morocco top Group A on goal difference. Nigeria arrive as holders with 10 titles. The tournament runs to 16 August.",
     status: "verified",
     publishedAt: "2026-07-28T17:30:44-04:00",
+    photo: {"src":"/photos/worldcup-2026-07-28-tanzania-beat-south-africa-in-morocco-and-group-b-turns-over.webp","square":"/photos/sq/worldcup-2026-07-28-tanzania-beat-south-africa-in-morocco-and-group-b-turns-over.webp","alt":"South Africa women's team line-up at the 2022 Women's Africa Cup of Nations, 2022","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Equipe_sud_africaine.jpg","attribution":"Happiraphael"}},
   },
   {
     date: "2026-07-26",
@@ -201,6 +212,7 @@ export const worldCupDays: DayEntry[] = [
     body: "The Women's Africa Cup of Nations starts today, which is not when it was meant to start. The tournament was scheduled for 17 March to 3 April. CAF moved it back by roughly four months, citing unforeseen circumstances, with Morocco reported to have asked for the change. Morocco are hosting for the third time in succession, which no country has done before.\n\nThe field has grown from 12 teams to 16. The prize pot has gone from about 3.48 million dollars to 5.8 million, and the winners now take 2 million, double what the last champions received, with 750,000 for the runners-up. Set against the men's tournament it is still small, but it is the largest this competition has ever been.\n\nNigeria arrive as holders and have won this 10 times. They open against Malawi and also face Zambia and Egypt. The hosts play Kenya at the Moulay El Hassan Stadium on the opening day, in a group that also holds Algeria and Senegal. Sixteen nations qualified, among them Cape Verde, Tanzania and Burkina Faso. The final is on 16 August in Rabat.",
     status: "verified",
     publishedAt: "2026-07-26T06:18:04-04:00",
+    photo: {"src":"/photos/worldcup-2026-07-26-the-womens-africa-cup-of-nations-opens-in-morocco-four-month.webp","square":"/photos/sq/worldcup-2026-07-26-the-womens-africa-cup-of-nations-opens-in-morocco-four-month.webp","alt":"Stadium in Morocco prepared for the 2026 Women's Africa Cup of Nations, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:%D8%A8%D9%86%D9%8A%D8%A9_%D8%AA%D8%AD%D8%AA%D9%8A%D8%A9_%D9%85%D8%AA%D8%B7%D9%88%D8%B1%D8%A9_%D8%A8%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8_%D9%84%D9%83%D8%A3%D8%B3_%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7_%D9%84%D9%84%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA_2026.jpg","attribution":"10saiss"}},
   },
   {
     date: "2026-07-25",
@@ -221,6 +233,7 @@ export const worldCupDays: DayEntry[] = [
     publishedAt: "2026-07-20T06:08:33-04:00",
     updatedAt: "2026-11-15T17:40:00-05:00",
     corrections: [{"at":"2026-11-15T17:40:00-05:00","kind":"correction","was":"Argentina never had a shot","now":"Argentina had shots and put none on target","source":"ESPN","prior":{"headline":"Spain win the World Cup, and Argentina never had a shot.","dek":"Ferran Torres scored in the 106th minute at MetLife Stadium. Argentina did not put a single shot on target.","body":"Spain are world champions for the second time. Ferran Torres scored in the 106th minute of extra time at MetLife Stadium, and Argentina finished with ten men after Enzo Fernandez was sent off for a second yellow card. The numbers are strange. Spain had 20 shots and 12 on target. Argentina did not put one on target all night. Emiliano Martinez made 11 saves, more than any goalkeeper has made in a World Cup final, and still lost. Spain conceded one goal in the whole tournament. Lionel Messi finished his last World Cup match with 15 touches. Kylian Mbappe took the Golden Boot with ten goals."}}],
+    photo: {"src":"/photos/worldcup-2026-07-20-spain-win-the-world-cup-and-argentina-never-put-a-shot-on-ta.webp","square":"/photos/sq/worldcup-2026-07-20-spain-win-the-world-cup-and-argentina-never-put-a-shot-on-ta.webp","alt":"Ferran Torres celebrating with Spain after the 2026 FIFA World Cup final, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Ferran_Torres_Argentina_v_Spain_19_July_2026-347.jpg","attribution":"Bryan Berlin"}},
   },
   {
     date: "2026-07-18",
@@ -230,6 +243,7 @@ export const worldCupDays: DayEntry[] = [
     body: "England led 4-0 at half time and still needed six. Declan Rice and Ezri Konsa scored, Bukayo Saka scored twice before the break, and the third-place match looked settled. France did not accept that. Bradley Barcola pulled one back, then Kylian Mbappe scored in the 48th minute and the 66th, and 4-0 became 4-3. England found two more. Saka completed his hat-trick. Ten goals is the most a World Cup third-place match has ever produced, and the most in any World Cup game since Hungary beat El Salvador 10-1 in 1982. Mbappe's two took him past Lionel Messi as the tournament's all-time leading scorer. A dead rubber, on paper.",
     status: "verified",
     publishedAt: "2026-07-18T05:00:00-04:00",
+    photo: {"src":"/photos/worldcup-2026-07-18-ten-goals-in-miami-and-england-take-third.webp","square":"/photos/sq/worldcup-2026-07-18-ten-goals-in-miami-and-england-take-third.webp","alt":"Bukayo Saka playing for England against Panama at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Bukayo_Saka_England_v_Panama_27_June_26-108.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-07-19",
@@ -241,6 +255,7 @@ export const worldCupDays: DayEntry[] = [
     publishedAt: "2026-07-19T05:55:11-04:00",
     image: "/heads/mbappe.webp",
     imageAlt: "Kylian Mbappe, illustrated by The ARCHV.",
+    photo: {"src":"/photos/worldcup-2026-07-19-the-record-changed-hands-in-miami-hours-before-the-final.webp","square":"/photos/sq/worldcup-2026-07-19-the-record-changed-hands-in-miami-hours-before-the-final.webp","alt":"Kylian Mbappe playing for France against Norway at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_-_France_v_Norway_-_26_June_2026.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-07-17",
@@ -252,6 +267,7 @@ export const worldCupDays: DayEntry[] = [
     publishedAt: "2026-07-17T06:09:21-04:00",
     image: "/heads/messi.webp",
     imageAlt: "Lionel Messi, illustrated by The ARCHV.",
+    photo: {"src":"/photos/worldcup-2026-07-17-two-matches-left-and-the-golden-boot-is-still-level.webp","square":"/photos/sq/worldcup-2026-07-17-two-matches-left-and-the-golden-boot-is-still-level.webp","alt":"Lionel Messi playing for Argentina against Egypt at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Lionel_Messi_Argentina_v_Egypt_7_July_2026-207.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-07-16",
@@ -263,6 +279,7 @@ export const worldCupDays: DayEntry[] = [
     publishedAt: "2026-07-16T06:00:53-04:00",
     image: "/heads/messi.webp",
     imageAlt: "Lionel Messi, illustrated by The ARCHV.",
+    photo: {"src":"/photos/worldcup-2026-07-16-argentina-break-england-late-and-reach-the-final.webp","square":"/photos/sq/worldcup-2026-07-16-argentina-break-england-late-and-reach-the-final.webp","alt":"Lionel Messi in Argentina's World Cup shirt against Egypt, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Lionel_Messi_Argentina_v_Egypt_7_July_2026-130_(cropped).jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-07-14",
@@ -272,6 +289,7 @@ export const worldCupDays: DayEntry[] = [
     body: "Spain are through to the World Cup final. They beat France two nil at AT&T Stadium in Arlington, a controlled semi-final settled early by Mikel Oyarzabal's penalty, awarded when Lucas Digne fouled Lamine Yamal in the box. Pedro Porro added the second on fifty eight minutes, a give-and-go with Dani Olmo finished past Mike Maignan. It is Spain's first final since 2010 and it extends a long unbeaten run. France go home, and Kylian Mbappe's tournament ends on eight goals, level at the top of the Golden Boot. Spain now wait on England or Argentina, who meet in Atlanta on Wednesday for the other place in Sunday's final.",
     status: "verified",
     publishedAt: "2026-07-14T05:00:00-04:00",
+    photo: {"src":"/photos/worldcup-2026-07-14-spain-reach-the-final-france-fall-in-texas.webp","square":"/photos/sq/worldcup-2026-07-14-spain-reach-the-final-france-fall-in-texas.webp","alt":"Mikel Oyarzabal playing for Spain against France at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Mikel_Oyarzabal_France_v_Spain_7.24.26-056.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-07-12",
@@ -283,6 +301,7 @@ export const worldCupDays: DayEntry[] = [
     publishedAt: "2026-07-12T06:20:32-04:00",
     image: "/heads/bellingham.webp",
     imageAlt: "Jude Bellingham, illustrated by The ARCHV.",
+    photo: {"src":"/photos/worldcup-2026-07-12-england-and-argentina-book-a-rematch-nobody-needed-to-ask-fo.webp","square":"/photos/sq/worldcup-2026-07-12-england-and-argentina-book-a-rematch-nobody-needed-to-ask-fo.webp","alt":"Jude Bellingham playing for England against Ghana at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Jude_Bellingham_England_v_Ghana_23_June_2026-062.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-07-11",
@@ -292,6 +311,7 @@ export const worldCupDays: DayEntry[] = [
     body: "Spain needed until the 88th minute to see off Belgium two one at SoFi Stadium, Mikel Merino scoring the winner after Fabian Ruiz and Charles De Ketelaere had cancelled each other out. Belgium lost more than the game. Thibaut Courtois went off injured in the second half, replaced by Manchester United's own Senne Lammens, and captain Youri Tielemans had already missed the match after a warm-up injury. Spain now face France in the semi-final, a rematch neither side chose but both have earned. Today brings the other two quarter-finals, Norway against England and Argentina against Switzerland.",
     status: "verified",
     publishedAt: "2026-07-11T05:58:12-04:00",
+    photo: {"src":"/photos/worldcup-2026-07-11-spain-edge-belgium-late-the-semi-final-draws-itself.webp","square":"/photos/sq/worldcup-2026-07-11-spain-edge-belgium-late-the-semi-final-draws-itself.webp","alt":"Mikel Merino playing for Spain against France at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Mikel_Merino_France_v_Spain_7.24.26-241.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-07-10",
@@ -301,6 +321,7 @@ export const worldCupDays: DayEntry[] = [
     body: "Spain didn't get there until the eighty eighth minute. Two one over Belgium at SoFi Stadium, in a quarter final that swung twice. Fabian Ruiz put them ahead just past the half hour, Belgium answered almost straight away through Charles De Ketelaere, and it was 1-1 at the break. Belgium's night got worse from there: Thibaut Courtois went off injured, Manchester United's Senne Lammens came on for him, and captain Youri Tielemans had already been ruled out with a warm-up injury. Mikel Merino made it count late, scoring off a rebound Lammens couldn't hold. Spain go through to face France, already through on the other side, in Tuesday's semi final.",
     status: "verified",
     publishedAt: "2026-07-10T05:00:00-04:00",
+    photo: {"src":"/photos/worldcup-2026-07-10-merino-strikes-late-again-spain-survive-belgium-at-sofi.webp","square":"/photos/sq/worldcup-2026-07-10-merino-strikes-late-again-spain-survive-belgium-at-sofi.webp","alt":"Mikel Merino playing for Spain at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Mikel_Merino_France_v_Spain_7.24.26-241.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-07-08",
@@ -310,6 +331,7 @@ export const worldCupDays: DayEntry[] = [
     body: "Switzerland beat Colombia on penalties, four three, after a scoreless draw, the final match of the round of sixteen and the result that completes the quarter final draw. All four ties are now set: France face Morocco, Spain face Belgium, Norway face England, and Argentina face Switzerland, matches spread across 9 to 11 July. It closes out a knockout round that has already produced Ronaldo's career-closing exit, Neymar's international retirement, and Cape Verde's near-miss against the holders. The World Cup now moves into its final stretch, eight nations left, four matches standing between any of them and a place in the last four.",
     status: "verified",
     publishedAt: "2026-07-08T05:00:00-04:00",
+    photo: {"src":"/photos/worldcup-2026-07-08-the-round-of-sixteen-is-complete-four-quarter-finals-are-set.webp","square":"/photos/sq/worldcup-2026-07-08-the-round-of-sixteen-is-complete-four-quarter-finals-are-set.webp","alt":"Fans watching Switzerland v Colombia at the FIFA Fan Festival in Mexico City, 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0/","source":"https://commons.wikimedia.org/wiki/File:2026_FIFA_World_Cup_Match_96,_Switzerland_v_Colombia_-_FIFA_Fan_Fest_Ciudad_de_M%C3%A9xico_-_01.jpg","attribution":"ProtoplasmaKid"}},
   },
   {
     date: "2026-07-09",
@@ -321,6 +343,7 @@ export const worldCupDays: DayEntry[] = [
     publishedAt: "2026-07-09T05:00:00-04:00",
     image: "/heads/mbappe.webp",
     imageAlt: "Kylian Mbappe, illustrated by The ARCHV.",
+    photo: {"src":"/photos/worldcup-2026-07-09-france-do-it-again-to-morocco.webp","square":"/photos/sq/worldcup-2026-07-09-france-do-it-again-to-morocco.webp","alt":"Kylian Mbappe playing for France against Morocco at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Morocco_9_July_2026-148.jpg","attribution":"Bryan Berlin"}},
   },
   {
     date: "2026-07-07",
@@ -332,6 +355,7 @@ export const worldCupDays: DayEntry[] = [
     publishedAt: "2026-07-07T05:00:00-04:00",
     image: "/heads/messi.webp",
     imageAlt: "Lionel Messi, illustrated by The ARCHV.",
+    photo: {"src":"/photos/worldcup-2026-07-07-messi-drags-argentina-back-from-the-brink.webp","square":"/photos/sq/worldcup-2026-07-07-messi-drags-argentina-back-from-the-brink.webp","alt":"Lionel Messi playing for Argentina against Egypt at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Lionel_Messi_Argentina_v_Egypt_7_July_2026-130.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-07-06",
@@ -343,6 +367,7 @@ export const worldCupDays: DayEntry[] = [
     publishedAt: "2026-07-06T05:00:00-04:00",
     image: "/heads/ronaldo.webp",
     imageAlt: "Cristiano Ronaldo, illustrated by The ARCHV.",
+    photo: {"src":"/photos/worldcup-2026-07-06-ronaldos-last-world-cup-ends-in-stoppage-time.webp","square":"/photos/sq/worldcup-2026-07-06-ronaldos-last-world-cup-ends-in-stoppage-time.webp","alt":"Cristiano Ronaldo playing for Portugal at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-154_(cropped_3).jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-07-05",
@@ -354,6 +379,7 @@ export const worldCupDays: DayEntry[] = [
     publishedAt: "2026-07-05T05:00:00-04:00",
     image: "/heads/haaland.webp",
     imageAlt: "Erling Haaland, illustrated by The ARCHV.",
+    photo: {"src":"/photos/worldcup-2026-07-05-haaland-ends-brazils-run-neymar-walks-away.webp","square":"/photos/sq/worldcup-2026-07-05-haaland-ends-brazils-run-neymar-walks-away.webp","alt":"Erling Haaland playing for Norway against France at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Erling_Haaland_France_v_Norway_26_June_26-008.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-07-04",
@@ -365,6 +391,7 @@ export const worldCupDays: DayEntry[] = [
     publishedAt: "2026-07-04T05:00:00-04:00",
     image: "/heads/mbappe.webp",
     imageAlt: "Kylian Mbappe, illustrated by The ARCHV.",
+    photo: {"src":"/photos/worldcup-2026-07-04-morocco-go-through-canadas-world-cup-ends.webp","square":"/photos/sq/worldcup-2026-07-04-morocco-go-through-canadas-world-cup-ends.webp","alt":"Morocco team line-up before their 2026 FIFA World Cup match against Brazil, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Team_Morocco_at_2026_FIFA_World_Cup_by_YantsImages.jpg","attribution":"YantsImages"}},
   },
   {
     date: "2026-07-03",
@@ -376,6 +403,7 @@ export const worldCupDays: DayEntry[] = [
     publishedAt: "2026-07-03T05:00:00-04:00",
     image: "/heads/messi.webp",
     imageAlt: "Lionel Messi, illustrated by The ARCHV.",
+    photo: {"src":"/photos/worldcup-2026-07-03-round-of-32-closes-with-a-penalty-shootout-and-a-near-miracl.webp","square":"/photos/sq/worldcup-2026-07-03-round-of-32-closes-with-a-penalty-shootout-and-a-near-miracl.webp","alt":"Lionel Messi playing for Argentina at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Lionel_Messi_Argentina_v_Egypt_7_July_2026-282.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-07-02",
@@ -387,6 +415,7 @@ export const worldCupDays: DayEntry[] = [
     publishedAt: "2026-07-02T05:00:00-04:00",
     image: "/heads/ronaldo.webp",
     imageAlt: "Cristiano Ronaldo, illustrated by The ARCHV.",
+    photo: {"src":"/photos/worldcup-2026-07-02-ronaldo-at-41-becomes-the-oldest-scorer-in-world-cup-knockou.webp","square":"/photos/sq/worldcup-2026-07-02-ronaldo-at-41-becomes-the-oldest-scorer-in-world-cup-knockou.webp","alt":"Cristiano Ronaldo playing for Portugal against Croatia at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-07-01",
@@ -396,6 +425,7 @@ export const worldCupDays: DayEntry[] = [
     body: "England beat DR Congo two one to continue the chase of a first World Cup since 1966. Belgium supplied the theatre. Down two nil to Senegal with the clock running out, they scored twice in the final five minutes to force extra time, then Youri Tielemans won it from the penalty spot in the 125th minute. The hosts had the hardest route of the three. The United States played over half an hour a man down against Bosnia and Herzegovina and still won two nil, Malik Tillman among the scorers with a free kick. Three different ways to survive a knockout night. Only one way through to the next round.",
     status: "verified",
     publishedAt: "2026-07-01T05:00:00-04:00",
+    photo: {"src":"/photos/worldcup-2026-07-01-ten-men-one-comeback-one-statement-round-of-32-delivers-all.webp","square":"/photos/sq/worldcup-2026-07-01-ten-men-one-comeback-one-statement-round-of-32-delivers-all.webp","alt":"Youri Tielemans playing for Belgium at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Youri_Tielemans_Belgium_v_USA_6_July_2026-061.jpg","attribution":"Bryan Berlin"}},
   },
   {
     date: "2026-06-30",
@@ -405,6 +435,7 @@ export const worldCupDays: DayEntry[] = [
     body: "Round of 32 delivered its calmer night after two shock exits. France beat Sweden three nil at MetLife Stadium, Kylian Mbappe scoring twice to send the world champions through with barely a scare. Mexico kept the host run alive, beating Ecuador two nil in front of their own crowd at the Azteca, the stadium that opened this tournament back on day one. Norway, back at a World Cup after twenty eight years away, beat Ivory Coast two one to reach the knockout rounds they last saw in 1998. Three wins, no surprises this time, and the bracket edges toward the business end.",
     status: "verified",
     publishedAt: "2026-06-30T05:00:00-04:00",
+    photo: {"src":"/photos/worldcup-2026-06-30-france-cruise-the-hosts-advance-and-norway-keep-dreaming.webp","square":"/photos/sq/worldcup-2026-06-30-france-cruise-the-hosts-advance-and-norway-keep-dreaming.webp","alt":"Kylian Mbappe playing for France against Senegal at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_-_France_v_Senegal_-_16_June_2026.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-06-28",
@@ -414,6 +445,7 @@ export const worldCupDays: DayEntry[] = [
     body: "The knockout rounds opened with a first for both sides. Canada, hosting a World Cup for the first time, had never won a match at this stage before kickoff in Los Angeles. Stephen Eustaquio settled it in the second minute of stoppage time, a clipped finish from the edge of the box that sent the stadium into disbelief. South Africa, appearing in their first ever World Cup knockout match, pushed hard for an equaliser that never came. For the co-hosts it is a first Round of 16 appearance in the men's tournament's history. For Bafana Bafana, elimination arrived with the kind of pride a team can build a future on.",
     status: "verified",
     publishedAt: "2026-06-28T05:00:00-04:00",
+    photo: {"src":"/photos/worldcup-2026-06-28-canadas-first-knockout-win-arrives-in-stoppage-time.webp","square":"/photos/sq/worldcup-2026-06-28-canadas-first-knockout-win-arrives-in-stoppage-time.webp","alt":"Stephen Eustaquio playing for Canada against Qatar at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Stephen_Eustaquio_Canada_v_Qatar_18_June_2026-164.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-06-29",
@@ -432,6 +464,7 @@ export const worldCupDays: DayEntry[] = [
     body: "The group stage closed on Saturday and the round of 32 is set. England finished top of Group L, a two nil win over Panama doing the job without fuss. The day's madness was in Group J, where Austria and Algeria drew three all and both went through, while Argentina beat Jordan three one with Lionel Messi scoring again. Portugal and Colombia played out a goalless draw that suited both. DR Congo saw off Uzbekistan three one, and Croatia edged Ghana two one. Thirty two teams remain. The knockouts begin on Sunday, and from here a single bad night ends it.",
     status: "verified",
     publishedAt: "2026-06-27T05:00:00-04:00",
+    photo: {"src":"/photos/worldcup-2026-06-27-the-group-stage-closes-thirty-two-remain.webp","square":"/photos/sq/worldcup-2026-06-27-the-group-stage-closes-thirty-two-remain.webp","alt":"Bukayo Saka playing for England against Panama at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Bukayo_Saka_England_v_Panama_27_June_26-149.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-06-26",
@@ -441,6 +474,7 @@ export const worldCupDays: DayEntry[] = [
     body: "Group H closed with a giant heading out. Spain beat Uruguay one nil in Guadalajara to win the group, and the result sent Uruguay, twice world champions, out at the first stage. Belgium answered any doubts with a five one win over New Zealand to march on. The day's quieter story carried the most weight. Cape Verde held Saudi Arabia to a goalless draw and reached the knockout rounds, a first in their history. One former winner out, one debutant through. The group stage saved some of its sharpest turns for the very end.",
     status: "verified",
     publishedAt: "2026-06-26T05:00:00-04:00",
+    photo: {"src":"/photos/worldcup-2026-06-26-a-heavyweight-goes-home-on-the-final-group-day.webp","square":"/photos/sq/worldcup-2026-06-26-a-heavyweight-goes-home-on-the-final-group-day.webp","alt":"Spain players celebrating at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Spain_World_Cup_Winners_Argentina_v_Spain_19_July_2026-1_(cropped).jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-06-25",
@@ -450,6 +484,7 @@ export const worldCupDays: DayEntry[] = [
     body: "Day 15 belonged to Ecuador. They beat Germany 2-1 in the final group game, the sort of result that rewires a bracket and ends a fancied side's afternoon early. Mexico kept the host nation smiling with a 2-0 win over Czechia. The Netherlands saw off Tunisia 3-1. South Africa edged Korea Republic 1-0. And Japan and Sweden played out a 1-1 draw that suited both, sending the pair into the knockouts together. The pattern of the day was simple. The names on the shirt counted for less than the legs on the pitch, and the group stage is now doing what it does best, sorting the brave from the comfortable.",
     status: "verified",
     publishedAt: "2026-06-25T05:00:00-04:00",
+    photo: {"src":"/photos/worldcup-2026-06-25-ecuador-stun-germany-as-the-group-stage-bites.webp","square":"/photos/sq/worldcup-2026-06-25-ecuador-stun-germany-as-the-group-stage-bites.webp","alt":"Felix Torres playing for Ecuador against Germany at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Felix_Torres_Ecuador_v_Germany_25_June_2026-250.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-06-24",
@@ -459,6 +494,7 @@ export const worldCupDays: DayEntry[] = [
     body: "The group stage closed with its cards on the table. Brazil dismantled Scotland three nil to win their group, the gulf in class plain from the first whistle. Mexico did the same to Czechia, a three nil win in front of a roaring home crowd that sent them through as group winners. Morocco and Haiti served up the chaos, six goals shared, Morocco edging it four two. South Africa found a one nil against South Korea, and in Seattle Canada saw off Qatar three one to keep the host nations moving. Fourteen days in, the knockout picture is nearly set. The round of thirty two starts this weekend.",
     status: "verified",
     publishedAt: "2026-06-24T05:00:00-04:00",
+    photo: {"src":"/photos/worldcup-2026-06-24-the-groups-close-brazil-and-mexico-march.webp","square":"/photos/sq/worldcup-2026-06-24-the-groups-close-brazil-and-mexico-march.webp","alt":"Brazil team line-up at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Brazil_World_Cup_Roster_Brazil_V_Morocco_13_June_2026-72.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-06-23",
@@ -468,6 +504,7 @@ export const worldCupDays: DayEntry[] = [
     body: "The night had a headline act. Cristiano Ronaldo scored twice as Portugal hammered Uzbekistan five nil, becoming the first man to score at six different World Cups. At forty one, he is not done arguing his case. England had no such joy. They piled up nineteen shots against Ghana and could not score, a goalless draw that became their thirteenth at a World Cup, more than any nation has managed. Croatia edged Panama one nil through Ante Budimir, and Colombia saw off DR Congo by the same scoreline. One man rewrote the record books. One team kept running into its own history.",
     status: "verified",
     publishedAt: "2026-06-23T05:00:00-04:00",
+    photo: {"src":"/photos/worldcup-2026-06-23-ronaldo-makes-history-england-stall-again.webp","square":"/photos/sq/worldcup-2026-06-23-ronaldo-makes-history-england-stall-again.webp","alt":"Cristiano Ronaldo playing for Portugal, 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_2275.jpg","attribution":"YantsImages"}},
   },
   {
     date: "2026-06-22",
@@ -477,6 +514,7 @@ export const worldCupDays: DayEntry[] = [
     body: "Group I and J took the floor and the favourites held firm. France brushed Iraq aside three nil, ruthless once they found the opener. Argentina did it the hard way, a single goal enough to see off a stubborn Austria. The day belonged to the underdogs in the other two ties. Norway and Senegal traded blows in a five-goal game, Norway winning it three two. And Algeria came from behind to beat Jordan two one, a result that keeps their group alive into the final round. No giants fell, but two of them were made to sweat. The picture at the top is taking shape.",
     status: "verified",
     publishedAt: "2026-06-22T05:00:00-04:00",
+    photo: {"src":"/photos/worldcup-2026-06-22-france-and-argentina-hold-firm.webp","square":"/photos/sq/worldcup-2026-06-22-france-and-argentina-hold-firm.webp","alt":"France starting eleven before their 2026 FIFA World Cup match against Senegal, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:France_Starting_XI_France_v_Senegal_16_June_2026-308.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-06-21",
@@ -486,6 +524,7 @@ export const worldCupDays: DayEntry[] = [
     body: "Stung by their opening draw, Spain answered on day eleven. Four nil against Saudi Arabia in Atlanta, Lamine Yamal at the heart of it, the favourites looking far more like themselves. Egypt found a result that mattered more. Three one against New Zealand handed them a World Cup win at last, the kind a generation of their fans had waited for. Cape Verde were at it again too, twice pegging back Uruguay for a two two draw that keeps the smallest nation in the field very much alive. Belgium and Iran could not be separated, goalless. The underdogs keep writing, and the giants keep waking up.",
     status: "verified",
     publishedAt: "2026-06-21T05:00:00-04:00",
+    photo: {"src":"/photos/worldcup-2026-06-21-spain-roar-back-egypt-break-their-duck.webp","square":"/photos/sq/worldcup-2026-06-21-spain-roar-back-egypt-break-their-duck.webp","alt":"Lamine Yamal in Spain's kit at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Lamine_Yamal_France_v_Spain_7.24.26-142.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-06-20",
@@ -495,6 +534,7 @@ export const worldCupDays: DayEntry[] = [
     body: "Germany are through, but they made hard work of it. Deniz Undav scored twice against Ivory Coast in Toronto, his winner landing in stoppage time to settle a two one game that asked far more of them than the opening rout did. The Netherlands had no such trouble, pulling Sweden apart five one in Houston to lay down a marker. Japan kept their strong tournament going, beating Tunisia four nil with Daichi Kamada scoring inside four minutes. Ecuador and Curaçao played out a goalless draw in Kansas City. Two European heavyweights showed their range on the same afternoon, one by grinding it out, one in style. The knockout picture is hardening.",
     status: "verified",
     publishedAt: "2026-06-20T05:00:00-04:00",
+    photo: {"src":"/photos/worldcup-2026-06-20-germany-dig-deep-the-dutch-send-a-message.webp","square":"/photos/sq/worldcup-2026-06-20-germany-dig-deep-the-dutch-send-a-message.webp","alt":"Deniz Undav playing for Germany at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Deniz_Undav_Ecuador_v_Germany_25_June_2026-203.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-06-19",
@@ -506,6 +546,7 @@ export const worldCupDays: DayEntry[] = [
     publishedAt: "2026-06-19T05:00:00-04:00",
     updatedAt: "2026-11-15T19:00:00-05:00",
     corrections: [{"at":"2026-11-15T19:00:00-05:00","kind":"correction","was":"a portrait of Folarin Balogun, who is not named in this report","now":"no portrait","prior":{"body":"Day nine settled the first host. The United States beat Australia two nil in Seattle and reached the knockout rounds with a match to spare, an own goal and an Alex Freeman header doing the work. Not since 1930 had they won their opening two World Cup games. Around them the day turned cruel. Türkiye lost one nil to Paraguay and went out. Haiti were beaten three nil by Brazil, a Matheus Cunha brace easing Ancelotti's side along. Scotland left it latest of all, undone in Boston after seventy seconds when Ismael Saibari struck for Morocco, the fastest goal of the tournament. The Tartan Army are not finished, but they are close."}}],
+    photo: {"src":"/photos/worldcup-2026-06-19-the-hosts-are-through-the-casualties-pile-up.webp","square":"/photos/sq/worldcup-2026-06-19-the-hosts-are-through-the-casualties-pile-up.webp","alt":"Alex Freeman playing for the United States against Australia at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Alex_Freeman_Australia_v_USA_19_June_2026-125.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-06-18",
@@ -515,6 +556,7 @@ export const worldCupDays: DayEntry[] = [
     body: "Day eight closed the first full round of group games, and the co-hosts owned it. Canada thrashed Qatar six nil in Vancouver, Jonathan David helping himself to a hat-trick on a night that set a new mark for the country. Mexico were tighter but no less effective, Luis Romo's second-half goal beating South Korea one nil and making them the first team into the knockout rounds. Switzerland eased past Bosnia and Herzegovina four one. Czechia and South Africa could not be separated in a one all draw. The hosts are flying, and the new 48-team bracket is taking shape.",
     status: "verified",
     publishedAt: "2026-06-18T05:00:00-04:00",
+    photo: {"src":"/photos/worldcup-2026-06-18-canada-make-history-mexico-go-through.webp","square":"/photos/sq/worldcup-2026-06-18-canada-make-history-mexico-go-through.webp","alt":"Jonathan David playing for Canada against Qatar at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Jonathan_David_Canada_v_Qatar_18_June_2026-158.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-06-17",
@@ -524,6 +566,7 @@ export const worldCupDays: DayEntry[] = [
     body: "England started their World Cup the hard way and still won it well, four two over Croatia in Group L. Harry Kane scored twice, the first from the spot, and his header drew him level with Gary Lineker on ten World Cup goals for England. Croatia twice hit back, through Martin Baturina and Petar Musa, but Jude Bellingham restored the lead straight after the break and Marcus Rashford came off the bench to finish it late. Colombia beat Uzbekistan three one, Ghana edged Panama one nil, and Portugal were held by DR Congo. The seventh day had its share of jeopardy.",
     status: "verified",
     publishedAt: "2026-06-17T05:00:00-04:00",
+    photo: {"src":"/photos/worldcup-2026-06-17-england-open-up-kane-closes-on-a-record.webp","square":"/photos/sq/worldcup-2026-06-17-england-open-up-kane-closes-on-a-record.webp","alt":"Harry Kane playing for England against Ghana at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Harry_Kane_9_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_04.jpg","attribution":"YantsImages"}},
   },
   {
     date: "2026-06-16",
@@ -533,6 +576,7 @@ export const worldCupDays: DayEntry[] = [
     body: "The holders waited until day six to start, and Lionel Messi made it worth the wait. A hat-trick against Algeria, three goals in a three nil win, on his record sixth World Cup and his two hundredth cap for Argentina. The goals took him level with Miroslav Klose on sixteen, the most anyone has scored at World Cups. He was not the only one busy. France beat Senegal three one; Kylian Mbappé's two goals made him France's all time leading scorer. Erling Haaland struck twice in Norway's four one win over Iraq. Austria saw off Jordan three one. The big names arrived together.",
     status: "verified",
     publishedAt: "2026-06-16T05:00:00-04:00",
+    photo: {"src":"/photos/worldcup-2026-06-16-messi-answers-with-a-hat-trick.webp","square":"/photos/sq/worldcup-2026-06-16-messi-answers-with-a-hat-trick.webp","alt":"Lionel Messi playing for Argentina against Egypt at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Lionel_Messi_Argentina_v_Egypt_7_July_2026-316.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-06-15",
@@ -542,6 +586,7 @@ export const worldCupDays: DayEntry[] = [
     body: "Day five refused to pick a winner. All four matches finished level, and the one they will retell came in Atlanta. Cape Verde, on their World Cup debut, held European champions Spain to a goalless draw. Spain had twenty seven shots and could not beat Vozinha, the forty year old goalkeeper who turned aside Oyarzabal, Laporte and everything else thrown at him. For one of the smallest nations ever to qualify, a point off the favourites is a night they keep for good. The rest matched the mood. Iran and New Zealand traded blows in Los Angeles for a two all, Elijah Just scoring twice before Ramin Rezaeian and Mohammed Mohebbi hauled Iran level. Belgium drew with Egypt, Saudi Arabia with Uruguay.",
     status: "verified",
     publishedAt: "2026-06-15T05:00:00-04:00",
+    photo: {"src":"/photos/worldcup-2026-06-15-a-day-of-four-draws-cape-verde-hold-spain.webp","square":"/photos/sq/worldcup-2026-06-15-a-day-of-four-draws-cape-verde-hold-spain.webp","alt":"Cape Verde goalkeeper Vozinha at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0/","source":"https://commons.wikimedia.org/wiki/File:Vozinha_Fifa_World_Cup_2026_Saudia_Arabia_vs_Cabo_Verde.jpg","attribution":"Petsbikes"}},
   },
   {
     date: "2026-06-14",
@@ -551,6 +596,7 @@ export const worldCupDays: DayEntry[] = [
     body: "Day four had a ninetieth-minute twist. Amad Diallo came off the bench, met Wilfried Singo's cutback and steered it past the keeper. Ivory Coast won one nil, ended Ecuador's nineteen-match unbeaten run and took their first World Cup win since 2014. The favourites were blunter about it. Germany battered Curacao seven one for the biggest scoreline of the tournament so far, Kai Havertz scoring twice. Sweden kept pace, seeing off Tunisia five one on a Yasin Ayari brace, with Alexander Isak and Viktor Gyokeres also on the mark. The best of the football came in a draw. Japan twice pegged the Netherlands back to finish two all, Daichi Kamada level at eighty eight minutes.",
     status: "verified",
     publishedAt: "2026-06-14T05:00:00-04:00",
+    photo: {"src":"/photos/worldcup-2026-06-14-amads-late-strike-stuns-ecuador-the-big-guns-roar.webp","square":"/photos/sq/worldcup-2026-06-14-amads-late-strike-stuns-ecuador-the-big-guns-roar.webp","alt":"Amad Diallo playing for Ivory Coast against Ecuador at the 2026 FIFA World Cup, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-253.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     date: "2026-06-13",
@@ -560,6 +606,7 @@ export const worldCupDays: DayEntry[] = [
     body: "Day three belonged to the underdogs. Scotland beat Haiti one nil in Group C, John McGinn turning in a rebound on twenty eight minutes for the Tartan Army's first World Cup win since 1990, enough to sit top of the group on the night. Above them the favourites wobbled. Brazil were held to a one all draw by Morocco, and Switzerland, dominant for long spells, conceded a late Boualem Khoukhi equaliser to draw one all with Qatar after Breel Embolo's early penalty. Australia delivered the upset of the day, beating Turkiye two nil in Vancouver through Nestory Irankunda and Connor Metcalfe. The big names have been warned.",
     status: "verified",
     publishedAt: "2026-06-13T05:00:00-04:00",
+    photo: {"src":"/photos/worldcup-2026-06-13-scotland-end-a-36-year-wait-the-favourites-stumble.webp","square":"/photos/sq/worldcup-2026-06-13-scotland-end-a-36-year-wait-the-favourites-stumble.webp","alt":"John McGinn playing for Scotland against Bolivia, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:John_McGinn_Scotland_v_Bolivia_6_June_2026-3.jpg","attribution":"Bryan Berlin"}},
   },
   {
     date: '2026-06-12', day: 'Day 2',

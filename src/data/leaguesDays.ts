@@ -33,6 +33,7 @@ export const leaguesDays: DayEntry[] = [
     seoTitle: "Jason Wilcox leaves Manchester United by mutual agreement",
     sources: [{"outlet":"ESPN","url":"https://www.espn.com/soccer/story/_/id/50653029/jason-wilcox-man-united-director-football","published":"2026-12-01"},{"outlet":"Sky Sports","url":"https://www.skysports.com/football/news/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone","published":"2026-12-01"}],
     tier: "confirmed",
+    photo: {"src":"/photos/leagues-2026-12-02-jason-wilcox-leaves-manchester-united-and-espn-and-sky-sports.webp","square":"/photos/sq/leagues-2026-12-02-jason-wilcox-leaves-manchester-united-and-espn-and-sky-sports.webp","alt":"Mauricio Pochettino in a dark suit, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_USMNT_v_Belgium_Mar_28_2026-55.jpg","attribution":"Bryan Berlin"}},
   },
   {
     date: "2026-11-30",
@@ -46,6 +47,7 @@ export const leaguesDays: DayEntry[] = [
     seoTitle: "Manchester United 19th, one point above bottom club Palace",
     sources: [{"outlet":"Sky Sports","url":"https://www.skysports.com/football/crystal-palace-vs-hull-city/report/559556","published":"2026-11-29"},{"outlet":"RTÉ Sport","url":"https://www.rte.ie/sport/soccer/2026/1129/1601063-police-called-to-man-utds-carrington-training-ground/","published":"2026-11-29"}],
     tier: "confirmed",
+    photo: {"src":"/photos/leagues-2026-11-30-manchester-united-go-into-december-19th-one-point-above-cryst.webp","square":"/photos/sq/leagues-2026-11-30-manchester-united-go-into-december-19th-one-point-above-cryst.webp","alt":"Mauricio Pochettino in plain clothes on the touchline, 2025","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0/","source":"https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino,_2025_CONCACAF_Gold_Cup.jpg","attribution":"u/reepers_hellcat"}},
   },
   {
     date: "2026-11-27",
@@ -60,6 +62,7 @@ export const leaguesDays: DayEntry[] = [
     sources: [{"outlet":"BBC Sport","url":"https://www.bbc.co.uk/sport/football/articles/cj4gndepk312o","published":"2026-11-25"},{"outlet":"Sky Sports","url":"https://www.skysports.com/football/sporting-lisbon-vs-manchester-united/report/5722422440954158232","published":"2026-11-25"}],
     tier: "confirmed",
     expires: "2026-11-28",
+    photo: {"src":"/photos/leagues-2026-11-27-manchester-united-draw-2-2-at-sporting-and-the-opta-model-now.webp","square":"/photos/sq/leagues-2026-11-27-manchester-united-draw-2-2-at-sporting-and-the-opta-model-now.webp","alt":"Mauricio Pochettino in a dark suit, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_USMNT_v_Belgium_Mar_28_2026-55.jpg","attribution":"Bryan Berlin"}},
   },
   {
     date: "2026-11-25",
@@ -73,6 +76,7 @@ export const leaguesDays: DayEntry[] = [
     seoTitle: "Pochettino: Manchester United situation fragile, team strong",
     sources: [{"outlet":"dpa","url":"https://sports.yahoo.com/soccer/articles/pochettino-man-uniteds-situation-fragile-213333140.html","published":"2026-11-24"},{"outlet":"Sky Sports","url":"https://www.skysports.com/football/news/13611979/liverpool-4-0-man-utd-mauricio-pochettino-endures-nightmare-start-as-leny-yoros-early-red-card-sparks-collapse","published":"2026-11-22"},{"outlet":"beIN SPORTS","url":"https://www.beinsports.com/en-us/soccer/premier-league/articles/yoro-sending-off-against-liverpool-completely-unfair-says-pochettino-2026-11-22","published":"2026-11-22"}],
     tier: "reported",
+    photo: {"src":"/photos/leagues-2026-11-25-pochettino-calls-manchester-uniteds-situation-fragile-and-the.webp","square":"/photos/sq/leagues-2026-11-25-pochettino-calls-manchester-uniteds-situation-fragile-and-the.webp","alt":"Mauricio Pochettino in plain clothes on the touchline, 2025","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0/","source":"https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino,_2025_CONCACAF_Gold_Cup.jpg","attribution":"u/reepers_hellcat"}},
   },
   {
     date: "2026-11-23",
@@ -86,6 +90,7 @@ export const leaguesDays: DayEntry[] = [
     seoTitle: "Liverpool 4-0 Manchester United: Yoro red card, Pochettino",
     sources: [{"outlet":"Sky Sports","url":"https://www.skysports.com/football/news/13611979/liverpool-4-0-man-utd-mauricio-pochettino-endures-nightmare-start-as-leny-yoros-early-red-card-sparks-collapse","published":"2026-11-22"},{"outlet":"beIN SPORTS","url":"https://www.beinsports.com/en-us/soccer/premier-league/articles/yoro-sending-off-against-liverpool-completely-unfair-says-pochettino-2026-11-22","published":"2026-11-22"},{"outlet":"Liverpool FC","url":"https://www.liverpoolfc.com/news/match-report-liverpool-4-0-manchester-united-premier-league","published":"2026-11-22"}],
     tier: "confirmed",
+    photo: {"src":"/photos/leagues-2026-11-23-liverpool-4-0-manchester-united-pochettinos-first-game-turned.webp","square":"/photos/sq/leagues-2026-11-23-liverpool-4-0-manchester-united-pochettinos-first-game-turned.webp","alt":"Mauricio Pochettino in a dark suit, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_USMNT_v_Belgium_Mar_28_2026-55.jpg","attribution":"Bryan Berlin"}},
   },
   {
     date: "2026-11-20",
@@ -100,6 +105,7 @@ export const leaguesDays: DayEntry[] = [
     sources: [{"outlet":"ESPN","url":"https://www.espn.com/soccer/story/_/id/50520411/liverpool-manchester-united-anfield-premier-league","published":"2026-11-20"},{"outlet":"Manchester United","url":"https://www.manutd.com/en/news/when-is-mauricio-pochettinos-first-united-press-conference","published":"2026-11-19"}],
     tier: "reported",
     expires: "2026-11-22",
+    photo: {"src":"/photos/leagues-2026-11-20-liverpool-v-manchester-united-liverpool-are-fourth-and-have-n.webp","square":"/photos/sq/leagues-2026-11-20-liverpool-v-manchester-united-liverpool-are-fourth-and-have-n.webp","alt":"Mauricio Pochettino in plain clothes on the touchline, 2025","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0/","source":"https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino,_2025_CONCACAF_Gold_Cup.jpg","attribution":"u/reepers_hellcat"}},
   },
   {
     date: "2026-11-18",
@@ -114,6 +120,7 @@ export const leaguesDays: DayEntry[] = [
     sources: [{"outlet":"AP","url":"https://abcnews.com/Sports/wireStory/christian-pulisic-stuns-bicycle-kick-us-sends-off-138233726","published":"2026-11-18"},{"outlet":"Goal","url":"https://goal.com/en/news/manchester-united-lay-private-jet-mauricio-pochettino-fly-straight-cincinnati-carrington-ahead-liverpool-trip/bltbc971645455f4c80","published":"2026-11-16"},{"outlet":"The Independent","url":"https://sports.yahoo.com/articles/man-utd-confirm-mauricio-pochettino-122422809.html","published":"2026-11-13"}],
     tier: "confirmed",
     expires: "2026-11-22",
+    photo: {"src":"/photos/leagues-2026-11-18-mauricio-pochettino-starts-at-manchester-united-the-morning-a.webp","square":"/photos/sq/leagues-2026-11-18-mauricio-pochettino-starts-at-manchester-united-the-morning-a.webp","alt":"Mauricio Pochettino in a dark suit, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_USMNT_v_Belgium_Mar_28_2026-55.jpg","attribution":"Bryan Berlin"}},
   },
   {
     date: "2026-11-16",
@@ -128,6 +135,7 @@ export const leaguesDays: DayEntry[] = [
     sources: [{"outlet":"The Independent","url":"https://sports.yahoo.com/articles/man-utd-confirm-mauricio-pochettino-122422809.html","published":"2026-11-13"},{"outlet":"ESPN","url":"https://www.espn.com/soccer/story/_/id/50469660/man-united-mauricio-pochettino-manager-michael-carrick","published":"2026-11-13"},{"outlet":"BBC Sport","url":"https://www.bbc.co.uk/sport/football/articles/cm782d4pz9jyo","published":"2026-11-13"}],
     tier: "confirmed",
     expires: "2026-11-22",
+    photo: {"src":"/photos/leagues-2026-11-16-mauricio-pochettino-starts-at-manchester-united-on-18-novembe.webp","square":"/photos/sq/leagues-2026-11-16-mauricio-pochettino-starts-at-manchester-united-on-18-novembe.webp","alt":"Mauricio Pochettino in plain clothes on the touchline, 2025","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0/","source":"https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino,_2025_CONCACAF_Gold_Cup.jpg","attribution":"u/reepers_hellcat"}},
   },
   {
     date: "2026-11-13",
@@ -143,6 +151,7 @@ export const leaguesDays: DayEntry[] = [
     sources: [{"outlet":"Sky Sports","url":"https://www.skysports.com/football/news/13611745/mauricio-pochettino-manchester-united-agree-two-and-a-half-year-deal-with-usa-manager-to-replace-michael-carrick","published":"2026-11-12"},{"outlet":"BBC Sport","url":"https://www.bbc.co.uk/sport/football/articles/cqdr1jlr1707o","published":"2026-11-12"}],
     tier: "confirmed",
     expires: "2026-11-22",
+    photo: {"src":"/photos/leagues-2026-11-13-manchester-united-sack-michael-carrick-and-agree-a-deal-with.webp","square":"/photos/sq/leagues-2026-11-13-manchester-united-sack-michael-carrick-and-agree-a-deal-with.webp","alt":"Michael Carrick as Middlesbrough head coach, 2025","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Michael_Carrick_12042025_(5).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-11-11",
@@ -157,6 +166,7 @@ export const leaguesDays: DayEntry[] = [
     sources: [{"outlet":"BBC Sport","url":"https://www.bbc.com/sport/football/articles/cqvg25pj36mvo","published":"2026-11-11"},{"outlet":"Sky Sports","url":"https://www.skysports.com/football/news/13610412/michael-carrick-future-man-utd-head-coach-position-increasingly-in-doubt-with-mauricio-pochettino-open-to-talks","published":"2026-11-10"}],
     tier: "reported",
     expires: "2026-11-12",
+    photo: {"src":"/photos/leagues-2026-11-11-manchester-united-open-talks-with-pochettino-while-carrick-wa.webp","square":"/photos/sq/leagues-2026-11-11-manchester-united-open-talks-with-pochettino-while-carrick-wa.webp","alt":"Michael Carrick as Middlesbrough head coach, 2025","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Michael_Carrick_12042025_(1).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-11-09",
@@ -170,6 +180,7 @@ export const leaguesDays: DayEntry[] = [
     seoTitle: "Manchester United 4-4 Aston Villa: Dorgu rescues a point",
     sources: [{"outlet":"RTÉ","url":"https://www.rte.ie/sport/soccer/2026/1108/1598454-man-utd-claw-back-draw-with-stoppage-time-goals-v-villa/","published":"2026-11-08"},{"outlet":"Aston Villa","url":"https://www.avfc.co.uk/news/2026/november/08/report-manchester-united-4-4-aston-villa","published":"2026-11-08"},{"outlet":"Goal","url":"https://www.livescore.com/en/news/football/premier-league/michael-carrick-defends-diogo-dalot-against-calls-to-drop-him-after-patrick-dorgu-stars-off-the-bench-in-manchester-uniteds-4-4-draw-with-aston-villa-goal/","published":"2026-11-08"}],
     tier: "confirmed",
+    photo: {"src":"/photos/leagues-2026-11-09-dorgu-came-off-the-bench-to-save-manchester-united-against-as.webp","square":"/photos/sq/leagues-2026-11-09-dorgu-came-off-the-bench-to-save-manchester-united-against-as.webp","alt":"Michael Carrick as Middlesbrough head coach, 2025","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Michael_Carrick_12042025_(3).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-11-06",
@@ -183,6 +194,7 @@ export const leaguesDays: DayEntry[] = [
     seoTitle: "Avram Glazer: Manchester United need not win to make money",
     sources: [{"outlet":"Evening Standard","url":"https://www.standard.co.uk/sport/football/man-utd-avram-glazer-ineos-ratcliffe-b1303664.html","published":"2026-11-05"},{"outlet":"Manchester United","url":"https://www.manutd.com/en/news/detail/sir-alex-ferguson-35-years-since-legendary-man-utd-manager-appointed-6-november-2021","published":"2021-11-06"},{"outlet":"Sky Sports","url":"https://www.skysports.com/football/news/13607206/man-utd-3-2-roma-matheus-cunha-scores-two-and-is-sent-off-in-wild-comeback-to-end-nine-game-winless-run","published":"2026-11-03"}],
     tier: "reported",
+    photo: {"src":"/photos/leagues-2026-11-06-forty-years-after-sir-alex-ferguson-avram-glazer-says-manches.webp","square":"/photos/sq/leagues-2026-11-06-forty-years-after-sir-alex-ferguson-avram-glazer-says-manches.webp","alt":"Sir Alex Ferguson at Old Trafford, 2006","width":960,"height":1200,"licence":{"name":"CC BY 2.0","url":"https://creativecommons.org/licenses/by/2.0/","source":"https://commons.wikimedia.org/wiki/File:Alex_Ferguson.jpg","attribution":"Austin Osuide"}},
   },
   {
     date: "2026-11-04",
@@ -196,6 +208,7 @@ export const leaguesDays: DayEntry[] = [
     seoTitle: "Bruno Fernandes says benching was right after Roma win",
     sources: [{"outlet":"Sky Sports","url":"https://www.skysports.com/football/news/13607206/man-utd-3-2-roma-matheus-cunha-scores-two-and-is-sent-off-in-wild-comeback-to-end-nine-game-winless-run","published":"2026-11-03"},{"outlet":"ESPN","url":"https://www.espn.com/soccer/story/_/id/50373345/michael-carrick-man-united-comeback-win-roma-important-night","published":"2026-11-03"}],
     tier: "confirmed",
+    photo: {"src":"/photos/leagues-2026-11-04-bruno-fernandes-accepts-his-benching-in-public-after-manchest.webp","square":"/photos/sq/leagues-2026-11-04-bruno-fernandes-accepts-his-benching-in-public-after-manchest.webp","alt":"Bruno Fernandes in Manchester United's home shirt during the 4-4 draw with Bournemouth at Old Trafford, December 2025","width":960,"height":1200,"licence":{"name":"CC BY 3.0","url":"https://creativecommons.org/licenses/by/3.0","source":"https://commons.wikimedia.org/wiki/File:Bruno_Fernandes_00-07-14.16.png","attribution":"AFC Bournemouth (YouTube)"}},
   },
   {
     date: "2026-11-02",
@@ -209,6 +222,7 @@ export const leaguesDays: DayEntry[] = [
     seoTitle: "Manchester United relegation possible, says Erik ten Hag",
     sources: [{"outlet":"BBC Sport","url":"https://www.bbc.co.uk/sport/football/articles/c8g47wl06vkqo","published":"2026-10-31"},{"outlet":"AOL (relaying ESPN NL)","url":"https://www.aol.co.uk/articles/erik-ten-hag-makes-manchester-094832000.html","published":"2026-11-02"}],
     tier: "reported",
+    photo: {"src":"/photos/leagues-2026-11-02-erik-ten-hag-says-relegation-is-possible-and-the-table-gives.webp","square":"/photos/sq/leagues-2026-11-02-erik-ten-hag-says-relegation-is-possible-and-the-table-gives.webp","alt":"Old Trafford during a Manchester United match, 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford_2025-2026_Season_by_LOVE1TICKET.jpg","attribution":"Love1ticket"}},
   },
   {
     date: "2026-10-30",
@@ -223,6 +237,7 @@ export const leaguesDays: DayEntry[] = [
     sources: [{"outlet":"Sky Sports","url":"https://www.skysports.com/football/news/13605331/manchester-united-michael-carrick-ready-to-move-forward-with-bruno-fernandes-as-captain-and-doesnt-require-assurances-on-his-future","published":"2026-10-29"},{"outlet":"GOAL","url":"https://www.goal.com/en-us/news/benjamin-sesko-injury-update-man-utd/bltbe6be35a8ca211a0","published":"2026-10-28"},{"outlet":"Irish Examiner","url":"https://www.irishexaminer.com/sport/soccer/arid-41927324.html","published":"2026-10-21"},{"outlet":"The Hard Tackle","url":"https://thehardtackle.com/transfer-news/2026/10/30/manchester-united-eye-january-move-for-dominic-calvert-lewin","published":"2026-10-30"}],
     tier: "reported",
     expires: "2026-10-31",
+    photo: {"src":"/photos/leagues-2026-10-30-bruno-fernandes-keeps-the-armband-and-michael-carrick-says-wi.webp","square":"/photos/sq/leagues-2026-10-30-bruno-fernandes-keeps-the-armband-and-michael-carrick-says-wi.webp","alt":"Bruno Fernandes in Manchester United's home shirt during the 4-4 draw with Bournemouth at Old Trafford, December 2025","width":960,"height":1200,"licence":{"name":"CC BY 3.0","url":"https://creativecommons.org/licenses/by/3.0","source":"https://commons.wikimedia.org/wiki/File:Bruno_Fernandes_00-07-14.16.png","attribution":"AFC Bournemouth (YouTube)"}},
   },
   {
     date: "2026-10-28",
@@ -237,6 +252,7 @@ export const leaguesDays: DayEntry[] = [
     sources: [{"outlet":"Manchester Evening News (via Yahoo Sports)","url":"https://uk.sports.yahoo.com/news/michael-carricks-telling-response-man-124043373.html","published":"2026-10-27"},{"outlet":"NBC Sports","url":"https://www.nbcsports.com/soccer/news/reports-michael-carrick-to-stay-on-as-manchester-united-manager","published":"2026-10-27"},{"outlet":"Irish Examiner","url":"https://www.irishexaminer.com/sport/soccer/arid-41927324.html","published":"2026-10-21"}],
     tier: "confirmed",
     expires: "2026-10-31",
+    photo: {"src":"/photos/leagues-2026-10-28-manchester-united-were-expected-to-sack-michael-carrick-and-o.webp","square":"/photos/sq/leagues-2026-10-28-manchester-united-were-expected-to-sack-michael-carrick-and-o.webp","alt":"Michael Carrick as Middlesbrough head coach, 2025","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Michael_Carrick_12042025_(4).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-10-26",
@@ -251,6 +267,7 @@ export const leaguesDays: DayEntry[] = [
     sources: [{"outlet":"Sky Sports","url":"https://www.skysports.com/football/manchester-united-vs-bournemouth/report/559522","published":"2026-10-25"},{"outlet":"Football365","url":"https://www.football365.com/news/man-utd-reach-decision-sack-carrick-bournemouth","published":"2026-10-25"},{"outlet":"Irish Examiner","url":"https://www.irishexaminer.com/sport/soccer/arid-41927324.html","published":"2026-10-21"}],
     tier: "reported",
     expires: "2026-10-28",
+    photo: {"src":"/photos/leagues-2026-10-26-bournemouth-win-3-0-at-old-trafford-with-bruno-fernandes-benc.webp","square":"/photos/sq/leagues-2026-10-26-bournemouth-win-3-0-at-old-trafford-with-bruno-fernandes-benc.webp","alt":"Bruno Fernandes in Manchester United's home shirt during the 4-4 draw with Bournemouth at Old Trafford, December 2025","width":960,"height":1200,"licence":{"name":"CC BY 3.0","url":"https://creativecommons.org/licenses/by/3.0","source":"https://commons.wikimedia.org/wiki/File:Bruno_Fernandes_00-07-14.16.png","attribution":"AFC Bournemouth (YouTube)"}},
   },
   {
     date: "2026-10-23",
@@ -264,6 +281,7 @@ export const leaguesDays: DayEntry[] = [
     seoTitle: "Bruno Fernandes criticises Carrick tactics after Como loss",
     sources: [{"outlet":"Irish Examiner","url":"https://www.irishexaminer.com/sport/soccer/arid-41927324.html","published":"2026-10-21"},{"outlet":"Football365","url":"https://www.football365.com/news/carrick-bites-back-at-bruno-fernandes-in-man-utd-war-of-words-if-you-dont-run-you-aint-gonna-win","published":"2026-10-21"},{"outlet":"Brit Brief","url":"https://britbrief.co.uk/sports/football/carrick-hits-back-at-fernandes-after-como-defeat.html","published":"2026-10-21"},{"outlet":"Al Jazeera","url":"https://www.aljazeera.com/sports/2026/10/21/man-uniteds-carrick-doesnt-need-reassurance-despite-teams-horror-start","published":"2026-10-21"}],
     tier: "confirmed",
+    photo: {"src":"/photos/leagues-2026-10-23-bruno-fernandes-blames-the-pressing-plan-for-como-and-michael.webp","square":"/photos/sq/leagues-2026-10-23-bruno-fernandes-blames-the-pressing-plan-for-como-and-michael.webp","alt":"Bruno Fernandes in Manchester United's home shirt during the 4-4 draw with Bournemouth at Old Trafford, December 2025","width":960,"height":1200,"licence":{"name":"CC BY 3.0","url":"https://creativecommons.org/licenses/by/3.0","source":"https://commons.wikimedia.org/wiki/File:Bruno_Fernandes_00-07-14.16.png","attribution":"AFC Bournemouth (YouTube)"}},
   },
   {
     date: "2026-10-21",
@@ -278,6 +296,7 @@ export const leaguesDays: DayEntry[] = [
     sources: [{"outlet":"beIN Sports","url":"https://www.beinsports.com/en-us/soccer/uefa-champions-league/articles/carrick-disagrees-with-ten-hags-toxic-man-utd-claims-2026-10-20","published":"2026-10-20"},{"outlet":"Irish Examiner","url":"https://www.irishexaminer.com/sport/soccer/arid-41926823.html","published":"2026-10-20"},{"outlet":"Al Jazeera","url":"https://www.aljazeera.com/sports/2026/10/21/man-uniteds-carrick-doesnt-need-reassurance-despite-teams-horror-start","published":"2026-10-21"},{"outlet":"Yahoo Sports","url":"https://sports.yahoo.com/articles/manchester-united-boss-michael-carrick-200607920.html","published":"2026-10-20"}],
     tier: "confirmed",
     expires: "2026-10-22",
+    photo: {"src":"/photos/leagues-2026-10-21-erik-ten-hag-blames-manchester-uniteds-board-and-michael-carr.webp","square":"/photos/sq/leagues-2026-10-21-erik-ten-hag-blames-manchester-uniteds-board-and-michael-carr.webp","alt":"Michael Carrick as Middlesbrough head coach, 2025","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Michael_Carrick_12042025_(6).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-10-19",
@@ -292,6 +311,7 @@ export const leaguesDays: DayEntry[] = [
     sources: [{"outlet":"BBC Sport","url":"https://www.bbc.co.uk/sport/football/articles/c699zmgmx9vzo","published":"2026-10-18"},{"outlet":"ESPN","url":"https://www.espn.com/soccer/story/_/id/50210339/pressure-piles-michael-carrick-man-united-draw-leeds","published":"2026-10-18"},{"outlet":"AFP via Al Jazeera","url":"https://www.aljazeera.com/sports/2026/10/18/manchester-united-held-at-leeds-despite-improved-performance-under-carrick","published":"2026-10-18"},{"outlet":"Evening Standard via AOL","url":"https://www.aol.co.uk/articles/manchester-united-dealt-injury-worry-164025000.html","published":"2026-10-18"}],
     tier: "confirmed",
     expires: "2026-10-21",
+    photo: {"src":"/photos/leagues-2026-10-19-manchester-united-draw-at-leeds-united-and-michael-carrick-sa.webp","square":"/photos/sq/leagues-2026-10-19-manchester-united-draw-at-leeds-united-and-michael-carrick-sa.webp","alt":"Michael Carrick as Middlesbrough head coach, 2025","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Michael_Carrick_12042025_(5).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-10-16",
@@ -306,6 +326,7 @@ export const leaguesDays: DayEntry[] = [
     sources: [{"outlet":"Reuters via Al Jazeera","url":"https://www.aljazeera.com/sports/2026/10/15/martinez-apologises-for-man-united-outburst-after-carrick-talks","published":"2026-10-15"},{"outlet":"The Independent via Yahoo Sports","url":"https://sports.yahoo.com/articles/lisandro-martinez-apologises-angry-outburst-182425035.html","published":"2026-10-15"},{"outlet":"Sky Sports","url":"https://www.skysports.com/share/13599282","published":"2026-10-15"},{"outlet":"The Guardian via the Irish Examiner","url":"https://www.irishexaminer.com/sport/soccer/arid-41923996.html","published":"2026-10-14"}],
     tier: "confirmed",
     expires: "2026-10-18",
+    photo: {"src":"/photos/leagues-2026-10-16-lisandro-martinez-apologises-and-manchester-united-call-the-r.webp","square":"/photos/sq/leagues-2026-10-16-lisandro-martinez-apologises-and-manchester-united-call-the-r.webp","alt":"Old Trafford, Manchester United's home ground, seen from the Stretford End","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_2.jpg","attribution":"Joris van Rooden"}},
   },
   {
     date: "2026-10-14",
@@ -320,6 +341,7 @@ export const leaguesDays: DayEntry[] = [
     sources: [{"outlet":"Sky Sports","url":"https://www.skysports.com/football/news/13598750/atletico-madrid-2-0-man-utd-leny-yoro-sent-off-as-michael-carricks-side-extend-winless-run-to-five-games","published":"2026-10-14"},{"outlet":"beIN Sports","url":"https://www.beinsports.com/en-asia/football/uefa-champions-league/articles/we-expect-more-from-the-top--martinez-slams-man-utd-hierarchy-after-atletico-defeat-2026-10-13","published":"2026-10-13"},{"outlet":"Hayters","url":"https://hayters.com/carrick-responds-to-martinezs-criticism-of-man-utd-leadership/","published":"2026-10-13"},{"outlet":"The National","url":"https://www.thenationalnews.com/sport/football/2026/10/14/man-united-ratings-vs-atletico-madrid-yoro-off-and-baleba-promising-on-another-tough-night-for-carrick/","published":"2026-10-14"}],
     tier: "confirmed",
     expires: "2026-10-18",
+    photo: {"src":"/photos/leagues-2026-10-14-lisandro-martinez-turns-on-the-board-after-manchester-united.webp","square":"/photos/sq/leagues-2026-10-14-lisandro-martinez-turns-on-the-board-after-manchester-united.webp","alt":"Old Trafford, Manchester United's home ground, seen from the Stretford End","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_2.jpg","attribution":"Joris van Rooden"}},
   },
   {
     date: "2026-10-12",
@@ -336,6 +358,7 @@ export const leaguesDays: DayEntry[] = [
     sources: [{"outlet":"Sky Sports","url":"https://www.skysports.com/football/news/13597587/gary-neville-warns-man-utd-players-to-get-a-grip-or-face-a-worrying-few-weeks-after-draw-with-10-man-spurs","published":"2026-10-11"},{"outlet":"United in Focus","url":"https://www.unitedinfocus.com/news/wayne-rooney-uncovers-man-utds-systemic-issue-outside-of-running-criticism-aimed-at-michael-carricks-side/","published":"2026-10-12"},{"outlet":"The Peoples Person","url":"https://thepeoplesperson.com/2026/10/12/wayne-rooney-highlights-key-difference-between-michael-carricks-man-united-and-jose-mourinhos-chelsea-318837/","published":"2026-10-12"},{"outlet":"Al Jazeera","url":"https://www.aljazeera.com/sports/2026/9/10/man-utd-cruise-past-sabah-on-champions-league-return-with-4-0-win","published":"2026-09-10"}],
     tier: "confirmed",
     expires: "2026-10-13",
+    photo: {"src":"/photos/leagues-2026-10-12-neville-blames-effort-rooney-blames-shape-manchester-united-b.webp","square":"/photos/sq/leagues-2026-10-12-neville-blames-effort-rooney-blames-shape-manchester-united-b.webp","alt":"Old Trafford during a Manchester United match, 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford_2025-2026_Season_by_LOVE1TICKET.jpg","attribution":"Love1ticket"}},
   },
   {
     date: "2026-10-09",
@@ -348,6 +371,7 @@ export const leaguesDays: DayEntry[] = [
     image: "/heads/hd/michael-carrick.webp",
     imageAlt: "Michael Carrick, illustrated by The ARCHV.",
     seoTitle: "Manchester United v Tottenham: Carrick's five-point start",
+    photo: {"src":"/photos/leagues-2026-10-09-five-points-a-board-that-will-wait-and-spurs-at-old-trafford.webp","square":"/photos/sq/leagues-2026-10-09-five-points-a-board-that-will-wait-and-spurs-at-old-trafford.webp","alt":"Michael Carrick as Middlesbrough head coach, 2025","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Michael_Carrick_12042025_(1).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-10-05",
@@ -358,6 +382,7 @@ export const leaguesDays: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-10-05T06:14:37-04:00",
     seoTitle: "Manchester United Women beat Liverpool 1-0 in the WSL",
+    photo: {"src":"/photos/leagues-2026-10-05-manchester-united-women-have-won-four-in-a-row-and-julia-zigi.webp","square":"/photos/sq/leagues-2026-10-05-manchester-united-women-have-won-four-in-a-row-and-julia-zigi.webp","alt":"Julia Zigiotti Olme playing for Manchester United Women, 2025","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0/","source":"https://commons.wikimedia.org/wiki/File:Julia_Zigiotti_Olme,_BHA_Women_2_MUFC_Women_3_02_11_2025-1975_(cropped).jpg","attribution":"James Boyes"}},
   },
   {
     date: "2026-09-30",
@@ -390,6 +415,7 @@ export const leaguesDays: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-09-23T06:14:45-04:00",
     seoTitle: "Ashley Sanchez is one goal off the NWSL scoring record",
+    photo: {"src":"/photos/leagues-2026-09-23-two-nwsl-records-can-fall-in-one-match-on-sunday-and-canadas.webp","square":"/photos/sq/leagues-2026-09-23-two-nwsl-records-can-fall-in-one-match-on-sunday-and-canadas.webp","alt":"Cloe Lacasse playing for Gotham FC against Utah Royals, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Cloe_Lacasse_Gotham_FC_v_Utah_Royals_1_November_2026-131.jpg","attribution":"Bryan Berlin"}},
   },
   {
     date: "2026-09-21",
@@ -400,6 +426,7 @@ export const leaguesDays: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-09-21T06:34:06-04:00",
     seoTitle: "Fulham 1-1 Manchester United: Cunha rescues a late point",
+    photo: {"src":"/photos/leagues-2026-09-21-twenty-six-shots-and-no-goal-before-half-time-and-two-men-who.webp","square":"/photos/sq/leagues-2026-09-21-twenty-six-shots-and-no-goal-before-half-time-and-two-men-who.webp","alt":"Old Trafford, Manchester United's home ground, seen from the Stretford End","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_2.jpg","attribution":"Joris van Rooden"}},
   },
   {
     date: "2026-09-20",
@@ -410,6 +437,7 @@ export const leaguesDays: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-09-20T08:06:38-04:00",
     seoTitle: "Manchester United have no clean sheet in four league games",
+    photo: {"src":"/photos/leagues-2026-09-20-manchester-united-go-to-craven-cottage-with-seven-conceded-in.webp","square":"/photos/sq/leagues-2026-09-20-manchester-united-go-to-craven-cottage-with-seven-conceded-in.webp","alt":"Michael Carrick as Middlesbrough head coach, 2025","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Michael_Carrick_12042025_(3).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-09-19",
@@ -420,6 +448,7 @@ export const leaguesDays: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-09-19T06:24:23-04:00",
     seoTitle: "Carrick says his future is not on the radar before Fulham",
+    photo: {"src":"/photos/leagues-2026-09-19-michael-carrick-calls-his-manchester-united-future-not-on-the.webp","square":"/photos/sq/leagues-2026-09-19-michael-carrick-calls-his-manchester-united-future-not-on-the.webp","alt":"Michael Carrick as Middlesbrough head coach, 2025","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Michael_Carrick_12042025_(4).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-09-18",
@@ -430,6 +459,7 @@ export const leaguesDays: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-09-18T06:22:26-04:00",
     seoTitle: "Romano says Manchester United back Carrick; Jacobs is unsure",
+    photo: {"src":"/photos/leagues-2026-09-18-fabrizio-romano-says-manchester-united-trust-michael-carrick.webp","square":"/photos/sq/leagues-2026-09-18-fabrizio-romano-says-manchester-united-trust-michael-carrick.webp","alt":"Michael Carrick as Middlesbrough head coach, 2025","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Michael_Carrick_12042025_(6).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-09-17",
@@ -440,6 +470,7 @@ export const leaguesDays: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-09-17T06:16:53-04:00",
     seoTitle: "Manchester United lost 3-2 to Brighton from 2-0 up",
+    photo: {"src":"/photos/leagues-2026-09-17-manchester-united-led-brighton-and-hove-albion-2-0-inside-ten.webp","square":"/photos/sq/leagues-2026-09-17-manchester-united-led-brighton-and-hove-albion-2-0-inside-ten.webp","alt":"Michael Carrick as Middlesbrough head coach, 2025","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Michael_Carrick_12042025_(5).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-09-15",
@@ -451,6 +482,7 @@ export const leaguesDays: DayEntry[] = [
     publishedAt: "2026-09-15T17:30:06-04:00",
     seoTitle: "Webb: VAR had tunnel vision on Haaland's derby winner",
     evergreen: "var",
+    photo: {"src":"/photos/leagues-2026-09-15-howard-webb-says-the-var-had-tunnel-vision-on-haalands-derby.webp","square":"/photos/sq/leagues-2026-09-15-howard-webb-says-the-var-had-tunnel-vision-on-haalands-derby.webp","alt":"Erling Haaland playing for Norway against Morocco, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Erling_Haaland_Morocco_v_Norway_7_June_2026-51.jpg","attribution":"Bryan Berlin"}},
   },
   {
     date: "2026-09-14",
@@ -462,6 +494,7 @@ export const leaguesDays: DayEntry[] = [
     publishedAt: "2026-09-14T06:38:53-04:00",
     seoTitle: "Pro Ref admits error on Haaland's Manchester derby winner",
     evergreen: "manchester-derby",
+    photo: {"src":"/photos/leagues-2026-09-14-the-referees-say-haalands-derby-winner-should-not-have-stood.webp","square":"/photos/sq/leagues-2026-09-14-the-referees-say-haalands-derby-winner-should-not-have-stood.webp","alt":"Erling Haaland applauding in a Norway shirt, 2025","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0/","source":"https://commons.wikimedia.org/wiki/File:Erling_Haaland_June_2025.jpg","attribution":"MichaelEmilio"}},
   },
   {
     date: "2026-09-13",
@@ -473,6 +506,7 @@ export const leaguesDays: DayEntry[] = [
     publishedAt: "2026-09-13T06:59:13-04:00",
     seoTitle: "Arsenal top the Premier League after a 2-0 win at Sunderland",
     evergreen: "manchester-derby",
+    photo: {"src":"/photos/leagues-2026-09-13-arsenal-went-top-on-saturday-night-and-the-manchester-derby-d.webp","square":"/photos/sq/leagues-2026-09-13-arsenal-went-top-on-saturday-night-and-the-manchester-derby-d.webp","alt":"Bukayo Saka in Arsenal's kit, 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:1_bukayo_saka_arsenal_2025_(cropped).jpg","attribution":"Chensiyuan"}},
   },
   {
     date: "2026-09-12",
@@ -485,6 +519,7 @@ export const leaguesDays: DayEntry[] = [
     updatedAt: "2026-09-12T07:34:48-04:00",
     seoTitle: "Luke Shaw faces late fitness test for Manchester derby",
     evergreen: "manchester-derby",
+    photo: {"src":"/photos/leagues-2026-09-12-elliot-anderson-called-manchester-city-the-kings-of-mancheste.webp","square":"/photos/sq/leagues-2026-09-12-elliot-anderson-called-manchester-city-the-kings-of-mancheste.webp","alt":"Elliot Anderson playing for Nottingham Forest against Fulham, 2025","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Igor_Jesus_and_Elliot_Anderson_22122025_(1).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-09-11",
@@ -495,6 +530,7 @@ export const leaguesDays: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-09-11T06:21:13-04:00",
     seoTitle: "Manchester United 4-0 Sabah FK, Champions League 2026",
+    photo: {"src":"/photos/leagues-2026-09-11-manchester-united-beat-sabah-fk-4-0-with-patrick-dorgu-at-lef.webp","square":"/photos/sq/leagues-2026-09-11-manchester-united-beat-sabah-fk-4-0-with-patrick-dorgu-at-lef.webp","alt":"Bruno Fernandes in Manchester United's home shirt during the 4-4 draw with Bournemouth at Old Trafford, December 2025","width":960,"height":1200,"licence":{"name":"CC BY 3.0","url":"https://creativecommons.org/licenses/by/3.0","source":"https://commons.wikimedia.org/wiki/File:Bruno_Fernandes_00-07-14.16.png","attribution":"AFC Bournemouth (YouTube)"}},
   },
   {
     date: "2026-09-10",
@@ -505,6 +541,7 @@ export const leaguesDays: DayEntry[] = [
     body: "Manchester United play Sabah FK at Old Trafford tonight, Thursday 10 September, kick-off 20:00 BST, 15:00 ET. It is their first Champions League match after two seasons away and Sabah's first league-phase match of any kind, per Goal.com and Yardbarker.\n\nLuke Shaw was given an extra recovery day on Wednesday, per BBC Sport and Sports Mole. Michael Carrick said it was \"not an ongoing thing or a plan\", per Sports Mole and The Peoples Person. Three published predicted XIs fill the gap three different ways. Sports Illustrated has Patrick Dorgu, Sports Mole has Noussair Mazraoui and The Hard Tackle has Harry Amass. Only Senne Lammens, Bryan Mbeumo, Bruno Fernandes and Benjamin Sesko appear in all three, and no defender does. Sesko is still waiting for his first start of the season, per Sports Illustrated and football365.\n\nSabah were founded in 2017 and have been playing in this competition since 7 July, when they entered in the first qualifying round. They beat The New Saints, KuPS and AGF, then Hapoel Be'er Sheva 6-4 on aggregate after extra time, per Goal.com and Yardbarker. Manchester United have never played an Azerbaijani club, per Sports Illustrated and United In Focus.\n\nCarrick called it a \"magical competition\" at Wednesday's press conference and added, per BBC Sport: \"When you're out of it, you realise how special it is and when you're in it, you want to make the most of it.\"\n\nThe turnaround is short. Manchester City come to Old Trafford on Sunday, per Sports Mole and football365.",
     status: "verified",
     publishedAt: "2026-09-10T06:37:50-04:00",
+    photo: {"src":"/photos/leagues-2026-09-10-manchester-united-host-sabah-fk-tonight-and-three-previews-ca.webp","square":"/photos/sq/leagues-2026-09-10-manchester-united-host-sabah-fk-tonight-and-three-previews-ca.webp","alt":"Michael Carrick as Middlesbrough head coach, 2025","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Michael_Carrick_12042025_(1).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-09-09",
@@ -514,6 +551,7 @@ export const leaguesDays: DayEntry[] = [
     body: "The 2026-27 Champions League league phase opened on Tuesday and runs to Thursday. Wednesday's schedule has Barcelona v Feyenoord and Stuttgart v Viking at 18:45 CET, then Liverpool v Atletico Madrid, Paris Saint-Germain v Slovan Bratislava, Sporting CP v Galatasaray and Napoli v Arsenal at 21:00 CET. Source: UEFA.com league-phase fixture list.\n\nLiverpool play Atletico Madrid at Anfield at 20:00 BST, refereed by Davide Massa. The two previews this desk read in full, Sports Illustrated and Goal.com, name the same ten players in a 4-2-3-1: Alisson, Araujo, Jacquet, Van Dijk, Kerkez, Szoboszlai, Gakpo, Wirtz, Barcola and Isak. They split on one seat in midfield. Sports Illustrated names Alexis Mac Allister. Goal names Ryan Gravenberch. Sports Mole's own preview flags the Gravenberch call as an open decision rather than a settled one.\n\nAtletico Madrid travel without Alexander Sorloth, injured, which both previews carry. Sports Illustrated additionally lists Arnau Ortiz suspended and Joe Gomez, Hugo Ekitike, Conor Bradley and Giovanni Leoni injured for Liverpool, with Wataru Endo and Federico Chiesa left out of the Champions League squad. Those names appear in one of the two and are carried here as context rather than as a confirmed team sheet.\n\nManchester United host Sabah FK at Old Trafford on Thursday 10 September at 21:00 CET, their first Champions League match after two seasons away. ESPN, reporting the 3-2 win over Liverpool on 3 May that sealed the place, wrote that United could look forward to a return after two seasons out. Their eight league-phase opponents are Bayern Munich, Atletico Madrid, Roma, Sporting CP, RB Leipzig, Villarreal, Sabah FK and Como.",
     status: "verified",
     publishedAt: "2026-09-09T06:33:07-04:00",
+    photo: {"src":"/photos/leagues-2026-09-09-liverpool-host-atletico-madrid-as-the-champions-league-league.webp","square":"/photos/sq/leagues-2026-09-09-liverpool-host-atletico-madrid-as-the-champions-league-league.webp","alt":"The Main Stand at Anfield, Liverpool, 2017","width":960,"height":1200,"licence":{"name":"CC BY-SA 2.0","url":"https://creativecommons.org/licenses/by-sa/2.0/","source":"https://commons.wikimedia.org/wiki/File:A_corner_of_the_Liverpool_Football_Club_stadium,_Anfield_-_geograph.org.uk_-_5541890.jpg","attribution":"Humphrey Bolton"}},
   },
   {
     date: "2026-09-07",
@@ -524,6 +562,7 @@ export const leaguesDays: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-09-07T12:40:17-04:00",
     updatedAt: "2026-09-07T14:06:48-04:00",
+    photo: {"src":"/photos/leagues-2026-09-07-can-cole-palmer-lead-chelsea-into-the-premier-league-top-four.webp","square":"/photos/sq/leagues-2026-09-07-can-cole-palmer-lead-chelsea-into-the-premier-league-top-four.webp","alt":"Cole Palmer in Chelsea's kit, 2025","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Cole_Palmer_20042025_(1).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-09-03",
@@ -533,6 +572,7 @@ export const leaguesDays: DayEntry[] = [
     body: "The 2026-27 Premier League returns on Friday night after a fortnight in which the only football that mattered was the transfer window shutting.\n\nMatchweek 3 opens at Portman Road, Ipswich Town against Liverpool at 20:00 on Friday 4 September. Seven matches follow on Saturday, Newcastle United against AFC Bournemouth at 12:30, a five-match block at 15:00, and Hull City against Aston Villa at 17:30. Sunday carries the two biggest: Everton against Manchester United at the Hill Dickinson Stadium at 14:00, and Arsenal against Chelsea at 16:30. Times are per the Sky Sports fixture list and NBC Sports' 2026-27 schedule, which agree on every kick-off.\n\nManchester United arrive tenth on three points from two matches, with five goals scored and four conceded, per the Sky Sports and ESPN tables read on 1 September. All five of those goals came in one afternoon. They lost 2-0 at Hull City on 22 August, both goals from first-half set pieces, then beat Ipswich Town 5-2 at Old Trafford on 30 August with Bruno Fernandes scoring on 40, 61 from the penalty spot and 68. Jacob Greaves put through his own net and Bryan Mbeumo finished it on 82, per ESPN's match reports.\n\nOpta, via The Analyst, records Fernandes taking eight shots against Ipswich Town, the joint-most of any Premier League appearance he has made, and finishing with three goals and an assist. Four goal involvements in one match is a career first for him, and it was his second Premier League hat-trick, both of them in Manchester United's opening home fixture of a season. Set against the two scorelines, that leaves Fernandes with a hand in four of the club's five league goals.\n\nThe summer went on midfield. Andrey Santos arrived from Chelsea for 48m pounds plus 2m in add-ons per ESPN, a figure Sky Sports printed as 50m. Youri Tielemans came from Aston Villa for 35m on a five-year contract. Carlos Baleba joined from Brighton and Hove Albion for 65m plus 5m in add-ons per ESPN, a deal Al Jazeera valued at 70m, on a five-year contract with a further year's option. Taken at the highest figure a named source printed for each, that is 155m pounds on three midfielders, and 148m guaranteed.\n\nElsewhere in the round, Hull City have not conceded a goal in the competition this season. Newly promoted through the play-offs, they have won both matches and sit third. Aston Villa arrive at the MKM Stadium 19th and still without a point. Arsenal have not conceded either, and Chelsea have won both their matches while conceding five, which puts both clubs on six points going into Sunday's meeting at the Emirates Stadium.\n\nSources: Sky Sports Premier League fixtures, read 3 September 2026 (all matchweek 3 dates and UK kick-off times); NBC Sports 2026-27 Premier League schedule (the same fixtures and times in Eastern Time, agreeing on every match); Sky Sports Premier League table and ESPN Premier League table, both read as of 1 September 2026 (positions, played, won, drawn, lost, goals for, goals against and points; the two providers disagree on Liverpool's and Ipswich Town's win columns, so neither figure is used here); ESPN match report, 22 August 2026 (Hull City 2-0 Manchester United, Semi Ajayi 17, Nobel Mendy 38, both set pieces); ESPN match report, 30 August 2026 (Manchester United 5-2 Ipswich Town, Fernandes 40, 61 pen, 68, Greaves own goal 56, Mbeumo 82, Leif Davis 29, Chuba Akpom 90+1, and Manchester United tenth on three points); Opta via The Analyst, 30 August 2026 (eight shots, joint-most in a Premier League appearance; three goals and an assist; four goal involvements a career first; second Premier League hat-trick, both in an opening home fixture); ESPN, 14 July 2026, Rob Dawson (Andrey Santos 48m plus 2m add-ons from Chelsea; Youri Tielemans 35m from Aston Villa); Sky Sports, 15 July 2026 (Tielemans 35m on a five-year contract; Santos printed as 50m); ESPN, 25 August 2026 (Carlos Baleba 65m plus 5m add-ons, five-year contract with a one-year option); Al Jazeera, 25 August 2026 (the Baleba deal valued at 70m); Premier League official, via the club, on Everton's home ground being the Hill Dickinson Stadium since 2025-26.",
     status: "verified",
     publishedAt: "2026-09-03T06:48:10-04:00",
+    photo: {"src":"/photos/leagues-2026-09-03-premier-league-matchweek-3-opens-on-friday-and-manchester-uni.webp","square":"/photos/sq/leagues-2026-09-03-premier-league-matchweek-3-opens-on-friday-and-manchester-uni.webp","alt":"Everton's Hill Dickinson Stadium, 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Hill_Dickinson_Stadium_(south_face).jpg","attribution":"Dgp4004"}},
   },
   {
     date: "2026-08-23",
@@ -542,6 +582,7 @@ export const leaguesDays: DayEntry[] = [
     body: "Hull City beat Manchester United 2-0 at the MKM Stadium on 22 August, in the first match of their return to the Premier League and the first of Manchester United's season.\n\nBoth goals came before half time and both came from Regan Slater set pieces. Semi Ajayi scored on 17 minutes from a loose ball in the box. Nobel Mendy, making his Premier League debut, scored on 38 from a Slater free kick.\n\nManchester United then had the second half and did nothing with it. Opta recorded 71.6 per cent possession, 21 shots, five on target and 1.81 expected goals. It was the most of the ball Manchester United have held in a Premier League match since September 2023, when they had 77 per cent against Crystal Palace and lost 1-0.\n\nOpta also recorded two firsts. This was Hull City's first Premier League win over Manchester United, having gone eleven meetings without one. And it was the first time Manchester United have lost an opening-day league fixture to a newly promoted club, from fourteen such matches.\n\nHull City came up as the first sixth-placed Championship side to be promoted since Blackpool in 2010, per Opta.\n\nSources: Opta Analyst, 22 August 2026 (71.6 per cent possession, 21 shots, five on target, 1.81 expected goals, 34 open-play crosses, Hull City's previous record of eleven meetings without a win, the newly-promoted opening-day record of fourteen matches, the September 2023 possession comparison, the sixth-placed promotion note); ESPN match report, 22 August 2026 (result, scorers, minutes); Sports Mole, 22 August 2026 (Ajayi's close-range finish on 17, Mendy's finish from Slater's free kick on 38 on his Premier League debut, Hull City's first league win over Manchester United since November 1974).",
     status: "verified",
     publishedAt: "2026-08-23T06:24:09-04:00",
+    photo: {"src":"/photos/leagues-2026-08-23-hull-city-beat-manchester-united-2-0-on-the-opening-day-of-th.webp","square":"/photos/sq/leagues-2026-08-23-hull-city-beat-manchester-united-2-0-on-the-opening-day-of-th.webp","alt":"Regan Slater playing for Hull City, 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Regan_Slater_17102026_(3).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-08-22",
@@ -551,6 +592,7 @@ export const leaguesDays: DayEntry[] = [
     body: "The 2026-27 Premier League season is one match old and the first promoted club has already been shown what the division is for.\n\nArsenal beat Coventry City 3-0 at the Emirates Stadium on Friday night. Kai Havertz scored in the 15th minute, Bukayo Saka in the 23rd and Martin Odegaard four minutes into the second half, per ESPN's match report and NBC Sports' live coverage. Arsenal had 64 per cent of the ball and an expected-goals figure of 1.80 against Coventry City's 0.28, per ESPN.\n\nArsenal are the reigning champions, having ended a 22-year wait for the title last season. Coventry City were playing their first Premier League match since 2001.\n\nThe Saturday card is the fuller one. Hull City host Manchester United at 12:30 BST at the MKM Stadium, with Darren England refereeing. Everton play Crystal Palace, Ipswich Town play Sunderland and Nottingham Forest play Leeds United in the afternoon block, and Brentford host Tottenham Hotspur at 17:30 BST. Matchweek one closes at Craven Cottage on Monday, Fulham against Chelsea.\n\nHull City carry a record into their lunchtime kick-off that reads like Coventry City's evening. Ten Premier League meetings with Manchester United, eight defeats, two draws, no win, the last of them a goalless afternoon at Old Trafford in February 2017. Manchester United have never lost a top-flight opening fixture to promoted opponents: nine wins, three draws.\n\nManchester United arrive without Matthijs de Ligt, out with a back problem, and Manuel Ugarte, out with a knee, per ESPN on 20 August. Mason Mount and Benjamin Sesko are listed as doubts. Youri Tielemans and Andrey Santos are in line for competitive debuts.\n\nCoventry City's twenty-five year absence from the division ended at 20:00 on Friday. Hull City's nine-year absence ends at 12:30 today.\n\nSources: ESPN match report, 21 August 2026 (Arsenal 3-0 Coventry City at the Emirates Stadium, Havertz 15, Saka 23, Odegaard 49, possession 64 to 36, expected goals 1.80 to 0.28); NBC Sports live coverage, 21 August 2026 (result, Arsenal opening their title defence, Coventry City newly promoted after a 25-year absence); ESPN fixture preview, 20 August 2026 (Hull City v Manchester United 12:30 BST at the MKM Stadium, referee Darren England, de Ligt back, Ugarte knee, Mount and Sesko doubtful, Tielemans and Santos in the predicted line-up); Premier League official fixture list, read 22 August 2026 (the Saturday programme and Fulham v Chelsea closing matchweek one on Monday 24 August); prior verified desk entry, 21 August 2026 (the ten-meeting Hull City record and the promoted-opponents record, sourced to Opta Analyst).",
     status: "verified",
     publishedAt: "2026-08-22T06:27:34-04:00",
+    photo: {"src":"/photos/leagues-2026-08-22-coventry-city-waited-25-years-for-a-premier-league-match-and.webp","square":"/photos/sq/leagues-2026-08-22-coventry-city-waited-25-years-for-a-premier-league-match-and.webp","alt":"Kai Havertz in Arsenal's kit, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:1_kai_havertz_2026_(cropped).jpg","attribution":"Chensiyuan"}},
   },
   {
     date: "2026-08-21",
@@ -560,6 +602,7 @@ export const leaguesDays: DayEntry[] = [
     body: "Ten meetings. Eight Manchester United wins, two draws, no Hull City victory. That is the Premier League record between these two clubs going into Saturday lunchtime at the MKM Stadium, and Opta Analyst puts it in company: Hull are joint-top of the list of sides Manchester United have faced most often without ever losing to them, level with Chelsea on D2 L8. Only Charlton Athletic, Queens Park Rangers and Birmingham City have played Manchester United more often in the Premier League era without winning once.\n\nThe last league meeting was a 0-0 at Old Trafford in February 2017. Hull City went down that season and have spent the nine years since somewhere else.\n\nThey are back through the Championship play-off final and they have spent to stay. Nobel Mendy arrived from Rayo Vallecano for just over 20m pounds, a club record, and Jack Butland came in to keep goal, per Goal and Yahoo Sports. Butland will not play on Saturday. Football365 lists six Hull City players ruled out, Butland and Joe Gelhardt among them, with two more to be assessed. ESPN separately names Patrick McNair, Charlie Hughes and Darko Gyabi, the last with a groin problem.\n\nManchester United's own list is not short either. Matthijs de Ligt is out with a back problem and Manuel Ugarte with a knee, per ESPN. Benjamin Sesko is doubtful with a shin injury, which puts Bryan Mbeumo at the front, and Mason Mount faces a late fitness test on a foot, per Football365. Youri Tielemans and Andrey Santos, the two midfielders Michael Carrick has already signed, are expected to make their competitive debuts.\n\nThe third midfielder is not there. David Ornstein reported on 19 August that Manchester United have offered about 60m pounds plus 5m in add-ons for Carlos Baleba, below Brighton and Hove Albion's valuation, with talks amicable and continuing. Sky Sports, the same day, put the clubs close to full agreement with a five-year contract prepared and a medical to follow completion. Neither club has announced anything, and Baleba is recovering from ankle ligament damage picked up in pre-season, so the argument about whether he arrives is not an argument about Saturday.\n\nWhat Manchester United do have is Bruno Fernandes, who set the Premier League record for assists in a single season last year with 21, per Opta Analyst and Goal.\n\nThe wider record is worse reading for a promoted club. Manchester United have never lost a top-flight opening fixture against promoted opponents: nine wins, three draws. The Opta supercomputer gives Manchester United a 68.9 per cent chance of winning on Saturday, Hull City 12.2 and the draw 18.9.\n\nNumbers like that are a description of the past, and the past does not turn out for kick-off. Somebody has to be the first Hull City side to beat Manchester United in this competition, and every fixture is a chance to be it. Ten previous Hull City teams thought the same thing.\n\nThe season opens tonight at the Emirates Stadium, Arsenal against Coventry City at 20:00 BST, and closes matchweek one at Craven Cottage on Monday, Fulham against Chelsea.\n\nSources: Opta Analyst, 20 August 2026 (ten Premier League meetings D2 L8, joint-most-faced without a win alongside Chelsea, Charlton Athletic / Queens Park Rangers / Birmingham City comparison, 0-0 at Old Trafford February 2017, never lost a top-flight opener to promoted opponents W9 D3, supercomputer probabilities, Bruno Fernandes 21 assists); ESPN, 20 August 2026 (kick-off 12:30 BST Saturday 22 August at the MKM Stadium, referee Darren England, de Ligt back, Ugarte knee, Sesko doubtful, Hull City injuries, the promoted-opponents record); Football365 match preview, 20 August 2026 (Hull City six ruled out including Jack Butland and Joe Gelhardt, Sesko shin, Mount foot, Tielemans and Santos expected to debut, eight wins in ten meetings); Goal, 20 August 2026 (Hull City promoted via the Championship play-off final, Nobel Mendy from Rayo Vallecano at just over 20m pounds as a club record, Bruno Fernandes 21 assists); Yahoo Sports, 20 August 2026 (Mendy club-record fee); David Ornstein, The Athletic, 19 August 2026 (Manchester United offer of about 60m pounds plus 5m add-ons for Carlos Baleba, below Brighton and Hove Albion's valuation, amicable talks); Sky Sports, 19 August 2026 (clubs close to full agreement, in excess of 60m pounds, five-year contract prepared, medical to be scheduled on completion, ankle ligament injury); Premier League official fixture list (matchweek one 21 to 24 August 2026, Arsenal v Coventry City Friday 20:00 BST, Fulham v Chelsea Monday).",
     status: "verified",
     publishedAt: "2026-08-21T06:43:19-04:00",
+    photo: {"src":"/photos/leagues-2026-08-21-the-premier-league-starts-tonight-and-hull-city-have-never-be.webp","square":"/photos/sq/leagues-2026-08-21-the-premier-league-starts-tonight-and-hull-city-have-never-be.webp","alt":"Bruno Fernandes in Manchester United's home shirt during the 4-4 draw with Bournemouth at Old Trafford, December 2025","width":960,"height":1200,"licence":{"name":"CC BY 3.0","url":"https://creativecommons.org/licenses/by/3.0","source":"https://commons.wikimedia.org/wiki/File:Bruno_Fernandes_00-07-14.16.png","attribution":"AFC Bournemouth (YouTube)"}},
   },
   {
     date: "2026-08-15",
@@ -569,6 +612,7 @@ export const leaguesDays: DayEntry[] = [
     body: "Seven months ago Ruben Amorim was picking a Manchester United team. This afternoon in Wroclaw he picks one against them, and the result goes into no table anywhere.\n\nAC Milan appointed Amorim on 16 June 2026 on a three-year deal, succeeding Massimiliano Allegri, per the club's own announcement. Michael Carrick, who took the Manchester United job on an interim basis in January after Amorim's dismissal, signed a permanent contract on 22 May that runs to 2028. Sky Sports carried the deal; the Associated Press reported the record behind it, 11 wins in Carrick's first 16 matches and a return to the Champions League.\n\nThe fixture is at the Tarczynski Arena in Wroclaw, kick-off 15:45 BST, streamed on MUTV. Manchester United announced it as the closing match of their 2026 tour. It is the last pre-season game either club plays: Manchester United open the Premier League away at Hull City on Saturday 22 August, and AC Milan visit Torino in Serie A the following day.\n\nForm, for whatever a friendly ledger is worth. Manchester United lost their opener to Wrexham, then beat Rosenborg and Atletico Madrid, drew with Paris Saint-Germain, and drew 1-1 with Leeds United at Croke Park. AC Milan have not won under Amorim this summer, beaten 3-0 by Chelsea, drawn with Celtic and drawn with Inter Milan, per Yahoo Sports.\n\nMarcus Rashford is back at Manchester United after a season at Barcelona, who did not take up their 30m euro option to sign him permanently. He scored 14 goals in Spain, per ESPN and Sky Sports, and is in line for his first Manchester United appearance since December 2024.\n\nNobody planned the reunion. A tour needed a closing date and a European opponent of the right size, and the calendar produced a manager standing opposite the club that sacked him in January.\n\nManchester United's season starts at the MKM Stadium against Hull City on Saturday 22 August at 12:30 BST.\n\nSources: AC Milan official announcement, 16 June 2026 (Amorim appointment, three-year deal, succeeding Allegri); Sky Sports and ESPN (the appointment; Carrick's permanent deal, 22 May 2026, running to 2028); Al Jazeera and the Associated Press (Carrick appointed interim in January after Amorim's dismissal); Associated Press via the Washington Post (11 wins in 16, Champions League qualification); Manchester United official site (fixture, venue, MUTV, closing match of the 2026 tour); Yahoo Sports (kick-off time, broadcast, both clubs' pre-season form, AC Milan winless under Amorim); ESPN and Sky Sports (Rashford's return, Barcelona not taking up the 30m euro option, 14 goals in Spain, first appearance since December 2024); Premier League official, Manchester United official and Sky Sports (Hull City away at the MKM Stadium, 22 August, 12:30 BST).",
     status: "verified",
     publishedAt: "2026-08-15T06:22:45-04:00",
+    photo: {"src":"/photos/leagues-2026-08-15-ruben-amorim-faces-manchester-united-again-with-nothing-at-st.webp","square":"/photos/sq/leagues-2026-08-15-ruben-amorim-faces-manchester-united-again-with-nothing-at-st.webp","alt":"Ruben Amorim as Manchester United head coach, 2024","width":960,"height":1200,"licence":{"name":"CC BY 3.0","url":"https://creativecommons.org/licenses/by/3.0/","source":"https://commons.wikimedia.org/wiki/File:RubenAmorim3.png","attribution":"Agência Lusa"}},
   },
   {
     date: "2026-08-14",
@@ -578,6 +622,7 @@ export const leaguesDays: DayEntry[] = [
     body: "The 2026-27 Premier League season starts one week from today. The opening match is Arsenal against Coventry City at the Emirates on Friday 21 August, an 8pm kick-off, per the Premier League's own dates announcement and Sky Sports.\n\nCoventry City are newly promoted, per Yahoo Sports and beIN Sports, and start with the hardest away day the fixture computer could have found them. The rest of the opening round runs across the weekend of 21 to 23 August and carries two London derbies: Brentford against Tottenham Hotspur, and Fulham against Chelsea, per Sky Sports and Yahoo Sports.\n\nManchester United begin away at Hull City on Saturday 22 August, per the published fixture list.\n\nThe start is one week later than recent seasons. The league confirmed the shift leaves 89 clear days from the end of last season and 33 days from the FIFA World Cup final. The final round of the season is scheduled for Sunday 30 May 2027.\n\nThe last pre-season business finishes this weekend. Manchester United close their summer against AC Milan in Wroclaw on Saturday, confirmed by the club, and Milan open Serie A away at Torino the following weekend.\n\nSources: Premier League official dates announcement; Sky Sports (season start, fixtures, broadcast schedule); Yahoo Sports and beIN Sports (opening weekend fixtures, Coventry City promotion); Manchester United official (the Wroclaw friendly); ESPN (Milan's opening fixture).",
     status: "verified",
     publishedAt: "2026-08-14T06:21:34-04:00",
+    photo: {"src":"/photos/leagues-2026-08-14-the-premier-league-returns-one-week-from-today.webp","square":"/photos/sq/leagues-2026-08-14-the-premier-league-returns-one-week-from-today.webp","alt":"The Emirates Stadium in north London, 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 2.0","url":"https://creativecommons.org/licenses/by-sa/2.0/","source":"https://commons.wikimedia.org/wiki/File:A_glimpse_of_the_Emirates_Stadium_between_new_blocks_of_flats_-_geograph.org.uk_-_7892730.jpg","attribution":"Bikeboy"}},
   },
   {
     date: "2026-08-13",
@@ -587,6 +632,7 @@ export const leaguesDays: DayEntry[] = [
     body: "The first club football match staged at Croke Park finished level and got decided from twelve yards. Manchester United drew 1-1 with Leeds United in Dublin on Wednesday 12 August and won the penalty shootout 5-4, per RTE and the Irish Examiner.\n\nJoshua Zirkzee put Manchester United ahead on 16 minutes, set up by Bryan Mbeumo, per ESPN's match coverage. Brenden Aaronson levelled just before the half hour, finishing a move built by Daniel James, the former Manchester United winger.\n\nThe shootout carried the evening's drama. Bruno Fernandes missed from the spot, James Justin struck the crossbar in sudden death, and Noussair Mazraoui scored the kick that settled it, per RTE.\n\nIt was a friendly, and the scoreline expires with pre-season. Michael Carrick's side open the Premier League on 21 August.\n\nCroke Park, a ground Gaelic games have held for over a century, was sold out for it, per RTE.\n\nSources: RTE (result, shootout order, attendance); Irish Examiner (match report); ESPN (goals, assists, live coverage).",
     status: "verified",
     publishedAt: "2026-08-13T06:27:20-04:00",
+    photo: {"src":"/photos/leagues-2026-08-13-manchester-united-1-1-leeds-united-bruno-fernandes-misses-nou.webp","square":"/photos/sq/leagues-2026-08-13-manchester-united-1-1-leeds-united-bruno-fernandes-misses-nou.webp","alt":"Old Trafford, Manchester United's home ground, seen from the Stretford End","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_2.jpg","attribution":"Joris van Rooden"}},
   },
   {
     date: "2026-08-12",
@@ -596,6 +642,7 @@ export const leaguesDays: DayEntry[] = [
     body: "Manchester United and Leeds United meet at Croke Park in Dublin tonight, and no club football fixture has ever been played there before.\n\nThe Gaelic Athletic Association's 82,000-seat stadium has taken football only at international level, when the Republic of Ireland played there while Lansdowne Road was rebuilt. The last football match at the ground was the Republic of Ireland against France in November 2009, a FIFA World Cup play-off. Both clubs confirmed the fixture on their official channels, and ESPN carried the announcement: a pre-season friendly, part of Manchester United's 2026 tour, kicking off at 19:30 local time. It sold out.\n\nManchester United's director of football Jason Wilcox said the fixture, against one of the club's biggest rivals, was an opportunity to connect with supporters in Ireland.\n\nOne transfer thread runs through the evening. Karl Darlow arrived at Manchester United from Leeds United this summer, so the goalkeeper may line up against the club he left weeks ago.\n\nThe Premier League season opens on 21 August, nine days from now, which is what tonight is actually for: minutes, patterns and a first eleven taking shape. The occasion is doing the rest of the work. Nearly seventeen years after football last visited, and for the first time in its history, Croke Park belongs to club football for a night.\n\nSources: Manchester United official announcement (fixture, venue, Wilcox); Leeds United official announcement (fixture and coverage); ESPN (first club football match at Croke Park, first football there since the November 2009 World Cup play-off).",
     status: "verified",
     publishedAt: "2026-08-12T06:19:18-04:00",
+    photo: {"src":"/photos/leagues-2026-08-12-croke-park-hosts-its-first-club-football-match-tonight.webp","square":"/photos/sq/leagues-2026-08-12-croke-park-hosts-its-first-club-football-match-tonight.webp","alt":"Croke Park stadium in Dublin, 2019","width":960,"height":1200,"licence":{"name":"CC BY 2.0","url":"https://creativecommons.org/licenses/by/2.0/","source":"https://commons.wikimedia.org/wiki/File:Croke_Park_(48139459926).jpg","attribution":"Metro Centric"}},
   },
   {
     date: "2026-08-01",
@@ -605,6 +652,7 @@ export const leaguesDays: DayEntry[] = [
     body: "Count what has gone from Newcastle United in the 2026 summer transfer window. Alexander Isak, Anthony Gordon and Sandro Tonali have all been sold, Tonali to Tottenham Hotspur for 92.5m pounds and Gordon to Barcelona for a reported 80m euro. Eddie Howe left on 30 July after almost five years. Sky Sports report the decision was his own and that the club wanted him to stay. Matthias Jaissle of Al Ahli is reported to be his successor on a deal to 2030, though nothing has been announced. Now L'Equipe report that captain Bruno Guimaraes has agreed to join Arsenal for 90m euro plus add-ons, with personal terms settled to 2031. Newcastle United have spent too, on Bazoumana Toure and Aladji Bamba. But a club that sells its top scorer, its winger, its midfielder and its captain inside one window, and changes head coach in the middle of it, is not adjusting a squad. It is starting a different one. Which is the context for every answer they give about Lewis Hall.",
     status: "verified",
     publishedAt: "2026-08-01T06:37:47-04:00",
+    photo: {"src":"/photos/leagues-2026-08-01-newcastle-united-are-rebuilding-not-reshuffling.webp","square":"/photos/sq/leagues-2026-08-01-newcastle-united-are-rebuilding-not-reshuffling.webp","alt":"Eddie Howe arriving at Craven Cottage with Newcastle United, 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Eddie_Howe_24052026_(2).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-07-31",
@@ -614,6 +662,7 @@ export const leaguesDays: DayEntry[] = [
     body: "Eddie Howe left Newcastle United on 30 July, with immediate effect, after nearly five years in charge. Sky Sports report the decision was his, that it followed talks with the hierarchy over the preceding 48 hours, and that the club wanted him to stay.\n\nWhat he leaves behind is the most successful spell the club has had in living memory. Newcastle United beat Liverpool 2-1 in the League Cup final at Wembley on 16 March 2025, through goals from Dan Burn and Alexander Isak. That was their first major domestic trophy since the 1955 FA Cup, a gap of 70 years, and their first major trophy of any kind since the 1969 Inter-Cities Fairs Cup, a gap of 56. Both numbers get quoted and they mean different things.\n\nHe also took over a side that had won none of its first 14 games of the 2021-22 season and kept it up, then qualified for the Champions League twice and went further in that competition in 2025-26 than the club ever had.\n\nThe reasons for going are about what happens next rather than what has happened. Isak, Anthony Gordon and Sandro Tonali have all been sold. Bruno Guimaraes and left-back Lewis Hall have unresolved futures, with Manchester United and Chelsea both linked to Hall. Howe had raised the idea of leaving weeks earlier and concluded he did not have the energy for a rebuild on that scale.\n\nThe succession is already well advanced. Newcastle United have activated the release clause of Matthias Jaissle, the 38-year-old German who has won back-to-back AFC Champions League titles with Al Ahli, and have notified the Saudi club. Reports from David Ornstein and Fabrizio Romano put the deal at terms running to 2030. Jaissle would be the first German to manage Newcastle United. He arrives from a club owned, like Newcastle United, in majority by Saudi Arabia's Public Investment Fund. The appointment has not been announced.\n\nSources: Sky Sports; ESPN; Football365 citing David Ornstein and Fabrizio Romano; Forbes; Wikipedia and ESPN match records for the 2025 EFL Cup final.",
     status: "verified",
     publishedAt: "2026-07-31T06:28:56-04:00",
+    photo: {"src":"/photos/leagues-2026-07-31-eddie-howe-has-left-newcastle-united-five-years-after-ending.webp","square":"/photos/sq/leagues-2026-07-31-eddie-howe-has-left-newcastle-united-five-years-after-ending.webp","alt":"Eddie Howe arriving at Craven Cottage with Newcastle United, 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Eddie_Howe_24052026_(1).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-07-30",
@@ -623,6 +672,7 @@ export const leaguesDays: DayEntry[] = [
     body: "The 2026-27 Premier League season starts on Friday 21 August, and it starts with the champions. Arsenal host newly promoted Coventry City at the Emirates Stadium at 20:00 BST.\n\nManchester United are on the road the following lunchtime. They travel to Hull City on Saturday 22 August for the 12:30 kick-off, which is the first Saturday fixture of the campaign and an early test of how much of the summer rebuild has actually landed.\n\nThe rest of the opening weekend fills in around them. Nottingham Forest host Leeds United, Crystal Palace visit Everton, and Ipswich Town mark their return to the division against Sunderland. Brentford play Tottenham Hotspur at 17:30 on the Saturday. Sunday brings Manchester City against AFC Bournemouth at the Etihad Stadium at 14:00, Brighton and Hove Albion against Aston Villa, and Newcastle United against Liverpool at 16:30. Fulham and Chelsea close the weekend on Monday 24 August at 20:00.\n\nThe season begins a week later than usual, and the reason is the calendar behind it. The Premier League has built in 89 clear days from the end of last season and 33 days from the World Cup final on 19 July, which gives the players who went deep into the tournament something closer to a genuine break.\n\nFor Manchester United the practical consequence is three weeks. Michael Carrick has that long to turn a squad carrying two new midfielders and one unresolved forward into a team, and the first thing it faces is a promoted side at home in front of a full house.",
     status: "verified",
     publishedAt: "2026-07-30T06:56:44-04:00",
+    photo: {"src":"/photos/leagues-2026-07-30-manchester-united-start-the-2026-27-premier-league-season-at.webp","square":"/photos/sq/leagues-2026-07-30-manchester-united-start-the-2026-27-premier-league-season-at.webp","alt":"The MKM Stadium, home of Hull City, 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:MKM_Stadium_Eastern_Outside_View_L,_Kingston_upon_Hull_Mar26.jpg","attribution":"Hullian111"}},
   },
   {
     date: "2026-07-29",
@@ -632,6 +682,7 @@ export const leaguesDays: DayEntry[] = [
     body: "Two clubs are describing the same fortnight and they do not agree on whether anything has actually happened.\n\ntalkSPORT, through Ben Jacobs and Alex Crook, reported on 28 July that Arsenal are advanced with Newcastle United over Bruno Guimaraes, and that a verbal agreement north of 75m pounds has been reached. Arsenal sources set out the sequence for them: 55m verbally, then 65m through intermediaries and agents, then the current one.\n\nNewcastle United's position is that no formal bid has been lodged. They have said they are surprised by that, given the volume of speculation.\n\nThe gap between those two accounts is not necessarily a lie on either side. It is a disagreement about what counts. A number passed through an intermediary to a club's representatives is, to the club making it, an offer. To the club receiving it, an offer is a document that arrives from the selling club's counterpart and can be accepted or refused. Both readings are common in the game and both are defensible. They just produce opposite public statements.\n\nThe direction of travel is not really in dispute. David Ornstein reported on 8 July that Bruno Guimaraes had told Newcastle United he wanted to join Arsenal, and had Arsenal ready at about 60m pounds at that stage, with intermediaries involved and no official club contact. Three weeks later the figure being discussed has moved up by more than 15m pounds. Numbers do not move like that in a vacuum.\n\nBruno Guimaraes has reportedly asked his representatives to get the matter settled inside a week, which puts the deadline he wants roughly where AS Roma's UEFA deadline sits, though the two situations are unconnected.\n\nNewcastle United have already been sellers this summer. Sandro Tonali left for Tottenham Hotspur at 92.5m pounds. They have reinvested, bringing in Bazoumana Toure from Hoffenheim at 40.25m and Aladji Bamba from Monaco at 30m. A club that has sold one midfielder for over 90m pounds is not obliged to sell another at 75m, and their public denial reads more like leverage than confusion.\n\nThe honest position for a reader today is that a deal is being negotiated and has not been agreed, that the fee has climbed, and that the two clubs are briefing different definitions of the same word. It gets settled by a document, not by a statement.",
     status: "verified",
     publishedAt: "2026-07-29T02:05:18-04:00",
+    photo: {"src":"/photos/leagues-2026-07-29-arsenal-say-they-have-made-three-offers-for-bruno-guimaraes-n.webp","square":"/photos/sq/leagues-2026-07-29-arsenal-say-they-have-made-three-offers-for-bruno-guimaraes-n.webp","alt":"Bruno Guimaraes in Newcastle United's kit, 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Bruno_Guimar%C3%A3es_24052026_(2).jpg","attribution":"Timmy96"}},
   },
   {
     date: "2026-07-28",
@@ -641,6 +692,7 @@ export const leaguesDays: DayEntry[] = [
     body: "The MLS All-Star Game is on 29 July in Charlotte, MLS against a Liga MX select side, and Lionel Messi is in the 29-man squad with no prospect of playing. He played 120 minutes of the World Cup final on 19 July. FIFA and FIFPRO require at least 21 days of rest after a tournament of that length, and his window runs from 20 July into August. Rodrigo De Paul sits out on the same grounds.\n\nThe difference from last year is the paperwork. In 2025 Messi and Jordi Alba skipped the All-Star Game without league approval and MLS applied its standing one-match suspension. This absence is covered, so there is no sanction to argue about.\n\nInter Miami have ruled him out of the league matches against Chicago Fire, CF Montreal and Columbus Crew. Head coach Angel Guillermo Hoyos is aiming at the Leagues Cup opener against Atletico de San Luis on 5 August for the return. That tournament puts 18 MLS clubs against 18 from Liga MX.",
     status: "verified",
     publishedAt: "2026-07-28T17:30:47-04:00",
+    photo: {"src":"/photos/leagues-2026-07-28-lionel-messi-is-on-the-mls-all-star-roster-and-will-not-play.webp","square":"/photos/sq/leagues-2026-07-28-lionel-messi-is-on-the-mls-all-star-roster-and-will-not-play.webp","alt":"Lionel Messi in Inter Miami's kit, 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Lionel_Messi_NE_Revolution_Inter_Miami_7.9.25-178_(cropped_3).jpg","attribution":"Bryan Berlin"}},
   },
   {
     date: "2026-07-26",
@@ -650,6 +702,7 @@ export const leaguesDays: DayEntry[] = [
     body: "The 2026-27 season has its shape, and the curtain-raiser has moved country. Arsenal play Manchester City for the FA Community Shield at the Principality Stadium in Cardiff on Sunday 16 August, kicking off at 3pm. Wembley is unavailable that weekend because The Weeknd is playing there on both the Saturday and the Sunday. The FA confirmed the switch in March and the stadium confirmed the kick-off time in June. Cardiff has not staged the fixture for 20 years, though it held it six times between 2001 and 2006 while Wembley was being rebuilt, so this is a return rather than a novelty.\n\nThe league follows on Friday 21 August, when champions Arsenal host Coventry City at the Emirates at 8pm. Coventry are back in the top flight after 25 years away, promoted alongside Hull City and Ipswich Town. Hull's reward for coming up is Manchester United at home on the Saturday lunchtime. Newcastle play Liverpool on the Sunday afternoon and Fulham play Chelsea on the Monday night.\n\nThe Premier League pushed the whole season back a week on player-welfare grounds, which leaves 33 days between the World Cup final and the opening match and 89 days since the last campaign ended. Fixtures were released on 19 June. The final round is on Sunday 30 May 2027, with every match kicking off at the same time.",
     status: "verified",
     publishedAt: "2026-07-26T06:18:07-04:00",
+    photo: {"src":"/photos/leagues-2026-07-26-the-community-shield-goes-to-cardiff-because-wembley-is-booke.webp","square":"/photos/sq/leagues-2026-07-26-the-community-shield-goes-to-cardiff-because-wembley-is-booke.webp","alt":"The Principality Stadium in Cardiff, 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 2.0","url":"https://creativecommons.org/licenses/by-sa/2.0/","source":"https://commons.wikimedia.org/wiki/File:Cardiff_-_Principality_Stadium_-_geograph.org.uk_-_7016710.jpg","attribution":"Colin Smith"}},
   },
   {
     date: "2026-07-21",
@@ -659,6 +712,7 @@ export const leaguesDays: DayEntry[] = [
     body: "Morgan Rogers completed a medical in London on the morning of 20 July before joining Chelsea from Aston Villa for 117 million pounds. It is the largest fee a British club has ever paid, and it passes the 107 million pounds Chelsea spent on Enzo Fernandez in 2023. Rogers has agreed six years with the option of a further twelve months. He is 23. Last season he scored 14 goals and made 11 assists in 55 appearances. Arsenal had him as their first choice, held their valuation between 90 and 100 million pounds, and never made a formal offer. Chelsea went to Villa to close rather than to negotiate. Villa now rebuild an attack around the money.",
     status: "verified",
     publishedAt: "2026-07-21T02:03:26-04:00",
+    photo: {"src":"/photos/leagues-2026-07-21-chelsea-break-the-british-record-for-morgan-rogers.webp","square":"/photos/sq/leagues-2026-07-21-chelsea-break-the-british-record-for-morgan-rogers.webp","alt":"Morgan Rogers playing for Aston Villa against St. Louis City, 2025","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0/","source":"https://commons.wikimedia.org/wiki/File:St._Louis_City_vs_Aston_Villa_(Jul_2025)_15.jpg","attribution":"u/reepers_hellcat"}},
   },
   {
     date: "2026-07-20",
@@ -668,6 +722,7 @@ export const leaguesDays: DayEntry[] = [
     body: "Chelsea have had a 117 million pound bid accepted by Aston Villa for Morgan Rogers. It is a British record. Chelsea went to a direct meeting with Villa intending to close the deal rather than open a negotiation, and they got it done. Arsenal had Rogers as their first-choice target and held at 90 to 100 million pounds. They never made a formal offer. Rogers scored 14 goals and made 11 assists in 55 appearances last season. Sky Sports report the fee is agreed. The new Premier League season starts on 21 August, most clubs returned for pre-season on 13 July, and the Champions League league-phase draw is on 27 August.",
     status: "verified",
     publishedAt: "2026-07-20T06:08:31-04:00",
+    photo: {"src":"/photos/leagues-2026-07-20-chelsea-break-the-british-transfer-record-for-morgan-rogers.webp","square":"/photos/sq/leagues-2026-07-20-chelsea-break-the-british-transfer-record-for-morgan-rogers.webp","alt":"Morgan Rogers playing for Aston Villa against St. Louis City, 2025","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0/","source":"https://commons.wikimedia.org/wiki/File:St._Louis_City_vs_Aston_Villa_(Jul_2025)_15.jpg","attribution":"u/reepers_hellcat"}},
   },
   {
     date: "2026-07-09",
@@ -677,6 +732,7 @@ export const leaguesDays: DayEntry[] = [
     body: "Barcelona beat OL Lyonnes 4-0 at Ullevaal Stadion in Oslo on 23 May to win back the Women's Champions League, a year after Arsenal beat them in the 2025 final. Ewa Pajor scored twice early in the second half, then Salma Paralluelo added two more in the closing minutes. Pajor was named player of the match and finished the season as top scorer with 11 goals, two clear of Arsenal's Alessia Russo. The rout of Real Madrid in the quarter-finals, 12-2 on aggregate, set an early marker. Barcelona then beat Bayern Munich in the semi-finals, while Lyon needed extra effort to get past holders Arsenal in theirs. It is Barcelona's fourth title in six seasons, with Arsenal's 2025 win the only gap. In Oslo, Lyon never got a foothold.",
     status: "verified",
     publishedAt: "2026-07-09T16:46:46-04:00",
+    photo: {"src":"/photos/leagues-2026-07-09-barcelona-reclaim-the-womens-champions-league-beating-lyon-4.webp","square":"/photos/sq/leagues-2026-07-09-barcelona-reclaim-the-womens-champions-league-beating-lyon-4.webp","alt":"Ewa Pajor playing for Barcelona in the 2026 Women's Champions League final, 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0/","source":"https://commons.wikimedia.org/wiki/File:UWCL_2025-26_Final_A26.jpg","attribution":"MichaelEmilio"}},
   },
   {
     date: '2026-07-04', day: 'Saturday',

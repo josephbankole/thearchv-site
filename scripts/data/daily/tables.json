@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T10:49:28.863Z",
+  "updatedAt": "2026-12-06T10:49:30.906Z",
   "sports": {
     "football": {
       "blocks": [
@@ -9,12 +9,12 @@
           "kind": "standings",
           "league": "premier-league",
           "title": "Premier League table",
-          "asOf": "2026-12-05",
-          "fetchedAt": "2026-12-05T10:49:28.863Z",
+          "asOf": "2026-12-06",
+          "fetchedAt": "2026-12-06T10:49:30.906Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-05",
+          "lastFreshAsOf": "2026-12-06",
           "through": null,
           "throughLabel": null,
           "compactRows": 6,
@@ -66,9 +66,9 @@
               "short": "Man City",
               "cells": {
                 "pos": 2,
-                "p": 13,
+                "p": 14,
                 "gd": 10,
-                "pts": 26
+                "pts": 27
               }
             },
             {
@@ -76,8 +76,8 @@
               "short": "Liverpool",
               "cells": {
                 "pos": 3,
-                "p": 13,
-                "gd": 9,
+                "p": 14,
+                "gd": 6,
                 "pts": 25
               }
             },
@@ -86,19 +86,19 @@
               "short": "Brighton",
               "cells": {
                 "pos": 4,
-                "p": 13,
+                "p": 14,
                 "gd": 16,
-                "pts": 23
+                "pts": 24
               }
             },
             {
-              "name": "AFC Bournemouth",
-              "short": "Bournemouth",
+              "name": "Leeds United FC",
+              "short": "Leeds",
               "cells": {
                 "pos": 5,
-                "p": 13,
-                "gd": 5,
-                "pts": 22
+                "p": 14,
+                "gd": 7,
+                "pts": 23
               }
             },
             {
@@ -106,38 +106,48 @@
               "short": "Brentford",
               "cells": {
                 "pos": 6,
-                "p": 13,
+                "p": 14,
                 "gd": 13,
-                "pts": 21
-              }
-            },
-            {
-              "name": "Leeds United FC",
-              "short": "Leeds",
-              "cells": {
-                "pos": 7,
-                "p": 13,
-                "gd": 6,
-                "pts": 20
-              }
-            },
-            {
-              "name": "Tottenham Hotspur FC",
-              "short": "Spurs",
-              "cells": {
-                "pos": 8,
-                "p": 13,
-                "gd": 3,
-                "pts": 19
+                "pts": 22
               }
             },
             {
               "name": "Chelsea FC",
               "short": "Chelsea",
               "cells": {
+                "pos": 7,
+                "p": 14,
+                "gd": 3,
+                "pts": 22
+              }
+            },
+            {
+              "name": "AFC Bournemouth",
+              "short": "Bournemouth",
+              "cells": {
+                "pos": 8,
+                "p": 14,
+                "gd": 3,
+                "pts": 22
+              }
+            },
+            {
+              "name": "Hull City AFC",
+              "short": "Hull City",
+              "cells": {
                 "pos": 9,
+                "p": 14,
+                "gd": 5,
+                "pts": 21
+              }
+            },
+            {
+              "name": "Tottenham Hotspur FC",
+              "short": "Spurs",
+              "cells": {
+                "pos": 10,
                 "p": 13,
-                "gd": 0,
+                "gd": 3,
                 "pts": 19
               }
             },
@@ -145,20 +155,10 @@
               "name": "Newcastle United FC",
               "short": "Newcastle",
               "cells": {
-                "pos": 10,
+                "pos": 11,
                 "p": 13,
                 "gd": -1,
                 "pts": 19
-              }
-            },
-            {
-              "name": "Hull City AFC",
-              "short": "Hull City",
-              "cells": {
-                "pos": 11,
-                "p": 13,
-                "gd": 3,
-                "pts": 18
               }
             },
             {
@@ -166,9 +166,9 @@
               "short": "Aston Villa",
               "cells": {
                 "pos": 12,
-                "p": 13,
+                "p": 14,
                 "gd": -2,
-                "pts": 18
+                "pts": 19
               }
             },
             {
@@ -186,8 +186,8 @@
               "short": "Coventry",
               "cells": {
                 "pos": 14,
-                "p": 13,
-                "gd": -9,
+                "p": 14,
+                "gd": -11,
                 "pts": 15
               }
             },
@@ -196,9 +196,9 @@
               "short": "Nott'm Forest",
               "cells": {
                 "pos": 15,
-                "p": 13,
+                "p": 14,
                 "gd": -5,
-                "pts": 13
+                "pts": 14
               }
             },
             {
@@ -216,19 +216,9 @@
               "short": "Ipswich Town",
               "cells": {
                 "pos": 17,
-                "p": 13,
-                "gd": -9,
+                "p": 14,
+                "gd": -10,
                 "pts": 12
-              }
-            },
-            {
-              "name": "Sunderland AFC",
-              "short": "Sunderland",
-              "cells": {
-                "pos": 18,
-                "p": 13,
-                "gd": -12,
-                "pts": 9
               }
             },
             {
@@ -236,10 +226,20 @@
               "short": "Man Utd",
               "highlight": true,
               "cells": {
+                "pos": 18,
+                "p": 14,
+                "gd": -12,
+                "pts": 11
+              }
+            },
+            {
+              "name": "Sunderland AFC",
+              "short": "Sunderland",
+              "cells": {
                 "pos": 19,
                 "p": 13,
-                "gd": -14,
-                "pts": 8
+                "gd": -12,
+                "pts": 9
               }
             },
             {
@@ -247,9 +247,9 @@
               "short": "Palace",
               "cells": {
                 "pos": 20,
-                "p": 13,
+                "p": 14,
                 "gd": -17,
-                "pts": 7
+                "pts": 8
               }
             }
           ],
@@ -268,12 +268,12 @@
           "kind": "standings",
           "league": "champions-league",
           "title": "Champions League: league phase",
-          "asOf": "2026-12-05",
-          "fetchedAt": "2026-12-05T10:49:28.863Z",
+          "asOf": "2026-12-06",
+          "fetchedAt": "2026-12-06T10:49:30.906Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-05",
+          "lastFreshAsOf": "2026-12-06",
           "through": null,
           "throughLabel": "After matchday 5",
           "compactRows": 8,
@@ -687,25 +687,17 @@
           "kind": "fixtures",
           "league": null,
           "title": "Manchester United: next",
-          "asOf": "2026-12-05",
-          "fetchedAt": "2026-12-05T10:49:28.863Z",
+          "asOf": "2026-12-06",
+          "fetchedAt": "2026-12-06T10:49:30.906Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-05",
+          "lastFreshAsOf": "2026-12-06",
           "through": null,
           "throughLabel": null,
           "compactRows": null,
           "columns": [],
           "rows": [
-            {
-              "date": "2026-12-05",
-              "kickoff": "2026-12-05T15:00:00Z",
-              "home": "Man Utd",
-              "away": "Coventry",
-              "competition": "Premier League",
-              "round": "Matchday 14"
-            },
             {
               "date": "2026-12-08",
               "kickoff": "2026-12-08T20:00:00Z",
@@ -721,6 +713,14 @@
               "away": "Man Utd",
               "competition": "Premier League",
               "round": "Matchday 15"
+            },
+            {
+              "date": "2026-12-20",
+              "kickoff": "2026-12-20T16:30:00Z",
+              "home": "Arsenal",
+              "away": "Man Utd",
+              "competition": "Premier League",
+              "round": "Matchday 16"
             }
           ],
           "source": {
@@ -738,17 +738,27 @@
           "kind": "results",
           "league": null,
           "title": "Manchester United: results",
-          "asOf": "2026-12-05",
-          "fetchedAt": "2026-12-05T10:49:28.863Z",
+          "asOf": "2026-12-06",
+          "fetchedAt": "2026-12-06T10:49:30.906Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-05",
-          "through": "2026-12-02",
+          "lastFreshAsOf": "2026-12-06",
+          "through": "2026-12-05",
           "throughLabel": null,
           "compactRows": null,
           "columns": [],
           "rows": [
+            {
+              "date": "2026-12-05",
+              "kickoff": "2026-12-05T16:35:00Z",
+              "home": "Man Utd",
+              "away": "Coventry",
+              "competition": "Premier League",
+              "round": "Matchday 14",
+              "homeScore": 3,
+              "awayScore": 1
+            },
             {
               "date": "2026-12-02",
               "kickoff": "2026-12-02T20:15:00Z",
@@ -768,16 +778,6 @@
               "round": "Matchday 12",
               "homeScore": 0,
               "awayScore": 4
-            },
-            {
-              "date": "2026-11-25",
-              "kickoff": "2026-11-25T20:00:00Z",
-              "home": "Sporting CP",
-              "away": "Man Utd",
-              "competition": "Champions League",
-              "round": "League phase, matchday 5",
-              "homeScore": 2,
-              "awayScore": 2
             }
           ],
           "source": {
@@ -799,12 +799,12 @@
           "kind": "standings",
           "league": "nfl",
           "title": "NFL standings",
-          "asOf": "2026-12-05",
-          "fetchedAt": "2026-12-05T10:49:28.863Z",
+          "asOf": "2026-12-06",
+          "fetchedAt": "2026-12-06T10:49:30.906Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-05",
+          "lastFreshAsOf": "2026-12-06",
           "through": "2026-12-03",
           "throughLabel": null,
           "compactRows": 1,
@@ -1177,12 +1177,12 @@
           "kind": "fixtures",
           "league": "nfl",
           "title": "NFL: week 13",
-          "asOf": "2026-12-05",
-          "fetchedAt": "2026-12-05T10:49:28.863Z",
+          "asOf": "2026-12-06",
+          "fetchedAt": "2026-12-06T10:49:30.906Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-05",
+          "lastFreshAsOf": "2026-12-06",
           "through": null,
           "throughLabel": null,
           "compactRows": null,
@@ -1308,12 +1308,12 @@
           "kind": "results",
           "league": "nfl",
           "title": "NFL: week 12 results",
-          "asOf": "2026-12-05",
-          "fetchedAt": "2026-12-05T10:49:28.863Z",
+          "asOf": "2026-12-06",
+          "fetchedAt": "2026-12-06T10:49:30.906Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-05",
+          "lastFreshAsOf": "2026-12-06",
           "through": "2026-11-30",
           "throughLabel": null,
           "compactRows": null,

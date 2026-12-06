@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const golfDays: DayEntry[] = [
   {
+    date: "2026-12-06",
+    slug: "joaquin-niemann-wins-2026-australian-open-in-a-playoff",
+    day: "Sunday",
+    headline: "Who won the 2026 Australian Open golf?",
+    dek: "Joaquín Niemann, who beat Ryo Hisatsune with a birdie on the first playoff hole at Kingston Heath after both finished 14 under par.",
+    body: "Joaquín Niemann won the 2026 Australian Open on Sunday, 6 December, at Kingston Heath in Melbourne. He beat Japan's Ryo Hisatsune with a birdie on the first playoff hole after both men finished 72 holes at 14 under par, 270. It is the Chilean's second Australian Open title; his first came in 2023.\n\nHe should not have needed the extra hole. Niemann started the final round four shots clear and still led by one when he reached the 18th green, where he three-putted for a bogey and signed for a 1-under 70, ABC News reported.\n\nHisatsune began Sunday seven shots back. Playing five groups ahead of the leader, he went out in 30 and shot 63, a course record at the par-71 sandbelt course, according to the Associated Press and ABC News. His only bogey came at the 18th, where his second shot found a bunker, and he waited in the clubhouse at 14 under.\n\nThe playoff went back to the 18th. ABC News reported that Niemann drove 36 metres past Hisatsune; the Associated Press reported that Hisatsune's approach ran over the back of the green and that his chip stopped inches from the hole. Niemann then holed his birdie putt from about 10 feet. \"It's an amazing feeling,\" he told ABC News.\n\nMin Woo Lee shot a bogey-free 65 to finish third at 13 under, one shot out of the playoff. Marc Leishman closed with 68 for fourth at 12 under. Elvis Smylie bogeyed the last and shared fifth at 11 under with Byeong Hun An.\n\nRory McIlroy, the field's biggest name, shot 2-over 73 on Sunday and finished at 2 under, 12 shots behind the playoff pair.\n\nThe title carries an invitation to the 2027 Masters and an exemption into the 2027 Open Championship, both outlets reported. The Associated Press reported that Hisatsune also earned an Open place, and Leishman took the third exemption on offer, which sends him to St Andrews, according to ABC News.\n\nNiemann's first start on that invitation is the Masters at Augusta National in April.\n\nSources: ESPN (Associated Press), ABC News",
+    status: "verified",
+    publishedAt: "2026-12-06T08:50:47-05:00",
+    index: "index",
+    photo: {"src":"/photos/golf-2026-12-06-joaquin-niemann-australian-open.webp","square":"/photos/sq/golf-2026-12-06-joaquin-niemann-australian-open.webp","alt":"Joaquín Niemann of Chile following a tee shot at the Paris 2024 Olympic golf tournament, photographed August 2024","width":960,"height":1200,"licence":{"name":"CC BY 3.0","url":"https://creativecommons.org/licenses/by/3.0/cl/deed.en","source":"https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_Niemann_2024.jpg","attribution":"Estado de Chile (Chilean Olympic Committee)"}},
+    seoTitle: "Joaquín Niemann wins 2026 Australian Open in a playoff",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/golf/story/_/id/50700672/joaquin-niemann-wins-second-australian-open-title-playoff","published":"2026-12-06"},{"outlet":"ABC News","url":"https://www.abc.net.au/news/2026-12-06/australian-open-golf-joaquin-niemann-ryo-hisatsune-play-off/107466952","published":"2026-12-06"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-05",
     slug: "scottie-scheffler-leads-hero-world-challenge-after-round-2",
     day: "Saturday",

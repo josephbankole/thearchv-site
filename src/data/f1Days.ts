@@ -8,6 +8,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const f1Days: DayEntry[] = [
   {
+    date: "2026-12-06",
+    slug: "how-long-will-formula-1-race-in-abu-dhabi",
+    day: "Sunday",
+    headline: "How long will Formula 1 race in Abu Dhabi?",
+    dek: "Until at least 2040. Formula 1 and Abu Dhabi agreed a new deal on 6 December 2026, before the season finale at Yas Marina.",
+    body: "Formula 1 will keep racing at the Yas Marina Circuit in Abu Dhabi until at least 2040. The sport announced the new deal on Sunday 6 December 2026, a few hours before the Abu Dhabi Grand Prix closed the season under the lights on Yas Island.\n\nFormula1.com says the agreement runs to 2040 inclusive. That means the race, which first appeared on the calendar in 2009, will have more than 30 years on the schedule by the time the contract ends. ESPN, which reported the news before the race, describes it as a 10-year extension.\n\nThe new term brings a new name on the race as well. According to Formula1.com, L'Imad, the Abu Dhabi government's sovereign investment platform, becomes the title sponsor. Etihad Airways holds that role this weekend.\n\nStefano Domenicali, the president and chief executive of Formula 1, described the race in the official statement as \"one of the most iconic events in our sport.\" The circuit's promoter, Ethara, is the other party to the deal. Its chief executive, Saif Rashid Al Noaimi, called the agreement the product of the Abu Dhabi government's long-term commitment to the event.\n\nMohammed Ben Sulayem, the president of the FIA and an Emirati himself, said he was \"particularly proud\" to see the race keep its place on the world championship calendar to 2040.\n\nFormula 1 published its own numbers alongside the deal. It says 31 per cent of the United Arab Emirates population are Formula 1 fans. It also says the 2025 Abu Dhabi Grand Prix produced 154.3 million social media engagements, the most of any race in the championship's history.\n\nAbu Dhabi has closed the season every year since 2014, so titles tend to be settled there. ESPN points out that Lando Norris won his first title there in 2025, beating Max Verstappen by two points, and that the circuit staged the 2021 decider between Verstappen and Lewis Hamilton. Yas Marina's layout was changed in 2021 to make overtaking easier.\n\nESPN notes the deal follows others of similar length. The Austrian and Miami Grands Prix are both signed up until 2041, a year beyond Abu Dhabi.\n\nSources: Formula1.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-06T08:09:06-05:00",
+    index: "index",
+    photo: {"src":"/photos/f1-2026-12-06-abu-dhabi-2040.webp","square":"/photos/sq/f1-2026-12-06-abu-dhabi-2040.webp","alt":"The main grandstand and pit building at the Yas Marina Circuit in Abu Dhabi, photographed 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:North_Grandstand_at_the_Yas_Marina_circuit_in_Abu_Dhabi.jpg","attribution":"TravelPhotosNL"}},
+    seoTitle: "Abu Dhabi Grand Prix stays on the F1 calendar until 2040",
+    sources: [{"outlet":"Formula1.com","url":"https://www.formula1.com/en/latest/article/formula-1-to-race-in-abu-dhabi-through-2040.4G9wt2dpguhRnQFW63Tn47","published":"2026-12-06"},{"outlet":"ESPN","url":"https://www.espn.com/f1/story/_/id/50673284/abu-dhabi-grand-prix-formula-1","published":"2026-12-06"}],
+    tier: "confirmed",
+    expires: "2040-12-31",
+  },
+  {
     date: "2026-12-05",
     slug: "red-bull-or-mclaren-third-2026-f1-constructors-championship",
     day: "Saturday",

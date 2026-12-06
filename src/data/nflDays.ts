@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-06",
+    slug: "deshaun-watson-acl-surgery-march-2027-season",
+    day: "Sunday",
+    headline: "When will Deshaun Watson have ACL surgery, and will he play in 2027?",
+    dek: "Not until March, ESPN and NFL Network report, which leaves the Cleveland Browns quarterback unlikely to play at all in 2027.",
+    body: "Cleveland Browns quarterback Deshaun Watson will not have surgery on his torn left ACL until March, ESPN and NFL Network reported on Sunday, Dec. 6, a week after the knee injury that ended his 2026 season.\n\nThe first operation came on Monday, Nov. 30, when surgeons repaired a fractured tibial plateau and the lateral ligaments in the same left knee, damage done on a scramble late in the Browns' Sunday-night loss to the Las Vegas Raiders. Watson was carted off.\n\nThe ACL had to wait. Tom Pelissero of The Ringer reported on Nov. 30 that the ligament would only be repaired once the fracture and the other ligaments had healed. Pelissero has since reported that the recovery from both surgeries is expected to keep Watson out for the whole of the 2027 season.\n\nWatson wants to keep playing, according to Ian Rapoport and Adam Schefter. Their report says he knows it will not be easy, and that some around the league think finding the right team at the right time could be very difficult.\n\nCleveland looks set to move on. The Browns are expected to release Watson this offseason under the terms of his restructured contract, and to go back into the quarterback market.\n\nWatson had been playing his best football in Cleveland, with the Browns in the playoff picture. The audition now belongs to Shedeur Sanders, the second-year quarterback, who starts against the Cincinnati Bengals in Cleveland at 1 p.m. ET on Sunday and has the rest of the regular season to show the front office how hard it needs to shop.\n\nThe next date on Watson's calendar is the March operation. The next one on Cleveland's is the Bengals game, Sanders' second start of the season.\n\nSources: ESPN, Pro Football Rumors",
+    status: "verified",
+    publishedAt: "2026-12-06T07:53:47-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-06-deshaun-watson-acl-march.webp","square":"/photos/sq/nfl-2026-12-06-deshaun-watson-acl-march.webp","alt":"Shedeur Sanders throwing at Cleveland Browns training camp, photographed July 2025","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Shedeur_Sanders_2025_Browns_Camp.jpg","attribution":"Erik Drost"}},
+    seoTitle: "Deshaun Watson ACL surgery set for March, 2027 in doubt",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50691775/deshaun-watson-set-2nd-surgery-march-lcl-repair","published":"2026-12-06"},{"outlet":"Pro Football Rumors","url":"https://www.profootballrumors.com/2026/12/injury-expected-to-hold-deshaun-watson-out-for-2027","published":"2026-12-05"}],
+    tier: "reported",
+    expires: "2027-03-31",
+  },
+  {
+    date: "2026-12-06",
     slug: "myles-garrett-hamstring-strain-week-to-week-rams",
     day: "Sunday",
     headline: "How long will Myles Garrett be out for the Los Angeles Rams?",

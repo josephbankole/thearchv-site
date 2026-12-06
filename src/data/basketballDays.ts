@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const basketballDays: DayEntry[] = [
   {
+    date: "2026-12-06",
+    slug: "nba-cup-semifinals-2026-celtics-hawks-spurs-grizzlies",
+    day: "Sunday",
+    headline: "Who plays in the 2026 NBA Cup semifinals, and when?",
+    dek: "The Celtics visit the Hawks at 7 p.m. ET on Tuesday 8 December, then the Spurs visit the Grizzlies at 9:30, with the final on 11 December.",
+    body: "The 2026 NBA Cup semifinals are on Tuesday 8 December. The Boston Celtics play the Atlanta Hawks at State Farm Arena in Atlanta at 7 p.m. ET, and the San Antonio Spurs play the Memphis Grizzlies at FedExForum in Memphis at 9:30 p.m. ET. Both games are on Prime Video, NBA.com and ESPN reported once Saturday's quarterfinals were done.\n\nThe two winners meet in the final on Friday 11 December at Hinkle Fieldhouse in Indianapolis, with tip-off at 8 p.m. ET, according to ESPN's tournament schedule. Hinkle is Butler University's arena, and ESPN noted that this is the first time the tournament's final has gone to a college venue.\n\nBoston beat the Detroit Pistons 117-103 in Detroit on Saturday 5 December. Jayson Tatum scored 27 points and Payton Pritchard added 23 off the bench, both outlets reported. Detroit played without Cade Cunningham, whom NBA.com listed with right knee tendinopathy, and ESPN said Jalen Duren was out with an ankle injury. That settles a point left open on our page about Friday's games, which carried ESPN's report that Cunningham had been ruled out: he did not play. This is Boston's first trip to the semifinals; NBA.com said it is a first in franchise history.\n\nMemphis won 102-88 away to the Portland Trail Blazers. Cam Spencer came off the bench to hit five 3-pointers and score 24 points, Ty Jerome had 15, and Isaiah Stewart finished with 13 points, seven rebounds and three blocks. Ja Morant led Portland with 26 points against his former team. The win earned Memphis home court for the semifinal, NBA.com reported.\n\nThe other two places went on Friday. The Spurs won 129-122 away to the Dallas Mavericks behind 40 points from Victor Wembanyama, and the Hawks came from behind to beat the Philadelphia 76ers 107-98 in Atlanta. San Antonio is in the semifinals for the second year running, after losing last season's final to the New York Knicks.\n\nNext: Celtics at Hawks tips off at 7 p.m. ET on Tuesday, with Spurs at Grizzlies after it at 9:30.\n\nSources: NBA.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-06T07:38:11-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-06-nba-cup-semifinals-wembanyama.webp","square":"/photos/sq/basketball-2026-12-06-nba-cup-semifinals-wembanyama.webp","alt":"Victor Wembanyama of the San Antonio Spurs dribbling at the 2025 NBA Cup in Las Vegas, photographed December 2025","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg","attribution":"Daiei Onoguchi"}},
+    seoTitle: "NBA Cup semifinals 2026: Celtics-Hawks, Spurs-Grizzlies",
+    sources: [{"outlet":"NBA.com","url":"https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates","published":"2026-12-06"},{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates","published":"2026-12-06"}],
+    tier: "confirmed",
+    expires: "2026-12-11",
+  },
+  {
     date: "2026-12-05",
     slug: "most-triple-doubles-nba-history-westbrook-jokic",
     day: "Saturday",

@@ -10,6 +10,22 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-06",
+    slug: "stephen-curry-expected-return-warriors-pelicans-monday",
+    day: "Sunday",
+    headline: "When is Stephen Curry coming back for the Golden State Warriors?",
+    dek: "Monday 7 December at the New Orleans Pelicans, ESPN reported. Steve Kerr lists Stephen Curry as questionable after nine games out with a torn oblique.",
+    body: "Stephen Curry is expected to return for the Golden State Warriors on Monday 7 December against the New Orleans Pelicans at the Smoothie King Center, ESPN's Shams Charania reported on Saturday, citing league sources. NBC Sports Bay Area carried the same report. The game tips off at 8 p.m. ET.\n\nThe Warriors are saying less in public. Steve Kerr told reporters after Saturday's practice that Curry would be listed as questionable and would fly with the team to New Orleans on Sunday, with the call made on Monday. \"Practiced today, made it through everything fine,\" Kerr said, as quoted by NBC Sports Bay Area.\n\nCurry has missed nine games with a torn oblique. He was hurt in the first quarter of a 115-108 loss to the Houston Rockets on 11 November, and Golden State went 3-6 without him, ESPN and NBC Sports Bay Area both reported. He returned to practice on Friday and went through it again on Saturday.\n\nCurry told reporters on Saturday that the time out had given him more of his family than a season usually allows, NBC Sports Bay Area reported, including school drop-offs and watching games at home with his children.\n\nIf he sits on Monday, his next chance is Thursday 10 December, when the Denver Nuggets visit Chase Center in San Francisco at 10 p.m. ET.\n\nSources: ESPN, NBC Sports Bay Area",
+    status: "verified",
+    publishedAt: "2026-12-06T07:38:13-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-06-stephen-curry-return.webp","square":"/photos/sq/basketball-2026-12-06-stephen-curry-return.webp","alt":"Stephen Curry in a USA Basketball uniform at the 2024 Olympic Games in Paris, photographed August 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Stephen_Curry,_Olympic_Games_2024.jpg","attribution":"Clément Bardot"}},
+    seoTitle: "Stephen Curry expected back for Warriors at Pelicans Monday",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans","published":"2026-12-05"},{"outlet":"NBC Sports Bay Area","url":"https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-injury-return-monday-pelicans/1985787/","published":"2026-12-05"}],
+    tier: "reported",
+    expires: "2026-12-08",
+  },
+  {
+    date: "2026-12-06",
     slug: "nba-cup-semifinals-2026-celtics-hawks-spurs-grizzlies",
     day: "Sunday",
     headline: "Who plays in the 2026 NBA Cup semifinals, and when?",

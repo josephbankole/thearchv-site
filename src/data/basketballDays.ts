@@ -132,5 +132,6 @@ export const basketballDays: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-09-21T05:26:51-04:00",
     seoTitle: "Golden State Valkyries: 31-11, the WNBA's best defence",
+    photo: {"src":"/photos/basketball-2026-09-21-golden-state-valkyries.webp","square":"/photos/sq/basketball-2026-09-21-golden-state-valkyries.webp","alt":"Golden State Valkyries players at the Indiana Fever in May 2026","width":960,"height":1200,"licence":{"name":"CC0 1.0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Golden_State_Valkyries_at_Indiana_Fever_-_May_2026_-_Sarah_Stierch_03.jpg","attribution":"Missvain"}},
   },
 ];

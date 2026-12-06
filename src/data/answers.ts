@@ -45,6 +45,7 @@ export const answers: AnswerEntry[] = [
     updated: "2026-11-15T19:00:00-05:00",
     index: "noindex",
     changelog: [{"date":"2026-11-09","note":"Page opened. It collects the 15 dated updates already on the site, none of which moved or changed."},{"date":"2026-11-15","note":"Added the 28 June update, which named him as Hall in its standfirst and was missed when the page opened."}],
+    photo: {"src":"/photos/answer-lewis-hall-manchester-united.webp","square":"/photos/sq/answer-lewis-hall-manchester-united.webp","alt":"Lewis Hall playing for Newcastle United against Fulham on 24 May 2026","width":960,"height":1200,"licence":{"name":"CC0 1.0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Lewis_Hall_24052026_(3).jpg","attribution":"Timmy96"}},
   },
   {
     slug: "marcus-rashford-transfer",
@@ -58,6 +59,7 @@ export const answers: AnswerEntry[] = [
     updated: "2026-11-09T22:09:32-05:00",
     index: "noindex",
     changelog: [{"date":"2026-11-09","note":"Page opened. It collects the 14 dated updates already on the site, none of which moved or changed."}],
+    photo: {"src":"/photos/answer-marcus-rashford-transfer.webp","square":"/photos/sq/answer-marcus-rashford-transfer.webp","alt":"Marcus Rashford playing for England against Panama at the 2026 World Cup on 27 June 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Panama_27_June_26-047.jpg","attribution":"Bryan Berlin / WikiPortraits"}},
   },
   {
     slug: "ederson-manchester-united",
@@ -71,5 +73,6 @@ export const answers: AnswerEntry[] = [
     updated: "2026-11-09T22:09:32-05:00",
     index: "noindex",
     changelog: [{"date":"2026-11-09","note":"Page opened. It collects the 10 dated updates already on the site, none of which moved or changed."}],
+    photo: {"src":"/photos/answer-ederson-manchester-united.webp","square":"/photos/sq/answer-ederson-manchester-united.webp","alt":"Ederson in goal for Fenerbahçe on 5 August 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Ederson_Moraes_31_Fenerbah%C3%A7e_20260805_(7)_(cropped).JPG","attribution":"User:Zafer"}},
   },
 ];

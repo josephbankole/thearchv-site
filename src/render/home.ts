@@ -432,9 +432,28 @@ function frontLead(item: FrontItem): string {
       </article>`;
 }
 
+// The lead is the newest Manchester United story (founder, 6 Dec 2026: "id rather it lead with the
+// newest manchester united story"). A United story is a football entry whose headline, standfirst
+// or seoTitle names Manchester United. If none was filed in the last LEAD_UNITED_DAYS days the
+// lead falls back to the newest entry across every desk, so the top of the page never goes stale.
+const LEAD_UNITED_DAYS = 14;
+const UNITED_RE = /\bManchester United\b/;
+export function isUnitedStory(item: FrontItem): boolean {
+  if (item.sport !== 'football') return false;
+  const e = item.entry;
+  return UNITED_RE.test(`${e.headline} ${e.dek} ${e.seoTitle ?? ''}`);
+}
+export function pickLead(pool: FrontItem[], today = new Date()): FrontItem | undefined {
+  const cutoff = new Date(today.getTime() - LEAD_UNITED_DAYS * 86400000).toISOString().slice(0, 10);
+  return pool.find((i) => isUnitedStory(i) && i.entry.date >= cutoff) ?? pool[0];
+}
+// Five headlines, the newest stories not already on the page (founder, 6 Dec 2026: "headlines
+// should include 5 articles, lets go with the 5 newest articles"; it was three from 3 Dec).
+export const FRONT_HEADLINES = 5;
+
 export function renderFront(): string {
   const pool = frontPool();
-  const lead = pool[0];
+  const lead = pickLead(pool);
   if (!lead) return '';
   // The column: the newest entry from each sport other than the lead's, then the newest left over,
   // up to four, newest first.
@@ -455,8 +474,7 @@ export function renderFront(): string {
     used.add(item.entry);
   }
   column.sort(newestFirst);
-  // Three headlines (founder, 3 Dec 2026: "keep just 3 headlines").
-  const headlines = pool.filter((i) => !used.has(i.entry)).slice(0, 3);
+  const headlines = pool.filter((i) => !used.has(i.entry)).slice(0, FRONT_HEADLINES);
 
   const colHtml = column
     .map(

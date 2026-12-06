@@ -584,9 +584,10 @@ This supersedes the front-page sections below wherever they disagree.
 - **"/" is a landing page across every sport.** Top to bottom: the dark sport tab bar
   (`.sportnav-wrap--dark`, `--ink` ground), the sports as tiles each with its live 3D object
   (`sportTiles()` in page-shell.mjs, a wrapping grid, never a scroller; icon.js mounts each lazily),
-  the scores strip, the front (`renderFront()` in src/render/home.ts: the newest entry across every
-  football and sport desk as the lead, a column of four with thumbnails taking one per other sport
-  first, and eight Headlines), then video, the Dispatch, the shop and the Wire. Its h1 is the lead
+  the scores strip, the front (`renderFront()` in src/render/home.ts: the newest Manchester United
+  story as the lead, else the newest entry across every desk when no United story is under 14 days old
+  (`pickLead()`, founder 6 Dec 2026), a column of four with thumbnails taking one per other sport
+  first, and five Headlines, the newest stories not already on the page (founder 6 Dec 2026)), then video, the Dispatch, the shop and the Wire. Its h1 is the lead
   headline. Transfer stories show here labelled Football.
 - **/football/ is a second Vite page, `football/index.html`,** with the scores strip and its
   football icon, an h1 "Football", the desk links (Transfer Desk, Football Leagues, International

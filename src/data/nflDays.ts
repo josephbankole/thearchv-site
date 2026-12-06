@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-06",
+    slug: "myles-garrett-hamstring-strain-week-to-week-rams",
+    day: "Sunday",
+    headline: "How long will Myles Garrett be out for the Los Angeles Rams?",
+    dek: "The Rams call his hamstring strain week-to-week but have ruled him out of nothing, and Garrett says he will play at San Francisco on Dec. 13.",
+    body: "Los Angeles Rams pass rusher Myles Garrett is week-to-week with a hamstring strain, a team spokesperson said on Friday, Dec. 4, the day after the Rams lost 17-10 to the Kansas City Chiefs on Thursday Night Football.\n\nThe Rams have not ruled Garrett out of any game and have given no return date. Their next one is at the San Francisco 49ers on Sunday, Dec. 13.\n\nGarrett told reporters after the game that he \"tweaked\" both hamstrings on separate plays and would not say when. The team narrowed that on Friday: the diagnosed strain is in one leg only.\n\nHe limped off in the third quarter against Kansas City, was looked at by the medical staff and went back in, before the Rams listed him as questionable to return. His own forecast was blunter than the club's. \"I'll be on the field when it matters,\" he said, as quoted by ESPN.\n\nGarrett missed seven games after knee surgery in September and had only recently worked his way back into the lineup.\n\nElsewhere on the injury report, quarterback Matthew Stafford needed no further tests after a heavy hit from Chiefs defensive end George Karlaftis in the second quarter. Punter Ethan Evans, who also holds on place kicks, has a sprained knee, and the team is still working out what to do about it.\n\nThe first real answer on Garrett comes with the Rams' practice reports next week, ahead of the Dec. 13 game in Santa Clara.\n\nSources: ESPN, The Associated Press via Fox Sports",
+    status: "verified",
+    publishedAt: "2026-12-06T07:53:36-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-06-myles-garrett-hamstring.webp","square":"/photos/sq/nfl-2026-12-06-myles-garrett-hamstring.webp","alt":"Myles Garrett smiling at Los Angeles Rams training camp, photographed August 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Myles_Garrett_2026.jpg"}},
+    seoTitle: "Myles Garrett hamstring: Rams say week-to-week",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50687151/rams-star-myles-garrett-week-week-hamstring-strain","published":"2026-12-04"},{"outlet":"The Associated Press (Fox Sports)","url":"https://www.foxsports.com/articles/nfl/myles-garrett-is-week-to-week-with-hamstring-injury-rams-say-matthew-staffords-shoulder-is-fine","published":"2026-12-04"}],
+    tier: "confirmed",
+    expires: "2026-12-14",
+  },
+  {
+    date: "2026-12-06",
     slug: "michael-penix-jr-expected-to-start-falcons-vs-lions",
     day: "Sunday",
     headline: "Will Michael Penix Jr. start for the Atlanta Falcons against the Detroit Lions?",

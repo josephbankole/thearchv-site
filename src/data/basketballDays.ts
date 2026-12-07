@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const basketballDays: DayEntry[] = [
   {
+    date: "2026-12-07",
+    slug: "jontay-porter-60-minutes-nba-knew-gambling-raptors",
+    day: "Monday",
+    headline: "Jontay Porter says NBA knew of his gambling before Raptors signing",
+    dek: "Jontay Porter told 60 Minutes he bet about $500 million and that the NBA asked his brother about it before the Toronto Raptors signed him.",
+    body: "Jontay Porter, the former Toronto Raptors forward banned from the NBA for life in April 2024, said in a 60 Minutes interview aired by CBS on Sunday 6 December that the league knew about his gambling before the Raptors signed him during the 2023-24 season. It was his first television interview since the ban.\n\nPorter, 27, estimated he wagered roughly $500 million before he was banned. He told the programme his betting began at around $50 a time after the Memphis Grizzlies released him in 2021, while he was out of the league, and grew to as much as $500,000 on a single game.\n\nHis claim about the league rests on a phone call. His brother, Michael Porter Jr., then with the Denver Nuggets, confirmed on the programme that the NBA contacted him about \"suspicious activity going on with my brother\" while Jontay was betting on his games. Michael said he took the call as the league checking whether he was passing on information about his team, and that he had known nothing about it.\n\nJontay Porter said nobody from the NBA spoke to him about a gambling problem, then or when the Raptors signed him in late 2023. The NBA declined to comment to 60 Minutes, CBS News reported, including on why it did not tell the Raptors about his betting history. ESPN said a league spokesperson was not immediately available after the segment aired.\n\nPorter pleaded guilty in July 2024 to conspiracy to commit wire fraud. He admitted taking himself out of two Raptors games in the 2023-24 season, against the Los Angeles Clippers in January 2024 and the Sacramento Kings on 20 March 2024, so that people who had bet the under on his statistics would win. He told 60 Minutes he went along with it to clear a gambling debt, after people he owed money to threatened him and his family.\n\nHe also said he stole from his brother and his parents to keep betting. FanDuel said in a statement that it and its parent company had put more than $150 million into tools to spot and help problem gamblers. Porter said he does not blame the sportsbooks. \"I'm OK with being banned from the NBA and going to prison if that means it saves the next NBA player from being tempted to do the same thing,\" he said.\n\nPorter is still awaiting sentencing in the criminal case. ESPN reported that the date has been pushed back several times and that none is currently listed on the court docket.\n\nSources: CBS News (60 Minutes), ESPN",
+    status: "verified",
+    publishedAt: "2026-12-07T07:37:54-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-07-jontay-porter-scotiabank-arena.webp","square":"/photos/sq/basketball-2026-12-07-jontay-porter-scotiabank-arena.webp","alt":"Scotiabank Arena in Toronto, home of the Toronto Raptors, photographed in March 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Scotiabank_Arena_from_CIBC_Square_Park_-_20260308.jpg","attribution":"Sikander Iqbal"}},
+    seoTitle: "Jontay Porter: NBA knew of gambling before Raptors deal",
+    sources: [{"outlet":"CBS News","url":"https://www.cbsnews.com/news/jontay-porter-gambling-addiction-nba-60-minutes/","published":"2026-12-06"},{"outlet":"ESPN","url":"https://www.espn.com/espn/betting/story/_/id/50711112/jontay-porter-says-wagered-500-million-nba-knew-gambling-prior-raptors-signing","published":"2026-12-07"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-06",
     slug: "stephen-curry-expected-return-warriors-pelicans-monday",
     day: "Sunday",

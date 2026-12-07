@@ -7,6 +7,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const leaguesDays: DayEntry[] = [
   {
+    date: "2026-12-07",
+    day: "Monday",
+    headline: "Pochettino blames Premier League's rushed warm-up for Leny Yoro injury",
+    dek: "Manchester United warmed up for 21 minutes after a protest held the bus at Carrington, and Leny Yoro was hurt minutes into the 3-1 win over Coventry City.",
+    body: "Mauricio Pochettino has asked the Premier League to review how it handles a delayed kick-off after Leny Yoro was injured minutes into Manchester United's 3-1 win over Coventry City at Old Trafford on Saturday 5 December.\n\nProtesters blockaded the team bus at the Carrington training ground. The squad got out at the third attempt, with police help, reached Old Trafford at 3.40pm and began the warm-up 21 minutes before the rearranged 4.35pm kick-off. Luke Shaw also came off at half-time as a precaution.\n\n\"I love the Premier League. I love everything here in England, but I don't understand why they pushed us to be so quick in the preparation,\" Pochettino said after the game. \"What is the problem to wait five or 10 minutes more? Why rush, it's not a big deal. I think that Leny Yoro suffered an injury because we didn't have the time to prepare well.\"\n\nHe added: \"We cannot play with the health of the player, and that is for me a thing that we need to review and the Premier League needs to review.\"\n\nThe authorities wanted the game played on the day. In 2021 a protest against the European Super League forced the postponement of Manchester United against Liverpool. The win ended an 11-match winless run in the league. RB Leipzig visit Old Trafford in the Champions League on Tuesday 8 December, kick-off 20:00 UK.\n\nSources: GOAL, dpa",
+    status: "verified",
+    publishedAt: "2026-12-07T06:26:42-05:00",
+    index: "noindex",
+    photo: {"src":"/photos/leagues-2026-12-04-manchester-united-v-coventry.webp","square":"/photos/sq/leagues-2026-12-04-manchester-united-v-coventry.webp","alt":"Mauricio Pochettino, photographed 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_USMNT_v_Belgium_Mar_28_2026-3.jpg","attribution":"Bryan Berlin"}},
+    seoTitle: "Pochettino blames rushed warm-up for Leny Yoro injury",
+    sources: [{"outlet":"GOAL","url":"https://www.goal.com/en/news/mauricio-pochettino-premier-league-leny-yoro-manchester-united-bus-protest-chaos/blt6f4224dd43b6722a","published":"2026-12-06"},{"outlet":"dpa","url":"https://sports.yahoo.com/soccer/articles/pochettino-blames-rushed-warm-protests-091833791.html","published":"2026-12-06"}],
+    tier: "confirmed",
+    expires: "2026-12-08",
+  },
+  {
     date: "2026-12-04",
     day: "Friday",
     headline: "Is Coventry City at Old Trafford already a must-win for Mauricio Pochettino?",

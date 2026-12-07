@@ -8,6 +8,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const baseballDays: DayEntry[] = [
   {
+    date: "2026-12-07",
+    slug: "bruce-bochy-dusty-baker-elected-to-hall-of-fame",
+    day: "Monday",
+    headline: "Bruce Bochy and Dusty Baker elected to the Hall of Fame on 16-0 votes",
+    dek: "Both managers were named on all 16 Contemporary Baseball Era Committee ballots on Sunday and go into Cooperstown on July 25, 2027.",
+    body: "Bruce Bochy and Dusty Baker were elected to the National Baseball Hall of Fame on Sunday, December 6, 2026. Both managers were named on all 16 ballots of the Contemporary Baseball Era Committee, which met in San Diego. A candidate needed 12 votes.\n\nBochy spent years refusing to sign baseballs stamped with the Hall of Fame logo. He told reporters he believed \"the baseball gods will hit me with lightning\" if he did, the Associated Press reported. That superstition has run its course.\n\nThey were the only two of the eight candidates to reach 12. Lou Piniella received seven votes and Bill White, the former National League president, received five. Sandy Alderson, Joe Maddon, Brian Sabean and Ted Turner each received fewer than five, which under the Hall's rules keeps them off this committee's next ballot in 2029.\n\nBochy, 71, managed 28 seasons with the San Diego Padres, San Francisco Giants and Texas Rangers. His 2,252 wins are sixth on the all-time list. He won the World Series with the Giants in 2010, 2012 and 2014 and with the Rangers in 2023, and the Hall counts him as one of six managers with at least four titles. He was born in France while his father, an Army sergeant, was stationed there, and he is the first Hall of Famer born in that country. Before managing he caught for nine seasons with the Houston Astros, New York Mets and Padres.\n\nBaker, 77, managed 26 seasons with the Giants, Chicago Cubs, Cincinnati Reds, Washington Nationals and Astros, and his 2,183 wins rank eighth. His one World Series as a manager came with Houston in 2022, and he was National League Manager of the Year in 1993, 1997 and 2000. The Hall says he is the only manager to lead five different franchises to division titles and the first African American elected as a manager. As a player he was a two-time All-Star outfielder and won the 1981 World Series with the Los Angeles Dodgers.\n\nBaker said he hoped the honour would \"open the door\" for others, \"especially minorities that are not getting an opportunity to do what I did,\" according to the AP.\n\nThe vote took place in San Diego, where the Winter Meetings were due this week until the major league part of them was called off because of the MLB lockout, ESPN reported. The owners locked the players out on December 2.\n\nBochy and Baker will be inducted in Cooperstown, New York, on Sunday, July 25, 2027, alongside any players the Baseball Writers' Association of America elect. That vote is announced on Tuesday, January 19, at 6 p.m. ET on MLB Network, and the AP names Buster Posey as the top first-time candidate on the ballot.\n\nSources: National Baseball Hall of Fame, ESPN (Associated Press)",
+    status: "verified",
+    publishedAt: "2026-12-07T07:11:49-05:00",
+    index: "index",
+    photo: {"src":"/photos/baseball-2026-12-07-dusty-baker-sonoma-2026.webp","square":"/photos/sq/baseball-2026-12-07-dusty-baker-sonoma-2026.webp","alt":"Dusty Baker at Sonoma Raceway, photographed June 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Dusty_Baker_Sonoma_2026.jpg","attribution":"TaurusEmerald"}},
+    seoTitle: "Bruce Bochy, Dusty Baker elected to Baseball Hall of Fame",
+    sources: [{"outlet":"National Baseball Hall of Fame","url":"https://baseballhall.org/news/dusty-baker-bruce-bochy-elected-to-national-baseball-hall-of-fame-by-contemporary-baseball-era-committee","published":"2026-12-06"},{"outlet":"ESPN","url":"https://www.espn.com/mlb/story/_/id/50710001/bruce-bochy-dusty-baker-elected-baseball-hall-fame","published":"2026-12-06"}],
+    tier: "confirmed",
+    expires: "2027-07-25",
+  },
+  {
     date: "2026-12-06",
     slug: "longest-mlb-lockout-in-history",
     day: "Sunday",

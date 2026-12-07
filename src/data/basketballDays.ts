@@ -10,6 +10,21 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-07",
+    slug: "lakers-beat-thunder-117-113-doncic-reaves",
+    day: "Monday",
+    headline: "Lakers beat Thunder 117-113 in first meeting since playoff sweep",
+    dek: "Luka Doncic scored 27 and Austin Reaves 26 as the Los Angeles Lakers won 117-113 at the Oklahoma City Thunder on Sunday to move to 18-5.",
+    body: "The Los Angeles Lakers beat the Oklahoma City Thunder 117-113 in Oklahoma City on Sunday 6 December, the first meeting between the teams since the Thunder swept the Lakers out of the Western Conference semifinals in May. Luka Doncic scored 27 points and Austin Reaves added 26, with 12 of his in the fourth quarter.\n\nOklahoma City led 94-87 early in the fourth before a 9-2 Lakers run levelled it. Walker Kessler put Los Angeles ahead for good with 29 seconds left. Shai Gilgeous-Alexander then missed a 22-foot jumper that would have tied the game at 113, and Alex Caruso fumbled a breakaway pass out of bounds with 10 seconds to go.\n\nDoncic played on through a right calf contusion after Caruso collided with the back of his leg in the first half, ESPN reported, and finished with the calf heavily wrapped. He called the contact unintentional and said afterwards he \"should be fine\". Late in the fourth quarter, with the Lakers barely ahead, he drew a charge on Caruso. His previous game in Oklahoma City, in April, ended with a left hamstring strain that kept him out of the playoffs.\n\nZiaire Williams scored 17 for Los Angeles and made five of his seven three-point attempts. The teams took 76 threes between them: the Lakers made 17 of 44 and the Thunder 14 of 32.\n\nGilgeous-Alexander had 23 points for Oklahoma City and Jared McCain 21. The Thunder are 11-12 and have lost eight of their last 10, and have played without starters Chet Holmgren, Cason Wallace and Jalen Williams since 25 October.\n\nThe Lakers reached Oklahoma City late on Saturday night. ESPN reported that the team plane was diverted to Kansas City because of a tornado warning and large hail, and sat on the tarmac for more than four hours before it was cleared to fly on.\n\nLos Angeles are 18-5. Their next game is at home to the Utah Jazz on Thursday 10 December, their only game in the next eight days.\n\nSources: ESPN, AP",
+    status: "verified",
+    publishedAt: "2026-12-07T07:37:57-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-07-lakers-beat-thunder-doncic.webp","square":"/photos/sq/basketball-2026-12-07-lakers-beat-thunder-doncic.webp","alt":"Luka Doncic of the Los Angeles Lakers on court in Cleveland, January 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Luka_Doncic_(55095317361)_(cropped).jpg","attribution":"Erik Drost"}},
+    seoTitle: "Lakers beat Thunder 117-113: Doncic 27, Reaves 26",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50711577/hobbled-calf-contusion-doncic-keys-lakers-win-thunder","published":"2026-12-07"},{"outlet":"AP","url":"https://www.cbssports.com/nba/gametracker/recap/NBA_20261206_LAL@OKC/","published":"2026-12-06"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-07",
     slug: "jontay-porter-60-minutes-nba-knew-gambling-raptors",
     day: "Monday",
     headline: "Jontay Porter says NBA knew of his gambling before Raptors signing",

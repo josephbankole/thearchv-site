@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const f1Days: DayEntry[] = [
   {
+    date: "2026-12-07",
+    slug: "norris-penalty-mclaren-fourth-red-bull-third",
+    day: "Monday",
+    headline: "Lando Norris penalty hands Red Bull third in F1 constructors' championship",
+    dek: "A five-second penalty for Lando Norris after the Abu Dhabi Grand Prix put Red Bull third in the 2026 constructors' table, one point ahead of McLaren.",
+    body: "McLaren finished the 2026 Formula 1 season fourth in the constructors' championship, one point behind Red Bull, after the stewards gave Lando Norris a five-second time penalty following the Abu Dhabi Grand Prix on Sunday 6 December. Norris had crossed the line fourth at the Yas Marina Circuit. The penalty dropped him to fifth behind George Russell of Mercedes, and the two points it cost turned a one-point McLaren lead over Red Bull into a one-point deficit.\n\nMcLaren won third place on the track and lost it in the stewards' room the same evening. The final teams' table on Formula1.com reads Mercedes 736, Ferrari 545, Red Bull 485 and McLaren 484. Red Bull and McLaren arrived in Abu Dhabi level on points. Max Verstappen won the race for Red Bull with Isack Hadjar eighth, while Oscar Piastri finished second for McLaren.\n\nThe incident came on the penultimate lap. Russell drew alongside Norris on the way into Turn 6 and, in the stewards' view, completed a legitimate overtake at the apex. Norris left the track, told the stewards he did so to avoid a collision with the constructors' standings in mind, and rejoined 1.1 seconds ahead. According to the stewards' decision, published by Formula1.com, he asked McLaren whether to give the place back and was told to stay in front. He backed off over the next seven corners and the gap came down to 0.3 seconds. Russell passed him on the last lap, but Norris retook fourth before the flag, ESPN reported.\n\nThe stewards accepted that Norris went off to avoid contact. They still found that he had gained a lasting advantage, because Russell would have been ahead had Norris stayed on the circuit. Their decision pointed to guidance given to drivers this season: a driver who leaves the track \"whilst defending, should generally concede the position.\" Easing off gave back the time but not the place, they said, and that partial give-back is why the standard penalty was cut to five seconds.\n\nAndrea Stella, McLaren's team principal, said \"the team disagrees with the decision made by the stewards\" and that McLaren would consider requesting a Right of Review within the time limits the regulations allow.\n\nThe drivers' table moved as well. Russell's two extra points take him to 294, third behind the champion Kimi Antonelli and Verstappen. Norris stays fourth on 284, one point clear of Lewis Hamilton of Ferrari.\n\nOur race report from Sunday was filed before the stewards ruled and had McLaren third and Norris fourth. It has been corrected.\n\nRed Bull keep third unless McLaren asks for a review and the stewards change their decision.\n\nSources: Formula1.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-07T08:11:24-05:00",
+    index: "index",
+    photo: {"src":"/photos/f1-2026-12-07-norris-penalty-mclaren-fourth.webp","square":"/photos/sq/f1-2026-12-07-norris-penalty-mclaren-fourth.webp","alt":"Lando Norris driving his McLaren MCL39 in qualifying for the 2025 Italian Grand Prix at Monza","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Lando_Norris_2025_Italian_Grand_Prix_qualifying.jpg","attribution":"Eustace Bagge"}},
+    seoTitle: "Norris penalty drops McLaren to fourth, Red Bull third",
+    sources: [{"outlet":"Formula1.com","url":"https://www.formula1.com/en/latest/article/norris-handed-post-race-penalty-at-abu-dhabi-gp-as-mclaren-lose-p3-in-constructors-championship.44zdcszmuvGWjc0At8N9SP","published":"2026-12-06"},{"outlet":"ESPN","url":"https://www.espn.com/f1/story/_/id/50673287/lando-norris-george-russell-mclaren-abu-dhabi-grand-prix-formula-1","published":"2026-12-07"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-06",
     slug: "who-won-the-2026-abu-dhabi-grand-prix",
     day: "Sunday",

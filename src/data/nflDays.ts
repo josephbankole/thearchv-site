@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const nflDays: DayEntry[] = [
   {
+    date: "2026-12-07",
+    slug: "patriots-beat-bills-26-24-josh-allen-stopped-goal-line",
+    day: "Monday",
+    headline: "Patriots stop Josh Allen twice at the goal line to beat Bills 26-24",
+    dek: "Tommy DeVito threw for a career-high 265 yards and New England stuffed two Josh Allen sneaks to hand Buffalo its second loss of the season.",
+    body: "The New England Patriots beat the Buffalo Bills 26-24 at Gillette Stadium on Sunday, 6 December, in Week 13 of the 2026 NFL season, and they won it by stopping Josh Allen on a quarterback sneak twice in a row at their own goal line. Tommy DeVito, starting in place of the injured Drake Maye, completed 19 of 25 passes for a career-high 265 yards and two touchdowns.\n\nBuffalo came from behind after half-time and led 24-23 in the fourth quarter. An Andy Borregales field goal put New England back in front, and Buffalo drove to the New England goal line in the final minutes.\n\nAfter two New England penalties for too many men on the field, Allen was stopped on a sneak on third down. On fourth-and-goal from the New England 1, Bills head coach Joe Brady kept the ball in Allen's hands rather than kick a field goal that would have put Buffalo ahead. Allen was stopped again.\n\nBefore Sunday, Allen had converted 16 of his 18 one-yard sneaks this season. Brady did not back away from the call. \"To me, I'd do it again and I'd call the same play again,\" he told reporters, as quoted by ESPN.\n\nDeVito then threw to Mack Hollins for 13 yards out of his own end zone, and a 52-yard run by Rhamondre Stevenson let New England kneel out the clock.\n\nThe Patriots opened the scoring after DeVito's 60-yard throw to tight end Eli Raridon on their second play, the longest completion of DeVito's career, according to the club. Their defence held James Cook to 53 yards on 15 carries.\n\nNew England are now 7-5. Buffalo fall to 10-2, and both of their losses this season have come against the Patriots, who also won the first meeting in Buffalo.\n\nThe Patriots are back at Gillette Stadium on Thursday, 10 December, against the Minnesota Vikings. The Bills visit the Green Bay Packers on Sunday night, 13 December.\n\nSources: ESPN, Patriots.com",
+    status: "verified",
+    publishedAt: "2026-12-07T07:54:11-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-07-patriots-beat-bills-josh-allen.webp","square":"/photos/sq/nfl-2026-12-07-patriots-beat-bills-josh-allen.webp","alt":"Buffalo Bills quarterback Josh Allen at the line of scrimmage against the Tampa Bay Buccaneers, November 2025","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Josh-Allen-vs-Bucs-1_(cropped).jpg","attribution":"WuTang94"}},
+    seoTitle: "Patriots beat Bills 26-24 as Josh Allen is stopped twice",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50710552/bills-joe-brady-stands-late-decisions-patriots","published":"2026-12-07"},{"outlet":"Patriots.com","url":"https://www.patriots.com/news/game-observations-8-takeaways-from-the-patriots-upset-win-over-the-bills-in-week-13","published":"2026-12-07"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-06",
     slug: "deshaun-watson-acl-surgery-march-2027-season",
     day: "Sunday",

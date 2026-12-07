@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-07",
+    slug: "carnell-tate-187-yards-titans-beat-commanders-27-20",
+    day: "Monday",
+    headline: "Carnell Tate's 187 yards lead Titans past Commanders 27-20",
+    dek: "The Tennessee Titans rookie caught six passes, including an 83-yard touchdown on the first snap, and 174 of his yards came before half-time.",
+    body: "Carnell Tate caught six passes for 187 yards as the Tennessee Titans beat the Washington Commanders 27-20 at Nissan Stadium on Sunday, 6 December, in Week 13 of the NFL season. The rookie receiver scored on the Titans' first offensive play, taking a pass from Cam Ward 83 yards for a touchdown.\n\nTate had 174 of those yards by half-time. The Titans say no rookie had gained more in a single half since Jerry Rice in 1985, and ESPN, citing the Elias Sports Bureau, has the figure level with the 174 Rice gained for the San Francisco 49ers that December.\n\nHis last catch closed the game. With Tennessee ahead 27-20 after the two-minute warning, offensive coordinator Brian Daboll called a screen to Tate on third-and-5, and he made the first down that let the Titans run out the clock.\n\nWard completed 19 of 25 passes for 285 yards and two touchdowns, the second to Elic Ayomanor in the fourth quarter, and ran in a third from 3 yards. Tony Pollard carried 37 times for 105 yards.\n\nHead coach Robert Saleh was blunt about his second-year quarterback afterwards. \"Cam's it, man,\" he said, as quoted by ESPN. Ward, the first pick of the 2025 draft, will be the starter next season as well, general manager Mike Borgonzi told NFL Network's Cameron Wolfe, according to ESPN's report.\n\nTennessee visit the Detroit Lions on Sunday, 13 December.\n\nSources: ESPN, TennesseeTitans.com",
+    status: "verified",
+    publishedAt: "2026-12-07T07:54:14-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-07-carnell-tate-titans-commanders.webp","square":"/photos/sq/nfl-2026-12-07-carnell-tate-titans-commanders.webp","alt":"Tennessee Titans receiver Carnell Tate in a Titans cap at his draft-day interview, April 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Carnell_Tate_2026_(cropped).png","attribution":"Tennessee Titans"}},
+    seoTitle: "Carnell Tate 187 yards as Titans beat Commanders 27-20",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50708457/saleh-enthused-qb-ward-play-connection-wr-tate","published":"2026-12-06"},{"outlet":"TennesseeTitans.com","url":"https://www.tennesseetitans.com/news/six-things-that-stood-out-for-the-titans-in-sunday-s-27-20-win-over-the-commanders","published":"2026-12-06"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-07",
     slug: "patriots-beat-bills-26-24-josh-allen-stopped-goal-line",
     day: "Monday",
     headline: "Patriots stop Josh Allen twice at the goal line to beat Bills 26-24",

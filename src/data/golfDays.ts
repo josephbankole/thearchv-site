@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const golfDays: DayEntry[] = [
   {
+    date: "2026-12-07",
+    slug: "scottie-scheffler-wins-2026-hero-world-challenge",
+    day: "Monday",
+    headline: "Scottie Scheffler wins third Hero World Challenge by two shots",
+    dek: "Scottie Scheffler shot a closing 64 in the Bahamas to beat Cameron Young by two shots, while host Tiger Woods finished last at 12 over par.",
+    body: "Scottie Scheffler won the Hero World Challenge on Sunday, 6 December 2026, with an 8-under 64 at Albany Golf Club in the Bahamas. He finished at 22 under par, two shots ahead of Cameron Young. It is his third win at the event in four years and his fourth victory of 2026.\n\nScheffler began the final round level with Sam Burns at 14 under and pulled clear with five birdies in six holes from the 10th. Young, the world No 3, kept it close. Sky Sports reported that he chipped in for eagle at the 14th to cut the gap to one, and that Scheffler answered moments later with a birdie putt at the 13th. Young's 64 on Saturday and 65 on Sunday left him two short.\n\nBurns went round in a level-par 72 and dropped into a tie for third at 14 under with Xander Schauffele and Si Woo Kim.\n\nScheffler won without his regular caddie, Ted Scott, who fell ill during the week and flew home to Louisiana as a precaution. The PGA Tour reports that Scheffler went through three caddies in five days.\n\nTiger Woods, the tournament host, finished last of the 19 players who completed 72 holes, then handed Scheffler the trophy. Woods closed with a 3-over 75 for a total of 300, 12 over par and 34 shots behind the winner. It was his first tournament in 867 days, since he missed the cut at the 2024 Open Championship, and the gap took in two back operations and a ruptured Achilles tendon. Justin Thomas withdrew from the 20-man field with a back injury.\n\nEarly on Sunday, Woods was under par for a round for the first time all week. It came apart from the sixth, where he dropped four shots in three holes, including a double bogey at the seventh after a tee shot into the bushes. He birdied the par-3 17th after hitting his tee shot close. \"The good news is I still have a fastball,\" he told ESPN. Speaking to NBC, as reported by Sky Sports, he said the week \"meant more to me than people could possibly understand.\"\n\nESPN reports that Woods, 50, has talked about mixing PGA Tour starts with PGA Tour Champions events in 2027, though nothing is fixed. Scheffler's 2027 season starts at The American Express, 21 to 24 January, according to the PGA Tour.\n\nSources: ESPN, PGA Tour, Sky Sports",
+    status: "verified",
+    publishedAt: "2026-12-07T08:50:57-05:00",
+    index: "index",
+    photo: {"src":"/photos/golf-2026-12-07-scheffler-wins-hero-world-challenge.webp","square":"/photos/sq/golf-2026-12-07-scheffler-wins-hero-world-challenge.webp","alt":"Scottie Scheffler at the 2025 Ryder Cup","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Scottie_Scheffler_Ryder_Cup_2025_(cropped).jpg","attribution":"Bryan Berlin"}},
+    seoTitle: "Scottie Scheffler wins 2026 Hero World Challenge at 22 under",
+    sources: [{"outlet":"PGA Tour","url":"https://www.pgatour.com/article/news/daily-wrapup/2026/12/06/round-4-hero-world-challenge-albany-golf-club-tiger-woods-leaderboard-wrapup","published":"2026-12-06"},{"outlet":"Sky Sports","url":"https://www.skysports.com/golf/news/13621008/tiger-woods-at-hero-world-challenge-15-time-major-champion-cards-best-round-of-week-with-one-over-73-after-strong-finish","published":"2026-12-06"},{"outlet":"ESPN","url":"https://www.espn.com/golf/story/_/id/50706758/tiger-woods-finishes-last-return-hero-world-challenge","published":"2026-12-06"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-06",
     slug: "joaquin-niemann-wins-2026-australian-open-in-a-playoff",
     day: "Sunday",

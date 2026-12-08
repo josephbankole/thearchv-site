@@ -8,6 +8,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const golfDays: DayEntry[] = [
   {
+    date: "2026-12-08",
+    slug: "world-golf-hall-of-fame-class-of-2027-furyk-park-pepper",
+    day: "Tuesday",
+    headline: "Jim Furyk and Inbee Park lead six into World Golf Hall of Fame",
+    dek: "Jim Furyk, Inbee Park, Dottie Pepper, Butch Harmon, Jay Sigel and Harry Colt will be inducted at St Andrews on 12 July 2027.",
+    body: "Jim Furyk, Inbee Park and Dottie Pepper head a six-person World Golf Hall of Fame class of 2027, announced on Monday, 7 December 2026. The swing coach Butch Harmon joins them, along with two posthumous inductees, the amateur Jay Sigel and the course architect Harry Colt. All six will be inducted on Monday, 12 July 2027, in St Andrews, in the week of the 155th Open Championship.\n\nThe Hall took 162 public nominations. Committees for each category cut those down to finalists, and a 24-member selection panel of Hall of Fame members, media and the Hall's board then voted. Each inductee needed 75 per cent of that vote.\n\nFuryk was the only male player elected. He won 17 times on the PGA Tour, took the 2003 US Open for his one major and was PGA Tour player of the year in 2010. He is also the only player to break 60 twice on the PGA Tour. ESPN reports that he returns as United States Ryder Cup captain for the 2027 matches in Ireland.\n\nPark won seven majors among 30 worldwide titles, and the Olympic gold medal at the 2016 Rio de Janeiro Games. Pepper won 17 LPGA Tour events, two of them majors, before moving into television; ESPN notes she now commentates for CBS.\n\nHarmon goes in for the players he taught. Tiger Woods, Adam Scott and Dustin Johnson all worked with him, and both the PGA Tour and ESPN count nine Hall of Fame members and 25 major champions among his pupils.\n\nSigel won five USGA championships and played on nine Walker Cup teams. Colt's work includes Muirfield and Royal Portrush, according to ESPN.\n\nThe finalists who missed out were Corey Pavin, Justin Rose, Adam Scott, Cristie Kerr, Liselotte Neumann, Ted Ray, Alexa Stirling and the CBS broadcaster Jim Nantz. Rose and Scott were eligible for the first time, ESPN reported. Michael Trostel, director of the World Golf Hall of Fame, said in the announcement published by the PGA Tour that the class \"represents excellence across every facet of the game.\"\n\nThe induction ceremony, sponsored by CME Group, is on 12 July 2027 at St Andrews and will be shown live on Golf Channel in the United States.\n\nSources: PGA Tour, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-08T08:50:32-05:00",
+    index: "index",
+    photo: {"src":"/photos/golf-2026-12-08-world-golf-hall-of-fame-class-of-2027.webp","square":"/photos/sq/golf-2026-12-08-world-golf-hall-of-fame-class-of-2027.webp","alt":"Jim Furyk in a cap and blue polo shirt at the 2025 Ryder Cup at Bethpage Black, photographed September 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Jim_Furyk_Ryder_Cup_2025-147.jpg","attribution":"Bryan Berlin"}},
+    seoTitle: "World Golf Hall of Fame 2027 class: Furyk, Park, Pepper",
+    sources: [{"outlet":"PGA Tour","url":"https://www.pgatour.com/article/news/latest/2026/12/07/2027-world-golf-hall-of-fame-inductees-jim-furyk-inbee-park-butch-harmon-dottie-pepper-jay-sigel-harry-colt","published":"2026-12-07"},{"outlet":"ESPN","url":"https://www.espn.com/golf/story/_/id/50714912/jim-furyk-butch-harmon-dottie-pepper-6-elected-world-golf-hall-fame","published":"2026-12-07"}],
+    tier: "confirmed",
+    expires: "2027-07-12",
+  },
+  {
     date: "2026-12-07",
     slug: "scottie-scheffler-wins-2026-hero-world-challenge",
     day: "Monday",

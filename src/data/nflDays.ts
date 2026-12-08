@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-08",
+    slug: "chargers-fire-mike-mcdaniel-shane-day-interim-oc",
+    day: "Tuesday",
+    headline: "Chargers fire offensive coordinator Mike McDaniel after 12 games",
+    dek: "The 1-11 Los Angeles Chargers fired Mike McDaniel on Monday with their offense 31st in scoring and made Shane Day interim offensive coordinator.",
+    body: "The Los Angeles Chargers fired offensive coordinator Mike McDaniel on Monday, 7 December 2026, twelve games into his first season with the team. Head coach Jim Harbaugh said the offense had been inconsistent and that the job needed a new voice. Shane Day, the pass game coordinator and quarterbacks coach, takes over as interim offensive coordinator, the Chargers announced.\n\nThe Chargers are 1-11. They rank 29th in total yards with 3,438, 29th in passing with 1,997 yards, 31st in scoring at 15.8 points a game and 31st in sacks allowed with 43, according to ESPN. Sunday's 20-12 loss at the Tampa Bay Buccaneers, in which the offense did not score a touchdown, ended their playoff hopes. Justin Herbert threw two more interceptions in that game, taking his total to 13, tied with Daniel Jones for the most in the league.\n\nHarbaugh said he made the decision after talks with general manager Joe Hortiz and the team's ownership, having backed McDaniel in public all season. \"At the bye week, I still felt like we could get that traction,\" he said, per ESPN. \"I saw some incremental improvements, ultimately not enough.\" He said he would be more involved in the offense, with Day calling plays for the first time, and that he had no other staff changes to announce.\n\nMcDaniel came to Los Angeles in the offseason after the Miami Dolphins fired him as head coach in January, at the end of four seasons there. His 2023 Dolphins beat the Denver Broncos 70-20 and gained 726 yards, an NFL single-game record. The Chargers had gone 11-6 in each of Harbaugh's first two seasons and scored one touchdown across the two playoff defeats that ended them, and McDaniel was hired to fix that half of the team.\n\nPart of the plan was Herbert himself. McDaniel had him change his shotgun stance over the offseason, moving his left foot in front of his right, the same change he once made with Tua Tagovailoa in Miami. Asked on Monday whether that work carries on under Day, Harbaugh said he did not want to get into schematics.\n\nDay's first game calling plays is at the Las Vegas Raiders on Sunday, 13 December. The Chargers visit McDaniel's old team, the Dolphins, on 27 December.\n\nSources: ESPN, Chargers.com",
+    status: "verified",
+    publishedAt: "2026-12-08T07:53:04-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-08-chargers-fire-mike-mcdaniel.webp","square":"/photos/sq/nfl-2026-12-08-chargers-fire-mike-mcdaniel.webp","alt":"Los Angeles Chargers head coach Jim Harbaugh at Chargers training camp in El Segundo, August 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Jim_Harbaugh_(August_2026).jpg","attribution":"Sterling Dee"}},
+    seoTitle: "Chargers fire Mike McDaniel; Shane Day named interim OC",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50714954/woeful-chargers-fire-oc-mike-mcdaniel","published":"2026-12-07"},{"outlet":"Chargers.com","url":"https://www.chargers.com/news/mike-mcdaniel-offensive-coordinator-shane-day","published":"2026-12-07"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-08",
     slug: "seahawks-beat-cowboys-36-10-monday-night-football",
     day: "Tuesday",
     headline: "Seahawks run for 208 yards in 36-10 rout of Cowboys on Monday Night Football",

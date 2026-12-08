@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const basketballDays: DayEntry[] = [
   {
+    date: "2026-12-08",
+    slug: "stephen-curry-47-points-return-warriors-beat-pelicans",
+    day: "Tuesday",
+    headline: "Stephen Curry scores 47 in his return as Warriors edge Pelicans 120-119",
+    dek: "Stephen Curry hit 9 of 12 threes in 31 minutes on his first night back from a torn oblique, and Golden State won 120-119 in New Orleans.",
+    body: "Stephen Curry scored 47 points on Monday, 7 December 2026, in his first game back from a torn right oblique, and the Golden State Warriors beat the New Orleans Pelicans 120-119 at the Smoothie King Center. He had missed nine games since the injury in Houston on 11 November. Our 6 December report had him expected back for this game, and he was.\n\nHe shot 14 of 21 from the field, 9 of 12 from three and 10 of 11 at the line. He made his first seven threes. The Warriors had planned to keep him to about 25 minutes, ESPN reported, but the game stayed close and he played 31.\n\nHe needed every one of them. Curry's teammates made 5 of their 23 three-point attempts, according to ESPN, and Golden State were outscored by 11 in the minutes he sat. When he checked back in with 5:01 left, the Warriors were down 112-105.\n\nCurry hit a 28-foot three as Golden State wiped out a seven-point deficit over the last four minutes. Zion Williamson put New Orleans ahead 119-118 with a three-point play in the final minute. Charles Bassey answered with a cutting layup off a Curry pass with about 30 seconds left, and Williamson then missed a three late in the shot clock.\n\nWilliamson finished with 29 points and nine rebounds. Jalen Green scored 19 in his first game for New Orleans since the trade that sent Dejounte Murray to the Phoenix Suns, and Jordan Poole had 13 against his former team.\n\n\"The guy's a national treasure,\" Warriors coach Steve Kerr said afterwards, as quoted by ESPN.\n\nGolden State lost six of the nine games Curry missed, ESPN reported. The win also ended a six-game road losing streak. Curry has now missed 11 games this season. Under the NBA's 65-game rule he can miss six more and stay eligible for the end-of-season awards.\n\nThe Warriors host the Denver Nuggets on Thursday, 10 December.\n\nSources: ESPN, NBA.com, NBC Sports Bay Area",
+    status: "verified",
+    publishedAt: "2026-12-08T07:37:47-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-08-stephen-curry-47-return.webp","square":"/photos/sq/basketball-2026-12-08-stephen-curry-47-return.webp","alt":"Stephen Curry on court for the United States at the Paris 2024 Olympic Games","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Stephen_Curry,_Olympic_Games_2024.jpg","attribution":"Clément Bardot"}},
+    seoTitle: "Stephen Curry scores 47 in return, Warriors beat Pelicans",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans","published":"2026-12-08"},{"outlet":"NBA.com","url":"https://www.nba.com/news/stephen-curry-available-to-play-for-warriors-after-9-game-absence","published":"2026-12-08"},{"outlet":"NBC Sports Bay Area","url":"https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-return-47-points-pelicans/1986670/","published":"2026-12-08"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-07",
     slug: "lakers-beat-thunder-117-113-doncic-reaves",
     day: "Monday",

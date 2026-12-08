@@ -10,6 +10,21 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-08",
+    slug: "scottie-barnes-54-points-ties-raptors-record",
+    day: "Tuesday",
+    headline: "Scottie Barnes ties Raptors record with 54 points in win over Hornets",
+    dek: "Scottie Barnes scored 54 against the Charlotte Hornets to match Fred VanVleet's Raptors record, then missed the free throw that would have broken it.",
+    body: "The Toronto Raptors beat the Charlotte Hornets 117-111 at Scotiabank Arena on Monday, 7 December 2026, behind 54 points from Scottie Barnes. His total equals Fred VanVleet's franchise record and is the highest single-game total by any NBA player this season, two more than Victor Wembanyama's 52 against the Dallas Mavericks on 4 November.\n\nHe could have had the record outright. Barnes went to the line with 2.3 seconds left, made the first free throw and missed the second.\n\n\"I definitely wanted to get the franchise record,\" he told reporters afterwards, ESPN reported. \"The free throw did hurt.\"\n\nBarnes made 23 of his 38 shots, a Raptors record for field goals in a game, and finished with seven rebounds and seven assists. Only one of his makes came from three. He scored 34 points in the paint, another team record, and had 31 by half-time, which ties Chris Bosh and DeMar DeRozan for the most points by a Raptor in a half. Barnes said he had never scored 50 at any level before, \"only in 2K\", the basketball video game.\n\nHe is now the sixth Raptor with a 50-point game, alongside VanVleet (54), DeRozan (52), Pascal Siakam (52), Vince Carter (51) and Terrence Ross (51). His previous best this season was 41, which he scored twice, most recently against the Denver Nuggets on 29 November. Monday was also his fifth straight game with 30 points before half-time.\n\nThe scoring has come with Toronto short of help. Kawhi Leonard, brought back to the club in the summer, has been out with a sore left knee since the first two games of the season, and RJ Barrett has missed the last eight with a right hamstring injury. \"It's super important that he's playing at this level now,\" coach Darko Rajakovic said, according to ESPN.\n\nJakob Poeltl added 18 points and Jamison Battle 14. Naz Reid led Charlotte with 24, and the Hornets have now lost nine straight on the road.\n\nThe win took Toronto to 9-13. They play the Milwaukee Bucks away on Thursday, 10 December.\n\nSources: ESPN, NBA.com, TSN",
+    status: "verified",
+    publishedAt: "2026-12-08T07:37:49-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-08-scottie-barnes-54-scotiabank-arena.webp","square":"/photos/sq/basketball-2026-12-08-scottie-barnes-54-scotiabank-arena.webp","alt":"Scotiabank Arena in Toronto, home of the Toronto Raptors, photographed in February 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Scotiabank_Arena_Exterior.jpg","attribution":"SamKramer123"}},
+    seoTitle: "Scottie Barnes ties Raptors record with 54 points",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win","published":"2026-12-08"},{"outlet":"NBA.com","url":"https://www.nba.com/news/scottie-barnes-ties-raptors-record-with-career-high-54-points","published":"2026-12-08"},{"outlet":"TSN","url":"https://www.tsn.ca/nba/article/barnes-matches-raptors-record-with-54-points-as-toronto-beats-hornets/","published":"2026-12-08"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-08",
     slug: "stephen-curry-47-points-return-warriors-beat-pelicans",
     day: "Tuesday",
     headline: "Stephen Curry scores 47 in his return as Warriors edge Pelicans 120-119",

@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const baseballDays: DayEntry[] = [
   {
+    date: "2026-12-08",
+    slug: "emmanuel-clase-guilty-pitch-rigging-trial-luis-ortiz",
+    day: "Tuesday",
+    headline: "Emmanuel Clase found guilty in pitch-rigging trial, Luis Ortiz convicted on one count",
+    dek: "A federal jury in Brooklyn convicted Emmanuel Clase on all four counts on 7 December 2026. Luis Ortiz was found guilty on one count, money laundering.",
+    body: "A federal jury in Brooklyn found Cleveland Guardians closer Emmanuel Clase guilty on all four counts in the MLB pitch-rigging trial on Monday, 7 December 2026. His teammate Luis Ortiz, a starting pitcher, was convicted on one count, money laundering conspiracy, and acquitted on the other three.\n\nClase was convicted of wire fraud conspiracy, honest services wire fraud conspiracy, conspiracy to influence sporting contests by bribery, and money laundering conspiracy. Ortiz faced the same four charges. The case was brought by the U.S. Attorney's Office for the Eastern District of New York.\n\nProsecutors alleged that Clase rigged 18 pitches over three seasons so that bettors could win wagers placed on single pitches. They accused Ortiz of rigging two pitches in 2025.\n\nRobinson Vasquez, one of the bettors charged with the two pitchers, was also found guilty, ESPN reported. The trial lasted about a month, and the jury deliberated for just over two days.\n\nMajor League Baseball said in a statement that it \"reported this matter to federal law enforcement at the outset of its investigation and has cooperated throughout the process.\" The league added that it would monitor the sentencing.\n\nBoth pitchers have been on non-disciplinary leave since July 2025, when MLB opened its investigation. ESPN reported that the inquiry began days after the sportsbook FanDuel flagged unusual betting on a pitch Ortiz threw. The two were indicted in November 2025.\n\nNeither player spoke outside the courthouse, according to ESPN. Paul Flannery, one of Ortiz's lawyers, told reporters the defence was pleased Ortiz had been cleared of the baseball charges and would keep fighting the money laundering conviction.\n\nClase was an All-Star closer before he was placed on leave, ESPN noted. The verdicts arrive with the sport already shut down by the owners' lockout.\n\nNo sentencing date has been set. That hearing, in the federal court in Brooklyn, is the next date in the case.\n\nSources: ESPN, MLB.com",
+    status: "verified",
+    publishedAt: "2026-12-08T07:11:33-05:00",
+    index: "index",
+    photo: {"src":"/photos/baseball-2026-12-08-emmanuel-clase-verdict.webp","square":"/photos/sq/baseball-2026-12-08-emmanuel-clase-verdict.webp","alt":"Emmanuel Clase pitching for the Cleveland Guardians in Cleveland, photographed May 2023","width":960,"height":1200,"licence":{"name":"CC BY 2.0","url":"https://creativecommons.org/licenses/by/2.0","source":"https://commons.wikimedia.org/wiki/File:Emmanuel_Clase_(52968084064).jpg","attribution":"Erik Drost"}},
+    seoTitle: "Emmanuel Clase guilty on all counts in pitch-rigging trial",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/mlb/story/_/id/50715063/jury-finds-guardians-closer-clase-guilty-rigged-pitches-case","published":"2026-12-07"},{"outlet":"MLB.com","url":"https://www.mlb.com/news/emmanuel-clase-luis-ortiz-trial-verdict","published":"2026-12-07"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-07",
     slug: "bruce-bochy-dusty-baker-elected-to-hall-of-fame",
     day: "Monday",

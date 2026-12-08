@@ -274,7 +274,7 @@ export const glossaryEntries = [
   },
   {
     slug: "sell-on-clause",
-    updated: "2026-07-28",
+    updated: "2026-12-07",
     title: "The sell-on clause",
     question: "What is a sell-on clause?",
     answer:
@@ -284,6 +284,37 @@ export const glossaryEntries = [
       "Selling clubs use the clause when they know they are selling early. A youth-development club that cannot hold on to its best graduate can accept a modest fee now and keep an interest in the player becoming expensive later, which is often worth more than the original sale.",
       "Buying clubs dislike them for the obvious reason: the clause eats into a future profit and complicates the next negotiation, because the third club is effectively being asked to fund a payment to a club it has nothing to do with. Some deals buy the clause out later for a one-off payment.",
     ],
+    revision: {
+      "date": "2026-12-07",
+      "note": "Revised, 7 December 2026: a case added below, checked against two published sources. Nothing above has changed.",
+      "cases": [
+        {
+          "q": "What did Manchester City's sell-on clause on Jadon Sancho pay?",
+          "paras": [
+            "Manchester City sold Sancho to Borussia Dortmund in 2017 and kept a 15 per cent sell-on clause. Dortmund sold him to Manchester United in July 2021 for a fixed fee of 85 million euros, about 73 million pounds.",
+            "What that meant for City depended on the wording, and the reports did not agree. A Daily Mail report, when the move was first discussed, read the clause as 15 per cent of any fee and put City's share at about 15 million pounds. The Telegraph read it as 15 per cent of Dortmund's profit and put it at 9.74 million pounds, plus 1.46 million for City's part in his development, 11.2 million in all."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Borussia Dortmund, Jadon Sancho completes transfer to Manchester United, July 2021",
+          "url": "https://www.bvb.de/eng/News/Overview/Final-details-clarified-Jadon-Sancho-completes-transfer-to-Manchester-United"
+        },
+        {
+          "label": "CNBC, Manchester United sign Jadon Sancho from Borussia Dortmund for 73 million pounds, 23 July 2021",
+          "url": "https://www.cnbc.com/2021/07/23/manchester-united-sign-jadon-sancho-from-borussia-dortmund-for-73m.html"
+        },
+        {
+          "label": "Sports Mole, Man City to earn 15m pounds from Sancho move (Daily Mail report)",
+          "url": "https://www.sportsmole.co.uk/football/man-utd/transfer-talk/news/man-city-to-earn-gbp15m-from-sancho-move-to-man-utd_409112.html"
+        },
+        {
+          "label": "Sports Mole, Man City to earn 11.2m pounds from Sancho switch (Telegraph report), 2021",
+          "url": "https://www.sportsmole.co.uk/football/man-utd/transfer-talk/news/man-city-to-earn-gbp11point2m-from-sancho-switch-to-man-united_453572.html"
+        }
+      ]
+    },
     related: ["add-ons", "buy-back-clause", "undisclosed-fee"],
   },
   {
@@ -357,7 +388,7 @@ export const glossaryEntries = [
   },
   {
     slug: "signing-on-fee",
-    updated: "2026-07-28",
+    updated: "2026-12-07",
     title: "The signing-on fee",
     question: "What is a signing-on fee?",
     answer:
@@ -367,6 +398,41 @@ export const glossaryEntries = [
       "The fee grows in importance the cheaper the transfer is. On a free transfer there is no fee to the selling club, so the money that would have gone there tends to reappear as a signing-on payment and higher wages, which is why free transfers are rarely as cheap as they look.",
       "It also interacts with loyalty bonuses, which work the other way around: a payment for staying rather than for arriving. A player who hands in a transfer request can forfeit those, which is one of the few real costs attached to asking to leave.",
     ],
+    revision: {
+      "date": "2026-12-07",
+      "note": "Revised, 7 December 2026: a case added below, checked against two published sources. Nothing above has changed.",
+      "cases": [
+        {
+          "q": "What happened to Kylian Mbappe's loyalty bonus at Paris Saint-Germain?",
+          "paras": [
+            "Mbappe left Paris Saint-Germain for Real Madrid on a free transfer in the summer of 2024 and said the club still owed him three months' salary and the last third of a loyalty bonus. In September 2024 the French league's legal commission ordered PSG to pay him 55 million euros, and its appeals body upheld the ruling in October.",
+            "PSG argued that he had agreed to give up the bonuses when he was left out of the squad before the 2023-24 season, after refusing to extend his contract. In December 2025 a Paris labour court found no written waiver and ruled that the club owed him more than 60 million euros."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Associated Press via KSL, Mbappe wins French league ruling for unpaid wages from PSG, September 2024",
+          "url": "https://www.ksl.com/article/51126670/kylian-mbapp-wins-french-league-ruling-for-61-million-in-unpaid-wages-from-psg"
+        },
+        {
+          "label": "World Soccer Talk, PSG must pay Mbappe as French league upholds ruling, October 2024",
+          "url": "https://worldsoccertalk.com/news/psg-must-pay-mbappe-millions-in-unpaid-wages-as-french-league-upholds-ruling"
+        },
+        {
+          "label": "Goal, PSG ordered to hand over 55m euros in salary and bonuses to Mbappe, 25 October 2024",
+          "url": "https://www.goal.com/en/lists/a-eur55m-payday-for-kylian-mbappe-psg-ordered-by-french-legal-commission-to-hand-over-salary-and-bonuses-to-real-madrid-star-despite-claiming-he-had-waived-them/blt72497153695e1669"
+        },
+        {
+          "label": "Associated Press via TSN, Court rules PSG must pay Mbappe in dispute over unpaid wages, December 2025",
+          "url": "https://www.tsn.ca/soccer/article/court-rules-psg-must-pay-more-than-70m-to-mbappe-in-dispute-over-unpaid-wages/"
+        },
+        {
+          "label": "ESPN, PSG ordered to pay Kylian Mbappe in unpaid wages case, December 2025",
+          "url": "https://global.espn.com/football/story/_/id/47323428/psg-ordered-pay-70m-kylian-mbappe-unpaid-wages-case"
+        }
+      ]
+    },
     related: ["personal-terms", "wage-structure", "free-transfer"],
   },
   {
@@ -772,7 +838,7 @@ export const glossaryEntries = [
   },
   {
     slug: "practice-squad",
-    updated: "2026-07-28",
+    updated: "2026-12-07",
     title: "The NFL practice squad",
     question: "What is an NFL practice squad?",
     answer:
@@ -782,6 +848,29 @@ export const glossaryEntries = [
       "For the 2026 season a practice squad holds sixteen players, with an additional place available for an eligible international player. A limited number of veterans can be carried alongside the young players, and a squad member can be elevated to play in a game a set number of times before the club has to sign them properly.",
       "Practice squad players can be signed away by any other team, provided that team puts them on its active roster. That is the safeguard that stops a strong club stockpiling talent it has no intention of ever playing.",
     ],
+    revision: {
+      "date": "2026-12-07",
+      "note": "Revised, 7 December 2026: a case added below, checked against two published sources. Nothing above has changed.",
+      "cases": [
+        {
+          "q": "Has a practice squad player gone on to lead the league?",
+          "paras": [
+            "Arian Foster went undrafted in 2009, signed with the Houston Texans that May and was put on the practice squad after training camp. He moved up to the active roster in November and ran for 97 and 119 yards in the last two games of the season.",
+            "In 2010 he led the NFL with 1,616 rushing yards. The Texans called it the best season in league history by an undrafted running back."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Houston Texans, Foster caps record season with rushing title, January 2011",
+          "url": "https://www.houstontexans.com/news/foster-caps-record-season-with-rushing-title-3197777"
+        },
+        {
+          "label": "Fox News, Houston RB Arian Foster goes from undrafted to unstoppable",
+          "url": "https://www.foxnews.com/sports/cerebral-houston-rb-arian-foster-goes-from-undrafted-to-unstoppable.amp"
+        }
+      ]
+    },
     related: ["nfl-waivers", "dead-cap", "franchise-tag"],
   },
   {
@@ -1033,7 +1122,7 @@ export const glossaryEntries = [
   },
   {
     slug: "tennis-qualifying",
-    updated: "2026-07-28",
+    updated: "2026-12-07",
     title: "Qualifying and lucky losers in tennis",
     question: "What is a lucky loser in tennis?",
     answer:
@@ -1043,11 +1132,37 @@ export const glossaryEntries = [
       "Losing the final qualifying round is therefore the worst result in the week, and the lucky loser rule softens it. Players who fall at that stage stay at the venue, keep practising and wait to see whether anyone in the main draw pulls out.",
       "The waiting is the hard part. A lucky loser can be told an hour before a match that they are playing, having already spent a week competing. Beating a seeded player from that position is one of the more impressive things in the sport.",
     ],
+    revision: {
+      "date": "2026-12-07",
+      "note": "Revised, 7 December 2026: a case added below, checked against two published sources. Nothing above has changed.",
+      "cases": [
+        {
+          "q": "Has a qualifier ever won a Grand Slam title?",
+          "paras": [
+            "Emma Raducanu was the first to do it in the Open Era, at the 2021 US Open. Ranked 150th and aged 18, she came through three qualifying rounds and seven main-draw matches without dropping a set, and beat Leylah Fernandez in the final."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Guinness World Records, First qualifier to win a tennis Grand Slam singles title (Open Era)",
+          "url": "https://www.guinnessworldrecords.com/world-records/675997-first-qualifier-to-win-a-tennis-grand-slam-singles-title-open-era"
+        },
+        {
+          "label": "Al Jazeera, Raducanu makes history with US Open victory, 11 September 2021",
+          "url": "https://www.aljazeera.com/news/2021/9/11/uks-raducanu-makes-history-with-us-open-victory"
+        },
+        {
+          "label": "NPR, How Emma Raducanu, 18-year-old US Open winner, made tennis history, 12 September 2021",
+          "url": "https://www.npr.org/2021/09/12/1036447052/how-emma-raducanu-18-year-old-us-open-winner-made-tennis-history"
+        }
+      ]
+    },
     related: ["tennis-seeding", "walkover", "protected-ranking"],
   },
   {
     slug: "golf-handicap",
-    updated: "2026-07-28",
+    updated: "2026-12-07",
     title: "The golf handicap",
     question: "How does a golf handicap work?",
     answer:
@@ -1057,6 +1172,32 @@ export const glossaryEntries = [
       "The course adjustment is what makes handicaps portable. Two courses of the same par can be very different to play, so each is rated for difficulty, and a player's handicap index is converted into a course handicap for the specific course and tees they are using that day.",
       "The system was unified in 2020, bringing six regional systems used around the world into one, so a handicap earned in one country now travels to another. Professionals do not use handicaps at all: tournament golf is played off scratch, with everyone measured against par.",
     ],
+    revision: {
+      "date": "2026-12-07",
+      "note": "Revised, 7 December 2026: a case added below, checked against two published sources. Nothing above has changed.",
+      "cases": [
+        {
+          "q": "What is the highest handicap a golfer can have?",
+          "paras": [
+            "54.0. The World Handicap System uses one maximum Handicap Index for every golfer, men and women alike. The R&A said the limit was set that high to get more golfers recording their scores and tracking their game."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "The R&A, World Handicap System comes into effect in GB&I, 2 November 2020",
+          "url": "https://www.randa.org/articles/whs-comes-into-effect-in-gb-i"
+        },
+        {
+          "label": "Golf Canada, World Handicap System raises maximum handicap index to 54",
+          "url": "https://www.golfcanada.ca/articles/golfs-world-handicap-system-raises-maximum-handicap-index-54/"
+        },
+        {
+          "label": "USGA, Rules of Handicapping, 5.3 Maximum Handicap Index",
+          "url": "https://www.usga.org/handicapping/roh/Content/rules/5%203%20Maximum%20Handicap%20Index.htm"
+        }
+      ]
+    },
     related: ["cut-line", "fedex-cup", "liv-and-dp-world-tour"],
   },
   {

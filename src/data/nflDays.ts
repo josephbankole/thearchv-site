@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const nflDays: DayEntry[] = [
   {
+    date: "2026-12-08",
+    slug: "seahawks-beat-cowboys-36-10-monday-night-football",
+    day: "Tuesday",
+    headline: "Seahawks run for 208 yards in 36-10 rout of Cowboys on Monday Night Football",
+    dek: "Zach Charbonnet ran for 111 yards and two touchdowns as the Seattle Seahawks beat the Dallas Cowboys 36-10 at Lumen Field to move to 7-5.",
+    body: "The Seattle Seahawks beat the Dallas Cowboys 36-10 on Monday Night Football at Lumen Field on 7 December 2026, running for 208 yards on 41 carries and taking the ball from Dak Prescott three times. Zach Charbonnet carried 23 times for 111 yards and two touchdowns, his first 100-yard game since the torn ACL he suffered in January, the Associated Press reported.\n\nDallas scored on its first possession, when Prescott found CeeDee Lamb for a 67-yard touchdown. Lamb finished with five catches for 99 yards and did little after that opening drive.\n\nSeattle answered straight away. Rashid Shaheed returned the kickoff 68 yards to the Dallas 30, and Charbonnet scored from two yards out to tie it at 7. The Seahawks scored on all five of their first-half possessions and led 30-10 at half-time. Tight end AJ Barner scored twice from a yard out on tush-push plays, and Seattle ran for four touchdowns in a game for the first time since 9 November 2014, according to the AP.\n\nTrailing by 20 in the second half, Dallas went 83 yards in 19 plays and used 11 minutes 16 seconds of clock before Devon Witherspoon intercepted Prescott near the goal line early in the fourth quarter. On the next Dallas possession, cornerback Josh Jobe blitzed and hit Prescott as he threw, and the ball went straight to Uchenna Nwosu. That was Prescott's last pass; Sam Howell played the final drive. The third turnover came in the second quarter, when Dante Fowler Jr. knocked the ball from Prescott's hand and Byron Murphy recovered it.\n\nSam Darnold went 10 of 14 for 137 yards, his first game of the season without a turnover. A week after the San Francisco 49ers sacked him nine times, he was sacked once, with All-Pro guard Quenton Nelson back after missing three games following a knee procedure. Emanuel Wilson, given a bigger role with Jadarian Price injured, added 87 yards on 14 carries, Seahawks.com reported. Jaxon Smith-Njigba, the league's leading receiver, had season lows of two catches and 32 yards.\n\nSeattle is 7-5 and keeps pace in the race for an NFC playoff place. Dallas is 5-8 after a third loss in four games. Cowboys owner Jerry Jones said after the game that he would not fire head coach Brian Schottenheimer, now 12-18-1 in Dallas, during the season. \"Not any reason. Just because I won't. Just won't. Period,\" Jones said, according to the AP.\n\nThe Seahawks host the New York Giants on Sunday, 13 December. The Cowboys have a bye, then visit the Los Angeles Rams on 20 December.\n\nSources: Associated Press via ESPN, Seahawks.com",
+    status: "verified",
+    publishedAt: "2026-12-08T07:52:55-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-08-seahawks-beat-cowboys-36-10.webp","square":"/photos/sq/nfl-2026-12-08-seahawks-beat-cowboys-36-10.webp","alt":"Seattle Seahawks running back Zach Charbonnet at the Super Bowl LX victory parade in Seattle, February 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Zach_Charbonnet_Super_Bowl_Parade.jpeg","attribution":"SounderBruce"}},
+    seoTitle: "Seahawks 36, Cowboys 10: Charbonnet runs for 111 yards",
+    sources: [{"outlet":"Associated Press via ESPN","url":"https://www.espn.com/nfl/recap?gameId=401873108","published":"2026-12-08"},{"outlet":"Seahawks.com","url":"https://www.seahawks.com/news/rapid-reactions-ground-game-powers-seahawks-past-cowboys-in-36-10-win","published":"2026-12-08"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-07",
     slug: "carnell-tate-187-yards-titans-beat-commanders-27-20",
     day: "Monday",

@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const tennisDays: DayEntry[] = [
   {
+    date: "2026-12-09",
+    slug: "australian-open-2027-entry-list",
+    day: "Wednesday",
+    headline: "Australian Open 2027 entry list: Zverev and Rybakina lead, Sinner out",
+    dek: "Tennis Australia's lists have 99 of the top 100 men and 97 of the top 100 women, with Jannik Sinner missing after knee surgery.",
+    body: "Tennis Australia published the singles entry lists for the 2027 Australian Open on Wednesday, 9 December 2026, and 99 of the world's top 100 men and 97 of the top 100 women are on them. The main draw runs from 17 to 31 January at Melbourne Park.\n\nThe gap at the top of the men's list belongs to Jannik Sinner. The world No. 2 is sidelined after knee surgery, so Alexander Zverev, the world No. 1, and Carlos Alcaraz, the defending champion, are expected to be the top two seeds, according to Tennis Australia.\n\nNovak Djokovic is entered too. The ten-time champion will play his 22nd Australian Open main draw in January, an Open-era record for a man.\n\nElena Rybakina, the world No. 1 and defending champion, heads the women's list. Mirra Andreeva, the new world No. 2, can take the top ranking off her in Melbourne, and Aryna Sabalenka, ranked third, has played in the past four finals there.\n\nFive Canadians are in the singles fields on the lists dated 7 December. Felix Auger-Aliassime, ranked 17th, and Denis Shapovalov, ranked 51st, are in the men's draw. Leylah Fernandez (18th), Victoria Mboko (21st) and Bianca Andreescu (77th) are in the women's.\n\nDirect entry stopped just past the top 100. Marin Cilic, ranked 101st, is the last man in, and Anastasia Zakharova, ranked 102nd, is the last woman.\n\nSix main-draw wildcards are already settled. Dane Sweeny and Emerson Jones earned theirs on the Australian Pro Tour, Nishesh Basavareddy and Reese Brantmeier through the USTA Australian Wild Card Challenge, and Sho Shimabukuro and Han Shi through the AO Asia-Pacific wildcard play-off.\n\nTennis Australia will name five more wildcards in each singles draw closer to the tournament. The last 16 places in each 128-player field go to qualifiers, decided during AO Opening Week from 10 to 16 January.\n\nSources: ESPN, Tennis Australia (ausopen.com)",
+    status: "verified",
+    publishedAt: "2026-12-09T08:30:49-05:00",
+    index: "index",
+    photo: {"src":"/photos/tennis-2026-12-09-australian-open-2027-entry-list.webp","square":"/photos/sq/tennis-2026-12-09-australian-open-2027-entry-list.webp","alt":"Alexander Zverev before his match at the 2026 Miami Open","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Alexander_Zverev_in_Miami.jpg","attribution":"Rick Munroe"}},
+    seoTitle: "Australian Open 2027 entry list: Zverev, Rybakina lead",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/tennis/story/_/id/50726685/australian-open-releases-entry-list-men-women-singles","published":"2026-12-09"},{"outlet":"Australian Open","url":"https://ausopen.com/articles/news/australian-open-2027-entry-lists-revealed","published":"2026-12-09"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-05",
     slug: "italy-beat-spain-2-1-to-win-the-2026-davis-cup",
     day: "Saturday",

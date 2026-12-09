@@ -392,12 +392,14 @@ export const nflDays: DayEntry[] = [
   {
     date: "2026-09-01",
     day: "Waivers cleared",
-    headline: "When does the 2026 NFL season start, and why is the opener on a Wednesday?",
+    headline: "NFL opens 2026 season on a Wednesday to make room for Melbourne game",
     dek: "Wednesday 9 September, New England Patriots at Seattle Seahawks, and the unusual night exists to make room for a game in Melbourne.",
-    body: "The 2026 NFL regular season opens on Wednesday 9 September, New England Patriots at Seattle Seahawks at Lumen Field, 8:20pm ET, per NFL.com's official Week 1 schedule. It is a rematch of Super Bowl LX. ESPN's schedule-release report of 14 May 2026 explains the slot: \"The rare Wednesday night opener is to accommodate the first regular-season game in Melbourne, Australia.\" That game is San Francisco 49ers against Los Angeles Rams on Thursday 10 September, one of a record nine international fixtures in 2026. The rosters that will play it were settled this week. The cutdown to 53 players fell at 6pm ET on Sunday 30 August and the waiver period closed at 1pm ET on Monday 31 August, with 29 players claimed by 14 clubs, per CBS Sports. The Miami Dolphins took seven, more than anyone. Quarterback Will Levis, waived by the Tennessee Titans per NFL.com's own cuts tracker, went unclaimed and is now an unrestricted free agent.",
+    body: "The 2026 NFL regular season opens on Wednesday 9 September, New England Patriots at Seattle Seahawks at Lumen Field, 8:20pm ET, per NFL.com's official Week 1 schedule. It is a rematch of Super Bowl LX. ESPN's schedule-release report of 14 May 2026 explains the slot: \"The rare Wednesday night opener is to accommodate the first regular-season game in Melbourne, Australia.\" That game is San Francisco 49ers against Los Angeles Rams on Thursday 10 September, one of a record nine international fixtures in 2026. The rosters that will play it were settled this week. The cutdown to 53 players fell at 6pm ET on Sunday 30 August and the waiver period closed at 1pm ET on Monday 31 August, with 29 players claimed by 14 clubs, per CBS Sports. The Miami Dolphins took seven, more than anyone. Quarterback Will Levis, waived by the Tennessee Titans per NFL.com's own cuts tracker, went unclaimed and is now an unrestricted free agent.\n\nRevised, 9 December 2026: Rewrote the headline in news style and added a search title; the story is unchanged.",
     status: "verified",
     publishedAt: "2026-09-01T06:22:24-04:00",
+    updatedAt: "2026-12-09T11:13:46-05:00",
     photo: {"src":"/photos/nfl-2026-09-01-wednesday-opener.webp","square":"/photos/sq/nfl-2026-09-01-wednesday-opener.webp","alt":"Lumen Field, home of the Seattle Seahawks, before a game in 2023","width":960,"height":1200,"licence":{"name":"Public domain","url":"https://creativecommons.org/publicdomain/mark/1.0/","source":"https://commons.wikimedia.org/wiki/File:1st_Special_Forces_Group_(Airborne)_(8096543).jpg","attribution":"U.S. ARMY photo by SPC Christopher Cameron"}},
+    seoTitle: "2026 NFL season start: Wednesday 9 September, and why",
   },
   {
     date: "2026-08-31",

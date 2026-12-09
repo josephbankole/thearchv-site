@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-09",
+    slug: "pro-football-hall-of-fame-class-of-2027-25-players-advance",
+    day: "Wednesday",
+    headline: "Ben Roethlisberger and Rob Gronkowski among 25 players left in Hall of Fame vote",
+    dek: "Roethlisberger, Gronkowski, Peterson, Brown and Sherman, all in their first year of eligibility, made the cut to 25 for the Hall's Class of 2027.",
+    body: "Ben Roethlisberger, Adrian Peterson, Rob Gronkowski, Antonio Brown and Richard Sherman are all still in the running for the Pro Football Hall of Fame's Class of 2027, in their first year of eligibility. They are among 25 former players who advanced on Tuesday, 8 December 2026, the Hall announced, 16 of them from offence and nine from defence.\n\nThe Hall said there was no tie for the 25th place. Its selectors now cut the list to 13, with those results due in about three weeks.\n\nUnder revised bylaws announced earlier this year, the Hall no longer splits players into Modern-Era and Senior candidates. Players from every era are voted on together.\n\nThe 25, by position, as the Hall listed them:\n\nQuarterbacks: Ken Anderson, Eli Manning, Ben Roethlisberger. Offensive linemen: Willie Anderson, Jahri Evans, Joe Jacoby, Steve Wisniewski, Marshal Yanda. Running backs: Frank Gore, Adrian Peterson. Wide receivers: Antonio Brown, Torry Holt, Steve Smith Sr., Reggie Wayne. Tight ends: Rob Gronkowski, Jason Witten. Defensive linemen: L.C. Greenwood, Kevin Williams. Linebackers: Maxie Baughan, Terrell Suggs. Defensive backs: Lester Hayes, Eddie Meador, Richard Sherman, Earl Thomas III, Darren Woodson.\n\nThirteen of them reached the final round last year and missed out on the Class of 2026, ESPN reported: Ken Anderson, Willie Anderson, Evans, Gore, Greenwood, Holt, Manning, Suggs, Wayne, Williams, Witten, Woodson and Yanda.\n\nThe 13 who survive the next cut join two candidates already chosen in November: former New England Patriots head coach Bill Belichick, picked by the coach subcommittee, and Patriots owner Robert Kraft, picked by the contributor subcommittee. That makes 15 for the selection committee's annual meeting before Super Bowl LXI.\n\nAt that meeting the selectors vote the 15 down to 10, then to seven, then may choose up to six of the seven. A candidate needs 80 per cent approval to be elected, so the class can be as small as three or as large as seven, the Hall said. The accounting firm EY oversees the voting.\n\nThe Class of 2027 will be announced at NFL Honors in Los Angeles on Saturday, 13 February, and enshrined in Canton, Ohio, on 7 August.\n\nSources: Pro Football Hall of Fame, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-09T07:48:22-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-09-pro-football-hall-of-fame-canton.webp","square":"/photos/sq/nfl-2026-12-09-pro-football-hall-of-fame-canton.webp","alt":"The Pro Football Hall of Fame in Canton, Ohio, photographed March 2023","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Pro_Football_Hall_of_Fame.jpg","attribution":"WeaponizingArchitecture"}},
+    seoTitle: "Pro Football Hall of Fame 2027: the 25 players still in",
+    sources: [{"outlet":"Pro Football Hall of Fame","url":"https://www.profootballhof.com/news/25-players-advance-in-voting-process-for-pro-football-hall-of-fame-class-of-2027","published":"2026-12-08"},{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50723014/pro-football-hall-fame-trims-2027-player-nominees-25","published":"2026-12-08"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-09",
     slug: "andrew-van-ginkel-out-for-season-shoulder-surgery-vikings",
     day: "Wednesday",
     headline: "Vikings' Andrew Van Ginkel out for the season after shoulder injury",

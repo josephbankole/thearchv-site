@@ -8,6 +8,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const baseballDays: DayEntry[] = [
   {
+    date: "2026-12-09",
+    slug: "mlb-lockout-talks-resume-december-10",
+    day: "Wednesday",
+    headline: "MLB lockout talks restart Thursday in New York, with a second session set for 17 December",
+    dek: "Major League Baseball and the players' union meet on 10 December, their first session since the 2 December lockout. A second is set for 17 December.",
+    body: "Major League Baseball and the Major League Baseball Players Association go back to the bargaining table on Thursday, 10 December 2026, at the commissioner's office in New York. It will be the first session since the owners locked the players out on 2 December, and a second is booked for Thursday, 17 December, the Associated Press and USA TODAY Sports reported on 8 December.\n\nThe calendar has moved faster than the argument. The owners want any new collective bargaining agreement to include a salary cap and a payroll floor. The players say they have no interest in a cap system, and USA TODAY's Bob Nightengale described the two sides as still at an impasse over it.\n\nDuring the 99-day lockout of 2021-22, the sides did not meet to discuss core economic issues between 1 December and 13 January, and they reached a deal on 10 March 2022. This time the first meeting comes eight days into the stoppage, which the AP counts as the sport's 10th.\n\nIn a lawsuit filed on 25 November, MLB said it intends to file an unfair labour practice charge with the US National Labor Relations Board, arguing the union has refused to bargain in good faith by declining to negotiate over the cap. No charge had been filed when the AP reported the meeting dates.\n\nMLB and the union have also suspended drug testing, which stopped when their joint drug programme expired with the old agreement on 1 December, a person familiar with the process told the AP on 7 December. It is the second suspension in five years; the first ran from 2 December 2021 to 10 March 2022. There were a record 2,331 tests in the 2025-26 offseason, according to the AP.\n\nThe 2027 schedule has the Boston Red Sox and the Seattle Mariners opening the season on 24 March, with the rest of the majors starting the next day, ESPN reported. ESPN's Jorge Castillo pointed to one clause worth watching: if 60 or more regular-season games are lost, MLB's national television deals extend through 2029, which would push back the league's chance to sell a bigger package. Commissioner Rob Manfred has said that clause will not drive the owners' position.\n\nWhat the lockout freezes, from free agency to trades, is set out at https://thearchv.ca/baseball/questions/2026-12-04/mlb-lockout-2026-explained/, and the union's stipend plan for locked-out players is at https://thearchv.ca/baseball/questions/2026-12-05/mlbpa-lockout-stipend-225000/.\n\nThe 17 December session is the last one scheduled before the holidays.\n\nSources: Associated Press (via ESPN and CBC Sports), USA TODAY Sports, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-09T07:12:28-05:00",
+    index: "index",
+    photo: {"src":"/photos/baseball-2026-12-09-mlb-headquarters-1271-avenue-of-the-americas.webp","square":"/photos/sq/baseball-2026-12-09-mlb-headquarters-1271-avenue-of-the-americas.webp","alt":"1271 Avenue of the Americas in Manhattan, home of the Office of the Commissioner of Baseball, photographed May 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:1271_Avenue_of_the_Americas_(55283844979).jpg","attribution":"Ajay Suresh"}},
+    seoTitle: "MLB lockout talks resume 10 December, first since lockout",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/mlb/story/_/id/50726030/mlb-players-union-set-resume-labor-talks-thursday","published":"2026-12-09"},{"outlet":"USA TODAY Sports","url":"https://sports.yahoo.com/mlb/articles/good-news-mlb-lockout-negotiations-194558581.html","published":"2026-12-08"},{"outlet":"CBC Sports","url":"https://www.cbc.ca/sports/baseball/mlb/mlb-mlbpa-negotiations-lockout-9.7453515","published":"2026-12-08"}],
+    tier: "confirmed",
+    expires: "2026-12-17",
+  },
+  {
     date: "2026-12-08",
     slug: "emmanuel-clase-guilty-pitch-rigging-trial-luis-ortiz",
     day: "Tuesday",

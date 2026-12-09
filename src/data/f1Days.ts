@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const f1Days: DayEntry[] = [
   {
+    date: "2026-12-09",
+    slug: "mclaren-right-of-review-norris-abu-dhabi-penalty",
+    day: "Wednesday",
+    headline: "McLaren ask stewards to review the Lando Norris penalty that cost them third",
+    dek: "McLaren lodged a Right of Review petition on 8 December against Lando Norris's Abu Dhabi penalty, which left the team fourth, one point behind Red Bull.",
+    body: "McLaren have asked the stewards of the 2026 Abu Dhabi Grand Prix to review the five-second time penalty given to Lando Norris after the Formula 1 season finale, the team said in a statement on Tuesday 8 December. The penalty moved Norris from fourth to fifth and cost McLaren third place in the constructors' championship, which Red Bull now holds by one point. We reported the penalty and the final table on 7 December: https://thearchv.ca/f1/questions/2026-12-07/norris-penalty-mclaren-fourth-red-bull-third/\n\nThe petition is the formal step behind what Andrea Stella, McLaren's team principal, said after the race on Sunday: that the team disagreed with the decision and would consider a Right of Review within the time limits in the regulations. McLaren's statement, carried by Formula1.com and ESPN, says the petition was lodged under Article 14 of the 2026 FIA International Sporting Code and asks the stewards to look again at Stewards' Document 62. That document gave Norris the penalty for leaving the track and gaining a lasting advantage.\n\nThe whole fight is over one point. The final Formula1.com teams' table reads Mercedes 736, Ferrari 545, Red Bull 485 and McLaren 484. Until the penalty arrived, three hours after the race, McLaren believed they had finished third, ESPN reported. ESPN put the gap between third and fourth at roughly $9 million in prize money, before any bonuses McLaren may have agreed with partners for a top-three finish.\n\nThe incident came on the penultimate lap, in a fight for fourth with George Russell of Mercedes. The stewards accepted that Norris had slowed to let Russell close up, but ruled he should have handed the place back after cutting the corner, ESPN reported.\n\nTo get a review, McLaren first have to show the same group of stewards that there is new evidence that is significant, relevant and was not available when they made the original decision. Only if that test is met do the stewards ask whether the new material would have changed their ruling, ESPN reported. The statement, as both outlets quoted it, does not say what the new evidence is.\n\nThe petition landed at the end of a day of tyre testing at the same circuit, where Norris and Oscar Piastri drove for McLaren and reserve driver Leonardo Fornaroli took part in the young driver test, Formula1.com reported.\n\nNeither report gave a date for the stewards' answer. Until they rule, Red Bull are third and McLaren fourth.\n\nSources: Formula1.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-09T08:11:10-05:00",
+    index: "index",
+    photo: {"src":"/photos/f1-2026-12-05-red-bull-mclaren-third.webp","square":"/photos/sq/f1-2026-12-05-red-bull-mclaren-third.webp","alt":"Lando Norris driving his McLaren in qualifying at the 2026 Chinese Grand Prix","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_McLaren_-_Lando_Norris_-_Qualifying.jpg","attribution":"Liauzh"}},
+    seoTitle: "McLaren seek review of Lando Norris Abu Dhabi penalty",
+    sources: [{"outlet":"Formula1.com","url":"https://www.formula1.com/en/latest/article/mclaren-lodge-petition-against-norris-abu-dhabi-penalty.3aV6ewbzlCR1oqwJTaPZOK","published":"2026-12-08"},{"outlet":"ESPN","url":"https://www.espn.com/f1/story/_/id/50725388/mclaren-lando-norris-f1-abu-dhabi-grand-prix","published":"2026-12-08"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-08",
     slug: "mike-krack-leaves-aston-martin-f1-team",
     day: "Tuesday",

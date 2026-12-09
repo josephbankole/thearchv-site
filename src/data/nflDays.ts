@@ -8,6 +8,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const nflDays: DayEntry[] = [
   {
+    date: "2026-12-09",
+    slug: "andrew-van-ginkel-out-for-season-shoulder-surgery-vikings",
+    day: "Wednesday",
+    headline: "Vikings' Andrew Van Ginkel out for the season after shoulder injury",
+    dek: "The Minnesota Vikings linebacker, who had 10 sacks in 12 games, goes on injured reserve and will have shoulder surgery, Kevin O'Connell said.",
+    body: "Minnesota Vikings outside linebacker Andrew Van Ginkel is out for the rest of the NFL season with a shoulder injury, head coach Kevin O'Connell said on Tuesday, 8 December 2026. He goes on injured reserve and will have surgery, which ESPN reported is set for next week. He was hurt early in the second half of Sunday's game against the Carolina Panthers.\n\nVan Ginkel spent the hours after the game looking for a way to keep playing, according to both ESPN and Vikings.com. The team took several medical opinions before deciding against it. O'Connell said the best thing for the player's long-term health and his career \"is to get this thing fixed.\"\n\n\"He's obviously been one of our best players, so impactful to our team,\" O'Connell said, per Vikings.com.\n\nIn 12 games Van Ginkel had 10 sacks, 10 tackles for loss, three forced fumbles and two fumble recoveries, and he intercepted Baker Mayfield in Week 3 at Tampa Bay, Vikings.com reported. No other player in the NFL this season has 10 sacks and an interception. His career high is 11.5 sacks, set in 2024, a season ESPN noted ended with a Pro Bowl selection.\n\nSacks undersell him. In defensive coordinator Brian Flores' scheme, Van Ginkel rushes the passer, drops into coverage and has lined up at slot cornerback, which is why O'Connell does not expect one player to fill the role. \"What makes Gink so unique is he can really within the same grouping kind of morph and play two or three different positions,\" the coach said, per ESPN.\n\nRookie linebacker Jake Golday took over against Carolina and played 15 defensive snaps, Vikings.com reported; until then he had worked mostly on special teams. Kyle Van Noy, a veteran who has played for Flores before and can line up inside or outside, is the other obvious answer. O'Connell also discussed what Dallas Turner brings to the group.\n\nVan Ginkel signed a one-year extension in 2025 and his contract runs out when this season ends, ESPN reported.\n\nThe Vikings play on a short week, at the New England Patriots on Thursday Night Football at Gillette Stadium on 10 December, kick-off 8:15pm Eastern.\n\nSources: ESPN, Vikings.com",
+    status: "verified",
+    publishedAt: "2026-12-09T07:48:17-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-09-kevin-oconnell-vikings.webp","square":"/photos/sq/nfl-2026-12-09-kevin-oconnell-vikings.webp","alt":"Minnesota Vikings head coach Kevin O'Connell at training camp, photographed July 2024","width":960,"height":1200,"licence":{"name":"Public domain","source":"https://commons.wikimedia.org/wiki/File:Kevin_O%27Connell_2024_(cropped).jpg","url":"https://creativecommons.org/publicdomain/mark/1.0/"}},
+    seoTitle: "Andrew Van Ginkel out for season, needs shoulder surgery",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50722679/vikings-andrew-van-ginkel-shoulder-year-sources-say","published":"2026-12-08"},{"outlet":"Vikings.com","url":"https://www.vikings.com/news/andrew-van-ginkel-outside-linebacker-injured-reserve-2026-nfl-season","published":"2026-12-08"}],
+    tier: "confirmed",
+    expires: "2026-12-18",
+  },
+  {
     date: "2026-12-08",
     slug: "chargers-fire-mike-mcdaniel-shane-day-interim-oc",
     day: "Tuesday",

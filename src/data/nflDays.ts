@@ -411,6 +411,7 @@ export const nflDays: DayEntry[] = [
     publishedAt: "2026-08-31T06:27:26-04:00",
     updatedAt: "2026-12-07T11:13:32-05:00",
     evergreen: "nfl-roster-cutdown",
+    photo: {"src":"/photos/nfl-2026-08-31-vikings-four-quarterbacks.webp","square":"/photos/sq/nfl-2026-08-31-vikings-four-quarterbacks.webp","alt":"U.S. Bank Stadium, home of the Minnesota Vikings, from the stands in 2016","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:US_Bank_Stadium_interior_-_Minnesota_Vikings_orientation.jpg","attribution":"Darb02"}},
   },
   {
     date: "2026-08-30",
@@ -506,6 +507,7 @@ export const nflDays: DayEntry[] = [
     body: "Vita Vea has asked the Tampa Bay Buccaneers to trade him, and the reason is the contract rather than the football. ESPN and NFL Network both report the two-time Pro Bowl defensive tackle made the request after extension talks failed to get anywhere. Vea is entering the final year of a four-year deal worth 71 million dollars, and none of what he is owed this season is guaranteed. Reported figures for that final-year salary differ between outlets, so the exact number is not settled and is not printed here. What is agreed is the shape of it: a 31-year-old who still draws double teams, on an expiring deal, below what the market now pays his position. He registered 34 tackles including seven for loss, 4.5 sacks, 13 quarterback hits, two passes defensed and a fumble recovery across 17 games last season. Reporting has him preferring a move to a California team or the Las Vegas Raiders. He is expected to report to training camp, though how much he takes part in is not clear. The timing is what makes this awkward for Tampa Bay. Camps opened across the league last week, Back Together Weekend ran on 1 and 2 August, and the Hall of Fame Game between the Arizona Cardinals and the Carolina Panthers kicks the pre-season off on Thursday 6 August. A trade request lands differently once the pads are on.",
     status: "verified",
     publishedAt: "2026-08-03T06:28:51-04:00",
+    photo: {"src":"/photos/nfl-2026-08-03-vita-vea-trade-request.webp","square":"/photos/sq/nfl-2026-08-03-vita-vea-trade-request.webp","alt":"Tampa Bay Buccaneers and Buffalo Bills players lined up at Highmark Stadium in 2025","width":960,"height":1200,"licence":{"name":"CC0 1.0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:Bills-vs-Bucs-huddle-2025.jpg","attribution":"WuTang94"}},
   },
   {
     date: "2026-08-02",

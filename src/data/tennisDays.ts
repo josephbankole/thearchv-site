@@ -167,6 +167,7 @@ export const tennisDays: DayEntry[] = [
     publishedAt: "2026-09-11T06:31:22-04:00",
     updatedAt: "2026-12-08T11:12:31-05:00",
     seoTitle: "US Open men's final: Sunday 13 September, 2pm ET, on ABC",
+    photo: {"src":"/photos/tennis-2026-09-11-arthur-ashe-stadium.webp","square":"/photos/sq/tennis-2026-09-11-arthur-ashe-stadium.webp","alt":"Arthur Ashe Stadium at the US Open in New York, home of the men's singles final","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","source":"https://commons.wikimedia.org/wiki/File:Arthur_Ashe_Stadium_View.JPG","url":"https://creativecommons.org/licenses/by-sa/4.0","attribution":"Alexisrael"}},
   },
   {
     date: "2026-09-10",
@@ -290,6 +291,7 @@ export const tennisDays: DayEntry[] = [
     body: "Jannik Sinner has withdrawn from the 2026 US Open with a right knee injury, announced on 21 August. It is the first Grand Slam tournament he has missed since 2019.\n\nHis statement, carried by ESPN and the ATP Tour: \"Even though I have been working hard with my team and my medical staff, we have now had to make the difficult decision that I will not be able to compete at the US Open this year.\"\n\nSinner has not played a competitive match since beating Alexander Zverev at Wimbledon in July to defend that title. The knee kept him out of the Masters 1000 events in Canada and Cincinnati, the two hard-court tournaments that lead into New York. He returned to practice in Monte Carlo this week and concluded he needed longer. His team's plan is to stay in Europe and aim at the Asian swing, Beijing and Shanghai.\n\nHe is still ranked world number one, more than 5,000 points clear of the next player, and he won this tournament in 2024.\n\nThe main draw at the USTA Billie Jean King National Tennis Center starts on 30 August and the tournament finishes on 13 September. The seeding cut-off is the ATP ranking published on Monday 24 August, which is the last update before the draw, so the 32 seeds are settled from a list Sinner is not in.\n\nThe knee that kept him out of Canada and Cincinnati has now cost him a major he has already won, and every seed below him moves up one place.\n\nSources: ESPN, 21 August 2026 (withdrawal, right knee, the quoted statement, world number one by more than 5,000 points, last match the Wimbledon final against Zverev, Canada and Cincinnati missed, Monte Carlo practice, main draw starting 30 August); ATP Tour official, 21 August 2026 (withdrawal announcement and statement); the US Open official site, 21 August 2026 (withdrawal, right knee injury); Tennis Majors and the tournament's published calendar (main draw 30 August to 13 September, USTA Billie Jean King National Tennis Center); Tennis365, 21 August 2026 (seeding cut-off from the ATP ranking of Monday 24 August, 32 seeds in a 128-player draw).",
     status: "verified",
     publishedAt: "2026-08-22T06:27:38-04:00",
+    photo: {"src":"/photos/tennis-2026-08-22-jannik-sinner.webp","square":"/photos/sq/tennis-2026-08-22-jannik-sinner.webp","alt":"Jannik Sinner at the 2025 US Open","width":960,"height":1200,"licence":{"name":"Public domain","source":"https://commons.wikimedia.org/wiki/File:Jannik_Sinner_2025_US_Open.jpg","url":"https://creativecommons.org/publicdomain/mark/1.0/"}},
   },
   {
     date: "2026-08-19",
@@ -317,6 +319,7 @@ export const tennisDays: DayEntry[] = [
     body: "The 2026 Cincinnati Open starts on Thursday without either of the two best players in the world.\n\nJannik Sinner, the world number one, withdrew ahead of the tournament with a right knee injury. The ATP Tour and ESPN both carried the withdrawal: the knee has been troubling him since Wimbledon, he has not played a match since, and despite working with his medical team he is not ready to compete. NBC Sports reported the same decision.\n\nCarlos Alcaraz, the world number two and the defending champion in Cincinnati, did not need a new announcement. The wrist injury that has kept him out since April rules him out here too, per Olympics.com and Forbes.\n\nThe tournament runs from 13 to 23 August on hard courts, and the men's title will not be defended, because the champion is not in the draw.\n\nWhat the withdrawals cost is the preparation. Cincinnati is the main hard-court warm-up for the year's final major, and Sinner will now arrive in New York without having played either Masters 1000 of the North American swing. Yahoo Sports reported that the withdrawal puts his US Open participation itself into question, though nothing that firm has come from his own camp. The US Open starts on 30 August.\n\nSources: ATP Tour and ESPN on the Sinner withdrawal; NBC Sports; Olympics.com and Forbes on the Alcaraz absence and his title defence; Yahoo Sports on the US Open question; Cincinnati Open official and the WTA tournament page on dates and surface.",
     status: "verified",
     publishedAt: "2026-08-12T06:19:19-04:00",
+    photo: {"src":"/photos/tennis-2026-08-12-jannik-sinner.webp","square":"/photos/sq/tennis-2026-08-12-jannik-sinner.webp","alt":"Jannik Sinner at the 2025 US Open","width":960,"height":1200,"licence":{"name":"Public domain","source":"https://commons.wikimedia.org/wiki/File:Jannik_Sinner_2025_US_Open.jpg","url":"https://creativecommons.org/publicdomain/mark/1.0/"}},
   },
   {
     date: "2026-08-09",
@@ -337,6 +340,7 @@ export const tennisDays: DayEntry[] = [
     publishedAt: "2026-08-08T06:22:37-04:00",
     updatedAt: "2026-12-09T11:13:24-05:00",
     seoTitle: "2026 Cincinnati Open dates: 8 to 23 August",
+    photo: {"src":"/photos/tennis-2026-08-08-lindner-family-tennis-center.webp","square":"/photos/sq/tennis-2026-08-08-lindner-family-tennis-center.webp","alt":"Center court at the Lindner Family Tennis Center in Mason, Ohio, during the Cincinnati Open, photographed 2025","width":960,"height":1200,"licence":{"name":"CC0","source":"https://commons.wikimedia.org/wiki/File:Lindner_Family_Tennis_Center_2025.jpg","url":"https://creativecommons.org/publicdomain/zero/1.0"}},
   },
   {
     date: "2026-08-04",

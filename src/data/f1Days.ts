@@ -188,6 +188,7 @@ export const f1Days: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-09-20T05:25:13-04:00",
     seoTitle: "Bahrain Grand Prix moved to Sepang, Malaysia, on 4 October",
+    photo: {"src":"/photos/f1-2026-09-20-sepang-circuit-aerial.webp","square":"/photos/sq/f1-2026-09-20-sepang-circuit-aerial.webp","alt":"Aerial view of the Sepang International Circuit in Malaysia","width":960,"height":1200,"licence":{"name":"CC BY 3.0","source":"https://commons.wikimedia.org/wiki/File:Bird-eye_view_of_Sepang_F1_Circuit_-_panoramio.jpg","url":"https://creativecommons.org/licenses/by/3.0","attribution":"CK Tan"}},
   },
   {
     date: "2026-09-19",
@@ -326,6 +327,7 @@ export const f1Days: DayEntry[] = [
     body: "Mercedes lead the 2026 Formula 1 constructors' championship on 425 points going into the Italian Grand Prix at Monza. Ferrari are second on 338, which is a gap of 87. McLaren are third on 263 and Red Bull Racing fourth on 186.\n\nBelow the four, the order reads Racing Bulls 66, Alpine 63, Haas 21, Audi 16, Williams 11, Aston Martin 3 and Cadillac 0.\n\nThe shape of it is a two-team title fight and then a drop. The distance from Mercedes to Ferrari is 87 points. The distance from Ferrari to McLaren is 75. The distance from Red Bull Racing in fourth to Racing Bulls in fifth is 120, which is more than the gap across the whole top three.\n\nThe Italian Grand Prix runs from Friday 4 to Sunday 6 September, with the race at 15:00 local time over 53 laps of the 5.793 kilometre circuit, as recorded in this desk's 28 August entry from the official session timetable.\n\nSources: Formula1.com official 2026 constructors' standings, read live on 31 August 2026 (every team and every points total above). Official-body single-source rule D-2026-08-28b applies and the source is named on the claim. Formula1.com official session timetable for the Italian Grand Prix (the 4 to 6 September dates, the 15:00 local start, 53 laps and the circuit length), as recorded in this desk's 28 August entry.",
     status: "verified",
     publishedAt: "2026-08-31T06:27:27-04:00",
+    photo: {"src":"/photos/f1-2026-08-31-monza-start-line.webp","square":"/photos/sq/f1-2026-08-31-monza-start-line.webp","alt":"The start-finish line and main grandstand at Monza, photographed 2023","width":960,"height":1200,"licence":{"name":"CC BY 2.0","source":"https://commons.wikimedia.org/wiki/File:Monza_start_line.jpg","url":"https://creativecommons.org/licenses/by/2.0","attribution":"Gian Luca Sgaggero"}},
   },
   {
     date: "2026-08-30",
@@ -384,6 +386,7 @@ export const f1Days: DayEntry[] = [
     publishedAt: "2026-08-21T06:43:20-04:00",
     updatedAt: "2026-12-08T11:12:37-05:00",
     seoTitle: "2026 is the last Dutch Grand Prix: the promoter won't renew",
+    photo: {"src":"/photos/f1-2026-08-21-zandvoort-aerial.webp","square":"/photos/sq/f1-2026-08-21-zandvoort-aerial.webp","alt":"Aerial view of Circuit Zandvoort in the Netherlands, photographed 2018","width":960,"height":1200,"licence":{"name":"CC BY 2.0","source":"https://commons.wikimedia.org/wiki/File:Luftbild_der_Circuit_Park_Zandvoort_Rennstrecke_Formel_1_(46940306055).jpg","url":"https://creativecommons.org/licenses/by/2.0","attribution":"dronepicr"}},
   },
   {
     date: "2026-08-11",

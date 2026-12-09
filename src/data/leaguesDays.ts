@@ -7,6 +7,20 @@ import type { DayEntry } from './worldCupDays';
 
 export const leaguesDays: DayEntry[] = [
   {
+    date: "2026-12-09",
+    day: "Wednesday",
+    headline: "Manchester United draw 1-1 with RB Leipzig after facing 28 shots at Old Trafford",
+    dek: "Mason Mount scored, Ridle Baku equalised, and Leipzig's 28 shots were the most an Old Trafford visitor has had in the Champions League since 2003-04.",
+    body: "Manchester United drew 1-1 with RB Leipzig in the Champions League league phase at Old Trafford on Tuesday 8 December. Mason Mount scored after 33 minutes, his first Champions League goal since April 2022, from a Joshua Zirkzee pass. Ridle Baku equalised after 63 minutes.\n\nLeipzig had 28 shots, the most Manchester United have faced at home in the Champions League since those records began in 2003-04, and 46 touches in the United box. Antonio Nusa and Brajan Gruda both hit the woodwork, and Senne Lammens made saves from both.\n\nMauricio Pochettino called it a good performance. \"If we see the whole circumstance from the game, I think we were so good. We create chances. We concede chances,\" he said. \"With all the circumstances we need to be happy.\"\n\nBaku's goal extended United's run without a clean sheet to 17 games, their longest in 62 years. Matthijs de Ligt and Ayden Heaven started together at centre-back for the first time since March 2025, with Leny Yoro, who Sky Sports News reported faces at least six weeks out, and Lisandro Martínez injured.\n\nThe draw leaves United 17th in the league phase on eight points, level with Bayern Munich, who visit Old Trafford on 20 January. Next is Crystal Palace away in the Premier League on Sunday 13 December. Palace are bottom, three points behind United.\n\nSources: Sky Sports",
+    status: "verified",
+    publishedAt: "2026-12-09T06:27:21-05:00",
+    index: "noindex",
+    photo: {"src":"/photos/leagues-2026-12-04-manchester-united-v-coventry.webp","square":"/photos/sq/leagues-2026-12-04-manchester-united-v-coventry.webp","alt":"Mauricio Pochettino, photographed 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_USMNT_v_Belgium_Mar_28_2026-3.jpg","attribution":"Bryan Berlin"}},
+    seoTitle: "Manchester United 1-1 RB Leipzig: 28 shots, Champions League",
+    sources: [{"outlet":"Sky Sports","url":"https://www.skysports.com/football/news/13621591/man-utd-1-1-rb-leipzig-alarming-defensive-stats-highlight-mauricio-pochettinos-need-for-signings-in-january-transfer-window","published":"2026-12-08"}],
+    tier: "reported",
+  },
+  {
     date: "2026-12-07",
     day: "Monday",
     headline: "Pochettino blames Premier League's rushed warm-up for Leny Yoro injury",

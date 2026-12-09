@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const basketballDays: DayEntry[] = [
   {
+    date: "2026-12-09",
+    slug: "nba-cup-final-2026-celtics-vs-spurs",
+    day: "Wednesday",
+    headline: "Celtics beat Hawks 111-97, Spurs beat Grizzlies 109-91 to set up NBA Cup final",
+    dek: "Jayson Tatum scored 33 and Victor Wembanyama 35 as Boston and San Antonio won on Tuesday to reach Friday's NBA Cup final at Hinkle Fieldhouse.",
+    body: "The Boston Celtics and the San Antonio Spurs will meet in the 2026 NBA Cup final on Friday, 11 December, at Hinkle Fieldhouse in Indianapolis, after both won their semifinals on the road on Tuesday, 8 December. Boston beat the Atlanta Hawks 111-97 at State Farm Arena. San Antonio beat the Memphis Grizzlies 109-91 at FedExForum. Our 6 December preview set out both semifinals.\n\nJayson Tatum scored 33 points with 10 rebounds in Atlanta, on 10 of 17 shooting, and made 7 of his 11 threes, his most in a game this season. The shot people will replay came at half-time: a bank shot from around halfway at the buzzer, with three Hawks around him. \"Usually it's Payton hitting those shots, so it was cool to hit one,\" Tatum said afterwards, ESPN reported, meaning teammate Payton Pritchard.\n\nAtlanta scored 38 in the third quarter to make a game of it, then managed 14 in the fourth. Boston coach Joe Mazzulla credited Tatum's handling of that third quarter, telling ESPN it was \"his poise and leadership that kept us in it.\" The Hawks had beaten Boston on 27 November, ESPN noted, so this was a rematch inside a fortnight.\n\nIn Memphis, Victor Wembanyama had 35 points, 14 rebounds and three blocks, and 20 of those points came in the first quarter, more than the Grizzlies scored in it. The Spurs never trailed. Memphis played without Ty Jerome, its leading scorer, who has a right hamstring strain, according to ESPN.\n\nThe win cost San Antonio two players for the night. Dylan Harper rolled his right ankle in the first quarter and did not return, and Keldon Johnson left in the fourth with a right hamstring injury. ESPN reported that X-rays on Harper's ankle at the arena were negative and that both players will have further tests in San Antonio on Wednesday before the team travels to Indianapolis on Thursday.\n\nThis is the Spurs' second straight Cup final; they lost last year's to the New York Knicks. Celtics president Brad Stevens goes back to the gym where he coached Butler University from 2007 to 2013, as NBA.com noted.\n\nThe Spurs go in at 20-5, the best record in the league, and the Celtics at 16-8. Unlike every other Cup game, the final does not count toward the regular-season standings, according to the NBA. Tip-off is 8 p.m. ET on Friday, on Prime Video.\n\nSources: ESPN, NBA.com",
+    status: "verified",
+    publishedAt: "2026-12-09T07:40:41-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-09-nba-cup-final-celtics-spurs.webp","square":"/photos/sq/basketball-2026-12-09-nba-cup-final-celtics-spurs.webp","alt":"Victor Wembanyama of the San Antonio Spurs dribbling at the 2025 NBA Cup in Las Vegas, photographed December 2025","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg","attribution":"Daiei Onoguchi"}},
+    seoTitle: "NBA Cup final 2026: Celtics vs Spurs, Friday 11 December",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50729150/victor-wembanyama-spurs-steamroll-grizzlies-reach-nba-cup-final","published":"2026-12-09"},{"outlet":"NBA.com","url":"https://www.nba.com/news/emirates-nba-cup-live-updates-semifinals-december-8","published":"2026-12-09"}],
+    tier: "confirmed",
+    expires: "2026-12-12",
+  },
+  {
     date: "2026-12-08",
     slug: "scottie-barnes-54-points-ties-raptors-record",
     day: "Tuesday",

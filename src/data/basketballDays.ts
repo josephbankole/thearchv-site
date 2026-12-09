@@ -10,6 +10,22 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-09",
+    slug: "nba-las-vegas-expansion-laurie-group-favourite",
+    day: "Wednesday",
+    headline: "Nancy Walton Laurie group favourite for NBA Las Vegas team at $10.5 billion",
+    dek: "The Laurie group leads the race for the NBA's Las Vegas expansion team at $10.5 billion, ESPN and the Review-Journal report. The board meets 16 December.",
+    body: "A group led by Nancy Walton Laurie and her husband, Bill Laurie, is the favourite to win the NBA's planned Las Vegas expansion team, with a bid of $10.5 billion for the franchise plus about $2 billion for a new arena, according to ESPN and the Las Vegas Review-Journal. The NBA has not named a winner.\n\nESPN's Shams Charania, citing sources, reported on Tuesday, 8 December 2026, that the Lauries had emerged as the leaders, and that one of the league's expansion committees was meeting this week to make a recommendation to the league's board of governors. The Review-Journal's Mick Akers had reported the same $10.5 billion and $2 billion figures on 5 December.\n\nThe Lauries became the favourites through a late merger. The Las Vegas Jacks, a group led by former Phoenix Suns owner Jerry Colangelo, left a joint bid with Vegas Golden Knights owner Bill Foley and joined the Laurie group, the Review-Journal reported. ESPN reported that the Foley-Jacks group had splintered and that some Jacks members were moving to the Laurie bid.\n\nNancy Walton Laurie is the daughter of Walmart co-founder James \"Bud\" Walton. Bill Laurie is a former owner of the NHL's St. Louis Blues, and the couple have a home in Henderson, Nevada, according to ESPN.\n\nOne other finalist is still in the process, both outlets reported: a group led by the Canadian businessman Steve Apostolopoulos and former Milwaukee Bucks co-owner Marc Lasry, which ESPN said also includes the broadcaster and two-time NBA champion Kenny Smith.\n\nThe arena is the part that sets the calendar. NBA Commissioner Adam Silver and other league officials toured possible sites in Las Vegas on Monday, 7 December, ESPN and the Review-Journal reported. The two leading sites are both on the north end of the Strip, the Review-Journal reported: land at Resorts World and a parcel across Las Vegas Boulevard owned by the Fontainebleau and developer Brett Torino. Because a new building has to go up, both expansion teams would now join for the 2029-30 season rather than 2028-29, ESPN reported.\n\nIn Seattle, a group led by Samantha Holloway, owner of the NHL's Seattle Kraken, is the front-runner, both outlets reported. ESPN said her group includes Melinda French Gates and Amazon chief executive Andy Jassy, and that a Seattle team would play at Climate Pledge Arena, home of the Kraken and the WNBA's Seattle Storm.\n\nThe NBA board of governors meets virtually on Wednesday, 16 December, for a presentation on the Las Vegas and Seattle proposals, ESPN reported, and the Review-Journal expects expansion to be on that agenda.\n\nSources: ESPN, Las Vegas Review-Journal",
+    status: "verified",
+    publishedAt: "2026-12-09T07:40:44-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-09-las-vegas-expansion-laurie.webp","square":"/photos/sq/basketball-2026-12-09-las-vegas-expansion-laurie.webp","alt":"Resorts World on the Las Vegas Strip, one of the reported sites for an NBA arena, photographed October 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Resorts_World_Las_Vegas_2025d.jpg","attribution":"Antony-22"}},
+    seoTitle: "NBA Las Vegas expansion: Laurie group favourite at $10.5bn",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50721156/sources-walmart-heiress-favorite-win-bid-nba-vegas-team","published":"2026-12-08"},{"outlet":"Las Vegas Review-Journal","url":"https://www.reviewjournal.com/sports/nba/wild-week-sees-las-vegas-nba-expansion-bid-favorite-emerge-3923324/","published":"2026-12-05"}],
+    tier: "reported",
+    expires: "2026-12-16",
+  },
+  {
+    date: "2026-12-09",
     slug: "nba-cup-final-2026-celtics-vs-spurs",
     day: "Wednesday",
     headline: "Celtics beat Hawks 111-97, Spurs beat Grizzlies 109-91 to set up NBA Cup final",

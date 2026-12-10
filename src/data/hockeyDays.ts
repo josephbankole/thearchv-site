@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const hockeyDays: DayEntry[] = [
   {
     date: "2026-12-10",
+    slug: "jake-oettinger-sixth-shutout-stars-maple-leafs",
+    day: "Thursday",
+    headline: "Jake Oettinger posts NHL-leading sixth shutout as Stars blank Maple Leafs 3-0",
+    dek: "Jake Oettinger stopped all 30 Toronto Maple Leafs shots on 9 December for his sixth shutout of the season, twice as many as any other NHL goalie.",
+    body: "Jake Oettinger stopped all 30 shots the Toronto Maple Leafs put on him on Wednesday, 9 December 2026, and the Dallas Stars won 3-0 at American Airlines Center. It was his sixth shutout of the 2026-27 NHL season, the most in the league and a career high.\n\nNobody else has more than three. NHL.com's goalie leaders have Pyotr Kochetkov of the Carolina Hurricanes, Karel Vejmelka of the Utah Mammoth and Joel Hofer of the St. Louis Blues tied on three. Oettinger's 17 wins are one behind Jesper Wallstedt of the Minnesota Wild.\n\nToronto outshot Dallas 30-21 and still never scored. Their best chance, according to the Associated Press, was a Troy Stecher shot that rang off the crossbar late in the second period.\n\nDallas scored all three of its goals after the first intermission. Tyler Seguin opened it on the power play at 1:50 of the second period. Nils Lundkvist made it 2-0 at 15:00 of the second, and Jason Robertson scored at 9:56 of the third. Sergei Bobrovsky made 18 saves for Toronto.\n\nThe Stars have won four of their last five and sit third in the Central Division on 40 points, at 19-9-2. The Maple Leafs are winless in three (0-2-1) and seventh in the Atlantic Division on 27 points, at 11-16-5.\n\nBoth teams play again on Saturday, 12 December: the Maple Leafs host the Vegas Golden Knights, and the Stars host the St. Louis Blues.\n\nSources: NHL.com, Associated Press via ESPN",
+    status: "verified",
+    publishedAt: "2026-12-10T09:36:18-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-10-jake-oettinger-sixth-shutout.webp","square":"/photos/sq/hockey-2026-12-10-jake-oettinger-sixth-shutout.webp","alt":"Dallas Stars goaltender Jake Oettinger making a save against the Washington Capitals, photographed 2022","width":960,"height":1200,"licence":{"name":"CC BY-SA 2.0","url":"https://creativecommons.org/licenses/by-sa/2.0","source":"https://commons.wikimedia.org/wiki/File:Jake_Oettinger_(51951393703)_(cropped).jpg","attribution":"All-Pro Reels"}},
+    seoTitle: "Jake Oettinger sixth shutout: Stars beat Maple Leafs 3-0",
+    sources: [{"outlet":"NHL.com","url":"https://www.nhl.com/gamecenter/tor-vs-dal/2026/12/09/2026020497","published":"2026-12-09"},{"outlet":"ESPN (Associated Press)","url":"https://www.espn.com/nhl/recap?gameId=401892892","published":"2026-12-10"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-10",
     slug: "kirsten-simms-pwhl-record-five-points-sceptres-havoc",
     day: "Thursday",
     headline: "Kirsten Simms sets PWHL record with five points as Sceptres rout Havoc 10-2",

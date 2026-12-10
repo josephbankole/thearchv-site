@@ -90,7 +90,7 @@ export const ORG_NODE = {
   url: `${SITE}/`,
   foundingDate: "2026",
   description:
-    "An independent illustrated sports publication: a daily football desk, question pages on the NFL, Formula 1, tennis, golf, basketball and baseball, and long reads on the systems behind the games. Every desk entry names its sources, and every player image is our own illustration or a credited free-licence photograph.",
+    "An independent illustrated sports publication: a daily football desk, question pages on the NFL, Formula 1, tennis, golf, basketball, baseball, hockey, boxing and MMA, and long reads on the systems behind the games. Every desk entry names its sources, and every player image is our own illustration or a credited free-licence photograph.",
   logo: { "@type": "ImageObject", url: `${SITE}/brand/archv-logo-512.png`, width: 512, height: 512 },
   image: `${SITE}/og.jpg`,
   founder: PERSON_REF,
@@ -423,6 +423,8 @@ export const SPORTS = [
   { key: "golf", label: "Golf", shortLabel: "Golf", urlBase: "golf", order: 4, live: true, lanes: ["questions"] },
   { key: "basketball", label: "Basketball", shortLabel: "Basketball", urlBase: "basketball", order: 5, live: true, lanes: ["questions"] },
   { key: "baseball", label: "Baseball", shortLabel: "Baseball", urlBase: "baseball", order: 6, live: true, lanes: ["questions"] },
+  { key: "combat", label: "Combat", shortLabel: "Combat", urlBase: "combat", order: 7, live: true, lanes: ["questions"] },
+  { key: "hockey", label: "Hockey", shortLabel: "Hockey", urlBase: "hockey", order: 8, live: true, lanes: ["questions"] },
 ];
 export const DEFAULT_SPORT = "football";
 // Pass to masthead() / sportNav() on a page that belongs to no one sport (the glossary, the long
@@ -474,6 +476,14 @@ export const SPORT_DESK_COPY = {
   baseball: {
     about: "The baseball desk answers the questions fans are asking about Major League Baseball.",
     holding: "The baseball desk opens soon.",
+  },
+  combat: {
+    about: "The combat desk answers the questions fans are asking about boxing and MMA, men's and women's.",
+    holding: "The combat desk opens soon.",
+  },
+  hockey: {
+    about: "The hockey desk answers questions on the NHL and the PWHL.",
+    holding: "The hockey desk opens soon.",
   },
 };
 

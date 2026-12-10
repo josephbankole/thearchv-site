@@ -37,6 +37,8 @@ import { tennisDays } from '../data/tennisDays';
 import { golfDays } from '../data/golfDays';
 import { basketballDays } from '../data/basketballDays';
 import { baseballDays } from '../data/baseballDays';
+import { combatDays } from '../data/combatDays';
+import { hockeyDays } from '../data/hockeyDays';
 import { sports } from '../data/sports';
 /* The lead photo is a 160px circle (2026-11-26, load time): a phone at 2x takes the 320px thumb
    (about 10 KB) and only a 3x screen takes the 640px square. Thumbs for public/photos/sq/ are made
@@ -382,6 +384,8 @@ const SPORT_DAYS: [string, DayEntry[]][] = [
   ['golf', golfDays],
   ['basketball', basketballDays],
   ['baseball', baseballDays],
+  ['combat', combatDays],
+  ['hockey', hockeyDays],
 ];
 const stamp = (e: DayEntry): string => e.publishedAt ?? `${e.date}T00:00:00`;
 const newestFirst = (a: FrontItem, b: FrontItem): number =>

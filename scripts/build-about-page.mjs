@@ -53,9 +53,9 @@ const URL = `${SITE}${PATH}`;
 const TITLE = "About The ARCHV";
 // Both carried over from the old hand-built /about/ (its meta description and its og:description).
 const META_DESCRIPTION =
-  "The ARCHV is a verification-first illustrated sports publication: a daily archive of football, NFL, F1, tennis, golf, basketball and baseball, written plainly and drawn in its own house style. Founded by Joseph Bankole.";
+  "The ARCHV is a verification-first illustrated sports publication: a daily archive of football, NFL, F1, tennis, golf, basketball, baseball, hockey, boxing and MMA, written plainly and drawn in its own house style. Founded by Joseph Bankole.";
 const SOCIAL_DESCRIPTION =
-  "A verification-first illustrated sports publication. A daily archive of football, NFL, F1, tennis, golf, basketball and baseball, written plainly and drawn in its own house style.";
+  "A verification-first illustrated sports publication. A daily archive of football, NFL, F1, tennis, golf, basketball, baseball, hockey, boxing and MMA, written plainly and drawn in its own house style.";
 
 // The newest correction log rows show; any older ones sit inside one native <details> (never a
 // button plus a zero-height panel: see the long-reads rule in CLAUDE.md).

@@ -185,6 +185,49 @@ const FIELDS = {
       ci(150, 836, 9, "s") + ci(330, 836, 9, "s") + rc(60, 760, 70, 16, "s") + rc(350, 760, 70, 16, "s")
     );
   },
+  /* Combat (founder, 10 Dec 2026): a boxing ring from above. Square, four corner posts, three ropes,
+     the corner pads, two stools, the ring steps and the ringside tables. A ring, not an octagon
+     cage: the cage is too closely tied to one promotion. No canvas logo, no marks. */
+  combat() {
+    return (
+      // the apron, the ring and its three ropes
+      rc(30, 240, 420, 420) + rc(60, 270, 360, 360) + rc(72, 282, 336, 336, "s") + rc(84, 294, 312, 312, "s") +
+      // the four corner pads
+      li(60, 270, 84, 294, "b") + li(420, 270, 396, 294, "b") + li(60, 630, 84, 606, "b") + li(420, 630, 396, 606, "b") +
+      // the corner posts, one carrying the accent
+      dot(60, 270) + dot(420, 270) + dot(60, 630) + dot(420, 630, 4, true) +
+      // two stools in opposite corners, and the steps up to the apron
+      ci(104, 314, 9, "s") + ci(376, 586, 9, "s") + rc(14, 590, 16, 44, "s") + rc(450, 266, 16, 44, "s") +
+      // the ringside tables, soft, and the walk-in aisles
+      rc(150, 150, 180, 24, "s") + rc(150, 726, 180, 24, "s") + ln("M240 30V138", "s") + ln("M240 762V870", "s")
+    );
+  },
+  /* Hockey (founder, 10 Dec 2026): a generic rink at 200 by 85 feet, 4.2 units a foot. Boards with
+     their rounded corners, the goal lines, two blue lines and the centre line, the five faceoff
+     circles, the neutral-zone spots, both creases and nets, and the benches outside the boards. No
+     centre-ice logo, no team or league marks. */
+  hockey() {
+    let s =
+      // the boards
+      ln("M179 30H301A118 118 0 0 1 419 148V752A118 118 0 0 1 301 870H179A118 118 0 0 1 61 752V148A118 118 0 0 1 179 30Z") +
+      // goal lines, blue lines, the centre line
+      li(86, 76, 394, 76) + li(86, 824, 394, 824) + li(61, 345, 419, 345, "b") + li(61, 555, 419, 555, "b") + li(61, 450, 419, 450, "b") +
+      // centre circle and its spot, the one accent
+      ci(240, 450, 63) + dot(240, 450, 4, true) +
+      // the end-zone faceoff circles and their spots
+      ci(148, 160, 63) + ci(332, 160, 63) + ci(148, 740, 63) + ci(332, 740, 63) +
+      dot(148, 160) + dot(332, 160) + dot(148, 740) + dot(332, 740) +
+      // the neutral-zone spots
+      dot(148, 366) + dot(332, 366) + dot(148, 534) + dot(332, 534) +
+      // the creases and the nets behind the goal lines
+      ln("M215 76A25 25 0 0 0 265 76", "", [76, 101]) + ln("M215 824A25 25 0 0 1 265 824", "", [799, 824]) +
+      rc(228, 62, 24, 14, "s") + rc(228, 824, 24, 14, "s") +
+      // the referee's crease at centre ice, against the far boards
+      ln("M419 408A42 42 0 0 0 419 492", "s", [408, 492]) +
+      // the benches on one side, the penalty boxes on the other, soft, outside the boards
+      rc(10, 300, 38, 120, "s") + rc(10, 480, 38, 120, "s") + rc(432, 380, 38, 60, "s") + rc(432, 460, 38, 60, "s");
+    return s;
+  },
 };
 
 /** Every sport key that has a drawing. The test holds this equal to SPORTS in page-shell.mjs. */

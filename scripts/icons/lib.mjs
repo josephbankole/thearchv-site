@@ -85,6 +85,7 @@ export const rotX = (p, a) => { const c = Math.cos(a), s = Math.sin(a); return [
 export const rotY = (p, a) => { const c = Math.cos(a), s = Math.sin(a); return [p[0] * c + p[2] * s, p[1], -p[0] * s + p[2] * c]; };
 export const rotZ = (p, a) => { const c = Math.cos(a), s = Math.sin(a); return [p[0] * c - p[1] * s, p[0] * s + p[1] * c, p[2]]; };
 export const DEG = Math.PI / 180;
+const TAU = Math.PI * 2;
 
 /* ---------- mesh builder ---------- */
 export class Mesh {
@@ -174,10 +175,58 @@ export class Mesh {
     }
     for (let i = 0; i < n; i++) { const j = (i + 1) % n; this.quad(L[i], R[i], R[j], L[j]); }
   }
-  /* Bake a transform into the geometry (positions and normals). */
-  transform(fn) {
-    this.pos = this.pos.map(fn);
-    this.nor = this.nor.map((n) => V.norm(fn(n)));
+  /* A smooth closed body from a map (theta, phi) -> point, theta 0..PI from the top pole to the
+     bottom one, phi once round. For shapes a sphere will not do: a boxing glove's fist, a thumb.
+     Each normal is the average of the faces round its vertex, turned to point away from the
+     body's centre, so the shading follows the shape and tri() winds every face outward. The
+     shape must be star-shaped about that centre, which every body in this kit is. */
+  blob(fn, slot, seg = 18, rings = 12) {
+    const rows = [];
+    for (let i = 0; i <= rings; i++) {
+      const th = (i / rings) * Math.PI;
+      const n = i === 0 || i === rings ? 1 : seg;
+      rows.push(Array.from({ length: n }, (_, k) => fn(th, (k / seg) * TAU)));
+    }
+    const all = rows.flat();
+    const centre = all.reduce((s, p) => V.add(s, p), [0, 0, 0]).map((x) => x / all.length);
+    const acc = rows.map((r) => r.map(() => [0, 0, 0]));
+    const faces = [];
+    for (let i = 0; i < rings; i++) for (let k = 0; k < seg; k++) {
+      const j = (k + 1) % seg;
+      const A = rows[i].length === 1 ? [[i, 0], [i, 0]] : [[i, k], [i, j]];
+      const B = rows[i + 1].length === 1 ? [[i + 1, 0], [i + 1, 0]] : [[i + 1, k], [i + 1, j]];
+      const quad = [A[0], A[1], B[1], B[0]];
+      const pts = quad.map(([r, c]) => rows[r][c]);
+      let g = [0, 0, 0];
+      for (let q = 1; q + 1 < 4; q++) g = V.add(g, V.cross(V.sub(pts[q], pts[0]), V.sub(pts[q + 1], pts[0])));
+      const mid = pts.reduce((s, p) => V.add(s, p), [0, 0, 0]).map((x) => x / 4);
+      if (V.dot(g, V.sub(mid, centre)) < 0) g = V.mul(g, -1);
+      for (const [r, c] of quad) acc[r][c] = V.add(acc[r][c], g);
+      faces.push(quad);
+    }
+    const ids = rows.map((r, ri) => r.map((p, ci) => this.vert(p, acc[ri][ci], slot)));
+    for (const q of faces) {
+      const [a, b, c, d] = q.map(([r, cc]) => ids[r][cc]);
+      this.tri(a, b, c); this.tri(a, c, d);
+    }
+  }
+  /* An upright round solid between y0 and y1, radius r0 at the bottom and r1 at the top, with
+     flat caps. Smooth sides (radial normals, leaned for the taper). For a glove's cuff, a puck. */
+  tube(c, r0, r1, y0, y1, slot, seg = 16) {
+    const lean = (r0 - r1) / (y1 - y0);
+    const ring = (y, r) => Array.from({ length: seg }, (_, k) => { const a = (k / seg) * TAU; return [c[0] + r * Math.cos(a), y, c[2] + r * Math.sin(a)]; });
+    const lo = ring(y0, r0), hi = ring(y1, r1);
+    const nrm = (k) => { const a = (k / seg) * TAU; return [Math.cos(a), lean, Math.sin(a)]; };
+    const L = lo.map((p, k) => this.vert(p, nrm(k), slot)), H = hi.map((p, k) => this.vert(p, nrm(k), slot));
+    for (let k = 0; k < seg; k++) { const j = (k + 1) % seg; this.quad(L[k], L[j], H[j], H[k]); }
+    const mid = [c[0], (y0 + y1) / 2, c[2]];
+    this.face(lo, slot, mid); this.face(hi, slot, mid);
+  }
+  /* The vertex count so far: pass it to transform() as `from` to move only what came after. */
+  mark() { return this.pos.length; }
+  /* Bake a transform into the geometry (positions and normals), from vertex `from` on. */
+  transform(fn, from = 0) {
+    for (let i = from; i < this.pos.length; i++) { this.pos[i] = fn(this.pos[i]); this.nor[i] = V.norm(fn(this.nor[i], true)); }
   }
   /* Centre on the bounding box and scale so the farthest vertex sits at `radius`. */
   fit(radius = 1) {

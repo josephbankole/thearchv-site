@@ -413,6 +413,8 @@ const EXTRA_URLS = [
   { loc: "/golf/", changefreq: "daily", priority: "0.7" },
   { loc: "/basketball/", changefreq: "daily", priority: "0.7" },
   { loc: "/baseball/", changefreq: "daily", priority: "0.7" },
+  { loc: "/combat/", changefreq: "daily", priority: "0.7" },
+  { loc: "/hockey/", changefreq: "daily", priority: "0.7" },
   // Player duels (build-duel-pages.mjs) and the daily archive game (build-archive-game.mjs).
   // The pair rows come from the data adapter so the sitemap grows with the roster on its own.
   // Duel lastmods: a pair page changes when either player's record does, so its lastmod is the

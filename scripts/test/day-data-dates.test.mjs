@@ -37,3 +37,12 @@ test("a date that is not a calendar day throws", () => {
 test("the committed day data passes", async () => {
   await assert.doesNotReject(loadDayData());
 });
+
+test("combat and hockey are sport lanes: slugged, and empty until their desks file (10 Dec 2026)", async () => {
+  const data = await loadDayData();
+  for (const [name, key] of [["combatDays", "combat"], ["hockeyDays", "hockey"]]) {
+    assert.ok(Array.isArray(data[name]), `${name} is not loaded`);
+    assert.ok(Array.isArray(data.sportDays?.[key]), `${key} is not in sportDays`);
+    assert.doesNotThrow(() => assertLaneDates(name, [{ date: "2026-12-10", slug: "a" }, { date: "2026-12-10", slug: "b" }], { slugs: true }));
+  }
+});

@@ -29,8 +29,9 @@
  * lastmod, and leaves the news sitemap and the RSS feed.
  *
  * SPORT DESKS, FOUNDER D-2026-12-03a (3 December 2026): the 22 September slim-down pause on dated
- * sport pages is lifted in full for the six non-football desks (SPORT_DESKS below: NFL, Formula 1,
- * tennis, golf, basketball, baseball). Their entries are indexed by default. G1's evidence check
+ * sport pages is lifted in full for the non-football desks (SPORT_DESKS below: NFL, Formula 1,
+ * tennis, golf, basketball, baseball, and from 10 December 2026 combat and hockey, eight in all).
+ * Their entries are indexed by default. G1's evidence check
  * does not apply to them, and neither does the G6 post-expiry noindex; the commit script drops its
  * G2 daily cap and G3 similarity downgrade for them too. G4 sources and G5 tier still apply as
  * warnings, as for football, and G9 freshness still applies. A sport entry filed with an explicit
@@ -184,13 +185,14 @@ export interface IndexDecision {
   warnOnly: boolean;
 }
 
-/** The six non-football desks the D-2026-12-03a lift covers. Mirrored in
- *  fifa.archv/scripts/archv-site-commit.mjs (SPORT_KINDS); keep the two in step. */
-export const SPORT_DESKS = ['nfl', 'f1', 'tennis', 'golf', 'basketball', 'baseball'];
+/** The eight non-football desks the D-2026-12-03a lift covers (combat and hockey joined on
+ *  10 December 2026 on the same rules). Mirrored in fifa.archv/scripts/archv-site-commit.mjs
+ *  (SPORT_KINDS); keep the two in step. */
+export const SPORT_DESKS = ['nfl', 'f1', 'tennis', 'golf', 'basketball', 'baseball', 'combat', 'hockey'];
 export const isSportDesk = (sport?: string): boolean => typeof sport === 'string' && SPORT_DESKS.includes(sport);
 
 /** Whether a dated page is indexable. Never throws. `sport` is the SPORTS key ("football", "nfl",
- *  ...); the six sport desks follow the D-2026-12-03a rules in the header, everything else G1. */
+ *  ...); the eight sport desks follow the D-2026-12-03a rules in the header, everything else G1. */
 export function indexDecision(e: GateEntry, today: string, sport?: string): IndexDecision {
   if (isSportDesk(sport)) {
     if (e.index === 'noindex') return { index: false, reasons: ['filed noindex by the desk'], warnOnly: false };
@@ -228,6 +230,7 @@ function withLaterRules(e: GateEntry, today: string, d: IndexDecision, g6 = true
   // football is not; an explicit desk noindex and G9 still hold for the sport desks.
   if (!indexDecision({ ...base, index: 'index' }, '2026-10-11', 'baseball').index) fail('a thin sport-desk entry is indexable');
   if (indexDecision({ ...base, index: 'noindex' }, '2026-10-11', 'nfl').index) fail('a desk noindex still holds on a sport desk');
+  for (const s of ['combat', 'hockey']) if (!indexDecision({ ...base, index: 'index' }, '2026-10-11', s).index) fail(`a thin ${s} entry is indexable`);
   const expired = { ...base, expires: '2026-10-01', postExpiryImpressions: 0 };
   if (!indexDecision(expired, '2026-10-11', 'golf').index) fail('G6 does not noindex a sport-desk entry');
   if (indexDecision(expired, '2026-10-11', 'football').index !== !GATES_ENFORCE) fail('G6 still applies to football');

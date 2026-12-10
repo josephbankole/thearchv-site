@@ -129,6 +129,8 @@ const DESTINATIONS = [
   ["Golf", SPORT_DESK_COPY.golf.about, "/golf/", "Desks"],
   ["Basketball", SPORT_DESK_COPY.basketball.about, "/basketball/", "Desks"],
   ["Baseball", SPORT_DESK_COPY.baseball.about, "/baseball/", "Desks"],
+  ["Combat", SPORT_DESK_COPY.combat.about, "/combat/", "Desks"],
+  ["Hockey", SPORT_DESK_COPY.hockey.about, "/hockey/", "Desks"],
   ["Football", "The Transfer Desk, the leagues and international football, with live scores and the Desk Brief.", "/football/", "Desks"],
   ["The finals", "World Cup finals from Mexico 1970 onwards, plus the men's and women's finals of 2026, one page each.", "/finals/", "Sections"],
   ["Manchester United, in depth", "Manchester United in long form, with the numbers attached.", "/united/", "Sections"],

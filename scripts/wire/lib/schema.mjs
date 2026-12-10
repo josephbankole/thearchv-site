@@ -13,7 +13,9 @@ import { dateInZone } from "./time.mjs";
 
 export const WIRE_SCHEMA = "archv-wire/1";
 export const TABLES_SCHEMA = "archv-tables/1";
-export const SPORT_KEYS = ["football", "nfl", "f1", "tennis", "golf", "basketball"];
+// Order is the order /wire/'s home block and the app's All tab list them in. combat (boxing and
+// MMA) and hockey (NHL and PWHL) joined on 10 Dec 2026 with the two new sections (D-2026-12-10a).
+export const SPORT_KEYS = ["football", "nfl", "f1", "tennis", "golf", "basketball", "combat", "hockey"];
 export const TABLE_KINDS = ["standings", "ranking", "fixtures", "results", "event"];
 export const EDITION_MAX_AGE_DAYS = 7;
 export const BLOCK_MAX_AGE_DAYS = 14;

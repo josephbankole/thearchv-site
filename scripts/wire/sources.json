@@ -80,6 +80,40 @@
         "conditions": ["verbatim headline, never truncated", "feed URL unmodified", "credit ESPN as text", "no advertising in or beside the item"] }
     },
     {
+      "id": "espn-boxing", "enabled": true, "sport": "combat", "league": "boxing", "name": "ESPN",
+      "feedUrl": "https://www.espn.com/espn/rss/boxing/news", "format": "rss", "order": "editorial", "sporadic": false,
+      "timeZoneHint": "America/New_York", "timePrecision": "date", "prefer": [], "exclude": ["^boxing schedule$", "\\bchampions list$"], "linkHosts": ["espn.com"],
+      "terms": { "url": "https://www.espn.com/espn/news/story?page=rssinfo", "checked": "2026-12-10", "snapshotSha256": null,
+        "quote": "If you choose to display an ESPN RSS feed on a website or app",
+        "conditions": ["verbatim headline, never truncated", "feed URL unmodified", "credit ESPN as text", "no advertising in or beside the item"] }
+    },
+    {
+      "id": "espn-mma", "enabled": true, "sport": "combat", "league": "mma", "name": "ESPN",
+      "sporadicReason": "The feed went six days without a fresh item (25 Nov to 1 Dec 2026), so a quiet day must not mark the edition partial.",
+      "feedUrl": "https://www.espn.com/espn/rss/mma/news", "format": "rss", "order": "editorial", "sporadic": true,
+      "timeZoneHint": "America/New_York", "timePrecision": "date", "prefer": [], "exclude": [], "linkHosts": ["espn.com"],
+      "terms": { "url": "https://www.espn.com/espn/news/story?page=rssinfo", "checked": "2026-12-10", "snapshotSha256": null,
+        "quote": "If you choose to display an ESPN RSS feed on a website or app",
+        "conditions": ["verbatim headline, never truncated", "feed URL unmodified", "credit ESPN as text", "no advertising in or beside the item"] }
+    },
+    {
+      "id": "espn-nhl", "enabled": true, "sport": "hockey", "league": "nhl", "name": "ESPN",
+      "feedUrl": "https://www.espn.com/espn/rss/nhl/news", "format": "rss", "order": "editorial", "sporadic": false,
+      "timeZoneHint": "America/New_York", "timePrecision": "date", "prefer": [], "exclude": ["\\bscoring tracker\\b"], "linkHosts": ["espn.com"],
+      "terms": { "url": "https://www.espn.com/espn/news/story?page=rssinfo", "checked": "2026-12-10", "snapshotSha256": null,
+        "quote": "If you choose to display an ESPN RSS feed on a website or app",
+        "conditions": ["verbatim headline, never truncated", "feed URL unmodified", "credit ESPN as text", "no advertising in or beside the item"] }
+    },
+    {
+      "id": "espn-pwhl", "enabled": true, "sport": "hockey", "league": "pwhl", "name": "ESPN",
+      "sporadicReason": "Six items across ten days when checked on 10 Dec 2026 (gaps of three and four days), so a quiet day must not mark the edition partial.",
+      "feedUrl": "https://www.espn.com/espn/rss/pwhl/news", "format": "rss", "order": "editorial", "sporadic": true,
+      "timeZoneHint": "America/New_York", "timePrecision": "date", "prefer": [], "exclude": [], "linkHosts": ["espn.com"],
+      "terms": { "url": "https://www.espn.com/espn/news/story?page=rssinfo", "checked": "2026-12-10", "snapshotSha256": null,
+        "quote": "If you choose to display an ESPN RSS feed on a website or app",
+        "conditions": ["verbatim headline, never truncated", "feed URL unmodified", "credit ESPN as text", "no advertising in or beside the item"] }
+    },
+    {
       "id": "the-conversation-epl", "enabled": false,
       "disabledReason": "Terms page governs full republication and the UK page asks a fee for commercial use. Enable only after uk-republish@theconversation.com confirms headline-and-link display, or the founder accepts the risk in writing (design-final A1).",
       "sport": "football", "league": null, "name": "The Conversation",

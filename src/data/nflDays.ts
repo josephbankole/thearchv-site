@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-10",
+    slug: "falcons-michael-penix-jr-injured-reserve-shoulder",
+    day: "Thursday",
+    headline: "Falcons put Michael Penix Jr. on injured reserve with a throwing-shoulder injury",
+    dek: "Michael Penix Jr. needs no surgery but cannot return before Week 18, and Andy Dalton starts for the Atlanta Falcons at Cleveland on Sunday.",
+    body: "The Atlanta Falcons placed quarterback Michael Penix Jr. on injured reserve on Wednesday, 9 December 2026, with an injury to his throwing shoulder. The move rules him out until Week 18, the last game of the regular season, at the earliest.\n\nPenix had been expected to start against the Detroit Lions on Sunday despite a back injury, as reported here on 6 December at https://thearchv.ca/nfl/questions/2026-12-06/michael-penix-jr-expected-to-start-falcons-vs-lions/. He did start, but he hurt the shoulder on Atlanta's first series, left the game and did not return.\n\nFurther tests showed he does not need surgery, ESPN's Adam Schefter and NFL Network's Ian Rapoport reported. \"It's the quarterback and it's his throwing shoulder,\" head coach Kevin Stefanski said on Wednesday, quoted by ESPN. Stefanski said Penix should be available for the final game but would not say yet whether he will start it.\n\nAndy Dalton starts Sunday's game at the Cleveland Browns. Daniel Jones, recently added to the practice squad, is his backup. Asked whether Jones might start later this season, Stefanski said only that the focus was on this week's game.\n\nPenix came back in Week 3 from the knee injury that ended his 2025 season. Before this injury he had thrown for 1,905 yards, with 10 touchdowns and 10 interceptions. Atlanta are 3-9.\n\nThe Falcons play the Browns in Cleveland on Sunday, 13 December. Penix's first possible game back is Week 18.\n\nSources: ESPN, NFL.com",
+    status: "verified",
+    publishedAt: "2026-12-10T07:52:08-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-10-michael-penix-injured-reserve.webp","square":"/photos/sq/nfl-2026-12-10-michael-penix-injured-reserve.webp","alt":"Michael Penix Jr. of the Atlanta Falcons against the Washington Commanders, photographed September 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:2025_Commanders_at_Falcons_26.jpg","attribution":"Joe Glorioso / All-Pro Reels"}},
+    seoTitle: "Michael Penix Jr. on injured reserve, no surgery needed",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50732418/falcons-place-qb-michael-penix-shoulder-ir","published":"2026-12-09"},{"outlet":"NFL.com","url":"https://www.nfl.com/news/falcons-michael-penix-jr-shoulder-injured-reserve","published":"2026-12-09"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-10",
     slug: "tyreek-hill-suspended-rest-of-2026-nfl-season",
     day: "Thursday",
     headline: "Tyreek Hill suspended by the NFL for the rest of the 2026 season",

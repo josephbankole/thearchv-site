@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const golfDays: DayEntry[] = [
   {
+    date: "2026-12-10",
+    slug: "justin-thomas-withdraws-pnc-championship-back-injury",
+    day: "Thursday",
+    headline: "Justin Thomas out of PNC Championship with back injury, Henrik Stenson replaces him",
+    dek: "Justin Thomas is out of the 19-20 December PNC Championship with the back injury that cut short his Hero World Challenge. Henrik Stenson replaces him.",
+    body: "Justin Thomas has withdrawn from the PNC Championship, the PGA Tour Champions family event in Orlando, Florida, on 19 and 20 December 2026, with a back injury. Henrik Stenson and his son, Karl, take the place of Thomas and his father, Mike. The Associated Press reported the change on Wednesday, 9 December, and Golf Monthly carried it the same night.\n\nThat makes two events in a fortnight lost to the same back. Thomas withdrew from the Hero World Challenge in the Bahamas last week with the problem, in the week Scottie Scheffler went on to win it.\n\nThomas had a microdiscectomy on his lower back in November 2025 and spent four months out. He returned in March and played a full season from there, finishing tied fourth at the PGA Championship, a title he has won twice, and earning a place on the United States team at the Presidents Cup.\n\nGolf Monthly reads this withdrawal as a possible precaution, with Thomas shutting his year down to get treatment. Neither report gives a date for his return.\n\nThe PNC is a 36-hole scramble for winners of a major championship or the Players Championship, each playing with a family member. Thomas and his father won it in 2020. Stenson, the 2016 Open champion, plays with Karl, who has committed to play college golf at the University of Florida, according to the AP.\n\nTiger Woods, the event's most familiar name, is not in this year's field, according to Golf Monthly's list. Brooks Koepka plays with his father, Bob, Annika Sorenstam with her son, Will McGee, and Matt Kuchar and his son, Cameron, defend the title.\n\nThe first round of the PNC Championship is on Saturday, 19 December, at the Ritz-Carlton Golf Club in Orlando.\n\nSources: ESPN (Associated Press), Golf Monthly",
+    status: "verified",
+    publishedAt: "2026-12-10T08:51:19-05:00",
+    index: "index",
+    photo: {"src":"/photos/golf-2026-12-10-justin-thomas-pnc-withdrawal.webp","square":"/photos/sq/golf-2026-12-10-justin-thomas-pnc-withdrawal.webp","alt":"Justin Thomas in a USA cap and team shirt at the 2025 Ryder Cup at Bethpage Black, photographed September 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Justin_Thomas_Ryder_Cup_2025-052.jpg","attribution":"Bryan Berlin"}},
+    seoTitle: "Justin Thomas withdraws from PNC Championship, back injury",
+    sources: [{"outlet":"ESPN (Associated Press)","url":"https://www.espn.com/golf/story/_/id/50733430/justin-thomas-back-withdraws-pnc-championship","published":"2026-12-09"},{"outlet":"Golf Monthly","url":"https://www.golfmonthly.com/news/justin-thomas-withdraws-from-pnc-championship-henrik-stenson-replacement","published":"2026-12-09"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-08",
     slug: "world-golf-hall-of-fame-class-of-2027-furyk-park-pepper",
     day: "Tuesday",

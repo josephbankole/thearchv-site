@@ -8,6 +8,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const tennisDays: DayEntry[] = [
   {
+    date: "2026-12-10",
+    slug: "madison-keys-out-of-2027-australian-open",
+    day: "Thursday",
+    headline: "Madison Keys to miss 2027 Australian Open during break from tennis",
+    dek: "The 2025 champion, ranked No. 19, confirmed on Instagram that she will not play in Melbourne in January. She has not played since the US Open.",
+    body: "Madison Keys will not play the 2027 Australian Open. The American, who won the tournament in 2025, confirmed it in an Instagram story on Wednesday, 9 December 2026, after her name was missing from Tennis Australia's singles entry lists.\n\n\"I am still working hard to be back competing soon,\" Keys wrote, according to ESPN and The Associated Press. She said she would miss Melbourne, a city she has good memories of, and thanked fans for their support. She gave no date for a return.\n\nKeys is 31 and ranked No. 19 in the world. She has not played since September, when Zheng Qinwen beat her in the third round of the US Open. After that match she said tennis felt hard and that the feeling had been building for a while.\n\nA second Instagram story went after the rumour her absence had started. \"I'm not pregnant,\" she wrote, Yahoo Sports reported.\n\nMelbourne is where Keys had her best fortnight. She beat Aryna Sabalenka, then the world No. 1 and the champion of the two previous years, in the 2025 final for her only Grand Slam singles title. She was 29, which made her the second-oldest first-time women's champion at the tournament, ESPN and AP reported.\n\nShe was one of three women from the top 100 missing when the lists came out. Tennis Australia said 97 of the top 100 women had entered. On the men's side, the world No. 2, Jannik Sinner, is out after knee surgery.\n\nThe 2027 Australian Open main draw starts on 17 January at Melbourne Park.\n\nSources: ESPN, Yahoo Sports, The Associated Press, Australian Open",
+    status: "verified",
+    publishedAt: "2026-12-10T08:30:28-05:00",
+    index: "index",
+    photo: {"src":"/photos/tennis-2026-12-10-madison-keys-out-of-2027-australian-open.webp","square":"/photos/sq/tennis-2026-12-10-madison-keys-out-of-2027-australian-open.webp","alt":"Rod Laver Arena at Melbourne Park before the 2025 Australian Open women's doubles final, photographed 26 January 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Rod_Laver_Arena_before_the_2025_Australian_Open_Women%27s_Doubles_Final_-_26_January_2025.jpg","attribution":"CityBoy777"}},
+    seoTitle: "Madison Keys out of the 2027 Australian Open",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/tennis/story/_/id/50736050/madison-keys-confirms-play-australian-open","published":"2026-12-09"},{"outlet":"Yahoo Sports","url":"https://sports.yahoo.com/tennis/breaking-news/article/madison-keys-confirms-she-will-miss-2027-australian-open-adds-that-she-is-not-pregnant-184656343.html","published":"2026-12-09"},{"outlet":"The Associated Press","url":"https://www.greenwichtime.com/sports/article/madison-keys-confirms-she-won-t-play-the-2027-22573463.php","published":"2026-12-09"},{"outlet":"Australian Open","url":"https://ausopen.com/articles/news/australian-open-2027-entry-lists-revealed","published":"2026-12-09"}],
+    tier: "confirmed",
+    expires: "2027-01-31",
+  },
+  {
     date: "2026-12-09",
     slug: "australian-open-2027-entry-list",
     day: "Wednesday",

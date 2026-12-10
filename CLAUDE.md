@@ -473,19 +473,29 @@ posters at the bottom of the page, the rest can live in sub pages."
 ## The sport icons (2026-11-21)
 
 One interactive 3D object per sport: a football, an American football, a single-seater racing
-car, a tennis ball, a golf ball, a basketball. Slow idle turn, drag to spin, toon-shaded in the
+car, a tennis ball, a golf ball, a basketball, a baseball, a pair of boxing gloves (combat) and an
+ice hockey puck and stick (hockey). Nine in all since 10 Dec 2026. Slow idle turn, drag to spin, toon-shaded in the
 site's own tokens so it reads as house illustration.
 
-- **Where.** Beside the h1 on the five sport hubs and their `/<sport>/questions/` fronts
-  (`sportIcon(key)` in `scripts/shared/page-shell.mjs`, 96px, 72px on a phone), and the football
-  at the head of the homepage scores strip (hand copy in `index.html`, 40px, loaded by a dynamic
-  import in `src/main.ts`). The sport tab bar carries a static 16px inline SVG glyph per sport
-  (`sportGlyph()` in `scripts/icons/markup.mjs`; hand copy in `index.html`). **Never a canvas in
-  the tab bar**, and the module refuses to start inside `.sportnav` or anything that scrolls
+- **Where.** Each sport's page carries its own object and no other (founder, 10 Dec 2026, "own
+  icon only"): beside the h1 on every sport hub and its `/<sport>/questions/` front
+  (`sportIcon(key)` in `scripts/shared/page-shell.mjs`, 96px, 72px on a phone), and beside the
+  "Football" h1 on /football/ (hand copy in `football/index.html`, `.footballhead__titlerow`, loaded
+  by a dynamic import in `src/main.ts`; it moved there from the head of the scores strip). **The
+  homepage carries no 3D icon at all**: its row of sport tiles was removed on 10 Dec 2026, and the
+  tab row is the way into each section. `sport-icon.test.mjs` holds both: one icon on /football/,
+  none on `/`, and (run after a build) exactly the page's own icon beside the h1 on every hub and
+  questions front. The sport tab bar carries a static 16px inline SVG glyph per sport
+  (`sportGlyph()` in `scripts/icons/markup.mjs`; hand copies in `index.html` and
+  `football/index.html`). **Never a canvas in the tab bar**, and the module refuses to start inside `.sportnav` or anything that scrolls
   sideways. On phones (640px and under) both families show the glyph on the current tab only:
   six made the row 134px wider and pushed the current tab off-screen on `/golf/` and
-  `/basketball/`, where the static family has no script to scroll it back, and the front page
-  mirrors the rule so the bar does not change on the first tap.
+  `/basketball/`, and the front page mirrors the rule so the bar does not change on the first tap.
+  With nine sports the row is wider than a phone whatever we do, so since 10 Dec 2026 the
+  masthead's inline script scrolls the current tab to the middle (`scrollLeft` on the row only,
+  never `scrollIntoView`, trap 3), as `src/ui/sportTabs.ts` already did on the Vite pages. Between
+  641 and 1199px the landing row's tabs close up (`padding-inline: 0.55rem`) and the static row's
+  gap drops to 1rem below 1024px, so both fit whole from about 1000px and 860px.
 - **The geometry is arithmetic, not a modelling file.** `scripts/icons/meshes.mjs` builds each
   mesh in Node; `scripts/build-sport-icons.mjs` (`npm run sport-icons`) writes
   `public/sport-icons/<key>.glb` and `<key>.svg`, and **both are committed**. The build runs
@@ -545,9 +555,11 @@ margins, that inks itself in as the page scrolls and is whole before the footer.
 - **Where the drawing comes from.** `scripts/shared/margin-art.mjs`, `marginArt(sportKey)`: one
   module, no imports, two callers. `masthead()` writes it on every page-shell page with the sport
   key the generator already passes (no sport and football both get the pitch), and the
-  `archv-home-ssr` plugin fills `<!--archv:margin-art-->` in `index.html`. Six drawings: pitch,
-  gridiron, circuit, tennis court, golf hole, basketball court. **The F1 circuit is invented and
-  must stay no real track's outline.** Paths only: no text, image, crest or mark.
+  `archv-home-ssr` plugin fills `<!--archv:margin-art-->` in `index.html`. Nine drawings: pitch,
+  gridiron, circuit, tennis court, golf hole, basketball court, baseball diamond, boxing ring
+  (combat, a square ring from above: never an octagon cage, which reads as one promotion's mark)
+  and ice rink (hockey, a generic 200 by 85 ft rink with no centre-ice logo). **The F1 circuit is
+  invented and must stay no real track's outline.** Paths only: no text, image, crest or mark.
 - **No JavaScript.** One registered property, `--margin-ink`, runs 0 to 1 on
   `animation-timeline: scroll(root)` inside `@supports`; each path carries `--a` and `--w` (worked
   out at build time from where it sits) and turns that into `stroke-dashoffset`. No CSP change,
@@ -582,15 +594,17 @@ margins, that inks itself in as the page scrolls and is whole before the footer.
 This supersedes the front-page sections below wherever they disagree.
 
 - **"/" is a landing page across every sport.** Top to bottom: the dark sport tab bar
-  (`.sportnav-wrap--dark`, `--ink` ground), the sports as tiles each with its live 3D object
-  (`sportTiles()` in page-shell.mjs, a wrapping grid, never a scroller; icon.js mounts each lazily),
-  the scores strip, the front (`renderFront()` in src/render/home.ts: the newest Manchester United
+  (`.sportnav-wrap--dark`, `--ink` ground), the scores strip, the front (`renderFront()` in src/render/home.ts: the newest Manchester United
   story as the lead, else the newest entry across every desk when no United story is under 14 days old
   (`pickLead()`, founder 6 Dec 2026), a column of four with thumbnails taking one per other sport
   first, and five Headlines, the newest stories not already on the page (founder 6 Dec 2026)), then video, the Dispatch, the shop and the Wire. Its h1 is the lead
   headline. Transfer stories show here labelled Football.
-- **/football/ is a second Vite page, `football/index.html`,** with the scores strip and its
-  football icon, an h1 "Football", the desk links (Transfer Desk, Football Leagues, International
+  **The row of sport tiles (`sportTiles()`, one live 3D object per sport) that sat between the tab
+  bar and the scores strip was removed on 10 Dec 2026 (founder): "/" has no 3D icon now, and each
+  sport's object lives in its own page header (see The sport icons).** The tab bar stays, on "/"
+  and on every sub page.
+- **/football/ is a second Vite page, `football/index.html`,** with the scores strip, an h1
+  "Football" with the football's own icon beside it (moved from the strip on 10 Dec 2026), the desk links (Transfer Desk, Football Leagues, International
   Football), the football lead (`renderLead(2)`) and the Desk Brief. `vite.config.ts` has two inputs
   and one marker set per page; a missing or stray marker throws. `check-csp-hash.mjs` checks both
   files. The old /football/ alias in build-sport-pages.mjs is gone. `sportRoot()` sends the Football
@@ -629,7 +643,8 @@ This supersedes the front-page sections below wherever they disagree.
   `entry.date` alone. day-data.mjs checks uniqueness on date plus slug and refuses a slug on a football
   lane. The commit script gives every new sport entry a slug. Feed entries carry `slug` (additive) and
   their `url` includes it.
-- **The pause is lifted for the six sport desks** (nfl, f1, tennis, golf, basketball, baseball):
+- **The pause is lifted for the sport desks** (nfl, f1, tennis, golf, basketball, baseball, and
+  since 10 Dec 2026 combat and hockey: `SPORT_DESKS` in entryGates.ts, eight in all):
   `indexDecision(e, today, sport)` in src/lib/entryGates.ts drops the G1 evidence check and the G6
   post-expiry rule for them; G9 and an explicit desk `index: "noindex"` still hold; G4 and G5 still warn.
   The commit script files them `index: "index"`, skips G2 and does not downgrade on G3. Football is
@@ -643,13 +658,54 @@ This supersedes the front-page sections below wherever they disagree.
   `archv-site-commit.mjs photo <image> <stem>`. The desk-facing spec is
   fifa.archv/sports-desks/ENTRY-SCHEMA.md.
 
+## Combat and hockey, and the homepage icon row removed (founder, 10 Dec 2026)
+
+- **Nine sports.** Two sections joined on 10 December 2026, each with a daily reporter desk on the same
+  rules as the six sport desks above (D-2026-12-03a: several slugged entries a day, indexed by
+  default, G1/G2/G3/G6 off, G4/G5 warn, G9 holds, optional Commons photo with credit):
+  - **Combat** (`combat`): boxing and MMA, men's and women's, covered equally. /combat/,
+    /feed/combat.json, entries at /combat/questions/<date>/<slug>/. The object is a pair of boxing
+    gloves in the accent ramp with a paper wrist band and one plain seam: no lettering, maker's mark,
+    logo or second body colour. Margin art: a square boxing ring, never an octagon cage.
+  - **Hockey** (`hockey`): the NHL and the PWHL. /hockey/, /feed/hockey.json, entries at
+    /hockey/questions/<date>/<slug>/. The object is a plain ink puck with its knurled band and a
+    generic stick (paper shaft and blade, one band of tape): no league, team or maker's mark.
+    Margin art: a generic rink, no centre-ice logo.
+- **Where each one is registered.** Both registries (src/data/sports.ts and SPORTS in page-shell.mjs,
+  order 7 and 8), SPORT_DESK_COPY (about and holding), src/data/combatDays.ts and hockeyDays.ts (start
+  empty; the anchor line `export const <lane>Days: DayEntry[] = [` is what the commit script finds, keep
+  it byte-stable), DAY_LANES in day-data.mjs, scripts/data-files.sh, SPORT_DAYS in src/render/home.ts,
+  SPORT_DESKS in src/lib/entryGates.ts, BUILDERS in scripts/icons/meshes.mjs plus SPORT_ICON_ALT and
+  SPORT_GLYPHS in markup.mjs (the GLB and SVG are committed under public/sport-icons/), FIELDS in
+  margin-art.mjs, the tab rows hand-copied in index.html and football/index.html, EXTRA_URLS in
+  build-content.mjs, DESTINATIONS in build-search.mjs, the sport lists in the About page, the author
+  bio, llms.txt, the homepage meta and JSON-LD and ORG_NODE, and SPORT_KEYS in
+  supabase/functions/_shared/sports.ts. **register-push and daily-push need a hand deploy** before a
+  reader who picks Combat or Hockey in the app is pushed that sport (scripts/deploy-preconditions.txt
+  carries the line). Everything else (hubs, lane fronts, entry pages, feeds, RSS, sitemaps, search
+  entries, CSP checks) loops over SPORTS and needed no edit.
+- **Not done here, on purpose.** `public/.well-known/apple-app-site-association` still lists neither
+  baseball nor any slugged `/<sport>/questions/<date>/<slug>/` URL; adding combat and hockey there
+  before the app's Router knows them would open the app on a page it cannot show, so it waits for
+  thearchv-app. There is no Wire or tables strip on the two new hubs until the wire has sources for
+  them (`renderWireStrip` returns nothing for a key it does not know). Outside this repo the desks
+  need `combat` and `hockey` in `../scripts/archv-site-commit.mjs` (the kind config, SPORT_KINDS,
+  PHOTO_STEM_PREFIXES) and in `../sports-desks/ENTRY-SCHEMA.md`.
+- **The homepage's second bar is gone.** The `<section class="sportsbar">` with `<!--archv:sports-->`,
+  `sportTiles()`, its CSS and its test went together (the SSR plugin throws on a missing or a stray
+  marker, so the marker in index.html and the map in vite.config.ts must always change as a pair).
+  The first bar, the sport tab row, stays on "/" and on every page.
+- **Each sport page carries its own icon in its header, and only that one** ("own icon only"): the hubs
+  and questions fronts already did (`sportIcon(sport.key)` beside the h1); /football/ now does too.
+  See The sport icons for the tab-row scroll that nine tabs made necessary on phones.
+
 ## The feed contract (the iOS app depends on this)
 
 `scripts/build-feed.mjs` runs after `vite build` and emits `dist/feed/*.json`,
 schema `archv-feed/3` (bumped 2026-07-22 with the multi-sport expansion; additive over v2,
 adding `sport` on every entry, per-sport feed files and a `sports` array in index.json —
 `section` remains THE FEED KEY: transfer/worldcup/leagues for football, the sport key
-nfl/f1/tennis/golf/basketball for new sports, never the lane key): every lane's entries carry `section`; the app renders shelves
+nfl/f1/tennis/golf/basketball/baseball/combat/hockey for the other sports, never the lane key): every lane's entries carry `section`; the app renders shelves
 feed-driven (an empty or missing lane simply does not render). As of Build 11, every
 entry in the transfer, worldcup and leagues lanes (including the today lead/wrap,
 which reuses the same objects) also carries `url`: the absolute canonical article URL,

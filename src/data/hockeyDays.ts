@@ -7,4 +7,19 @@
 import type { DayEntry } from './worldCupDays';
 
 export const hockeyDays: DayEntry[] = [
+  {
+    date: "2026-12-10",
+    slug: "kirsten-simms-pwhl-record-five-points-sceptres-havoc",
+    day: "Thursday",
+    headline: "Kirsten Simms sets PWHL record with five points as Sceptres rout Havoc 10-2",
+    dek: "Toronto Sceptres rookie Kirsten Simms scored three and set up two against the Hamilton Havoc on 8 December, and Toronto's 10 goals are a PWHL record.",
+    body: "Kirsten Simms needed two games to break a Professional Women's Hockey League record. The Toronto Sceptres rookie scored a hat trick and added two assists on Tuesday, 8 December 2026, the most points by one player in a PWHL game, as Toronto beat the expansion Hamilton Havoc 10-2 at Coca-Cola Coliseum. It was her second career game and her first in Toronto, in front of 7,454.\n\nThe team broke a record of its own. Toronto's 10 goals are the most any PWHL club has scored in a game, according to the league's recap. The old mark of eight was set by the Ottawa Charge against the Minnesota Frost on 13 February 2025 and matched by Minnesota at Boston on 3 May 2025. The 12 combined goals and the eight-goal margin are also league records.\n\nSimms, the eighth overall pick in the 2026 PWHL Draft, scored her first professional goal at 6:27 of the first period, finishing a two-on-one pass from Kiara Zanon. Her second came early in the second period, from a Sara Hjalmarsson pass in front, and she finished the hat trick at 17:09 of the third. She also set up a Kali Flanagan power-play goal and a Zanon goal early in the third.\n\nToronto led 6-0 after two periods. Natalie Spooner scored twice in 65 seconds late in the second. Flanagan and Jamie Nelson, another rookie, scored twice each. Nelson's first, in the opening period, was her first PWHL goal.\n\nHamilton got one thing to keep. Sara Stewart scored nine seconds into the third period, the first goal in Havoc history, and Allyson Simpson added the second later in the period. Kayle Osborne stopped 18 of 24 shots before Emma-Sofie Nordström came on in her PWHL debut and stopped 16 of 20. The Havoc lost their first game 1-0 to the Montreal Victoire on Saturday and are still looking for their first win.\n\nLate in the second period, Hamilton's Abby Hustler cross-checked Simms, which started a scrum in the Havoc zone, the Associated Press reported. Simms was shaken up and stayed in the game.\n\nAfterwards she told the Sceptres it was \"truly a dream come true\" to play her first game in Toronto, with her father in the building.\n\nToronto host the Boston Fleet on Saturday, 12 December. Hamilton play their home opener against the Ottawa Charge on Sunday, 13 December.\n\nSources: Associated Press via ESPN, PWHL (thepwhl.com)",
+    status: "verified",
+    publishedAt: "2026-12-10T09:36:16-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-10-kirsten-simms-pwhl-record.webp","square":"/photos/sq/hockey-2026-12-10-kirsten-simms-pwhl-record.webp","alt":"Kirsten Simms in a Wisconsin Badgers uniform during a college game at LaBahn Arena, photographed 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Kirsten_Simms_(Wisconsin_Badgers_women%27s_ice_hockey)_during_game_against_St._Cloud_State_Huskies_at_LaBahn_Arena_in_Madison,_Wisconsin,_on_Feb._4,_2024_IMG7932.jpg","attribution":"SecretName101"}},
+    seoTitle: "Kirsten Simms sets PWHL five-point record in 10-2 win",
+    sources: [{"outlet":"PWHL","url":"https://www.thepwhl.com/en/news/2026/december/08/simms-shines-bright-on-record-breaking-night-in-toronto","published":"2026-12-08"},{"outlet":"ESPN (Associated Press)","url":"https://www.espn.com/espn/story/_/id/50728382/kirsten-simms-toronto-set-pwhl-records-toronto","published":"2026-12-09"}],
+    tier: "confirmed",
+  },
 ];

@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const combatDays: DayEntry[] = [
   {
     date: "2026-12-10",
+    slug: "chantelle-cameron-vacates-wbc-title-mikaela-mayer-three-minute-rounds",
+    day: "Thursday",
+    headline: "Chantelle Cameron vacates WBC title to fight Mikaela Mayer over three-minute rounds",
+    dek: "Chantelle Cameron gave up her WBC junior middleweight belt so her 24 December rematch with Mikaela Mayer in Dubai can use three-minute rounds.",
+    body: "Chantelle Cameron has given up her WBC junior middleweight title so that her 24 December 2026 rematch with Mikaela Mayer in Dubai can be fought over three-minute rounds. The WBC does not sanction women's title fights over three minutes, so its belt comes off the table. Cameron's WBA and WBO titles stay on it.\n\nWomen's world title fights are usually two-minute rounds; men box three. Cameron has argued for years that women should be able to choose the longer round, and this is the second WBC title she has walked away from over it. She vacated the WBC junior welterweight belt in October 2025 for the same reason, Reuters reported.\n\n\"I've spent years advocating for women to have the choice to compete under equal rules, and I'm not going to step away from that now,\" Cameron said in a statement carried by ESPN.\n\nThe first fight was in August in Birmingham, England. Mayer came in as the unified champion at 154 pounds and picked two-minute rounds. Cameron, who already held the WBO belt, won and took Mayer's WBC and WBA titles. In the rematch she is the champion, and she picked the rules.\n\nNakisa Bidarian, chief executive of Most Valuable Promotions, said the promoter asked the WBC to keep its title on the line under three-minute rounds and was refused. He said MVP consulted commission doctors and showed the WBC evidence that the longer rounds carry no greater risk for women.\n\nCameron, 35, is 23-1 with eight knockouts. Her one defeat came against Katie Taylor, who has since retired. Mayer, 36, is 22-3 with five knockouts.\n\nThe fight sits on the undercard of Jake Paul against Cedric Doumbe at the Coca-Cola Arena on Christmas Eve, one of four women's world title bouts on the card. Tamm Thibeault also defends the WBO, IBF and Ring middleweight titles against Canada's Melinda Watpool over three-minute rounds that night.\n\nSources: ESPN, Reuters",
+    status: "verified",
+    publishedAt: "2026-12-10T09:17:10-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-10-cameron-mayer-coca-cola-arena.webp","square":"/photos/sq/combat-2026-12-10-cameron-mayer-coca-cola-arena.webp","alt":"The Coca-Cola Arena in Dubai lit up at night, photographed November 2019","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Coca-Cola_Arena_-_15_Nov_2019_.jpg","attribution":"Ninoksha Maria"}},
+    seoTitle: "Chantelle Cameron vacates WBC belt for Mikaela Mayer rematch",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/boxing/story/_/id/50712524/chantelle-cameron-mikaela-mayer-wbc","published":"2026-12-07"},{"outlet":"Reuters","url":"https://www.thestar.com.my/sport/boxing/2026/12/07/boxing-briton-cameron-vacates-wbc-super-welterweight-belt-for-mayer-rematch","published":"2026-12-07"}],
+    tier: "confirmed",
+    expires: "2026-12-25",
+  },
+  {
+    date: "2026-12-10",
     slug: "tyson-fury-vs-anthony-joshua-vacant-wba-heavyweight-title-cardiff",
     day: "Thursday",
     headline: "Tyson Fury and Anthony Joshua fight for vacant WBA heavyweight title in Cardiff",

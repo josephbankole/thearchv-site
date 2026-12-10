@@ -13,3 +13,4 @@
 # One step per line. Say what to run and how to check it.
 
 Deploy supabase/functions/delete-device-data to the live project and check that an OPTIONS request to it answers, before any app build with the Delete my data button is released (the policy's "Deleting your data" section describes what that function removes). When that build is live in the App Store, name its version in that section and delete this line.
+

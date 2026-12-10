@@ -9,7 +9,6 @@ import { loadDaily } from './scripts/wire/lib/content.mjs';
 // build time (scripts/videos/lib.mjs). The build never touches the network.
 import { renderHomeVideos, loadVideos } from './scripts/videos/lib.mjs';
 import { marginArt } from './scripts/shared/margin-art.mjs';
-import { sportTiles } from './scripts/shared/page-shell.mjs';
 
 /* Server-render the front page at build time (phase 2A).
 
@@ -47,7 +46,6 @@ function archvHome(): Plugin {
             }
           : {
               '<!--archv:margin-art-->': () => marginArt('football'),
-              '<!--archv:sports-->': sportTiles,
               '<!--archv:front-->': renderFront,
               // The whole <section>, or '' when there is no snapshot or nothing in it.
               '<!--archv:videos-->': () => renderHomeVideos(loadVideos()),

@@ -12,7 +12,7 @@ import { loadDayData } from "./shared/day-data.mjs";
 import {
   SITE, esc, escAttr, longDate, clampTitle, clampDescription,
   SPORTS, sportByKey, lanesForSport, SPORT_DESK_COPY, cardArt,
-  masthead, sportIcon, deskNav, footer, documentShell, ROBOTS_INDEXABLE,
+  masthead, sportIcon, deskNav, footer, documentShell, ROBOTS_INDEXABLE, ROBOTS_NOINDEX_FOLLOW,
   cspMeta, MASTHEAD_SCRIPT_HASH, POSTHOG_SCRIPT_HASH, RSS_LINK, entrySeg
 } from "./shared/page-shell.mjs";
 
@@ -70,7 +70,10 @@ function renderSection(sport) {
   metaDescription: clampDescription(copy.about),
   description: copy.about,
   socialTitle,
-  robots: ROBOTS_INDEXABLE,
+  // An empty desk (no entries yet) is noindex,follow and has no sitemap row (build-content.mjs
+  // filters on the same day list), so a section that has not filed is never offered to search as a
+  // one-line page. It flips to indexable on the first build after the first entry (10 Dec 2026).
+  robots: days.length ? ROBOTS_INDEXABLE : ROBOTS_NOINDEX_FOLLOW,
   canonical: url,
   ogUrl: url,
   ogType: "website",

@@ -210,7 +210,8 @@ The migration also moves tickets already stuck at `new` or `l1_working` for over
 they picked on Home, when that sport has a new lead. A reader with no sport on file, which is every
 token from a build that never sent one, gets the football lead, and so does a reader on the All tab.
 
-It works through the sports one at a time (football, nfl, f1, tennis, golf, basketball), and a sport
+It works through the sports one at a time (football, nfl, f1, tennis, golf, basketball, baseball,
+combat, hockey: `SPORT_KEYS` in `_shared/sports.ts`), and a sport
 that skips or fails never holds up the next. For each one it:
 
 1. Reads that sport's feed as a single document: `/feed/today.json` for football, where the lead is
@@ -341,7 +342,7 @@ is never replaced by one that would be refused. Before applying it on the live p
 ### The sport field
 
 `register-push` takes an optional `sport`, the feed key of the sport the reader picked: `football`,
-`nfl`, `f1`, `tennis`, `golf` or `basketball`. It is stored on `push_tokens.sport`. `all` is stored as
+`nfl`, `f1`, `tennis`, `golf`, `basketball`, `baseball`, `combat` or `hockey`. It is stored on `push_tokens.sport`. `all` is stored as
 `football`, and so is any value that is the wrong shape or not a sport the server knows. Nothing is
 rejected: an app build that knows a sport this server has not been told about still registers, and
 the unknown key is logged. A request without `sport` leaves the stored value as it is, and a new row

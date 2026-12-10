@@ -10,7 +10,7 @@ import { join } from "node:path";
 import { ROOT, readGlb, tokens, RAMPS, TOKEN_NAMES } from "../icons/lib.mjs";
 import { SPORT_ICON_ALT, SPORT_GLYPHS, sportGlyph, ICON_ONLY } from "../icons/markup.mjs";
 import { GLB_CAP, SVG_CAP, SPORT_ICON_KEYS, generate } from "../build-sport-icons.mjs";
-import { SPORTS, sportIcon, sportNav, shopTab, sportTiles, SHOP_URL } from "../shared/page-shell.mjs";
+import { SPORTS, sportIcon, sportNav, shopTab, SHOP_URL } from "../shared/page-shell.mjs";
 
 const DIR = join(ROOT, "public", "sport-icons");
 const KEYS = SPORTS.map((s) => s.key);
@@ -138,18 +138,36 @@ test("index.html and football/index.html are in step: the glyphs in the tab bar,
     const track = html.match(/<ul class="scores-strip__track"[\s\S]*?<\/ul>/)[0];
     assert.ok(!/data-sport-icon/.test(track), "never inside the scrolling track");
   }
-  // /football/ keeps the football at the head of its scores strip.
+  // /football/ carries its own football beside the h1, like every sport hub (founder, 10 Dec 2026),
+  // and only that one.
   const football = readFileSync(join(ROOT, "football", "index.html"), "utf8").replace(/<!--[\s\S]*?-->/g, "");
-  const mount = sportIcon("football", { size: 40, modifier: "sport-icon--strip", script: false, versioned: false });
-  assert.ok(football.includes(mount), "the /football/ mount is out of step with sportIcon()");
+  const mount = sportIcon("football", { script: false, versioned: false });
+  assert.ok(football.includes(`<div class="footballhead__titlerow">${mount}<h1 class="footballhead__title">Football</h1></div>`), "the /football/ mount is out of step with sportIcon(), or no longer beside the h1");
   assert.equal(football.match(/data-sport-icon=/g).length, 1, "one live icon on /football/");
-  // The landing page: one tile per sport from sportTiles(), a wrapping list, no script tag.
-  const tiles = sportTiles();
-  assert.equal(tiles.match(/data-sport-icon=/g).length, SPORTS.length);
-  assert.ok(!/<script/.test(tiles));
-  for (const s of SPORTS) assert.ok(tiles.includes(`href="${s.urlBase ? `/${s.urlBase}/` : "/football/"}"`), s.key);
+  // The landing page carries no 3D icon and no row of them (founder, 10 Dec 2026): the sport tab
+  // row above is the way into each section, and each sport's object lives in its own page header.
   const landing = readFileSync(join(ROOT, "index.html"), "utf8");
-  assert.ok(landing.includes("<!--archv:sports-->"));
+  assert.ok(!/data-sport-icon|sporttile|sportsbar|archv:sports/.test(landing), "the homepage row of sport icons is back");
+});
+
+// test:home runs mid-build, before the sport pages exist, so there this check skips. The `build`
+// script runs it again as its last step with ARCHV_DIST_BUILT=1, which turns the skip off: a page
+// that was not built, or that lost or doubled its icon, fails the build ("own icon only", 10 Dec 2026).
+const DIST_BUILT = process.env.ARCHV_DIST_BUILT === "1";
+test("every built sport hub and questions front carries its own sport's icon beside the h1, and only that one", { skip: !DIST_BUILT && !existsSync(join(ROOT, "dist", "hockey", "questions", "index.html")) && "the sport pages are not built yet (test:home runs mid-build): run it after npm run build" }, () => {
+  const DIST = join(ROOT, "dist");
+  for (const s of SPORTS) {
+    const pages = s.key === "football" ? [join(DIST, "football", "index.html")] : [join(DIST, s.urlBase, "index.html"), join(DIST, s.urlBase, "questions", "index.html")];
+    for (const file of pages) {
+      assert.ok(existsSync(file), `${file} was not built`);
+      const html = readFileSync(file, "utf8").replace(/<!--[\s\S]*?-->/g, "");
+      const mounts = [...html.matchAll(/data-sport-icon="([a-z0-9]+)"/g)].map((m) => m[1]);
+      assert.deepEqual(mounts, [s.key], `${file}: expected exactly the ${s.key} icon, found ${mounts.join(", ") || "none"}`);
+      assert.match(html, new RegExp(`data-sport-icon="${s.key}"[^>]*><img[^>]*></span>(<script[^>]*></script>)?<h1[ >]`), `${file}: the icon is not beside the h1`);
+    }
+  }
+  const home = readFileSync(join(DIST, "index.html"), "utf8");
+  assert.ok(!/data-sport-icon/.test(home), "the built homepage carries a 3D sport icon");
 });
 
 test("the Shop tab ends the row in both copies, is never current and carries no transform", () => {

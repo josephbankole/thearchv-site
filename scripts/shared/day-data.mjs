@@ -58,10 +58,11 @@ import { assertPureDataFile } from "./data-shape.mjs";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const SRC = join(ROOT, "src");
 
-/* The nine day lanes, in the order every generator lists them. Football's three first, then the
-   four sports opened by the 2026-07-22 multi-sport pass, then basketball (2026-09-11) and baseball
-   (2026-12-03). `sport` names the SPORTS key a lane belongs to, which is what builds the `sportDays`
-   map below. All nine are DATA files written by the desk engine, so all go through the shape guard. */
+/* The eleven day lanes, in the order every generator lists them. Football's three first, then the
+   four sports opened by the 2026-07-22 multi-sport pass, then basketball (2026-09-11), baseball
+   (2026-12-03), and combat and hockey (2026-12-10). `sport` names the SPORTS key a lane belongs to,
+   which is what builds the `sportDays` map below. All eleven are DATA files written by the desk
+   engine, so all go through the shape guard. */
 const DAY_LANES = [
   { name: "transferDays", file: "transferDays" },
   { name: "worldCupDays", file: "worldCupDays" },
@@ -72,6 +73,8 @@ const DAY_LANES = [
   { name: "golfDays", file: "golfDays", sport: "golf" },
   { name: "basketballDays", file: "basketballDays", sport: "basketball" },
   { name: "baseballDays", file: "baseballDays", sport: "baseball" },
+  { name: "combatDays", file: "combatDays", sport: "combat" },
+  { name: "hockeyDays", file: "hockeyDays", sport: "hockey" },
 ];
 
 /* Everything else a generator has ever needed off the same bundle, opt-in by key. A key names a

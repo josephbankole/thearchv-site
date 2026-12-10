@@ -1,4 +1,4 @@
-/* scripts/icons/meshes.mjs — the seven sport objects, built from arithmetic.
+/* scripts/icons/meshes.mjs — the nine sport objects, built from arithmetic.
  *
  * Each builder returns { mesh, pose, alt }. `pose` is the rest pose in degrees (yaw about the
  * object's upright axis, then a tilt toward the viewer): it is the frame the SVG poster shows,
@@ -11,7 +11,7 @@
  * second colour to the body, and do not copy a real team's scheme: that would be a livery. See
  * "Editorial and rights lines" in CLAUDE.md.
  */
-import { Mesh, V, DEG, rotX, rotZ, icosphere } from "./lib.mjs";
+import { Mesh, V, DEG, rotX, rotY, rotZ, icosphere } from "./lib.mjs";
 import { SPORT_ICON_ALT } from "./markup.mjs";
 
 const TAU = Math.PI * 2;
@@ -159,6 +159,93 @@ function baseball() {
   return { mesh: m, pose: { yaw: 30, tilt: 40 } };
 }
 
+/* ---------- combat (founder, 10 Dec 2026): a pair of boxing gloves ----------
+   Boxing and MMA share the one object. Two gloves stand cuff down, leaning apart like a V, each a
+   padded fist with the thumb lying along its outer side, a cuff and a plain paper band at the
+   wrist. The gloves are the site's own accent (the F1 car's ramp), one plain colour: no lettering,
+   maker's mark, logo, stripe or second body colour. That is the line between a generic glove and a
+   brand's. */
+function glove(m, side, layer) {
+  const body = m.slot("orange"), band = m.slot("paper"), lace = m.slot("line");
+  const from = m.mark();
+  // the cuff, and the band where the cuff meets the hand
+  m.begin(`cuff${side}`, { layer });
+  m.tube([0, 0, 0], 0.27, 0.3, -0.92, -0.42, body, 18);
+  m.begin(`band${side}`, { layer: layer + 1 });
+  m.tube([0, 0, 0], 0.315, 0.325, -0.6, -0.44, band, 18);
+  // the fist: an egg, fuller over the knuckles, rolled a little toward the palm at the top
+  m.begin(`fist${side}`, { layer: layer + 2 });
+  m.blob((th, ph) => {
+    const y = Math.cos(th), sx = Math.sin(th) * Math.cos(ph), sz = Math.sin(th) * Math.sin(ph);
+    const swell = 1 + 0.14 * y;
+    return [0.44 * sx * swell, 0.04 + 0.56 * y, 0.4 * sz * swell - 0.1 * Math.max(0, y) ** 2];
+  }, body, 22, 14);
+  // the thumb, lying along the outer side of the fist, its tip leaning in
+  m.begin(`thumb${side}`, { layer: layer + 3 });
+  const tc = [side * 0.4, -0.02, 0.1];
+  m.blob((th, ph) => {
+    const p = [0.15 * Math.sin(th) * Math.cos(ph), 0.3 * Math.cos(th), 0.16 * Math.sin(th) * Math.sin(ph)];
+    return V.add(rotZ(p, side * -16 * DEG), tc);
+  }, body, 14, 8);
+  // one plain stitched seam down the back of the hand, the only mark on the glove
+  m.begin(`seam${side}`, { outline: false, layer: layer + 4 });
+  const N = 12, L = [], R = [];
+  for (let i = 0; i <= N; i++) {
+    const th = 0.28 + (i / N) * 1.25;
+    const y = Math.cos(th), swell = 1 + 0.14 * y;
+    const z = 0.4 * Math.sin(th) * swell - 0.1 * Math.max(0, y) ** 2 + 0.006;
+    const p = [0, 0.04 + 0.56 * y, z], n = V.norm([0, y / 0.56, Math.sin(th) / 0.4]);
+    L.push(m.vert(V.add(p, [-0.018, 0, 0]), n, lace)); R.push(m.vert(V.add(p, [0.018, 0, 0]), n, lace));
+  }
+  for (let i = 0; i < N; i++) m.quad(L[i], R[i], R[i + 1], L[i + 1]);
+  return from;
+}
+function combat() {
+  const m = new Mesh("combat");
+  // The back glove first and the front one after, so the poster stacks them in that order.
+  const place = (from, x, z, lean, turn) => m.transform((p, isNormal) => {
+    const q = rotY(rotZ(p, lean * DEG), turn * DEG);
+    return isNormal ? q : V.add(q, [x, 0, z]);
+  }, from);
+  place(glove(m, -1, 0), -0.34, -0.16, 17, 16);
+  place(glove(m, 1, 5), 0.34, 0.16, -17, -16);
+  m.end();
+  return { mesh: m, pose: { yaw: 0, tilt: 12 } };
+}
+
+/* ---------- hockey (founder, 10 Dec 2026): a puck and a stick ----------
+   NHL and PWHL share the one object. A plain black puck with the knurled band round its edge, and a
+   generic stick behind it: a straight shaft, a flat blade and a band of tape. No league, team or
+   maker's mark on the puck's face or anywhere on the stick. */
+function hockey() {
+  const m = new Mesh("hockey");
+  const rubber = m.slot("ink"), knurl = m.slot("stipple"), wood = m.slot("paper"), tape = m.slot("line");
+  // The stick, laid along X with the blade on the ice and the shaft rising to the back left.
+  const heel = [-0.24, -0.3, -0.1], butt = [-1.0, 0.98, -0.1];
+  m.begin("shaft", { layer: 0 });
+  m.strut(butt, heel, 0.12, wood);
+  m.begin("knob", { layer: 1 });
+  m.strut(butt, V.lerp(butt, heel, 0.14), 0.135, tape);
+  m.begin("blade", { layer: 1 });
+  m.box(-0.32, 0.5, -0.42, -0.2, -0.14, -0.06, wood);
+  m.begin("blade-tape", { outline: false, layer: 2 });
+  m.box(-0.06, 0.3, -0.405, -0.215, -0.062, -0.056, tape);
+  // The puck, just off the toe of the blade: three inches across and one thick.
+  const R = 0.36, H = 0.24, c = [0.86, -0.42 + H / 2, 0.04];
+  m.begin("puck", { layer: 3 });
+  m.tube([c[0], 0, c[2]], R, R, c[1] - H / 2, c[1] + H / 2, rubber, 36);
+  m.begin("knurl", { outline: false, layer: 4 });
+  const TICKS = 40;
+  for (let k = 0; k < TICKS; k++) {
+    const a = (k / TICKS) * Math.PI * 2, n = [Math.cos(a), 0, Math.sin(a)], t = [-Math.sin(a), 0, Math.cos(a)];
+    const p = V.add([c[0], c[1], c[2]], V.mul(n, R + 0.004)), w = 0.012, h = H * 0.3;
+    const q = [[-w, -h], [w, -h], [w, h], [-w, h]].map(([u, v]) => m.vert(V.add(V.add(p, V.mul(t, u)), [0, v, 0]), n, knurl));
+    m.quad(q[0], q[1], q[2], q[3]);
+  }
+  m.end();
+  return { mesh: m, pose: { yaw: -16, tilt: 24 }, fit: 1.15 };
+}
+
 /* ---------- American football ---------- */
 function nfl() {
   const m = new Mesh("nfl");
@@ -281,7 +368,7 @@ function f1() {
   return { mesh: m, pose: { yaw: -40, tilt: 24 }, fit: 1.12 };
 }
 
-export const BUILDERS = { football, nfl, f1, tennis, golf, basketball, baseball };
+export const BUILDERS = { football, nfl, f1, tennis, golf, basketball, baseball, combat, hockey };
 export function buildSport(key) {
   const out = BUILDERS[key]();
   out.alt = SPORT_ICON_ALT[key];

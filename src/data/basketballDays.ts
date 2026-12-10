@@ -10,6 +10,21 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-10",
+    slug: "jalen-brunson-time-2026-athlete-of-the-year",
+    day: "Thursday",
+    headline: "Jalen Brunson named Time's 2026 Athlete of the Year",
+    dek: "Time named New York Knicks guard Jalen Brunson its 2026 Athlete of the Year on 9 December, after he led the Knicks to their first NBA title in 53 years.",
+    body: "Time magazine named Jalen Brunson, the New York Knicks guard, its 2026 Athlete of the Year on Wednesday, 9 December 2026. The award follows the season in which Brunson took the Knicks to their first NBA championship in 53 years.\n\nThe Knicks beat Victor Wembanyama and the San Antonio Spurs in the 2026 NBA Finals, and Brunson was the Finals MVP. He averaged 32.6 points, 4.6 assists and 4.2 rebounds a game in the series and scored 45 in Game 5, a Knicks record for a Finals game, according to NBA.com.\n\nHe is the first NBA player to take Time's honour since LeBron James in 2020, NBA.com reported.\n\n\"I'm definitely not the fastest, tallest, strongest,\" Brunson told Time in an interview in September. \"But I have the utmost confidence in myself, always. I figured out how to win.\"\n\nAfter the Finals, the Knicks' title tour stopped at Yankee Stadium, and New York City Mayor Zohran Mamdani hosted the team at City Hall in June. Mamdani told Time the run made New York feel like \"the biggest small town in the world\", ESPN reported.\n\nBrunson joined New York from the Dallas Mavericks in July 2022, after four seasons in Dallas.\n\nThe Knicks visit the Charlotte Hornets on Thursday night, 10 December.\n\nSources: ESPN, NBA.com",
+    status: "verified",
+    publishedAt: "2026-12-10T07:38:17-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-10-jalen-brunson-city-hall.webp","square":"/photos/sq/basketball-2026-12-10-jalen-brunson-city-hall.webp","alt":"Jalen Brunson at the New York Knicks' 2026 championship ceremony at New York City Hall, June 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:2026_NBA_Champions_New_York_Knicks_City_Hall_Ceremony_12.png","attribution":"NYC Mayor's Office"}},
+    seoTitle: "Jalen Brunson named Time's 2026 Athlete of the Year",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50734546/knicks-star-jalen-brunson-named-2026-athlete-year","published":"2026-12-09"},{"outlet":"NBA.com","url":"https://www.nba.com/news/jalen-brunson-named-time-2026-athlete-of-the-year","published":"2026-12-09"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-10",
     slug: "malik-beasley-pleads-guilty-nba-betting-case",
     day: "Thursday",
     headline: "Malik Beasley pleads guilty to changing his play in Bucks games for bettors",

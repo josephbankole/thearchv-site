@@ -680,13 +680,11 @@ This supersedes the front-page sections below wherever they disagree.
   margin-art.mjs, the tab rows hand-copied in index.html and football/index.html, EXTRA_URLS in
   build-content.mjs, DESTINATIONS in build-search.mjs, the sport lists in the About page, the author
   bio, llms.txt, the homepage meta and JSON-LD and ORG_NODE, and SPORT_KEYS in
-  supabase/functions/_shared/sports.ts. **register-push, daily-push and health-probe need a hand
-  deploy** (all three read SPORT_KEYS; health-probe loops over it for the per-sport push check), then
-  a register-push call with sport "hockey" should store "hockey" on push_tokens.sport, not "football".
-  It is an app follow-up, not a site deploy blocker: no reader can pick Combat or Hockey until the
-  app's SportFilter gains them, so it is not in scripts/deploy-preconditions.txt. Deploy the three
-  before that app build ships. Order is safe either way: daily-push isolates each sport, and a 404 or
-  empty feed gives a null lead and a skip. Everything else (hubs, lane fronts, entry pages, feeds, RSS, sitemaps, search
+  supabase/functions/_shared/sports.ts. **Deployed by hand on 10 Dec 2026** through the Supabase
+  connector, checked byte for byte against c267d22: register-push v18, daily-push v18, health-probe
+  v11 and scores-poll v13 (scores-poll reads SPORT_KEYS through _shared/push_guard.ts, so it counts
+  too). Any future change to SPORT_KEYS needs all four redeployed. Daily-push isolates each sport, and
+  a 404 or empty feed gives a null lead and a skip. Everything else (hubs, lane fronts, entry pages, feeds, RSS, sitemaps, search
   entries, CSP checks) loops over SPORTS and needed no edit.
 - **Not done here, on purpose.** `public/.well-known/apple-app-site-association` still lists neither
   baseball nor any slugged `/<sport>/questions/<date>/<slug>/` URL; adding combat and hockey there

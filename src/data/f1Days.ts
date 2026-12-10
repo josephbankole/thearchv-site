@@ -178,6 +178,7 @@ export const f1Days: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-09-22T05:22:33-04:00",
     seoTitle: "F1 cuts races from 305km to 290km for 2027 engines",
+    photo: {"src":"/photos/f1-2026-09-22-aston-martin-amr26.webp","square":"/photos/sq/f1-2026-09-22-aston-martin-amr26.webp","alt":"Fernando Alonso's Aston Martin AMR26, a 2026 Formula 1 car, in the garage at the Chinese Grand Prix, photographed 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Aston_Martin_-_AMR26.jpg","attribution":"Liauzh"}},
   },
   {
     date: "2026-09-21",
@@ -228,6 +229,7 @@ export const f1Days: DayEntry[] = [
     publishedAt: "2026-09-18T05:14:20-04:00",
     seoTitle: "2027 F1 season starts in Bahrain on 14 March",
     evergreen: "f1-sprint",
+    photo: {"src":"/photos/f1-2026-09-18-bahrain-circuit.webp","square":"/photos/sq/f1-2026-09-18-bahrain-circuit.webp","alt":"The start-finish straight and main grandstand at the Bahrain International Circuit, photographed 2024","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Bahrain_International_Circuit_before_the_F1_race_-_2024.jpg"}},
   },
   {
     date: "2026-09-17",
@@ -238,6 +240,7 @@ export const f1Days: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-09-17T05:12:44-04:00",
     seoTitle: "Azerbaijan GP is on Saturday 26 Sept for Remembrance Day",
+    photo: {"src":"/photos/f1-2026-09-17-baku.webp","square":"/photos/sq/f1-2026-09-17-baku.webp","alt":"The F1 Baku sign in the Caspian Sea off Baku Boulevard, beside the Baku City Circuit, photographed 2019","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Baku-F1Sign_004_2058.jpg","attribution":"Ludvig14"}},
   },
   {
     date: "2026-09-16",
@@ -268,6 +271,7 @@ export const f1Days: DayEntry[] = [
     status: "verified",
     publishedAt: "2026-09-12T05:26:53-04:00",
     seoTitle: "FIA limits active aero at Madring after alarming F3 test",
+    photo: {"src":"/photos/f1-2026-09-12-madring.webp","square":"/photos/sq/f1-2026-09-12-madring.webp","alt":"The Madring circuit in Madrid with its barriers and Spanish flag, photographed 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Circuito_MADRING_Sur.jpg","attribution":"Fábio Alecrim"}},
   },
   {
     date: "2026-09-11",
@@ -421,6 +425,7 @@ export const f1Days: DayEntry[] = [
     body: "There is no Formula 1 this weekend, or next, or the one after. The sport is in its summer break, and the season does not resume until the Dutch Grand Prix at Zandvoort on 21 to 23 August, which is round 12.\n\nThe break is not simply a gap in the calendar. Formula 1 teams operate a mandatory shutdown period during it, in which factories close and work on the cars stops. It exists to give staff a guaranteed holiday in a sport that otherwise runs almost continuously, and because it is enforced rather than voluntary, no team can gain an advantage by working through it.\n\nThe last race was the Hungarian Grand Prix at the Hungaroring on 26 July, round 11, and it was won by Lando Norris of McLaren. It was his first victory of the season and it did not arrive the way the grid sheet suggests. Norris took pole and ended a run of ten consecutive pole positions for Mercedes, then lost the lead at Turn 2 on the opening lap to his own team-mate Oscar Piastri. Piastri led most of the afternoon. McLaren declined Norris' requests to be let through. Piastri made contact with Carlos Sainz while lapping traffic and retired with an apparent gearbox problem 14 laps from the end, and Norris inherited a win he took by about 15 seconds. Max Verstappen finished second for Red Bull and Kimi Antonelli third for Mercedes.\n\nThe championship goes into the break with Antonelli leading on 219 points, 50 clear of Lewis Hamilton on 169, with George Russell third on 160. Mercedes lead the constructors' standings on 379, 72 ahead of Ferrari.\n\nOne footnote for Zandvoort: it is a sprint weekend, the fifth of six this season, and it is scheduled to be the last Dutch Grand Prix under the promoter's current agreement with Formula 1.\n\nSources: Formula1.com race report and calendar; Motorsport.com; Autosport; RacingNews365; Crash.net for the standings.",
     status: "verified",
     publishedAt: "2026-07-31T06:29:02-04:00",
+    photo: {"src":"/photos/f1-2026-07-31-lando-norris.webp","square":"/photos/sq/f1-2026-07-31-lando-norris.webp","alt":"Lando Norris of McLaren on the podium after winning the 2024 Dutch Grand Prix, photographed 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_(Lando_Norris).jpg","attribution":"Steffen Prößdorf"}},
   },
   {
     date: "2026-07-30",

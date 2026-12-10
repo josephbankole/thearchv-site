@@ -226,16 +226,12 @@
 
     <main id="top">
       <!-- THE LANDING PAGE (founder, 3 Dec 2026). "/" is the front door to every sport; football's
-           own page is /football/. Top to bottom: the sports, each with its 3D object and a link to
-           its section; the live scores strip; the lead, a column of stories and the Headlines,
-           across every sport's newest entries; then video, the Dispatch, the shop and the Wire.
-           Every block is server-rendered by the archv-home-ssr plugin (vite.config.ts). -->
-      <section class="sportsbar" aria-labelledby="sportsbar-title">
-        <div class="wrap">
-          <h2 class="visually-hidden" id="sportsbar-title">Sports</h2>
-          <!--archv:sports-->
-        </div>
-      </section>
+           own page is /football/. Top to bottom: the live scores strip; the lead, a column of
+           stories and the Headlines, across every sport's newest entries; then video, the Dispatch,
+           the shop and the Wire. The sport tab row above is the way into each section. The row of
+           3D sport tiles that sat here was removed on 10 Dec 2026 (founder): each sport's own
+           object now lives only in its own page header. Every block is server-rendered by the
+           archv-home-ssr plugin (vite.config.ts). -->
 
       <!-- LIVE SCORES STRIP (2026-10-13). The "All scores" link is server-rendered and pinned
            outside the scrolling track; src/components/scoresStrip.ts fills the track from the

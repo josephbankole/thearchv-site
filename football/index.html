@@ -178,15 +178,11 @@
 
     <main id="top">
       <!-- FOOTBALL (founder, 3 Dec 2026). The old front page's football half moved here when "/"
-           became a landing page across all sports: the live scores strip with the football icon,
-           the three football desks (the Transfer Desk lives here, beside the leagues and
+           became a landing page across all sports: the live scores strip, the football's own icon
+           beside the h1, the three football desks (the Transfer Desk lives here, beside the leagues and
            international football), the day's football lead and the Desk Brief. -->
       <section class="scores-strip" id="scores-strip" aria-label="Live scores">
         <div class="wrap scores-strip__inner">
-          <!-- The football, live. Same markup as sportIcon() in scripts/shared/page-shell.mjs,
-               minus the script tag: src/main.ts imports /sport-icons/icon.js. Outside the
-               scrolling track, never inside it. -->
-          <span class="sport-icon sport-icon--strip" data-sport-icon="football" data-src="/sport-icons/football.glb"><img class="sport-icon__poster" src="/sport-icons/football.svg" width="40" height="40" alt="A football with dark and light panels" decoding="async"></span>
           <a class="scores-strip__all" href="/scores/">All scores <span aria-hidden="true">&rarr;</span></a>
           <ul class="scores-strip__track" id="scores-strip-track" aria-label="Matches" tabindex="0" hidden></ul>
         </div>
@@ -195,7 +191,12 @@
       <section class="footballhead">
         <div class="wrap">
           <p class="breadcrumb footballhead__crumb"><a href="/">The ARCHV</a> / Football</p>
-          <h1 class="footballhead__title">Football</h1>
+          <!-- The football's own object beside the h1, as on every other sport's page (founder,
+               10 Dec 2026: each sport page carries its own icon in its header; it moved here from
+               the head of the scores strip). Same markup as sportIcon("football", { script: false,
+               versioned: false }) in scripts/shared/page-shell.mjs: src/main.ts imports
+               /sport-icons/icon.js. Not inside a scroller (trap 3). -->
+          <div class="footballhead__titlerow"><span class="sport-icon" data-sport-icon="football" data-src="/sport-icons/football.glb"><img class="sport-icon__poster" src="/sport-icons/football.svg" width="96" height="96" alt="A football with dark and light panels" decoding="async"></span><h1 class="footballhead__title">Football</h1></div>
           <nav class="desknav footballhead__desks" aria-label="The football desks">
             <a class="desknav__link" href="/desk/transfer/">Transfer Desk</a>
             <a class="desknav__link" href="/desk/leagues/">Football Leagues</a>

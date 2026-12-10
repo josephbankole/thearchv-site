@@ -64,8 +64,9 @@ function boot(): void {
   // runs in every mode; its motion is CSS-gated and reduced-motion safe.
   safe('initChrome', initChrome);
 
-  // The football at the head of the scores strip. Its SVG poster is already in the HTML; this
-  // only fetches the module that turns it live, and only if the mount is there. The module is a
+  // The football beside the /football/ h1 (the landing page carries no 3D icon since 10 Dec
+  // 2026). Its SVG poster is already in the HTML; this only fetches the module that turns it
+  // live, and only if the mount is there. The module is a
   // plain file in public/ shared with the static pages (see its header), so it is imported by
   // URL at run time rather than bundled: the path goes through a variable so Vite leaves it be.
   // It honours reduced motion itself (one still frame), so it runs in every mode.

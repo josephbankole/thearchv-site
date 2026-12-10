@@ -580,20 +580,6 @@ export function sportIcon(key, { size = 96, modifier = "", script = true, versio
   return script ? `${span}<script type="module" src="/sport-icons/icon.js${v("icon.js")}"></script>` : span;
 }
 
-/* ---------- the landing page's sport tiles (founder, 3 Dec 2026) ----------
-   "All sports as tabs, each with its 3D model", top of "/". A wrapping grid, never a sideways
-   scroller (trap 3, and icon.js refuses to start inside one), one tile per sport: the live icon
-   (lazy: icon.js waits for the tile to come into view before it fetches a mesh, and the SVG poster
-   is all a reader gets until then) and a plain link to the sport's section under it. The icon is
-   not inside the link, so a drag that turns the object never follows a link. No script tag: the
-   landing page's bundle imports icon.js. */
-export function sportTiles() {
-  const tiles = SPORTS.map((s) => `<li class="sporttile">${sportIcon(s.key, { size: 72, modifier: "sport-icon--tile", script: false })}<a class="sporttile__link" href="${sportRoot(s)}">${esc(s.shortLabel)}</a></li>`).join("\n        ");
-  return `<ul class="sporttiles" aria-label="Sports">
-        ${tiles}
-      </ul>`;
-}
-
 /* ---------- card art (phase 2B) ----------
    The one place this page family turns a desk entry into an <img>. Resolution order lives in
    entryArt() in scripts/shared/illustrated.mjs (filed image, then a banked player portrait named
@@ -654,8 +640,10 @@ export function deskNav(currentLane, sportKey = DEFAULT_SPORT) {
 // masthead(currentSportKey) — brand row (row 1) plus the sport tab row (row 2). The tab row is
 // the only change to the football page family and is the diff the football-regression check
 // expects. currentSportKey defaults to football so existing football callers (masthead()) get
-// the tab row with Football current and every other byte unchanged; the single inline toggle
-// script is untouched, so MASTHEAD_SCRIPT_HASH and every football page's CSP stay identical.
+// the tab row with Football current. The one inline script (the current-tab scroll, added
+// 10 Dec 2026, and the menu toggle) is the same on every page, so MASTHEAD_SCRIPT_HASH is one
+// constant; cspMeta() takes it from the markup itself, so a change to the script moves the hash
+// and every page's CSP with it.
 // Pages that belong to no sport pass NO_SPORT (null), which marks no tab current; the default
 // only applies when the argument is left out entirely.
 export function masthead(currentSportKey = DEFAULT_SPORT) {
@@ -698,6 +686,18 @@ export function masthead(currentSportKey = DEFAULT_SPORT) {
   <div class="mast-rule" aria-hidden="true"></div>
   ${sportNav(currentSportKey)}
   <script>
+    (function () {
+      // Bring the current sport tab into view (10 Dec 2026): with nine sports and Shop the row runs
+      // past a phone's width, and the static pages had no script to do it. The same arithmetic as
+      // src/ui/sportTabs.ts on the Vite pages. Horizontal only: scrollLeft on the row itself,
+      // never scrollIntoView, which can move the page vertically (trap 3).
+      var row = document.querySelector('.sportnav');
+      var tab = row && row.querySelector('.sportnav__link[aria-current="page"]');
+      if (tab) {
+        var d = tab.getBoundingClientRect().left - row.getBoundingClientRect().left - (row.clientWidth - tab.offsetWidth) / 2;
+        if (d > 0) row.scrollLeft += d;
+      }
+    })();
     (function () {
       var toggle = document.getElementById('masthead-toggle');
       var panel = document.getElementById('masthead-panel');
@@ -1291,10 +1291,14 @@ export function pageStyles() {
     /* The Shop tab (shopTab() above): gold text at rest, never an underline, so it reads as the
        way out to the store and not as a current sport. Mirrored in src/style.css. */
     .sportnav__link--shop { color: var(--gold); }
+    /* Nine sports and Shop (10 Dec 2026): a tighter gap between 641 and 1023px, so the whole row
+       still fits from about 860px. Below that it scrolls, and the masthead script brings the
+       current tab into view. */
+    @media (min-width: 641px) and (max-width: 1023px) { .sportnav__row { gap: 1rem; } }
     /* On a phone only the current tab shows its glyph, and the gap gives back the 22px that glyph
        costs. Six glyphs made the row 134px wider, which pushed the current tab off the screen on
-       /golf/ and /basketball/, and this family has no script to scroll it back into view. With
-       this the row is exactly as wide as it was before the glyphs (measured at 360, 390, 430). */
+       /golf/ and /basketball/. With nine sports the row runs past a phone's width whatever we do,
+       so the masthead's inline script now scrolls the current tab into view (10 Dec 2026). */
     @media (max-width: 640px) {
       .sportnav__row { justify-content: flex-start; gap: .8rem; }
       .sportnav__link:not([aria-current]) .sportnav__glyph { display: none; }

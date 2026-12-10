@@ -365,7 +365,8 @@ main, .footer { position: relative; z-index: 2; }
    floating brand masthead sits just beneath it (see .masthead top offset below), so the tabs stay
    one tap away while the brand row scrolls off. Register matches .desknav__link (uppercase, .8rem,
    .04em); cream at rest, gold on hover and when current, a 2px gold underline on the active tab.
-   The active-tab scroll-into-view is bundled (src/ui/sportTabs.ts), never inline. */
+   The active-tab scroll-into-view is bundled here (src/ui/sportTabs.ts); the static family does
+   the same in the masthead's inline script (10 Dec 2026). */
 .sportnav-wrap--home {
   position: sticky; top: 0; z-index: 55;
   display: flex; align-items: center;
@@ -391,6 +392,9 @@ main, .footer { position: relative; z-index: 2; }
   padding: 0.85rem 1rem; border-bottom: 3px solid transparent;
   transition: color 0.3s, border-color 0.3s;
 }
+/* Nine sports and Shop (10 Dec 2026): from 641 to 1199px the tabs close up, so the landing page's
+   row fits whole from about 1000px. Below that it scrolls sideways as before. */
+@media (min-width: 641px) and (max-width: 1199px) { .sportnav__link { padding-inline: 0.55rem; } }
 /* Tab glyph: a 16px static drawing in the link's own colour, mirrored in pageStyles(). The line
    box is taller than 16px, so the bar keeps its height. Never a canvas in here: the bar scrolls
    sideways (trap 3). */
@@ -775,8 +779,8 @@ section { padding-block: clamp(5rem, 12vh, 10rem); }
 .scores-strip { background: var(--bg-sunken); border-bottom: 1px solid var(--rule); }
 .scores-strip__inner { display: flex; align-items: stretch; min-height: 2.9rem; }
 /* Sport icon. MIRROR of .sport-icon* in pageStyles() (scripts/shared/page-shell.mjs), which
-   styles the 96px icon on the sport pages; here it is the football at the head of the scores
-   strip. A fixed square, so the poster holds the space and nothing shifts when the canvas arrives.
+   styles the 96px icon on the sport pages; here it is the football beside the /football/ h1
+   (moved from the head of the scores strip on 10 Dec 2026). A fixed square, so the poster holds the space and nothing shifts when the canvas arrives.
    touch-action: pan-y pinch-zoom hands every vertical pan and every pinch to the browser, so a thumb that lands on the icon
    and swipes up scrolls the page (trap 3 in CLAUDE.md). The change from poster to canvas is
    opacity only; nothing is transformed at rest. The module is public/sport-icons/icon.js. */
@@ -787,8 +791,8 @@ section { padding-block: clamp(5rem, 12vh, 10rem); }
 .sport-icon.is-live .sport-icon__canvas { opacity: 1; }
 .sport-icon.is-live .sport-icon__poster { opacity: 0; }
 .sport-icon.is-dragging .sport-icon__canvas { cursor: grabbing; }
-/* 40px in a 2.9rem strip: the strip keeps its height. */
-.sport-icon--strip { width: 2.5rem; height: 2.5rem; align-self: center; margin-right: 0.7rem; }
+/* 72px on a phone, as in pageStyles. */
+@media (max-width: 640px) { .sport-icon { width: 72px; height: 72px; } }
 @media (prefers-reduced-motion: reduce) { .sport-icon__canvas, .sport-icon__poster { transition: none; } }
 .reduced-motion .sport-icon__canvas, .reduced-motion .sport-icon__poster { transition: none; }
 .scores-strip__all {
@@ -990,24 +994,9 @@ section { padding-block: clamp(5rem, 12vh, 10rem); }
 .sportnav-wrap--dark .sportnav__link--shop:hover { color: var(--bg); }
 .sportnav-wrap--dark .sportnav__link:focus-visible { outline-color: var(--bg); }
 
-/* The sports, each with its object. A wrapping grid, never a scroller (icon.js refuses to start
-   inside one). Seven tiles: one row from 900px, four then three on a phone. */
-/* padding-block: 0 for the same reason as .lead: the global section rhythm is for long-form bands. */
-.sportsbar { padding-block: 0; border-bottom: 1px solid var(--rule); }
+/* padding-block: 0 for the same reason as .lead: the global section rhythm is for long-form bands.
+   (The row of sport tiles that sat above the scores strip was removed on 10 Dec 2026.) */
 .front__headlines, .front__column { padding-block: 0; }
-.sporttiles { list-style: none; margin: 0; padding: 1.25rem 0 1rem; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 0.5rem 0.75rem; }
-@media (max-width: 899px) { .sporttiles { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-.sporttile { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; min-width: 0; }
-.sport-icon--tile { width: 72px; height: 72px; }
-@media (max-width: 640px) { .sport-icon--tile { width: 56px; height: 56px; } }
-.sporttile__link {
-  font-family: var(--grotesque); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em;
-  text-transform: uppercase; color: var(--ink); text-align: center; padding: 0.35rem 0.25rem;
-  min-height: 44px; display: inline-flex; align-items: center;
-}
-@media (max-width: 640px) { .sporttiles { gap: 0.25rem 0.25rem; } .sporttile__link { font-size: 0.7rem; letter-spacing: 0.02em; padding-inline: 0; } }
-.sporttile__link:hover { color: var(--accent-ink); }
-.sporttile__link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 /* The front: lead, column, Headlines. */
 .front { padding-block: 0; border-bottom: 1px solid var(--rule); }
@@ -1073,6 +1062,10 @@ section { padding-block: clamp(5rem, 12vh, 10rem); }
 .footballhead .wrap { padding-block: 1.5rem 1.1rem; }
 .footballhead__crumb { margin: 0 0 0.5rem; font-size: 0.875rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-muted); }
 .footballhead__crumb a { color: var(--ink-muted); }
+/* The title row: the football's own object beside the h1, as on every sport hub (.sport-head__title
+   in pageStyles). A plain flex row, nothing transformed, not a scroller (trap 3). */
+.footballhead__titlerow { display: flex; align-items: center; gap: 1rem; margin: 0 0 0.8rem; }
+.footballhead__titlerow .footballhead__title { margin: 0; min-width: 0; }
 .footballhead__title { margin: 0 0 0.8rem; font-family: var(--display); font-weight: 400; font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1; text-transform: uppercase; color: var(--ink); }
 .footballhead__desks { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
 .footballhead__desks .desknav__link { font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-soft); padding-block: 0.6rem; min-height: 44px; display: inline-flex; align-items: center; }

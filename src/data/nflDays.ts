@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const nflDays: DayEntry[] = [
   {
+    date: "2026-12-10",
+    slug: "tyreek-hill-suspended-rest-of-2026-nfl-season",
+    day: "Thursday",
+    headline: "Tyreek Hill suspended by the NFL for the rest of the 2026 season",
+    dek: "Free agent Tyreek Hill is banned through the Super Bowl under the personal conduct policy after a Miami civil jury found him liable for battery.",
+    body: "The NFL suspended free agent wide receiver Tyreek Hill on Wednesday, 9 December 2026, for the rest of the 2026 season, playoffs and Super Bowl included, for violating the league's personal conduct policy.\n\nHill can still sign with a team, but he cannot take part in any of its activities until the season is over, according to both ESPN and NFL.com.\n\nThe suspension follows a civil trial in Miami. A jury found Hill liable on two counts of battery brought by his estranged wife and not liable on the other eight claims in her lawsuit. It awarded her $500,000 in compensatory damages and turned down her claim for punitive damages.\n\nHill has not played since Week 4 of the 2025 season, when he dislocated his knee and tore several ligaments playing for the Miami Dolphins. Miami released him this year. His agent, Drew Rosenhaus, said after the verdict that he was still talking to several teams but that nothing was close, ESPN reported. NFL.com reported that Hill has not worked out for any club this autumn.\n\nHe played for the Kansas City Chiefs and then the Dolphins, and has 819 catches for 11,363 yards and 83 touchdowns across 10 seasons. He is a five-time first-team All-Pro and an eight-time Pro Bowl pick.\n\nESPN reported that the league also warned Hill a further violation of the policy would bring heavier discipline, up to a permanent ban.\n\nSources: ESPN, NFL.com",
+    status: "verified",
+    publishedAt: "2026-12-10T07:52:05-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-10-tyreek-hill-suspended.webp","square":"/photos/sq/nfl-2026-12-10-tyreek-hill-suspended.webp","alt":"Tyreek Hill at Miami Dolphins training camp, photographed July 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Tyreek_Hill_being_interviewed_by_CBS_Sports_at_Miami_Dolphins_training_camp_in_July_2025.jpg","attribution":"Gatorfan252525"}},
+    seoTitle: "Tyreek Hill suspended for the rest of the 2026 NFL season",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50734700/tyreek-hill-suspended-nfl-remainder-2026-season","published":"2026-12-09"},{"outlet":"NFL.com","url":"https://www.nfl.com/news/free-agent-wr-tyreek-hill-suspended-for-rest-of-2026-season-for-violating-personal-conduct-policy","published":"2026-12-09"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-09",
     slug: "pro-football-hall-of-fame-class-of-2027-25-players-advance",
     day: "Wednesday",

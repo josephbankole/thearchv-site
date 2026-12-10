@@ -407,14 +407,13 @@ const EXTRA_URLS = [
   // fronts (/nfl/questions/ etc.) are appended later by build-lane-pages.mjs, same as football's.
   // /football/ (3 Dec 2026): the football section, the old front page's football half.
   { loc: "/football/", lastmod: HOME_LASTMOD, changefreq: "daily", priority: "0.8" },
-  { loc: "/nfl/", changefreq: "daily", priority: "0.7" },
-  { loc: "/f1/", changefreq: "daily", priority: "0.7" },
-  { loc: "/tennis/", changefreq: "daily", priority: "0.7" },
-  { loc: "/golf/", changefreq: "daily", priority: "0.7" },
-  { loc: "/basketball/", changefreq: "daily", priority: "0.7" },
-  { loc: "/baseball/", changefreq: "daily", priority: "0.7" },
-  { loc: "/combat/", changefreq: "daily", priority: "0.7" },
-  { loc: "/hockey/", changefreq: "daily", priority: "0.7" },
+  // A sport root is listed only once its desk has filed (10 Dec 2026): while the day list is empty
+  // the hub is a one-line holding page, and build-sport-pages.mjs makes it noindex from the same
+  // test, so Google is never handed an empty section. The row appears on the first build after the
+  // first entry lands. Same pattern as /tables/ above.
+  ...["nfl", "f1", "tennis", "golf", "basketball", "baseball", "combat", "hockey"]
+    .filter((key) => (HS[key] || []).length > 0)
+    .map((key) => ({ loc: `/${key}/`, changefreq: "daily", priority: "0.7" })),
   // Player duels (build-duel-pages.mjs) and the daily archive game (build-archive-game.mjs).
   // The pair rows come from the data adapter so the sitemap grows with the roster on its own.
   // Duel lastmods: a pair page changes when either player's record does, so its lastmod is the

@@ -495,7 +495,7 @@ site's own tokens so it reads as house illustration.
   masthead's inline script scrolls the current tab to the middle (`scrollLeft` on the row only,
   never `scrollIntoView`, trap 3), as `src/ui/sportTabs.ts` already did on the Vite pages. Between
   641 and 1199px the landing row's tabs close up (`padding-inline: 0.55rem`) and the static row's
-  gap drops to 1rem below 1024px, so both fit whole from about 1000px and 860px.
+  gap drops to 1rem below 1024px, so both fit whole from about 1000px and 900px.
 - **The geometry is arithmetic, not a modelling file.** `scripts/icons/meshes.mjs` builds each
   mesh in Node; `scripts/build-sport-icons.mjs` (`npm run sport-icons`) writes
   `public/sport-icons/<key>.glb` and `<key>.svg`, and **both are committed**. The build runs
@@ -680,9 +680,13 @@ This supersedes the front-page sections below wherever they disagree.
   margin-art.mjs, the tab rows hand-copied in index.html and football/index.html, EXTRA_URLS in
   build-content.mjs, DESTINATIONS in build-search.mjs, the sport lists in the About page, the author
   bio, llms.txt, the homepage meta and JSON-LD and ORG_NODE, and SPORT_KEYS in
-  supabase/functions/_shared/sports.ts. **register-push and daily-push need a hand deploy** before a
-  reader who picks Combat or Hockey in the app is pushed that sport (scripts/deploy-preconditions.txt
-  carries the line). Everything else (hubs, lane fronts, entry pages, feeds, RSS, sitemaps, search
+  supabase/functions/_shared/sports.ts. **register-push, daily-push and health-probe need a hand
+  deploy** (all three read SPORT_KEYS; health-probe loops over it for the per-sport push check), then
+  a register-push call with sport "hockey" should store "hockey" on push_tokens.sport, not "football".
+  It is an app follow-up, not a site deploy blocker: no reader can pick Combat or Hockey until the
+  app's SportFilter gains them, so it is not in scripts/deploy-preconditions.txt. Deploy the three
+  before that app build ships. Order is safe either way: daily-push isolates each sport, and a 404 or
+  empty feed gives a null lead and a skip. Everything else (hubs, lane fronts, entry pages, feeds, RSS, sitemaps, search
   entries, CSP checks) loops over SPORTS and needed no edit.
 - **Not done here, on purpose.** `public/.well-known/apple-app-site-association` still lists neither
   baseball nor any slugged `/<sport>/questions/<date>/<slug>/` URL; adding combat and hockey there
@@ -691,6 +695,14 @@ This supersedes the front-page sections below wherever they disagree.
   them (`renderWireStrip` returns nothing for a key it does not know). Outside this repo the desks
   need `combat` and `hockey` in `../scripts/archv-site-commit.mjs` (the kind config, SPORT_KINDS,
   PHOTO_STEM_PREFIXES) and in `../sports-desks/ENTRY-SCHEMA.md`.
+- **An empty hub is noindex and off the sitemap.** While a sport's day list is empty its hub is a
+  one-line holding page, so build-sport-pages.mjs writes it `noindex,follow` and build-content.mjs
+  leaves its sitemap row out (one test, the length of the day list). Both flip on the first build after
+  the desk files. This covers any future sport too. The lane front keeps its canonical to the hub.
+- **Hockey has official bodies, combat has none.** OFFICIAL_HOSTS in src/lib/entryGates.ts gained
+  nhl.com and thepwhl.com and OFFICIAL_SPORTS is ['nfl', 'f1', 'hockey'], mirrored in
+  `../scripts/archv-site-commit.mjs`, so one NHL or PWHL source carries a confirmed hockey fact with
+  no G4/G5 warning. A combat entry still needs two sources.
 - **The homepage's second bar is gone.** The `<section class="sportsbar">` with `<!--archv:sports-->`,
   `sportTiles()`, its CSS and its test went together (the SSR plugin throws on a missing or a stray
   marker, so the marker in index.html and the map in vite.config.ts must always change as a pair).

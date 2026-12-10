@@ -150,7 +150,11 @@ test("index.html and football/index.html are in step: the glyphs in the tab bar,
   assert.ok(!/data-sport-icon|sporttile|sportsbar|archv:sports/.test(landing), "the homepage row of sport icons is back");
 });
 
-test("every built sport hub and questions front carries its own sport's icon beside the h1, and only that one", { skip: !existsSync(join(ROOT, "dist", "hockey", "questions", "index.html")) && "the sport pages are not built yet (test:home runs mid-build): run it after npm run build" }, () => {
+// test:home runs mid-build, before the sport pages exist, so there this check skips. The `build`
+// script runs it again as its last step with ARCHV_DIST_BUILT=1, which turns the skip off: a page
+// that was not built, or that lost or doubled its icon, fails the build ("own icon only", 10 Dec 2026).
+const DIST_BUILT = process.env.ARCHV_DIST_BUILT === "1";
+test("every built sport hub and questions front carries its own sport's icon beside the h1, and only that one", { skip: !DIST_BUILT && !existsSync(join(ROOT, "dist", "hockey", "questions", "index.html")) && "the sport pages are not built yet (test:home runs mid-build): run it after npm run build" }, () => {
   const DIST = join(ROOT, "dist");
   for (const s of SPORTS) {
     const pages = s.key === "football" ? [join(DIST, "football", "index.html")] : [join(DIST, s.urlBase, "index.html"), join(DIST, s.urlBase, "questions", "index.html")];

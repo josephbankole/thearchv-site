@@ -71,8 +71,11 @@ export interface GateEntry {
 /* ---------- G4: sources ---------- */
 
 // The official bodies that may stand alone (D-2026-08-28b): the league's own record for NFL and
-// Formula 1 results. Matched on the host, so a deep link to a results page counts.
-const OFFICIAL_HOSTS = ['nfl.com', 'formula1.com'];
+// Formula 1 results, and from D-2026-12-10a the NHL and PWHL for hockey. Combat has no official
+// body. Matched on the host, so a deep link to a results page counts. Mirrors OFFICIAL_HOSTS and
+// OFFICIAL_SPORTS in fifa.archv/scripts/archv-site-commit.mjs.
+const OFFICIAL_HOSTS = ['nfl.com', 'formula1.com', 'nhl.com', 'thepwhl.com'];
+const OFFICIAL_SPORTS = ['nfl', 'f1', 'hockey'];
 const hostOf = (url: string): string => {
   try { return new URL(url).hostname.replace(/^www\./, ''); } catch { return ''; }
 };
@@ -88,8 +91,8 @@ export function sourceProblems(e: GateEntry, sport: string): string[] {
   const list = entrySources(e);
   const out: string[] = [];
   if (list.length !== (Array.isArray(e.sources) ? e.sources.length : 0)) out.push('a source is missing outlet or url');
-  const soleOfficial = list.length === 1 && (sport === 'nfl' || sport === 'f1') && isOfficial(list[0]);
-  if (list.length < 2 && !soleOfficial) out.push(`${list.length} source(s); 2 needed, or 1 official body for NFL and F1`);
+  const soleOfficial = list.length === 1 && OFFICIAL_SPORTS.includes(sport) && isOfficial(list[0]);
+  if (list.length < 2 && !soleOfficial) out.push(`${list.length} source(s); 2 needed, or 1 official body for NFL, F1 and hockey`);
   const hosts = new Set<string>();
   for (const s of list) {
     let u: URL | null = null;
@@ -124,7 +127,7 @@ export function tierProblems(e: GateEntry, lane: string, sport: string): string[
   if (e.tier === 'rumour' && lane !== 'transfer') out.push('rumour is a transfer-lane tier');
   if (e.tier === 'confirmed' && /\(RUMOUR\)/i.test(e.body)) out.push('tier confirmed over a (RUMOUR) body');
   const list = entrySources(e);
-  if (e.tier === 'confirmed' && list.length === 1 && !((sport === 'nfl' || sport === 'f1') && isOfficial(list[0]))) {
+  if (e.tier === 'confirmed' && list.length === 1 && !(OFFICIAL_SPORTS.includes(sport) && isOfficial(list[0]))) {
     out.push('tier confirmed on one non-official outlet');
   }
   return out;
@@ -241,6 +244,9 @@ function withLaterRules(e: GateEntry, today: string, d: IndexDecision, g6 = true
   if (chipLabel({ ...base, status: 'pending' }) !== null) fail('pending keeps its own chip');
   if (!sourceProblems({ ...base, sources: [{ outlet: 'A', url: 'https://a.com/' }] }, 'football').some((p) => p.includes('home page'))) fail('a bare home page warns');
   if (sourceProblems({ ...base, sources: [{ outlet: 'NFL.com', url: 'https://www.nfl.com/news/x' }] }, 'nfl').length) fail('one official NFL source is enough');
+  if (sourceProblems({ ...base, sources: [{ outlet: 'NHL.com', url: 'https://www.nhl.com/news/x' }] }, 'hockey').length) fail('one official NHL source is enough');
+  if (tierProblems({ ...base, tier: 'confirmed', sources: [{ outlet: 'PWHL', url: 'https://www.thepwhl.com/en/news/x' }] }, 'questions', 'hockey').length) fail('one official PWHL source carries confirmed');
+  if (!sourceProblems({ ...base, sources: [{ outlet: 'UFC', url: 'https://www.ufc.com/news/x' }] }, 'combat').length) fail('one ufc.com source still warns on combat');
   if (!needsExpiry({ ...base, headline: 'Who will win on Sunday?' })) fail('"will" needs an expiry');
   if (!isExpired({ ...base, expires: '2026-10-01' }, '2026-10-11')) fail('a past expiry is expired');
   if (!freshnessReasons({ text: 'Fees to be updated.' }, '2026-10-11').length) fail('"to be updated" is flagged');

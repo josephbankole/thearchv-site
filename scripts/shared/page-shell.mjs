@@ -1278,7 +1278,11 @@ export function pageStyles() {
        value of overflow-y auto too, and a horizontal scroller that owns a vertical gesture is what
        broke homepage scrolling on 2026-08-04 (trap 3 in CLAUDE.md). This family measured clean; the
        guard keeps it that way. */
-    .sportnav { overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; scrollbar-width: none; scroll-snap-type: x proximity; }
+    /* scroll-padding-inline matches the row's own 1.25rem side padding. Without it the start-aligned
+       snap pulls the row 20px right on load, so Football loses its gutter under the edge fade on every
+       page whose current tab sits near the start (10 Dec 2026). The Vite pages get the same from
+       .sportnav-wrap--home .sportnav in src/style.css. */
+    .sportnav { overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; scrollbar-width: none; scroll-snap-type: x proximity; scroll-padding-inline: 1.25rem; }
     .sportnav::-webkit-scrollbar { display: none; }
     .sportnav__row { display: flex; gap: 1.4rem; align-items: center; max-width: 72rem; margin: 0 auto; padding: .7rem 1.25rem; width: max-content; min-width: 100%; justify-content: center; }
     .sportnav__link { flex: 0 0 auto; scroll-snap-align: start; color: var(--cream-dim); font-size: .8rem; letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; padding: .2rem 0; border-bottom: 2px solid transparent; }
@@ -1292,7 +1296,7 @@ export function pageStyles() {
        way out to the store and not as a current sport. Mirrored in src/style.css. */
     .sportnav__link--shop { color: var(--gold); }
     /* Nine sports and Shop (10 Dec 2026): a tighter gap between 641 and 1023px, so the whole row
-       still fits from about 860px. Below that it scrolls, and the masthead script brings the
+       still fits from about 900px (measured 15px over at 860px). Below that it scrolls, and the masthead script brings the
        current tab into view. */
     @media (min-width: 641px) and (max-width: 1023px) { .sportnav__row { gap: 1rem; } }
     /* On a phone only the current tab shows its glyph, and the gap gives back the 22px that glyph

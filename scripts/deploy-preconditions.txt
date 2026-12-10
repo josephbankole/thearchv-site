@@ -14,4 +14,3 @@
 
 Deploy supabase/functions/delete-device-data to the live project and check that an OPTIONS request to it answers, before any app build with the Delete my data button is released (the policy's "Deleting your data" section describes what that function removes). When that build is live in the App Store, name its version in that section and delete this line.
 
-Deploy supabase/functions/register-push and supabase/functions/daily-push to the live project (SPORT_KEYS in _shared/sports.ts gained "combat" and "hockey" on 10 Dec 2026), then check that a register-push call with sport "hockey" stores "hockey" on push_tokens.sport rather than "football". Until then a reader who picks Combat or Hockey in the app is stored and pushed as football. Delete this line once both functions are live.

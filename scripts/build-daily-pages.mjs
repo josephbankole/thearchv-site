@@ -57,7 +57,7 @@ ${body}
 const WIRE_URL = `${SITE}/wire/`;
 const ed = currentEdition(wire, today);
 const WIRE_DESC = ed
-  ? "The Wire: one headline a day from each permitted newsroom, across football, the NFL, F1, tennis, golf and basketball, linked to the publisher."
+  ? "The Wire: one headline a day from each permitted newsroom, across football, the NFL, F1, tennis, golf, basketball, boxing, MMA and hockey, linked to the publisher."
   : "The Wire from The ARCHV: headlines from permitted newsrooms, linked to the publisher. There is no current edition.";
 let wireBody;
 if (!ed) {

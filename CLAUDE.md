@@ -691,8 +691,15 @@ This supersedes the front-page sections below wherever they disagree.
 - **Not done here, on purpose.** `public/.well-known/apple-app-site-association` still lists neither
   baseball nor any slugged `/<sport>/questions/<date>/<slug>/` URL; adding combat and hockey there
   before the app's Router knows them would open the app on a page it cannot show, so it waits for
-  thearchv-app. There is no Wire or tables strip on the two new hubs until the wire has sources for
-  them (`renderWireStrip` returns nothing for a key it does not know). Outside this repo the desks
+  thearchv-app. **The Wire covers both since 10 Dec 2026 (branch feat/wire-combat-hockey):** `combat`
+  and `hockey` are in SPORT_KEYS (schema.mjs) and four ESPN RSS sources are in sources.json:
+  espn-boxing and espn-mma (sport combat, leagues boxing and mma) and espn-nhl and espn-pwhl (sport
+  hockey, leagues nhl and pwhl), one story per source, same terms and filters as the other ESPN
+  feeds. espn-mma and espn-pwhl are `sporadic` (each went days without a fresh item when checked),
+  so a quiet day leaves them out without marking the edition partial. LEAGUE_ORDER in render.mjs
+  shows boxing then MMA and NHL then PWHL as equals. The strip, like every strip, draws nothing on a
+  day with no item for the sport. There are no tables for either sport yet. Shipped app builds
+  ignore the two keys (SportLayout.wireShelf walks only the sports it knows) until the app adds them. Outside this repo the desks
   need `combat` and `hockey` in `../scripts/archv-site-commit.mjs` (the kind config, SPORT_KINDS,
   PHOTO_STEM_PREFIXES) and in `../sports-desks/ENTRY-SCHEMA.md`.
 - **An empty hub is noindex and off the sitemap.** While a sport's day list is empty its hub is a

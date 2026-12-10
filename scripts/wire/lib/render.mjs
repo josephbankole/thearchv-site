@@ -22,7 +22,10 @@ const dayMonth = (date) => fmt(date, { day: "numeric", month: "short" });
 const fullDate = (date) => fmt(date, { day: "numeric", month: "long", year: "numeric" });
 
 export const WIRE_SUBLINE = "Headlines from other newsrooms, picked once a day. One story per source, linked to the publisher.";
-export const LEAGUE_LABEL = { nba: "NBA", wnba: "WNBA" };
+export const LEAGUE_LABEL = { nba: "NBA", wnba: "WNBA", boxing: "Boxing", mma: "MMA", nhl: "NHL", pwhl: "PWHL" };
+// Sports with two leagues show both, as equals, in a fixed order (basketball NBA then WNBA, combat
+// boxing then MMA, hockey NHL then PWHL); any other league keeps its feed position after them.
+export const LEAGUE_ORDER = { basketball: ["nba", "wnba"], combat: ["boxing", "mma"], hockey: ["nhl", "pwhl"] };
 // Inside every target="_blank" link, for screen readers (WCAG G201); the .visually-hidden rule
 // keeps it off the page.
 const NEW_TAB = `<span class="visually-hidden"> (opens in a new tab)</span>`;
@@ -56,11 +59,16 @@ export function renderEditionLine(ed, today) {
 
 export const renderWireFooter = () => `<p class="wire__footer">${esc(SOURCES.footer)}</p>`;
 
-/* A sport's rank-1 items, in feed order (basketball: NBA then WNBA, as equals). The club-tagged
+/* A sport's rank-1 items, in feed order, with the two-league sports in LEAGUE_ORDER (basketball:
+   NBA then WNBA; combat: boxing then MMA; hockey: NHL then PWHL, as equals). The club-tagged
    extras (rank 2 to 6) are for the feed's `recent` block only, so "One story per source" stays true. */
 export function wireItemsFor(ed, sportKey) {
   const items = rankOne(ed.items).filter((i) => i.sport === sportKey);
-  if (sportKey === "basketball") items.sort((a, b) => (a.league === b.league ? 0 : a.league === "nba" ? -1 : 1));
+  const order = LEAGUE_ORDER[sportKey];
+  if (order) {
+    const at = (l) => { const n = order.indexOf(l); return n === -1 ? order.length : n; };
+    items.sort((a, b) => at(a.league) - at(b.league)); // stable: same league keeps feed order
+  }
   return items;
 }
 

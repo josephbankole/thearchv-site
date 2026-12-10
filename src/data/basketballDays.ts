@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const basketballDays: DayEntry[] = [
   {
+    date: "2026-12-10",
+    slug: "malik-beasley-pleads-guilty-nba-betting-case",
+    day: "Thursday",
+    headline: "Malik Beasley pleads guilty to changing his play in Bucks games for bettors",
+    dek: "Malik Beasley pleaded guilty in Brooklyn on 9 December 2026 to wire fraud conspiracy over Milwaukee Bucks games. Sentencing is set for October 2027.",
+    body: "Malik Beasley, the former NBA guard, pleaded guilty in federal court in Brooklyn on Wednesday, 9 December 2026, to one count of conspiracy to commit wire fraud. He admitted changing the way he played in games for the Milwaukee Bucks during the 2023-24 season so that people betting on his statistics would win.\n\n\"Guilty, your honor,\" Beasley, 30, told the court when asked for his plea, ABC News reported. He said he did it to pay off gambling debts. \"I knew what I was doing was wrong,\" he said, according to ESPN, before apologising to the Bucks.\n\nESPN reported that the statistic he agreed to manipulate was rebounds. Beasley also told the court he entered a gambling addiction programme in 2024.\n\nSentencing is scheduled for October 2027. Prosecutors suggested he could face about two years in prison, ABC News reported, in line with the federal sentencing guidelines ESPN cited.\n\nThe case comes from a federal indictment filed in June 2026. Prosecutors allege Beasley took bribes from co-conspirators and used them to cut debts he owed Ed Davis, a former NBA player and a former Minnesota Timberwolves teammate. ESPN reported that the co-conspirators, Davis and the former NBA player and coach Damon Jones among them, have all pleaded guilty or said they intend to.\n\nSteve Haney, Beasley's lawyer, said his client accepted full responsibility for choices he made while struggling with a gambling addiction. \"Malik is committed to his recovery and his family,\" Haney said in a statement carried by ABC News.\n\nDavis is due back in federal court in Brooklyn on Thursday, 10 December, to change his plea, ESPN reported.\n\nSources: ESPN, ABC News",
+    status: "verified",
+    publishedAt: "2026-12-10T07:38:15-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-10-malik-beasley-brooklyn-courthouse.webp","square":"/photos/sq/basketball-2026-12-10-malik-beasley-brooklyn-courthouse.webp","alt":"The Theodore Roosevelt United States Courthouse in Brooklyn, photographed April 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Theodore_Roosevelt_United_States_Courthouse_(55268323856).jpg","attribution":"ajay_suresh"}},
+    seoTitle: "Malik Beasley pleads guilty in NBA betting case",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50734635/malik-beasley-pleads-guilty-altering-play-help-gamblers","published":"2026-12-09"},{"outlet":"ABC News","url":"https://abcnews.com/US/former-nba-player-malik-beasley-pleads-guilty-federal/story?id=138798775","published":"2026-12-09"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-09",
     slug: "nba-las-vegas-expansion-laurie-group-favourite",
     day: "Wednesday",

@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-11",
+    slug: "walter-payton-man-of-the-year-2026-32-club-winners",
+    day: "Friday",
+    headline: "NFL names 32 club winners for the 2026 Walter Payton Man of the Year award",
+    dek: "Caleb Williams, Derrick Henry and Maxx Crosby are among the 32 nominees. The winner is named at NFL Honors on 13 February 2027.",
+    body: "The NFL named its 32 club winners for the 2026 Walter Payton NFL Man of the Year Award on Thursday, 10 December, one player from each team, including Chicago Bears quarterback Caleb Williams, Baltimore Ravens running back Derrick Henry and Las Vegas Raiders defensive end Maxx Crosby, NFL.com reported. The national winner will be named at NFL Honors on Saturday, 13 February 2027, at the Kia Forum in Inglewood, California, during Super Bowl LXI week. The show streams on Netflix.\n\nThe award goes to a player for his work in the community as well as his play. Each club winner's chosen charity receives up to $40,000, and the national winner's receives up to $250,000, paid by the NFL Foundation and the Nationwide Foundation.\n\nFans can vote at NFL.com/ManOfTheYear or on X until Monday, 11 January 2027. The charity of the player with the most combined votes gets a further $35,000 from Nationwide, with $10,000 for second place and $5,000 for third.\n\nThe AFC club winners are: Baltimore Ravens, Derrick Henry; Buffalo Bills, Dion Dawkins; Cincinnati Bengals, Ted Karras; Cleveland Browns, Denzel Ward; Denver Broncos, Garett Bolles; Houston Texans, Will Anderson Jr.; Indianapolis Colts, Camryn Bynum; Jacksonville Jaguars, Travon Walker; Kansas City Chiefs, Trey Smith; Las Vegas Raiders, Maxx Crosby; Los Angeles Chargers, Daiyan Henley; Miami Dolphins, Zach Sieler; New England Patriots, Marcus Jones; New York Jets, Demario Davis; Pittsburgh Steelers, Pat Freiermuth; Tennessee Titans, Solomon Thomas.\n\nThe NFC club winners are: Arizona Cardinals, Mack Wilson Sr.; Atlanta Falcons, Matthew Bergeron; Carolina Panthers, Bryce Young; Chicago Bears, Caleb Williams; Dallas Cowboys, Tyler Smith; Detroit Lions, Amon-Ra St. Brown; Green Bay Packers, Jordan Love; Los Angeles Rams, Quentin Lake; Minnesota Vikings, Aaron Jones Sr.; New Orleans Saints, Cameron Jordan; New York Giants, Brian Burns; Philadelphia Eagles, Zack Baun; San Francisco 49ers, Jon Weeks; Seattle Seahawks, Jaxon Smith-Njigba; Tampa Bay Buccaneers, Chris Godwin Jr.; Washington Commanders, Deatrich Wise Jr.\n\nThe Minnesota Vikings announced Aaron Jones Sr. as their club winner on Vikings.com the same morning.\n\nFan voting closes on 11 January, and the national winner is named on 13 February 2027.\n\nSources: NFL.com, Vikings.com",
+    status: "verified",
+    publishedAt: "2026-12-11T07:55:14-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-11-derrick-henry-ravens.webp","square":"/photos/sq/nfl-2026-12-11-derrick-henry-ravens.webp","alt":"Baltimore Ravens running back Derrick Henry, No. 22, high-fiving young fans at Ravens training camp in Owings Mills, Maryland, July 2024","width":960,"height":1200,"licence":{"name":"CC BY 2.0","url":"https://creativecommons.org/licenses/by/2.0","source":"https://commons.wikimedia.org/wiki/File:Ravens_Training_Camp_(53880693998).jpg","attribution":"Maryland GovPics"}},
+    seoTitle: "Walter Payton Man of the Year 2026: all 32 club winners",
+    sources: [{"outlet":"NFL.com","url":"https://www.nfl.com/news/nfl-unveils-2026-club-winners-for-walter-payton-nfl-man-of-the-year-award-presented-by-nationwide","published":"2026-12-10"},{"outlet":"Vikings.com","url":"https://www.vikings.com/news/longform/aaron-jones-sr-2026-walter-payton-nfl-man-of-the-year","published":"2026-12-10"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-11",
     slug: "vikings-beat-patriots-10-9-thursday-night-football",
     day: "Friday",
     headline: "Vikings edge Patriots 10-9 for first Thursday night road win since 1978",

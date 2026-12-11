@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const hockeyDays: DayEntry[] = [
   {
     date: "2026-12-11",
+    slug: "beckett-sennecke-overtime-winner-ducks-beat-canadiens",
+    day: "Friday",
+    headline: "Beckett Sennecke scores overtime winner as Ducks beat Canadiens 4-3",
+    dek: "Beckett Sennecke scored twice, the second 2:46 into overtime, as the Anaheim Ducks beat the Montreal Canadiens 4-3 in Montreal on 10 December.",
+    body: "Beckett Sennecke scored 2:46 into overtime, his second goal of the night, and the Anaheim Ducks beat the Montreal Canadiens 4-3 at Bell Centre on Thursday, 10 December 2026. The 20-year-old forward also had an assist.\n\nThe winner came on a breakaway. Sennecke had shot high to the glove side on goalie Jacob Fowler a couple of times earlier, and he told NHL.com he expected Fowler to read the same shot again, so he faked it and went to his backhand over Fowler's right pad.\n\nAnaheim had to come from behind twice in the third period to get that far. Sennecke opened the scoring at 8:35 of the first, finishing a two-on-one with Mikael Granlund. Oliver Kapanen equalised for Montreal, and Dylan Larkin, traded to the Canadiens by the Detroit Red Wings on 22 November, put them ahead on a power play in the second period. Alex Killorn levelled it at 2:51 of the third. Juraj Slafkovsky's power-play one-timer made it 3-2 at 13:43, and Cutter Gauthier answered 24 seconds later with his 26th goal of the season, according to ESPN.\n\nSennecke, the third pick in the 2024 NHL Draft, now has 17 goals and 36 points in 29 games in his second NHL season, after 23 goals in 82 games last season, per the league's statistics. NHL.com says this was his sixth three-point game, which ties Leo Carlsson for the most by an Anaheim skater before turning 21.\n\nVille Husso made 20 saves and Jackson LaCombe had two assists for the Ducks (15-16-2), who have won three of their past four games.\n\nMontreal (15-12-6) has now lost three straight and nine of its past 10 (1-7-2). Lane Hutson had two assists, and the one on Kapanen's goal was his 150th in his 199th game; NHL.com says Sergei Zubov, in 159 games, is the only other defenceman to reach 150 assists in fewer than 200.\n\nDefenceman Kaiden Guhle left after the second period with an upper-body injury and did not return, and the Canadiens gave no update after the game. They play the Columbus Blue Jackets on Saturday, 12 December, at 1 p.m. ET, while Anaheim visits the Buffalo Sabres that evening.\n\nSources: NHL.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-11T09:37:33-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-11-beckett-sennecke-ducks.webp","square":"/photos/sq/hockey-2026-12-11-beckett-sennecke-ducks.webp","alt":"Beckett Sennecke of the Anaheim Ducks at a training camp scrimmage in Irvine, California, photographed 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Ducks_scrimmage_2024_-_Sennecke,_Beckett_(2)_(cropped).jpg","attribution":"Sewageboy"}},
+    seoTitle: "Beckett Sennecke OT winner: Ducks beat Canadiens 4-3",
+    sources: [{"outlet":"NHL.com","url":"https://www.nhl.com/news/anaheim-ducks-montreal-canadiens-game-recap-december-10-2026","published":"2026-12-10"},{"outlet":"ESPN","url":"https://www.espn.com/nhl/recap/_/gameId/401892895","published":"2026-12-11"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-11",
     slug: "connor-mcdavid-73-points-34-games-oilers-beat-sabres",
     day: "Friday",
     headline: "Connor McDavid reaches 73 points in 34 games, most since Mario Lemieux in 1995-96",

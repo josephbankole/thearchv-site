@@ -7,6 +7,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const leaguesDays: DayEntry[] = [
   {
+    date: "2026-12-11",
+    day: "Friday",
+    headline: "Manchester United go to bottom side Crystal Palace still chasing a first away win",
+    dek: "Manchester United play Crystal Palace at Selhurst Park at 19:00 GMT on Sunday 13 December, without Leny Yoro and still without an away win this season.",
+    body: "Manchester United play Crystal Palace at Selhurst Park on Sunday 13 December, and the Premier League game kicks off at 19:00 GMT, an unusually late Sunday start. Manchester United are still looking for a first away win of the season, the club said in its match preview.\n\nCrystal Palace are bottom of the Premier League, three points behind Manchester United, Sky Sports reported on 8 December.\n\nLeny Yoro will not play. The defender hurt a muscle in the 3-1 win over Coventry City, a game delayed after protesters blocked the team bus, and Sky Sports reported he faces at least six weeks out. Mauricio Pochettino blamed the Premier League for refusing United extra warm-up time. The Premier League declined to comment, and Sky Sports News, which has seen the league's matchday operations manual, reported that the rules were followed.\n\nMarcus Rashford is back in full training after a hip injury that had kept him out since October, Sky Sports News reported.\n\nSources: Manchester United, Sky Sports",
+    status: "verified",
+    publishedAt: "2026-12-11T06:39:14-05:00",
+    index: "noindex",
+    photo: {"src":"/photos/leagues-2026-12-11-palace-v-manchester-united.webp","square":"/photos/sq/leagues-2026-12-11-palace-v-manchester-united.webp","alt":"Selhurst Park, Crystal Palace's stadium, and its Holmesdale Road stand, photographed 2015","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Selhurst_Park_Holmesdale_Stand.jpg","attribution":"Rockybiggs"}},
+    seoTitle: "Crystal Palace v Manchester United: 7pm GMT kick-off Sunday",
+    sources: [{"outlet":"Manchester United","url":"https://www.manutd.com/en/news/how-to-watch-and-follow-crystal-palace-v-united-13-dec","published":"2026-12-10"},{"outlet":"Sky Sports","url":"https://www.skysports.com/football/news/13621219/man-utd-boss-mauricio-pochettino-believes-premier-league-handling-of-coventry-delay-to-blame-for-leny-yoro-muscular-injury"}],
+    tier: "confirmed",
+    expires: "2026-12-13",
+  },
+  {
     date: "2026-12-09",
     day: "Wednesday",
     headline: "Manchester United draw 1-1 with RB Leipzig after facing 28 shots at Old Trafford",

@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const tennisDays: DayEntry[] = [
   {
+    date: "2026-12-11",
+    slug: "atp-doubles-prize-money-cut-masters-1000-draws-24-teams",
+    day: "Friday",
+    headline: "ATP cuts doubles prize money share to 15% and Masters 1000 draws to 24 teams",
+    dek: "ATP Tour doubles prize money falls from 20% to 15% from 2028, and Masters 1000 doubles draws shrink from 32 teams to 24, after a unanimous board vote.",
+    body: "The ATP board voted unanimously on Wednesday 9 December 2026 to cut doubles' share of prize money at ATP Tour events from 20 per cent to 15 per cent from 2028, and to shrink doubles draws at the nine Masters 1000 events from 32 teams to 24, the men's tour announced.\n\nDoubles specialists had braced for worse. When the plan first surfaced during Wimbledon this year, players spoke out against it, and there were fears of a cut to 10 per cent. The final figure lands halfway between that and where it started.\n\nATP 500 and ATP 250 events will run 12-team doubles draws. To protect doubles specialists, the tour is ringfencing places: 18 of the 24 spots at a Masters 1000 and eight of the 12 at a 500 or 250 go to teams entering on their doubles ranking. Doubles matches will also start later in tournament weeks, which the Associated Press noted could tempt more singles players to enter.\n\nThe ATP said about $9.2 million moves into singles prize money, mostly into qualifying and the early rounds, to help players further down the rankings pay for a season on the road. Doubles players keep their place in the ATP pension plan, with around $6 million, or 23 per cent of the tour's pension contribution, directed to them from 2028.\n\nThe tour's case leans on the Grand Slams. Its statement said the doubles share at the four majors averaged 11 per cent in 2026, down from 20 per cent in 2006. \"The board reached this outcome with great care after months of consultation,\" ATP chairman Andrea Gaudenzi said.\n\nThe ATP will also set up a working group on the doubles product, with doubles players on it and a mandate to trial new ideas. The board had deferred the decision at the ATP Finals in Turin in November, according to the tour's release.\n\nThe changes sit inside Gaudenzi's One Vision plan, under which the ATP projects total player compensation of more than $350 million from 2028, with better pay for up to 250 singles players.\n\nHalf of this year's top 10 doubles teams are splitting up for 2027, and the event has struggled for top billing since Bob and Mike Bryan retired in 2020. The new money split takes effect with the 2028 season; the working group's first proposals are the next thing doubles players will be waiting on.\n\nSources: ATP Tour, ESPN (Associated Press), TSN (Associated Press)",
+    status: "verified",
+    publishedAt: "2026-12-11T08:32:12-05:00",
+    index: "index",
+    photo: {"src":"/photos/tennis-2026-12-11-atp-doubles-prize-money-cut.webp","square":"/photos/sq/tennis-2026-12-11-atp-doubles-prize-money-cut.webp","alt":"Indian Wells Tennis Garden, home of the BNP Paribas Open Masters 1000 event, photographed 2023","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Indian_Wells_Tennis_Garden_2023_(cropped).jpg","attribution":"Vision360media"}},
+    seoTitle: "ATP doubles prize money cut to 15% from 2028",
+    sources: [{"outlet":"ATP Tour","url":"https://www.atptour.com/en/news/doubles-press-release-december-2026","published":"2026-12-09"},{"outlet":"TSN (Associated Press)","url":"https://www.tsn.ca/tennis/article/atp-tour-finalizes-prize-money-cuts-and-draw-size-reductions-for-doubles/","published":"2026-12-09"},{"outlet":"ESPN","url":"https://www.espn.com/tennis/story/_/id/50734863/atp-tour-cuts-doubles-prize-money-reduces-field-sizes-masters-1000-events","published":"2026-12-09"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-10",
     slug: "madison-keys-out-of-2027-australian-open",
     day: "Thursday",

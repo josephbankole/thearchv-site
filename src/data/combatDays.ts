@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const combatDays: DayEntry[] = [
   {
     date: "2026-12-11",
+    slug: "ufc-335-charles-oliveira-diego-lopes-bmf-title-alex-pereira",
+    day: "Friday",
+    headline: "UFC 335: Charles Oliveira defends BMF title against Diego Lopes in Las Vegas",
+    dek: "Charles Oliveira puts the BMF belt on the line against Diego Lopes at UFC 335 on Saturday, with Alex Pereira v Sergei Pavlovich at heavyweight.",
+    body: "Charles Oliveira defends the UFC's BMF title against fellow Brazilian Diego Lopes in a lightweight bout at UFC 335 on Saturday, 12 December 2026, at T-Mobile Arena in Las Vegas. Alex Pereira fights Sergei Pavlovich at heavyweight on the same card, according to UFC.com and ESPN.\n\nOliveira, a former lightweight champion, took the BMF belt from Max Holloway this year and is defending it for the first time. He told UFC.com the two Brazilians know each other's families. \"We love each other, but Saturday, things will be different,\" he said.\n\nIt is also his first fight since the death of Allan Nascimento, a UFC flyweight, Chute Box teammate and long-time member of his corner, who died of a heart attack earlier this year. \"I don't know how I'm going to feel,\" Oliveira told ESPN of his first walk to the Octagon without him.\n\nLopes is a two-time featherweight title challenger who moved up after losses to Alexander Volkanovski and Steve Garcia. He told ESPN a win would leave him free to choose between the two divisions. \"If I win this fight, I have a lot of options,\" he said.\n\nPereira moved up to heavyweight to try to become the first UFC fighter to hold titles in three divisions. His first try ended when Ciryl Gane knocked him out at the White House card in June. He told ESPN a second defeat at heavyweight would send him back to light heavyweight, the division whose title he gave up this year. \"If I don't win this fight, for sure I will go down in weight and return to my division,\" he said.\n\nThe main card also has Brandon Moreno against Charles Johnson at flyweight. Earlier in the evening, Jacqueline Cavalcanti meets Michelle Montague at women's bantamweight and Angela Hill faces Shanelle Dyer at women's strawweight, according to UFC.com.\n\nThe early preliminary fights begin at 5 p.m. ET on Saturday, and Oliveira and Lopes close the night.\n\nSources: UFC.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-11T09:20:24-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-11-ufc-335-diego-lopes.webp","square":"/photos/sq/combat-2026-12-11-ufc-335-diego-lopes.webp","alt":"Diego Lopes during an interview, January 2026","width":960,"height":1200,"licence":{"name":"CC BY 3.0","url":"https://creativecommons.org/licenses/by/3.0","source":"https://commons.wikimedia.org/wiki/File:Diego_Lopes_2026.jpg","attribution":"Sexto Round"}},
+    seoTitle: "UFC 335: Oliveira v Lopes for BMF title, Pereira v Pavlovich",
+    sources: [{"outlet":"UFC.com","url":"https://www.ufc.com/news/charles-oliveira-eyes-bmf-title-defense-and-opportunity-lightweight-gold-ufc-335","published":"2026-12-10"},{"outlet":"ESPN","url":"https://www.espn.com/mma/story/_/id/50743666/ufc-335-preview-picks-oliveira-lopes-pereira","published":"2026-12-11"}],
+    tier: "confirmed",
+    expires: "2026-12-13",
+  },
+  {
+    date: "2026-12-11",
     slug: "trump-signs-muhammad-ali-american-boxing-revival-act",
     day: "Friday",
     headline: "Trump signs Muhammad Ali American Boxing Revival Act into law",

@@ -4,13 +4,14 @@
 # Usage:  bash scripts/check-tracked-secrets.sh
 #
 # This repo is public. .gitignore keeps these out of a normal add; this check is the backstop for
-# a forced add or an ignore rule that changes. deploy.yml runs it before the build. Matched paths:
+# a forced add or an ignore rule that changes. deploy.yml runs it at the start of the build job, before anything is built or uploaded. Matched paths:
 #   .env and .env.* at any depth (an .env.example template is allowed)
 #   *.p8, *.pem, *.p12
 #   anything under a secrets/ or AI-Memory/ folder
 # It also fails when a tracked file's content holds an absolute macOS home path (/Users/...),
 # which leaks the local username and folder layout. This script is excluded from that grep.
-# It reads the index (git ls-files, git grep --cached), so it works in a sparse checkout.
+# It reads the index (git ls-files, git grep --cached). deploy.yml runs it in the build job, which
+# has a full checkout: in a blob-less clone the grep fetches every blob one by one (minutes).
 set -euo pipefail
 cd "$(dirname "$0")/.."   # repo root
 

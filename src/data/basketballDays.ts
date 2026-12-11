@@ -10,6 +10,21 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-11",
+    slug: "new-york-liberty-hire-james-wade-head-coach",
+    day: "Friday",
+    headline: "New York Liberty hire former Sky coach and Raptors assistant James Wade",
+    dek: "The New York Liberty named James Wade, who won the 2021 WNBA title with the Chicago Sky, as head coach on 10 December, their third coach in three seasons.",
+    body: "The New York Liberty hired James Wade as head coach on Thursday, 10 December 2026. Wade led the Chicago Sky to the 2021 WNBA title and spent the last three seasons as an assistant with the Toronto Raptors. He is the 11th head coach in Liberty history, the club said, and the third in three seasons, ESPN notes.\n\nWade coached the Sky from 2019 to 2023 and was also their general manager. The Liberty's announcement lists a regular-season record of 81-59 and four playoff appearances in five seasons, along with the 2019 WNBA Coach of the Year award and the 2022 Executive of the Year award. His 2021 champions were the No. 6 seed. He left Chicago midway through the 2023 season to join the Raptors' staff, ESPN reports.\n\nIn Toronto he was on the bench for a 46-36 season in 2025-26, when the Raptors ranked fifth in the NBA in defensive rating and made the playoffs for the first time since 2021-22, according to the Liberty. He also ran Toronto's 2025 Summer League team.\n\n\"My commitment is simple: make our fans proud every time we take the floor,\" Wade said in the club's statement.\n\nHe replaces Chris DeMarco, whom the Liberty did not retain after one season. DeMarco's team went 26-18, swept the top-seeded Minnesota Lynx in the first round as the No. 8 seed, then was swept by the Atlanta Dream in the semifinals, ESPN reports. DeMarco had himself replaced Sandy Brondello a year after the Liberty won their first championship in 2024.\n\nESPN's Shams Charania and Alexa Philippou reported that Indiana Fever coach Stephanie White and Golden State Valkyries assistant Landon Tatum were among the other strong candidates. General manager Jonathan Kolb, making his fourth coaching hire according to ESPN, said the club wanted \"a leader who could uphold and elevate the championship standard\".\n\nThe roster Wade inherits is built around Breanna Stewart, Sabrina Ionescu and Jonquel Jones, none of whom gave DeMarco a clear vote of confidence when the season ended, ESPN reported at the time. The Liberty last reached the Finals in 2024.\n\nSources: New York Liberty, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-11T07:40:05-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-11-liberty-james-wade-sabrina-ionescu.webp","square":"/photos/sq/basketball-2026-12-11-liberty-james-wade-sabrina-ionescu.webp","alt":"New York Liberty guard Sabrina Ionescu against the Minnesota Lynx at Target Center, photographed August 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Sabrina_Ionescu_2025_(cropped).jpg","attribution":"John Mac"}},
+    seoTitle: "New York Liberty hire James Wade as head coach",
+    sources: [{"outlet":"New York Liberty","url":"https://liberty.wnba.com/news/james-wade-named-head-coach-of-new-york-liberty","published":"2026-12-10"},{"outlet":"ESPN","url":"https://www.espn.com/wnba/story/_/id/50744396/sources-liberty-hiring-ex-sky-coach-james-wade-new-coach","published":"2026-12-10"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-11",
     slug: "nba-expansion-committee-recommends-walton-laurie-las-vegas-bid",
     day: "Friday",
     headline: "NBA expansion committee backs Walton Laurie bid for Las Vegas team at $13 billion",

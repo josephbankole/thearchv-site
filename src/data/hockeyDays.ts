@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const hockeyDays: DayEntry[] = [
   {
+    date: "2026-12-11",
+    slug: "connor-mcdavid-73-points-34-games-oilers-beat-sabres",
+    day: "Friday",
+    headline: "Connor McDavid reaches 73 points in 34 games, most since Mario Lemieux in 1995-96",
+    dek: "Connor McDavid scored twice in the Edmonton Oilers' 3-1 win over the Buffalo Sabres on 10 December and now has 73 points after 34 games.",
+    body: "Connor McDavid scored twice and set up a third goal as the Edmonton Oilers beat the Buffalo Sabres 3-1 at KeyBank Center on Thursday, 10 December 2026. That leaves him on 73 points (21 goals, 52 assists) after 34 games of the NHL season, and NHL.com says nobody has had more before his 35th game since Mario Lemieux put up 90 in 34 games in 1995-96.\n\nESPN Research counts it another way. McDavid is the first player with at least 20 goals and 50 assists inside his team's first 35 games since Lemieux that same season, and only Lemieux (three times) and Wayne Gretzky (eight times) had done it before him.\n\nThe first goal took 23 seconds. McDavid carried the puck straight at the Buffalo pair of Owen Power and Conor Timmins, got it back when it came off Timmins' stick, held Power off and slid a shot past goalie Colten Ellis. The second came on a four-on-three power play at 18:34 of the second period, when he lifted his own rebound over Ellis. Leon Draisaitl made it 3-0 on another power play at 7:27 of the third, and Tage Thompson scored for Buffalo 25 seconds later.\n\nThe win was Edmonton's sixth in a row. The Oilers are 23-7-4 and top of the NHL on 50 points, one ahead of the Carolina Hurricanes, who have played four fewer games, according to the league standings on 11 December.\n\nMcDavid's point streak is now 10 games, with 18 points (eight goals, 10 assists) in that run, per NHL.com. He is the second player in league history with 20 point streaks of 10 games or more; Gretzky had 31. It was also his 164th three-point game, level with Jari Kurri for 10th all time, and his 21 goals make this his 11th straight season with at least 20.\n\nTristan Jarry made 25 saves in his first start since 27 November. Evan Bouchard assisted on McDavid's power-play goal for his 50th point in his 34th game, and NHL.com says only Bobby Orr and Paul Coffey reached 50 points that quickly as defencemen.\n\nMcDavid put the run down to the group around him. \"We're more detailed, we're more engaged, we're more competitive,\" he said after the game, as quoted by NHL.com and ESPN.\n\nEdmonton's next game is in Ottawa against the Senators on Saturday, 12 December, at 7 p.m. ET.\n\nSources: NHL.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-11T09:37:30-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-11-connor-mcdavid-oilers.webp","square":"/photos/sq/hockey-2026-12-11-connor-mcdavid-oilers.webp","alt":"Connor McDavid of the Edmonton Oilers, number 97, during a game against the Seattle Kraken, photographed 2023","width":960,"height":1200,"licence":{"name":"CC BY-SA 2.0","url":"https://creativecommons.org/licenses/by-sa/2.0","source":"https://commons.wikimedia.org/wiki/File:Evans_mcdavid_10_2_(53232495354).jpg","attribution":"Jenn G from Seattle, WA"}},
+    seoTitle: "Connor McDavid: 73 points in 34 games, most since Lemieux",
+    sources: [{"outlet":"NHL.com","url":"https://www.nhl.com/news/edmonton-oilers-buffalo-sabres-game-recap-december-10-2026","published":"2026-12-10"},{"outlet":"ESPN","url":"https://www.espn.com/nhl/story/_/id/50751445/connor-mcdavid-joins-lemieux-gretzky-rare-scoring-record","published":"2026-12-11"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-10",
     slug: "jake-oettinger-sixth-shutout-stars-maple-leafs",
     day: "Thursday",

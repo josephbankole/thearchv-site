@@ -34,7 +34,7 @@ jobs:
     steps:
       # Full commit history but no file contents beyond scripts/ and src/data/ at HEAD; the
       # guard fetches the few older blobs it reads on demand. Keeps public/media out.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
           sparse-checkout: |
@@ -60,14 +60,14 @@ jobs:
     needs: data-guard
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       # Runs here, not in data-guard: data-guard's checkout is a blob-less partial clone, so the
       # script's `git grep --cached` over every tracked file fetched each blob on demand and took
       # 5 to 12 minutes (from 26 Nov). This job has every file on disk, so it takes seconds, and
       # it still runs before anything is built or uploaded, so a tracked secret still never ships.
       - name: Fail if a key, env or agent-log file is tracked
         run: bash scripts/check-tracked-secrets.sh
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 24
           cache: npm
@@ -84,7 +84,7 @@ jobs:
       # the one before it.
       - name: Stamp the build
         run: printf '%s\n' "$GITHUB_SHA" > dist/build.txt
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
 
@@ -99,7 +99,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
       - name: Verify live
         run: |
           set -e

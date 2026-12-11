@@ -222,6 +222,7 @@ export const worldCupDays: DayEntry[] = [
     body: "Germany have appointed Jurgen Klopp as head coach on a contract running to 2030, confirmed by the German Football Association on 24 July and reported the same way by Sky Sports, CNN and Bundesliga.com. He takes up the job on 15 August. Peter Krawietz, Pep Lijnders and Sven Bender join his staff. The first fixture could hardly ask more of him: Germany away to the Netherlands in Amsterdam on 24 September, the opening match of the 2026/27 Nations League. The release was the unusual part. Klopp was Red Bull's head of global soccer, and rather than pay a compensation fee the DFB agreed to donate 1 million euros to Wings for Life, the Red Bull foundation that funds spinal cord research. Kicker and sport.de report that three Germany home matches will be staged in Leipzig over the length of the contract as part of the same arrangement. Klopp replaces Julian Nagelsmann, who left after Germany went out of the World Cup to Paraguay in the last 32. Klopp has four years to work with, and a rebuild rather than a rescue, which is the easier brief of the two. It still opens in Amsterdam.",
     status: "verified",
     publishedAt: "2026-07-25T02:40:57-04:00",
+    photo: {"src":"/photos/worldcup-2026-07-25-germany-national-team.webp","square":"/photos/sq/worldcup-2026-07-25-germany-national-team.webp","alt":"Germany's starting XI before their World Cup group match against Ecuador, 25 June 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","source":"https://commons.wikimedia.org/wiki/File:Germany_Starting_XI_Ecuador_v_Germany_25_June_2026-072.jpg","url":"https://creativecommons.org/licenses/by-sa/4.0","attribution":"Bryan Berlin"}},
   },
   {
     date: "2026-07-20",
@@ -455,6 +456,7 @@ export const worldCupDays: DayEntry[] = [
     body: "The Round of 32 took two big names down on the same night, and both went the distance. Germany drew one all with Paraguay and lost the shootout four three, their tournament over at the first knockout hurdle. Netherlands drew one all with Morocco and lost their shootout three two, so Morocco march on and back up the run they made in 2022. Brazil had the calmer evening, a two one win over Japan that never looked in doubt. Two heavyweights gone, two decided from twelve yards. The bracket already looks nothing like the seedings said it would.",
     status: "verified",
     publishedAt: "2026-06-29T05:00:00-04:00",
+    photo: {"src":"/photos/worldcup-2026-06-29-germany-starting-xi.webp","square":"/photos/sq/worldcup-2026-06-29-germany-starting-xi.webp","alt":"Germany's starting XI before their World Cup group match against Ecuador, 25 June 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","source":"https://commons.wikimedia.org/wiki/File:Germany_Starting_XI_Ecuador_v_Germany_25_June_2026-072.jpg","url":"https://creativecommons.org/licenses/by-sa/4.0","attribution":"Bryan Berlin"}},
   },
   {
     date: "2026-06-27",

@@ -438,6 +438,7 @@ export const leaguesDays: DayEntry[] = [
     publishedAt: "2026-09-30T06:14:30-04:00",
     seoTitle: "Manchester City found guilty by Premier League commission",
     evergreen: "ffp-and-psr",
+    photo: {"src":"/photos/leagues-2026-09-30-etihad-stadium.webp","square":"/photos/sq/leagues-2026-09-30-etihad-stadium.webp","alt":"The Etihad Stadium, home of Manchester City, photographed 2013","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","source":"https://commons.wikimedia.org/wiki/File:Etihad_Stadium,_Manchester_City_Football_Club_(Ank_Kumar,_Infosys)_16.jpg","url":"https://creativecommons.org/licenses/by-sa/4.0","attribution":"Ank Kumar"}},
   },
   {
     date: "2026-09-26",
@@ -449,6 +450,7 @@ export const leaguesDays: DayEntry[] = [
     publishedAt: "2026-09-26T06:13:08-04:00",
     seoTitle: "Manchester City reported guilty on 114 of 115 charges",
     evergreen: "ffp-and-psr",
+    photo: {"src":"/photos/leagues-2026-09-26-etihad-stadium-street.webp","square":"/photos/sq/leagues-2026-09-26-etihad-stadium-street.webp","alt":"The Etihad Stadium in Manchester seen from the street, photographed 2014","width":960,"height":1200,"licence":{"name":"CC BY-SA 2.0","source":"https://commons.wikimedia.org/wiki/File:Etihad_Stadium,_home_of_Manchester_City_-_geograph.org.uk_-_3857086.jpg","url":"https://creativecommons.org/licenses/by-sa/2.0","attribution":"Chris Morgan"}},
   },
   {
     date: "2026-09-23",

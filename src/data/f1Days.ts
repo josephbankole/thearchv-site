@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const f1Days: DayEntry[] = [
   {
+    date: "2026-12-11",
+    slug: "jonathan-wheatley-aston-martin-team-principal-2027",
+    day: "Friday",
+    headline: "Aston Martin name Jonathan Wheatley team principal from 2027",
+    dek: "Jonathan Wheatley starts as Aston Martin team principal on 1 January 2027, reporting to Adrian Newey, and Enrico Cardile is promoted in the same reshuffle.",
+    body: "Aston Martin named Jonathan Wheatley as team principal of its Formula 1 team on Thursday 10 December 2026, and he starts on 1 January 2027. On 8 December this site reported that Autosport and The Race expected the move after Mike Krack left the team. The team has now confirmed it: https://thearchv.ca/f1/questions/2026-12-08/mike-krack-leaves-aston-martin-f1-team/\n\nWheatley takes the title from Adrian Newey, who has held it on a temporary basis through 2026 on top of his main job as managing technical partner. Newey keeps the technical role and Wheatley reports to him, Sky Sports and ESPN reported.\n\nThe same announcement promoted Enrico Cardile, until now chief technical officer, to managing director for performance and technical. Cardile also reports to Newey. Sky Sports said Wheatley will run race operations and performance at the track.\n\nHe returns after leaving his first team principal job, at Audi, in March, after the opening two races of the 2026 season and just under a year in the post. Sky Sports gave personal reasons for that exit; ESPN described the months since as gardening leave. Before Audi, Wheatley and Newey spent close to two decades together at Red Bull, where Wheatley was sporting director through the title years with Sebastian Vettel and Max Verstappen.\n\nThe team he takes over scored seven points in 23 races this year. Aston Martin finished 10th of 11 in the 2026 constructors' championship, ahead of only Cadillac, on the final ESPN standings.\n\nIn the team's statement, as Sky Sports and ESPN carried it, Wheatley said: \"There is no doubt the team is navigating a challenging period.\" Newey called the hire \"the final piece of the jigsaw\" in a leadership rebuild that had already brought in Paul Field as chief operating officer and Janet Wessels as chief people officer.\n\nLawrence Stroll stays on as executive chairman. Wheatley's first day is 1 January 2027, and his first race in charge is the opening round of the 2027 season.\n\nSources: Formula1.com, Sky Sports, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-11T08:12:12-05:00",
+    index: "index",
+    photo: {"src":"/photos/f1-2026-12-11-jonathan-wheatley-aston-martin.webp","square":"/photos/sq/f1-2026-12-11-jonathan-wheatley-aston-martin.webp","alt":"Jonathan Wheatley in Audi team kit on the pit wall at the 2026 Chinese Grand Prix","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Jonathan_Wheatley.jpg","attribution":"Liauzh"}},
+    seoTitle: "Jonathan Wheatley named Aston Martin team principal for 2027",
+    sources: [{"outlet":"Formula1.com","url":"https://www.formula1.com/en/latest/article/aston-martin-announce-wheatley-as-new-team-principal-in-managerial-reshuffle.6H2o0obz0nexXWW5aSGsZV","published":"2026-12-10"},{"outlet":"Sky Sports","url":"https://www.skysports.com/f1/news/13621307/jonathan-wheatley-joining-aston-martin-as-team-principal-from-2027-reporting-to-adrian-newey","published":"2026-12-10"},{"outlet":"ESPN","url":"https://espndeportes.espn.com/deporte-motor/f1/nota/_/id/17624214/f1-aston-martin-contrata-jonathan-wheatley-jefe-equipo","published":"2026-12-10"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-10",
     slug: "fia-approves-formula-1-v8-engines-2030",
     day: "Thursday",

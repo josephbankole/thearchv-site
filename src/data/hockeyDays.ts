@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const hockeyDays: DayEntry[] = [
   {
     date: "2026-12-11",
+    slug: "sabres-trade-ryan-mcleod-rangers-braden-schneider",
+    day: "Friday",
+    headline: "Buffalo Sabres trade Ryan McLeod to New York Rangers for Braden Schneider",
+    dek: "The Buffalo Sabres sent centre Ryan McLeod to the New York Rangers for defenceman Braden Schneider on 10 December in a one-for-one trade.",
+    body: "The Buffalo Sabres traded centre Ryan McLeod to the New York Rangers for defenceman Braden Schneider on Thursday, 10 December 2026, a one-for-one deal announced after Buffalo's 3-1 home loss to the Edmonton Oilers.\n\nThe Rangers had been hunting for a forward, preferably a centre, since learning Eeli Tolvanen would be out long term with a lower-body injury, ESPN's Emily Kaplan reported, adding that the emergence of defenceman Scott Morrow gave them room to move Schneider. The Rangers are 15-14-2, have lost three in a row and were outscored 15-2 in their past two games, per NHL.com.\n\nMcLeod, 27, has eight points (two goals, six assists) in 27 games this season, well below the 53 and 54 points he scored in his two previous seasons in Buffalo. He led the NHL with five shorthanded goals last season, ESPN noted. He is in the second year of a four-year, $20 million contract ($5 million a season) he signed with the Sabres on 2 July 2025.\n\nEdmonton took him with the 40th pick in 2018, and he has 69 Stanley Cup Playoff games behind him, including the Oilers' run to the 2024 Final, which they lost to the Florida Panthers in six games. Asked by The Buffalo News whether the trade was a shock, McLeod said: \"Big time. Didn't really see it coming,\" as quoted by NHL.com.\n\nSchneider, 25, was the Rangers' first-round pick, 19th overall, in 2020 and has 90 points in 399 regular-season games, with three assists in 31 this season. He signed a one-year, $5.5 million contract in July to avoid arbitration and can become a restricted free agent next summer. Rangers general manager Chris Drury called him \"the ultimate professional\" in a statement.\n\nBuffalo is 13-13-5 after two straight losses. Schneider's first chance in a Sabres jersey is at home to the Anaheim Ducks on Saturday, 12 December, and McLeod could debut a night earlier, when the Rangers visit the Detroit Red Wings on Friday at 7 p.m. ET.\n\nSources: NHL.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-11T09:37:35-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-11-braden-schneider.webp","square":"/photos/sq/hockey-2026-12-11-braden-schneider.webp","alt":"Braden Schneider playing for the New York Rangers against the Seattle Kraken, photographed 2023","width":960,"height":1200,"licence":{"name":"CC BY-SA 2.0","url":"https://creativecommons.org/licenses/by-sa/2.0","source":"https://commons.wikimedia.org/wiki/File:New_York_Rangers_at_Seattle_Kraken_-_October_21,_2023_-_Braden_Schneider_(53278061438)_(cropped).jpg","attribution":"Jenn G from Seattle, WA"}},
+    seoTitle: "Sabres trade Ryan McLeod to Rangers for Braden Schneider",
+    sources: [{"outlet":"NHL.com","url":"https://www.nhl.com/news/buffalo-sabres-trade-ryan-mcleod-to-new-york-rangers-for-braden-schneider","published":"2026-12-10"},{"outlet":"ESPN","url":"https://www.espn.com/nhl/story/_/id/50748500/sabres-rangers-trade-braden-schneider-ryan-mcleod","published":"2026-12-11"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-11",
     slug: "beckett-sennecke-overtime-winner-ducks-beat-canadiens",
     day: "Friday",
     headline: "Beckett Sennecke scores overtime winner as Ducks beat Canadiens 4-3",

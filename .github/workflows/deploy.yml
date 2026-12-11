@@ -11,9 +11,14 @@ on:
 permissions:
   contents: read
 
+# Queue, don't cancel. Desks push in bursts (two photos, then the data file, per entry). With
+# cancel-in-progress every push killed the run in flight, often mid-deploy, so on a busy morning
+# nothing shipped until the desks went quiet. Now the run in flight always finishes, and the
+# group keeps at most one waiting run: each new push replaces the waiting one, so a burst still
+# collapses into a single follow-up build of the newest main.
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   # Runs before the build and blocks it: a push that shrinks or rewinds any desk-written data
@@ -35,8 +40,6 @@ jobs:
           sparse-checkout: |
             scripts
             src/data
-      - name: Fail if a key, env or agent-log file is tracked
-        run: bash scripts/check-tracked-secrets.sh
       - name: Find the last deployed commit
         id: deployed
         env:
@@ -58,6 +61,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # Runs here, not in data-guard: data-guard's checkout is a blob-less partial clone, so the
+      # script's `git grep --cached` over every tracked file fetched each blob on demand and took
+      # 5 to 12 minutes (from 26 Nov). This job has every file on disk, so it takes seconds, and
+      # it still runs before anything is built or uploaded, so a tracked secret still never ships.
+      - name: Fail if a key, env or agent-log file is tracked
+        run: bash scripts/check-tracked-secrets.sh
       - uses: actions/setup-node@v4
         with:
           node-version: 24

@@ -10,6 +10,21 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-11",
+    slug: "nba-expansion-committee-recommends-walton-laurie-las-vegas-bid",
+    day: "Friday",
+    headline: "NBA expansion committee backs Walton Laurie bid for Las Vegas team at $13 billion",
+    dek: "The NBA's expansion committee is recommending Nancy Walton Laurie's $13 billion Las Vegas bid to owners, who hear it on 16 December, ESPN reports.",
+    body: "A day after this site reported that the group led by Nancy Walton Laurie was the favourite for an NBA team in Las Vegas (https://thearchv.ca/basketball/questions/2026-12-09/nba-las-vegas-expansion-laurie-group-favourite/), the league's expansion committee chose it. The committee is recommending the bid from Walton Laurie and her husband, Bill Laurie, to the NBA board of governors at $13 billion for the franchise and a new arena, ESPN's Shams Charania reported on Thursday, 10 December 2026. The Seattle Times followed with the same account.\n\nThe expansion finance committee met on Wednesday in what ESPN's sources called a \"very positive\" session. The league will present the recommendation to owners in a virtual board of governors meeting on 16 December, and a formal vote could come soon after, ESPN reports. Approval needs at least 23 of the 30 owners, the Seattle Times notes. ESPN puts the franchise valuation inside the bid at more than $10.5 billion.\n\nMark Davis, who owns the NFL's Las Vegas Raiders and the WNBA's Las Vegas Aces, is joining the Walton Laurie bid along with Raiders minority owner Egon Durban and other investors, according to ESPN. Some investors from the Las Vegas Jacks group, which had partnered with Vegas Golden Knights owner Bill Foley on a rival bid, have moved across as well, ESPN and the Seattle Times report.\n\nNancy Walton Laurie is the daughter of Walmart co-founder James \"Bud\" Walton. Bill Laurie is a former owner of the NHL's St. Louis Blues. ESPN cites Forbes for the couple's net worth of $17 billion and notes they have a home in Henderson, Nevada.\n\nThe arena is still unbuilt. NBA commissioner Adam Silver and several owners toured the proposed sites on Monday, and the Seattle Times reports the two front-runners sit on the north end of the Las Vegas Strip: one in front of Resorts World, the other on vacant land across from the Fontainebleau. Expansion teams in Las Vegas and Seattle would join for the 2029-30 season, ESPN reports, which gives Las Vegas time to build.\n\nSeattle's bid, led by Seattle Kraken owner Samantha Holloway, would have to clear $7 billion to be ratified, according to ESPN, and the Seattle Times reports a decision there is more likely early next year. If both teams are approved, owners still have to settle an expansion draft and revenue sharing. ESPN's sources say a second committee, on strategy, has discussed letting each current team protect eight players.\n\nSources: ESPN, Seattle Times",
+    status: "verified",
+    publishedAt: "2026-12-11T07:40:03-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-11-las-vegas-expansion-fontainebleau.webp","square":"/photos/sq/basketball-2026-12-11-las-vegas-expansion-fontainebleau.webp","alt":"Fontainebleau Las Vegas on the north end of the Las Vegas Strip at night, photographed January 2024","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Fontainebleau_Las_Vegas_exterior.jpg","attribution":"Dialh"}},
+    seoTitle: "NBA committee backs Walton Laurie bid for Las Vegas team",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50741467/sources-nba-committee-recommending-walmart-heiress-bid-vegas-team","published":"2026-12-10"},{"outlet":"Seattle Times","url":"https://www.seattletimes.com/sports/sonics/nba-expansion-committee-picks-ownership-group-for-las-vegas-report-says/","published":"2026-12-10"}],
+    tier: "reported",
+  },
+  {
+    date: "2026-12-11",
     slug: "nets-trade-michael-porter-jr-to-pelicans-for-trey-murphy-iii",
     day: "Friday",
     headline: "Nets land Trey Murphy III and Jordan Poole from Pelicans for Michael Porter Jr.",

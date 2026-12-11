@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const combatDays: DayEntry[] = [
   {
     date: "2026-12-11",
+    slug: "trump-signs-muhammad-ali-american-boxing-revival-act",
+    day: "Friday",
+    headline: "Trump signs Muhammad Ali American Boxing Revival Act into law",
+    dek: "The new US law guarantees boxers $200 a round, adds a 90-day contract window and lets promoters run their own titles under one banner.",
+    body: "President Donald Trump signed the Muhammad Ali American Boxing Revival Act into law on Thursday, 10 December 2026. The law guarantees professional boxers at least $200 a round, adds health protections and access to training facilities, and gives fighters a 90-day window to negotiate new contracts with promoters, the Associated Press and ESPN reported.\n\nThe act also lets fight operators set up Unified Boxing Organizations, or UBOs, which can promote events, keep their own rankings and award their own titles under one banner. Boxing keeps those jobs apart, with promoters on one side and sanctioning bodies such as the WBC, WBA, IBF and WBO on the other. A UBO would work more like the UFC, where the promotion owns the belt. AP reported that UBOs would have anti-doping programmes and anti-betting policies. Nobody is forced into the new model: promoters and sanctioning bodies can carry on as before.\n\nThe White House closed the signing to reporters, ESPN said, so it is not known whether Trump spoke. Rep. Tim Walberg of Michigan, who chairs the House Education and Workforce Committee, said in a statement: \"Boxers deserve a fair shot, stronger protections, and more opportunities to succeed.\"\n\nUFC president Dana White backed the bill, and Zuffa Boxing, the promotion he backs, has said it will use the new structure. Mark Shapiro, president of the UFC's parent company TKO, said on Monday that Zuffa Boxing would become a UBO \"in time\" but not straight away. \"Now that will take time,\" he said at a UBS media conference in New York, ESPN reported.\n\nJake Paul, who boxes and promotes women's fights, is not convinced. He told NewsNation that parts of the law are good but warned that a TKO-run UBO could pay fighters the same share of revenue the UFC pays its fighters now, which he said went against everything fighters were working for. He said he wished the law had required promoters to split revenue evenly with fighters.\n\nMuhammad Ali's widow, Lonnie Ali, supported the bill. His grandson Nico Ali Walsh, a professional boxer, began as a critic and changed his mind after his input was taken up while the Senate weighed it, according to ESPN. Senator Jacky Rosen of Nevada, a co-sponsor, credited him with pushing for stronger protections for fighters.\n\nThe Revival Act is the third federal law on professional boxing, after the Professional Boxing Safety Act of 1996 and the original Muhammad Ali Act of 2000.\n\nRep. Brian Jack of Georgia, who steered the bill through the House, told ESPN he would like to see several UBOs formed.\n\nSources: ESPN, The Associated Press",
+    status: "verified",
+    publishedAt: "2026-12-11T09:20:15-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-11-muhammad-ali-boxing-revival-act.webp","square":"/photos/sq/combat-2026-12-11-muhammad-ali-boxing-revival-act.webp","alt":"Muhammad Ali in a portrait photograph from 1967","width":960,"height":1200,"licence":{"name":"Public domain","url":"https://creativecommons.org/publicdomain/mark/1.0/","source":"https://commons.wikimedia.org/wiki/File:Muhammad_Ali_NYWTS.jpg"}},
+    seoTitle: "Trump signs Muhammad Ali Boxing Revival Act into law",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/boxing/story/_/id/50745271/trump-signs-ali-boxing-act-minimum-earnings-benefits","published":"2026-12-10"},{"outlet":"The Associated Press","url":"https://www.thestar.com/news/world/united-states/trump-signs-muhammad-ali-american-boxing-revival-act-to-update-federal-regulations/article_838aa74b-e427-573e-af51-d70f0629313f.html","published":"2026-12-10"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-11",
     slug: "james-krause-darrick-minner-jeff-molina-indicted-ufc-fight-fixing",
     day: "Friday",
     headline: "James Krause and two former UFC fighters indicted in fight-fixing case",

@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const basketballDays: DayEntry[] = [
   {
+    date: "2026-12-11",
+    slug: "nets-trade-michael-porter-jr-to-pelicans-for-trey-murphy-iii",
+    day: "Friday",
+    headline: "Nets land Trey Murphy III and Jordan Poole from Pelicans for Michael Porter Jr.",
+    dek: "The Brooklyn Nets are sending Michael Porter Jr., Terance Mann and four draft picks to New Orleans for Trey Murphy III and Jordan Poole, ESPN reports.",
+    body: "The Brooklyn Nets and the New Orleans Pelicans played each other at Barclays Center on Thursday, 10 December 2026, and then agreed a trade that moves four players between the two rosters. Brooklyn is sending forward Michael Porter Jr., guard Terance Mann, two first-round picks and two second-round picks to New Orleans for forward Trey Murphy III and guard Jordan Poole, ESPN's Shams Charania reported overnight. NBA.com carried the same terms, and neither club had announced the trade when those reports were published.\n\nThe game itself went to overtime. Brooklyn won 121-116, with Porter scoring 21 points and taking 13 rebounds against the team he is about to join. Murphy scored 22 for New Orleans and Poole added eight. Mann did not play.\n\nThe picks are where New Orleans gets paid. According to ESPN, the Pelicans receive the New York Knicks' 2027 first-rounder, protected in the top 16, and the least favourable of the Phoenix Suns', Houston Rockets' and Dallas Mavericks' 2029 first-round picks. The second-rounders are a 2027 pick via the Los Angeles Lakers and Brooklyn's own 2028 pick.\n\nSeveral teams asked about Murphy, 26, ESPN reports, and talks with the Nets turned serious only in the last 24 hours. He had told the Pelicans over recent months that he preferred to play elsewhere, according to ESPN's sources. The No. 17 pick in the 2021 draft is signed through 2028-29 on the four-year, $112 million extension he agreed with New Orleans in October 2024. This season he has been slowed by a knee injury and is shooting a career-worst 35.4 per cent from three, ESPN reports.\n\nPoole is in the last year of a four-year, $140 million extension and becomes an unrestricted free agent next summer. Porter is in the same position on the final year of the five-year, $179.3 million extension he signed with the Denver Nuggets in 2021, and ESPN says New Orleans sees him as a long-term fit. Mann earns $15.5 million this season and $16 million next.\n\nFor the Nets, at 8-15 and 13th in the Eastern Conference, the trade adds a 26-year-old to the youngest roster in the league and keeps the cap sheet clean. ESPN reports Brooklyn still holds a league-high 10 first-round picks and projects at least $50 million in cap space this summer.\n\nNew Orleans, 7-18 and 12th in the West, is now two trades into December. On 3 December the Pelicans sent Dejounte Murray to the Phoenix Suns for Jalen Green (https://thearchv.ca/basketball/questions/2026-12-04/suns-trade-jalen-green-to-pelicans-for-dejounte-murray/). Because Porter moves before 16 December, ESPN notes, his salary can be combined with others in another trade before the 11 February deadline.\n\nSources: ESPN, NBA.com",
+    status: "verified",
+    publishedAt: "2026-12-11T07:40:00-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-11-nets-pelicans-trade-jordan-poole.webp","square":"/photos/sq/basketball-2026-12-11-nets-pelicans-trade-jordan-poole.webp","alt":"Jordan Poole dribbling up court for the Washington Wizards, photographed 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:1_jordan_poole_2024.jpg","attribution":"Chensiyuan"}},
+    seoTitle: "Nets get Trey Murphy III, Pelicans get Michael Porter Jr.",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks","published":"2026-12-11"},{"outlet":"NBA.com","url":"https://www.nba.com/news/nets-pelicans-michael-porter-jr-trey-murphy-trade","published":"2026-12-11"}],
+    tier: "reported",
+  },
+  {
     date: "2026-12-10",
     slug: "jalen-brunson-time-2026-athlete-of-the-year",
     day: "Thursday",

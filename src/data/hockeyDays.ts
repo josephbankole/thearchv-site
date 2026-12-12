@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const hockeyDays: DayEntry[] = [
   {
     date: "2026-12-12",
+    slug: "tyson-foerster-natural-hat-trick-flyers-beat-flames-4-0",
+    day: "Saturday",
+    headline: "Tyson Foerster scores natural hat trick as Flyers shut out Flames 4-0",
+    dek: "Tyson Foerster scored three straight goals and Joseph Woll made 33 saves as the Philadelphia Flyers beat the Calgary Flames 4-0 on 11 December.",
+    body: "Tyson Foerster scored a natural hat trick and Joseph Woll made 33 saves as the Philadelphia Flyers beat the Calgary Flames 4-0 at home on Friday, 11 December 2026, ending a five-game losing streak.\n\nA natural hat trick means three goals in a row by one player with nobody else scoring in between. Owen Tippett opened the scoring at 5:00 of the first period, and every goal after that was Foerster's: at 9:19 of the first, at 14:45 of the second and at 7:25 of the third, all at even strength.\n\nIt was Foerster's first hat trick of the season and the second of his NHL career, the Associated Press reported. He now has nine goals in 33 games.\n\nWoll's shutout was his first of the season and the fifth of his career, according to the AP. Cole Knuble and Denver Barkey had two assists each, and defenceman Simon Benoit set up Tippett's opener and fought Calgary defenceman Jake Middleton in the first period.\n\nAt the other end, Devin Cooley made 29 saves for Calgary. The Flames were in the second game of a six-game road trip that began with a 3-2 win over the New York Islanders on Thursday night.\n\nThe game opened a four-game homestand for Philadelphia, which hosts the Florida Panthers on Monday, 14 December. Calgary plays the Buffalo Sabres in Buffalo on Tuesday, 15 December.\n\nSources: Associated Press via ESPN, NHL.com",
+    status: "verified",
+    publishedAt: "2026-12-12T09:33:32-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-12-tyson-foerster-hat-trick-flyers-flames.webp","square":"/photos/sq/hockey-2026-12-12-tyson-foerster-hat-trick-flyers-flames.webp","alt":"Tyson Foerster in a Lehigh Valley Phantoms jersey at the 2023 AHL All-Star Skills Competition in Laval, Quebec","width":960,"height":1200,"licence":{"name":"CC BY 2.0","url":"https://creativecommons.org/licenses/by/2.0","source":"https://commons.wikimedia.org/wiki/File:Tyson_Foerster_Phantoms.jpg","attribution":"TheAHL"}},
+    seoTitle: "Tyson Foerster natural hat trick: Flyers beat Flames 4-0",
+    sources: [{"outlet":"ESPN (Associated Press)","url":"https://www.espn.com/nhl/recap?gameId=401892906","published":"2026-12-12"},{"outlet":"NHL.com","url":"https://www.nhl.com/gamecenter/cgy-vs-phi/2026/12/11/2026020511","published":"2026-12-11"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-12",
     slug: "nhl-expansion-fee-3-5-billion-no-decision-33rd-team",
     day: "Saturday",
     headline: "NHL sets expansion fee at $3.5 billion as governors leave 33rd team undecided",

@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-12",
+    slug: "bobby-wagner-lions-active-roster-titans-debut",
+    day: "Saturday",
+    headline: "Bobby Wagner joins Lions' active roster and will play against the Titans",
+    dek: "The 36-year-old linebacker moved up from the Detroit Lions' practice squad on Friday and is set to debut against the Tennessee Titans on Sunday.",
+    body: "The Detroit Lions moved linebacker Bobby Wagner from their practice squad to the 53-man roster on Friday, 11 December 2026, and he is set to make his Lions debut against the Tennessee Titans at Ford Field on Sunday, 13 December, ESPN and the team reported.\n\nWagner, 36, joined the practice squad on 2 December. Head coach Dan Campbell kept him out of last week's win over the Atlanta Falcons while he settled in. \"He looked better this week than last week,\" Campbell said on Friday. \"He's getting his sea legs under him.\"\n\nSunday will be his first game of 2026, which the team counts as his 15th NFL season. He spent the last two seasons with the Washington Commanders, and in 2025 he played all 17 games with 162 tackles, 4.5 sacks and two interceptions, according to the Lions. He has been picked for 10 Pro Bowls and six first-team All-Pro teams, and he won a Super Bowl with the Seattle Seahawks after the 2013 season.\n\nDetroit is short at linebacker. ESPN reported that Jack Campbell (neck), Jimmy Rolder (hamstring) and Malcolm Rodriguez (ankle) are on injured reserve, and edge rusher Aidan Hutchinson is out for the season with a knee injury.\n\nThe Lions will not hand him the defence straight away. Campbell said Devin White will wear the green-dot helmet on Sunday and relay the calls from defensive coordinator Kelvin Sheppard. Wagner had interest from other teams and said on 3 December that he picked Detroit for its culture, ESPN reported.\n\nKickoff against Tennessee is 1 p.m. Eastern on Sunday. Running back Jahmyr Gibbs, the NFL's leading rusher with 1,337 yards, is listed as questionable with an ankle injury, the team said.\n\nSources: ESPN, Detroit Lions",
+    status: "verified",
+    publishedAt: "2026-12-12T07:52:20-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-12-bobby-wagner.webp","square":"/photos/sq/nfl-2026-12-12-bobby-wagner.webp","alt":"Bobby Wagner in a Washington Commanders uniform against the Los Angeles Chargers, photographed October 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Bobby_Wagner_-_2025_Commanders_at_Chargers_(cropped).jpg","attribution":"All-Pro Reels"}},
+    seoTitle: "Bobby Wagner to make Lions debut against the Titans",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50752239/source-lions-sign-lb-bobby-wagner-active-roster","published":"2026-12-11"},{"outlet":"Detroit Lions","url":"https://www.detroitlions.com/news/notebook-gibbs-questionable-for-lions-titans-wagner-moore","published":"2026-12-11"}],
+    tier: "confirmed",
+    expires: "2026-12-13",
+  },
+  {
+    date: "2026-12-12",
     slug: "sam-laporta-lions-four-year-76-million-extension",
     day: "Saturday",
     headline: "Lions sign Sam LaPorta to four-year, $76 million extension",

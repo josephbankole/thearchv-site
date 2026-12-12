@@ -8,6 +8,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const golfDays: DayEntry[] = [
   {
+    date: "2026-12-12",
+    slug: "grant-thornton-invitational-2026-round-1-two-teams-share-lead",
+    day: "Saturday",
+    headline: "Two teams share Grant Thornton Invitational lead after 14-under 58s",
+    dek: "Kiara Romero and Jackson Koivun, and Esther Henseleit and Jacob Bridgeman, shot 14-under 58s on Friday at Tiburón. Nelly Korda's team is one shot back.",
+    body: "Kiara Romero and Jackson Koivun shot a 14-under-par 58 in the scramble on Friday, 11 December 2026, to share the first-round lead of the Grant Thornton Invitational with Esther Henseleit and Jacob Bridgeman at Tiburón Golf Club in Naples, Florida. Both teams birdied their last seven holes, the Associated Press reported.\n\nFive teams sit one shot back at 13 under, the LPGA Tour said. Among them are Nelly Korda and Michael Brennan, Haeran Ryu and Tom Kim, and Lottie Woad and Alex Fitzpatrick. Gaby Lopez and Bud Cauley posted the first of the 59s from the opening group, bogey-free, with 11 birdies and an eagle at the par-5 17th.\n\nThe Grant Thornton is the only mixed-team event on either tour. It pairs 16 LPGA Tour players with 16 PGA Tour players over 54 holes for a $4.1 million purse, and the format changes each day. Friday was a scramble. Saturday is foursomes, or alternate shot. Sunday is a modified four-ball, in which partners swap balls after their tee shots and the lower score counts.\n\nRomero and Koivun are rookies on their tours and first-time entrants here, though not strangers. They have known each other since grade school around San Jose, California, the AP reported. Koivun won the 3M Open this year, and Romero played college golf at Oregon. \"Obviously we know each other's game really well and knew how to set each other up for success out there,\" Romero told the AP.\n\nBridgeman and Henseleit are also playing the event for the first time. Bridgeman won the Genesis Invitational and the Biltmore Championship Asheville in 2026. Henseleit is 27th in the Rolex Women's World Golf Rankings.\n\nKorda, the women's world No. 1, won four times in 2026, the Chevron Championship and the US Women's Open among them. She opened Friday with a somersault on the first tee, the forfeit for a practice-round bet she lost to Brennan, according to the AP.\n\nLauren Coughlin and Andrew Novak are the defending champions. Round two, in foursomes, is on Saturday, 12 December, and the final round is on Sunday, 13 December.\n\nSources: Associated Press via ESPN, LPGA Tour",
+    status: "verified",
+    publishedAt: "2026-12-12T08:50:29-05:00",
+    index: "index",
+    photo: {"src":"/photos/golf-2026-12-12-grant-thornton-invitational-round-1.webp","square":"/photos/sq/golf-2026-12-12-grant-thornton-invitational-round-1.webp","alt":"Jacob Bridgeman hitting a tee shot at the 2025 Travelers Championship","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Jacob_Bridgeman_Travelers-097.jpg","attribution":"Bryan Berlin"}},
+    seoTitle: "Grant Thornton Invitational 2026 round 1: two teams lead",
+    sources: [{"outlet":"ESPN (Associated Press)","url":"https://www.espn.com/golf/story/_/id/50754917/jackson-koivun-kiara-romero-team-share-grant-thornton-lead","published":"2026-12-11"},{"outlet":"LPGA Tour","url":"https://www.lpga.com/news/2026/gaby-lopez-bud-cauley-ride-17th-hole-eagle-to-59-at-grant-thornton-invitational","published":"2026-12-11"}],
+    tier: "confirmed",
+    expires: "2026-12-13",
+  },
+  {
     date: "2026-12-10",
     slug: "justin-thomas-withdraws-pnc-championship-back-injury",
     day: "Thursday",

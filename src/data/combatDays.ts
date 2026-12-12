@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const combatDays: DayEntry[] = [
   {
+    date: "2026-12-12",
+    slug: "anthony-joshua-beats-tyson-fury-majority-decision-wba-title",
+    day: "Saturday",
+    headline: "Anthony Joshua beats Tyson Fury on points to win WBA heavyweight title in Cardiff",
+    dek: "Anthony Joshua won the vacant WBA 'super' heavyweight title on scores of 114-114, 116-112 and 116-112 as the Cardiff crowd booed.",
+    body: "Anthony Joshua beat Tyson Fury by majority decision at the Principality Stadium in Cardiff in the early hours of Saturday, 12 December 2026, and took the vacant WBA \"super\" heavyweight title. One judge scored the fight 114-114. The other two had Joshua ahead 116-112.\n\nA rivalry ten years in the making came down to 12 rounds of jabs and clinches. Referee Howard Foster warned both men about the holding more than once, and BBC Sport reported him telling them the fight was \"boring\" as the boos spread. BBC Sport put the crowd at 74,075.\n\nJoshua, 37, worked behind his jab to the head and body and landed the cleaner single shots. ESPN picked out a right hand to the body in the 10th round that made Fury wince. Fury, 38, spent long stretches tying Joshua up on the inside and, by BBC Sport's account, showed no clear game plan.\n\nFury did not dispute the result. \"He was the better man on the night,\" he said, adding that Joshua had held him tight and he could not push him off.\n\nJoshua's record moves to 31 wins and four defeats, and BBC Sport counts him a three-time heavyweight world champion. This was the third defeat of Fury's professional career.\n\nThere was no rematch clause in the contract, according to BBC Sport. Asked at his post-fight news conference whether he now had to face Murat Gassiev, who holds the WBA's interim title, Joshua said, as ESPN reported: \"Respectfully, I don't feel like I have to do anything.\" He also said Fury should not retire.\n\nThe other heavyweight belts belong to Daniel Dubois (WBO), Agit Kabayel (WBC) and Filip Hrgovic (IBF), according to ESPN. Whether the WBA orders Joshua to fight Gassiev is the first decision his team is waiting on.\n\nSources: ESPN, BBC Sport",
+    status: "verified",
+    publishedAt: "2026-12-12T09:15:03-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-12-joshua-fury-result-principality-stadium.webp","square":"/photos/sq/combat-2026-12-12-joshua-fury-result-principality-stadium.webp","alt":"The Principality Stadium in Cardiff, Wales, photographed September 2023","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Principality_Stadium_September_2023_12.jpg","attribution":"DaHuzyBru"}},
+    seoTitle: "Anthony Joshua beats Tyson Fury by majority decision",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/boxing/story/_/id/50756246/tyson-fury-anthony-joshua-cardiff-fight-boxing","published":"2026-12-12"},{"outlet":"BBC Sport","url":"https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo","published":"2026-12-12"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-11",
     slug: "ufc-335-charles-oliveira-diego-lopes-bmf-title-alex-pereira",
     day: "Friday",

@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const nflDays: DayEntry[] = [
   {
+    date: "2026-12-12",
+    slug: "sam-laporta-lions-four-year-76-million-extension",
+    day: "Saturday",
+    headline: "Lions sign Sam LaPorta to four-year, $76 million extension",
+    dek: "The Detroit Lions tied tight end Sam LaPorta to the club through 2030 on Friday, ending a contract standoff that began in the offseason.",
+    body: "The Detroit Lions signed tight end Sam LaPorta to a contract extension through the 2030 season on Friday, 11 December 2026, the club announced. The team did not give terms. His agent, Jack Bechta, put the deal at four years and $76 million, with $37 million guaranteed at signing, ESPN reported.\n\nESPN also reported $43 million in total guarantees. At $19 million a year, LaPorta ties the Arizona Cardinals' Trey McBride for the second-highest average among current tight end contracts, behind the San Francisco 49ers' George Kittle at $19.1 million. The $43 million matches McBride for the most guaranteed money on any current tight end deal.\n\nIt ends a standoff that ran for most of the year. LaPorta, 25, was due to become a free agent in 2027 when his rookie contract expired, and he said he broke off extension talks around October. \"In the grand scheme of things, it's really a business,\" he told reporters on 23 October, according to ESPN.\n\nThe Lions drafted LaPorta 34th overall in 2023 out of Iowa. As a rookie he made the Pro Bowl and the AP All-Pro second team, and he set the club's single-season tight end records for catches (86), yards (889) and touchdowns (10), the team said. In 54 games, 51 of them starts, he has 232 catches for 2,648 yards and 24 touchdowns.\n\nHe had surgery for a herniated disk in November 2025 and missed the last eight games of that season. This year he has 544 receiving yards and four touchdowns, the third-most yards on the team, in Drew Petzing's first season as offensive coordinator. ESPN reported that the Lions have committed more than $1 billion to contracts and extensions for their core players over the past three years.\n\nHis first game on the new deal is Sunday, 13 December, against the Tennessee Titans at Ford Field, with kickoff at 1 p.m. Eastern.\n\nSources: Detroit Lions, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-12T07:52:18-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-12-lions-offense-ford-field.webp","square":"/photos/sq/nfl-2026-12-12-lions-offense-ford-field.webp","alt":"The Detroit Lions on offense against the New York Jets at Ford Field, photographed September 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:New_York_Jets_vs._Detroit_Lions_2026_05_(Detroit_on_offense).jpg","attribution":"Michael Barera"}},
+    seoTitle: "Sam LaPorta signs four-year, $76M Lions extension",
+    sources: [{"outlet":"Detroit Lions","url":"https://www.detroitlions.com/news/lions-sign-te-sam-laporta-to-contract-extension-through-the-2030-season","published":"2026-12-11"},{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50754728/lions-te-sam-laporta-reach-4-year-76m-extension","published":"2026-12-11"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-11",
     slug: "walter-payton-man-of-the-year-2026-32-club-winners",
     day: "Friday",

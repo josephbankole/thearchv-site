@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const basketballDays: DayEntry[] = [
   {
+    date: "2026-12-12",
+    slug: "celtics-beat-spurs-94-84-win-2026-nba-cup",
+    day: "Saturday",
+    headline: "Celtics beat Spurs 94-84 to win the NBA Cup, Jayson Tatum named MVP",
+    dek: "The Boston Celtics beat the San Antonio Spurs 94-84 in Indianapolis on 11 December to win the 2026 NBA Cup, and Jayson Tatum was named MVP.",
+    body: "The Boston Celtics won the 2026 NBA Cup on Friday, 11 December, beating the San Antonio Spurs 94-84 in the final at Hinkle Fieldhouse in Indianapolis. Jayson Tatum was named tournament MVP after 14 points, 18 rebounds and seven assists. It is the first NBA Cup title for the Celtics.\n\nPaul George led Boston with 22 points, 15 of them in the fourth quarter, CBS Sports reported. Derrick White scored 19, and Baylor Scheierman had 14 points and 10 rebounds off the bench.\n\nBoston shot 35 per cent from the floor and won anyway, because it took 19 more shots than San Antonio. Victor Wembanyama, who scored a game-high 30 points with 14 rebounds, put it down to the boards. \"Neither team shot well,\" he said, as quoted by ESPN. \"But they got 17 offensive rebounds and we got five.\"\n\nIt is the second Cup final in a row the Spurs have lost. The New York Knicks beat them in last year's final in Las Vegas and again in the 2026 NBA Finals.\n\nSan Antonio also lost De'Aaron Fox. ESPN reported that he hurt his right hamstring on a drive in the third quarter and walked to the locker room with two members of the team's medical staff. Coach Mitch Johnson said after the game that he did not yet know how serious it was.\n\nThe Celtics are the fourth winner in four editions of the tournament, after the Los Angeles Lakers in 2023, the Milwaukee Bucks in 2024 and the Knicks in 2025. The first three finals were played in Las Vegas; the league moved this one to the Butler University campus.\n\nTatum said he does not want a Cup banner hung at TD Garden. \"The rafters at TD Garden are reserved for retired numbers and [NBA] championships,\" he told ESPN, and suggested the trophy could go to the team's practice facility instead. He missed more than half of last season after tearing his right Achilles tendon.\n\nHow both teams reached the final is in the 9 December semifinal report: https://thearchv.ca/basketball/questions/2026-12-09/nba-cup-final-2026-celtics-vs-spurs/\n\nThe final does not count in the standings. Boston plays the Brooklyn Nets on Sunday, 13 December, at 3 p.m. ET, and San Antonio hosts the LA Clippers that evening at 7 p.m. ET, with no word yet on Fox.\n\nSources: ESPN, CBS Sports",
+    status: "verified",
+    publishedAt: "2026-12-12T07:37:15-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-12-celtics-win-nba-cup-tatum.webp","square":"/photos/sq/basketball-2026-12-12-celtics-win-nba-cup-tatum.webp","alt":"Jayson Tatum in a USA Basketball uniform at the Paris Olympic Games, photographed 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Jayson_Tatum,_Olympic_Games_2024.jpg","attribution":"Clément Bardot"}},
+    seoTitle: "Celtics beat Spurs 94-84 to win the 2026 NBA Cup",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/recap?gameId=401909456","published":"2026-12-12"},{"outlet":"CBS Sports","url":"https://www.cbssports.com/nba/news/nba-cup-final-spurs-celtics/live/","published":"2026-12-11"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-11",
     slug: "new-york-liberty-hire-james-wade-head-coach",
     day: "Friday",

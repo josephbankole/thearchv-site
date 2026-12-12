@@ -10,6 +10,22 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-12",
+    slug: "mark-tatum-interim-wnba-commissioner-engelbert-successor-2027",
+    day: "Saturday",
+    headline: "Mark Tatum to lead the WNBA on an interim basis as commissioner search runs into 2027",
+    dek: "Adam Silver said on 11 December that Cathy Engelbert's successor will most likely be named in early 2027, with Mark Tatum in charge until then.",
+    body: "NBA commissioner Adam Silver said on Friday, 11 December, that the WNBA will most likely not name Cathy Engelbert's successor as commissioner until the first quarter of 2027. Engelbert's term ends on 31 December. Until a permanent appointment is made, NBA deputy commissioner Mark Tatum will run the WNBA on an interim basis.\n\nSilver spoke at a news conference in Indianapolis before the NBA Cup final. \"I don't expect that the role will be filled by the end of the month of December, which is the end of Cathy's term,\" he said, as reported by ESPN and Front Office Sports.\n\nTatum, who is also the NBA's chief operating officer, has held the job twice before. He led the WNBA for about nine months before Engelbert took over as the league's first commissioner in July 2019, and for three months in 2015-16 between the presidencies of Laurel Richie and Lisa Borders, ESPN reported. \"Many of the aspects of the WNBA are run on an integrated fashion at the league office, so I don't think we'll miss a beat,\" Silver said. He added that he did not expect Tatum to be in the job for long.\n\nSilver called the search ongoing and said there was \"tremendous interest\" in the role. ESPN has reported that about a dozen candidates have had in-person interviews with Silver and other league officials, that a subcommittee of the board of governors sits in on interviews, and that Engelbert and the players' union leadership are expected to meet the finalists. Front Office Sports reported that WNBA owners are involved in the discussions.\n\nEngelbert announced in September that she would step down at the end of 2026. The search firm Excel Search & Advisory was hired this autumn to lead the process, according to ESPN.\n\nA first-quarter appointment would give the new commissioner a few months before the 2027 season, which is expected to start in May. Teams begin free agency business in late January.\n\nThe next date on the calendar is Monday, 14 December, when the league releases its 2027 schedule.\n\nSources: ESPN, Front Office Sports",
+    status: "verified",
+    publishedAt: "2026-12-12T07:37:17-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-12-wnba-commissioner-engelbert.webp","square":"/photos/sq/basketball-2026-12-12-wnba-commissioner-engelbert.webp","alt":"WNBA commissioner Cathy Engelbert at Target Center in Minneapolis, photographed 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 2.0","url":"https://creativecommons.org/licenses/by-sa/2.0","source":"https://commons.wikimedia.org/wiki/File:Cathy_Engelbert_2024_(cropped).jpg","attribution":"John Mac"}},
+    seoTitle: "Mark Tatum to be interim WNBA commissioner from January",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/wnba/story/_/id/50756736/adam-silver-eyes-early-2027-name-new-wnba-commissioner","published":"2026-12-12"},{"outlet":"Front Office Sports","url":"https://frontofficesports.com/article/adam-silver-no-replacement-wnba-engelbert/","published":"2026-12-11"}],
+    tier: "confirmed",
+    expires: "2027-03-31",
+  },
+  {
+    date: "2026-12-12",
     slug: "celtics-beat-spurs-94-84-win-2026-nba-cup",
     day: "Saturday",
     headline: "Celtics beat Spurs 94-84 to win the NBA Cup, Jayson Tatum named MVP",

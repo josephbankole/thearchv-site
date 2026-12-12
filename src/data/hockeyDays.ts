@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const hockeyDays: DayEntry[] = [
   {
+    date: "2026-12-12",
+    slug: "nhl-expansion-fee-3-5-billion-no-decision-33rd-team",
+    day: "Saturday",
+    headline: "NHL sets expansion fee at $3.5 billion as governors leave 33rd team undecided",
+    dek: "The Board of Governors put a new team's fee at US$3.5 billion, not counting an arena, in December but set no timetable for a 33rd NHL team.",
+    body: "The NHL put the price of an expansion franchise at US$3.5 billion at its Board of Governors meeting in Manalapan, Florida, on 10 and 11 December 2026, and the owners went home without deciding whether a 33rd team is coming or when.\n\nNHL.com reported the fee as $3.5 billion \"as of today\" and noted that the league has not started a formal expansion process. Commissioner Gary Bettman told reporters the figure could still rise. \"I think it may be worth more,\" he said, adding that expansion \"wouldn't happen tomorrow\" and would take a number of years.\n\nThe $3.5 billion figure first surfaced in June, when the Friedkin Group signed a six-month exploratory agreement with the league over a team in Houston or Austin. TSN's Chris Johnston reported that in June it covered a franchise fee and a new arena together, and that it now covers the fee alone, about seven times what the Vegas Golden Knights paid to join the league.\n\nThat Friedkin letter of intent expires on 15 December, according to TSN's Pierre LeBrun, who reported that the group remains the front-runner and has been talking to possible partners, Austin businessman Zach Dell among them. TSN's Darren Dreger reported that a formal Friedkin presentation to the governors, expected this week, did not happen.\n\nDreger also reported that the league is forming an expansion committee made up of its 12-member executive committee plus any other owner who wants a seat. Calgary Flames governor Murray Edwards, the board's vice-chair, told NHL.com the owners left \"totally unified on our view on expansion.\" LeBrun described a room with plenty of questions from owners about whether expanding again is a good idea at all.\n\nThe governors also discussed who follows Bettman. He is 74, has run the league for almost 34 years and is not retiring, NHL.com reported, and he said the owners are agreed on how to move forward but not yet ready to say how or when. Washington Capitals governor Ted Leonsis, elected chairman of the board in September, said the league and its teams together are worth more than $100 billion, NHL.com reported.\n\nThe Friedkin Group's exploratory agreement runs out on 15 December.\n\nSources: NHL.com, TSN",
+    status: "verified",
+    publishedAt: "2026-12-12T09:33:30-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-12-nhl-expansion-fee-3-5-billion.webp","square":"/photos/sq/hockey-2026-12-12-nhl-expansion-fee-3-5-billion.webp","alt":"NHL commissioner Gary Bettman at an NHL owners meeting, photographed 2016","width":960,"height":1200,"licence":{"name":"Public domain","source":"https://commons.wikimedia.org/wiki/File:Gary_Bettman_in_2016_(cropped).jpg","url":"https://creativecommons.org/publicdomain/mark/1.0/"}},
+    seoTitle: "NHL expansion fee now $3.5 billion, no 33rd team decision",
+    sources: [{"outlet":"NHL.com","url":"https://www.nhl.com/news/nhl-board-of-governors-excited-for-challenges-ahead-growth-of-league","published":"2026-12-11"},{"outlet":"TSN","url":"https://www.tsn.ca/nhl/article/insider-trading-nhl-franchise-values-make-significant-jump/","published":"2026-12-10"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-11",
     slug: "sabres-trade-ryan-mcleod-rangers-braden-schneider",
     day: "Friday",

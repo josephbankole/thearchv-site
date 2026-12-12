@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const combatDays: DayEntry[] = [
   {
     date: "2026-12-12",
+    slug: "martin-bakole-knocks-out-deontay-wilder-third-round-cardiff",
+    day: "Saturday",
+    headline: "Martin Bakole knocks out Deontay Wilder in third round on Fury-Joshua undercard",
+    dek: "Martin Bakole, a late replacement for Jai Opetaia, stopped Deontay Wilder in the third round in Cardiff after weighing in 83 pounds heavier.",
+    body: "Martin Bakole knocked out Deontay Wilder in the third round at the Principality Stadium in Cardiff, in the main support bout on the Anthony Joshua against Tyson Fury card that finished in the early hours of Saturday, 12 December 2026. Sky Sports timed the stoppage at 1:31 of the round.\n\nBakole took the fight on short notice after Jai Opetaia withdrew from his scheduled bout with Wilder. He weighed in at 304 pounds to Wilder's 221, Sky Sports reported.\n\nThe first round was quiet. Wilder jabbed and threw his right hand while Bakole walked forward and threw very little. In the second, Bakole hurt Wilder with shots over the top and sent the former WBC heavyweight champion stumbling across the ring.\n\nIn the third, Bakole dropped Wilder with a right uppercut and a right hand. Wilder got up, only just in time by Sky Sports' account, and the referee let the fight go on. Another right uppercut and a right hand put him down again, and the fight was stopped.\n\nBakole, from the Democratic Republic of Congo, told ESPN the call came while he was in camp in Las Vegas and that he had four weeks to prepare. His target is a world title in 2027. \"I want next year to be a world champion, I promise you,\" he said.\n\nSources: ESPN, Sky Sports",
+    status: "verified",
+    publishedAt: "2026-12-12T09:15:11-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-12-bakole-wilder-principality-stadium.webp","square":"/photos/sq/combat-2026-12-12-bakole-wilder-principality-stadium.webp","alt":"The Principality Stadium in Cardiff seen from Westgate Street, photographed October 2022","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Principality_Stadium_view_from_Westgate_Street,_Cardiff.jpg","attribution":"Dominic Nelson"}},
+    seoTitle: "Martin Bakole knocks out Deontay Wilder in round three",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/boxing/story/_/id/50756097/deontay-wilder-martin-bakole-fury-joshua","published":"2026-12-12"},{"outlet":"Sky Sports","url":"https://www.skysports.com/boxing/news/12183/13622811/fury-vs-joshua-undercard-martin-bakole-dismantles-former-champion-deontay-wilder-inside-three-rounds-in-cardiff","published":"2026-12-12"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-12",
     slug: "anthony-joshua-beats-tyson-fury-majority-decision-wba-title",
     day: "Saturday",
     headline: "Anthony Joshua beats Tyson Fury on points to win WBA heavyweight title in Cardiff",

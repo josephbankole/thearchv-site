@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const hockeyDays: DayEntry[] = [
   {
     date: "2026-12-13",
+    slug: "marco-rossi-late-goal-canucks-end-losing-streak-beat-kings-3-2",
+    day: "Sunday",
+    headline: "Marco Rossi's late goal ends Canucks' nine-game losing streak in 3-2 win over Kings",
+    dek: "Rossi scored with 5:38 left in Los Angeles on 12 December, giving the last-place Vancouver Canucks their first win since 21 November.",
+    body: "The Vancouver Canucks beat the Los Angeles Kings 3-2 at Crypto.com Arena on Saturday, 12 December 2026, and stopped a nine-game losing streak. Marco Rossi scored the winner with 5 minutes and 38 seconds left in the third period.\n\nIt was Vancouver's first win since a 4-3 shootout victory over the Minnesota Wild on 21 November. In the nine games between, the Canucks lost to the Chicago Blackhawks, Detroit Red Wings, Philadelphia Flyers, Boston Bruins, Buffalo Sabres, Dallas Stars and Nashville Predators, and twice to the Washington Capitals. The 4-3 overtime defeat in Boston on 29 November was the only point they took.\n\nThe winner came from a Kings clearance that never cleared. Jamie Oleksiak kept the puck in at the blue line and found Rossi alone in the high slot, and Rossi's wrist shot was his eighth goal of the season, according to the Associated Press report carried by ESPN.\n\nDrew O'Connor opened the scoring for Vancouver at 5:28 of the first period, his fifth of the season. Alex Laferriere tied it 42 seconds into the second. Defenceman Elias Nils Pettersson put the Canucks ahead again at 6:28 with a short-handed goal, set up by centre Elias Pettersson, his unrelated namesake, who was back from an upper-body injury. Adrian Kempe levelled it on the power play at 16:59.\n\nKevin Lankinen made 23 saves on 25 shots for the win. Anton Forsberg stopped 29 of 32 at the other end. Jake DeBrusk was placed on injured reserve with an upper-body injury to make room for Pettersson, ESPN reported.\n\nThe win leaves Vancouver at 7-26-2 with 16 points, still last in the NHL, per the league's standings on 13 December. Los Angeles are 13-15-2.\n\nThe Canucks play the San Jose Sharks in San Jose on Monday, 14 December.\n\nSources: NHL.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-13T09:34:20-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-13-kevin-lankinen-canucks.webp","square":"/photos/sq/hockey-2026-12-13-kevin-lankinen-canucks.webp","alt":"Vancouver Canucks goalie Kevin Lankinen, photographed January 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Kevin_Lankinen_2026.jpg","attribution":"HickoryOughtShirt?4"}},
+    seoTitle: "Canucks end nine-game losing streak, beat Kings 3-2",
+    sources: [{"outlet":"NHL.com","url":"https://www.nhl.com/gamecenter/van-vs-lak/2026/12/12/2026020525","published":"2026-12-12"},{"outlet":"ESPN","url":"https://www.espn.com/nhl/recap?gameId=401892920","published":"2026-12-13"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-13",
     slug: "ann-renee-desbiens-second-shutout-victoire-beat-sea-lions-4-0",
     day: "Sunday",
     headline: "Ann-Renée Desbiens makes it two shutouts in two as Victoire beat Sea Lions 4-0",

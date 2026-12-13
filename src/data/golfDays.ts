@@ -175,6 +175,7 @@ export const golfDays: DayEntry[] = [
     publishedAt: "2026-09-18T05:14:30-04:00",
     seoTitle: "Max Greyserman and Eric Cole lead Biltmore Championship",
     evergreen: "fedex-cup",
+    photo: {"src":"/photos/golf-2026-09-18-biltmore-fedex-cup-trophy.webp","square":"/photos/sq/golf-2026-09-18-biltmore-fedex-cup-trophy.webp","alt":"The PGA Tour FedEx Cup trophy on display in Atlanta, photographed 2009","width":960,"height":1200,"licence":{"name":"CC BY 2.0","url":"https://creativecommons.org/licenses/by/2.0","source":"https://commons.wikimedia.org/wiki/File:PGA_Tour%27s_FedEx_Cup.jpg","attribution":"Steve Burns"}},
   },
   {
     date: "2026-09-17",

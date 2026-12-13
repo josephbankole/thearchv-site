@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const baseballDays: DayEntry[] = [
   {
+    date: "2026-12-13",
+    slug: "cactus-league-letter-manfred-mlb-lockout-spring-training",
+    day: "Sunday",
+    headline: "Cactus League and Arizona governor warn Manfred lockout threatens spring training",
+    dek: "Governor Katie Hobbs and the Cactus League wrote to Rob Manfred on 10 December, citing $806.9 million the 2026 spring season brought Arizona.",
+    body: "The Cactus League and Arizona Governor Katie Hobbs wrote to Major League Baseball commissioner Rob Manfred on Thursday, 10 December 2026, warning that the MLB lockout could disrupt spring training in Arizona in 2027 and do serious harm to the state's tourism economy, the Associated Press and ESPN reported. The lockout reached its 12th day on Sunday, 13 December.\n\nHobbs was not the only name on it. Cactus League chief executive Bridget Binsbacher signed, as did the mayors of six cities that host spring training and the president of the Salt River Pima-Maricopa Indian Community, whose land holds Salt River Fields at Talking Stick, spring home of the Arizona Diamondbacks and Colorado Rockies.\n\nThe case the letter makes is about money. It cites an Arizona State University study that put the economic impact of the 2026 Cactus League at $806.9 million, with the equivalent of 5,000 jobs paying $297.2 million in wages. A disruption to the spring schedule, it says, would hurt fans and severely damage the state's tourism trade.\n\nThe last line is a welcome. \"We remain united in our support of Arizona's spring training industry and stand ready to welcome baseball back to our 10 ballparks whenever needed,\" the signatories wrote, according to the AP.\n\nNo public reply from MLB had been reported by Sunday morning.\n\nThe letter landed on the same day the league and the Major League Baseball Players Association met for the first time since the owners locked the players out on 2 December. That session ended with the union rejecting a 154-game season and a best-of-seven Division Series, an offer MLB had tied to a salary cap. The cap and a payroll floor remain the issue the stoppage turns on, and the players have refused both. Our report on that meeting is at https://thearchv.ca/baseball/questions/2026-12-11/mlb-lockout-talks-players-reject-154-game-season/.\n\nArizona's letter is the second from elected officials this week. A group of House Democrats sent Manfred their own, on the lockout and team finances, set out at https://thearchv.ca/baseball/questions/2026-12-12/house-democrats-letter-manfred-mlb-lockout-team-profits/. How this stoppage compares with the 99-day lockout of 2021-22, the longest in the sport's history, is at https://thearchv.ca/baseball/questions/2026-12-06/longest-mlb-lockout-in-history/.\n\nMLB and the union meet again on Thursday, 17 December.\n\nSources: Associated Press (via NBC Los Angeles), ESPN",
+    status: "verified",
+    publishedAt: "2026-12-13T07:10:57-05:00",
+    index: "index",
+    photo: {"src":"/photos/baseball-2026-12-13-salt-river-fields-spring-training.webp","square":"/photos/sq/baseball-2026-12-13-salt-river-fields-spring-training.webp","alt":"Colorado Rockies players during the national anthem at a spring training game at Salt River Fields in Scottsdale, Arizona, photographed March 2018","width":960,"height":1200,"licence":{"name":"Public domain","source":"https://commons.wikimedia.org/wiki/File:2018_Colorado_Rockies_spring_training.tif","url":"https://creativecommons.org/publicdomain/mark/1.0/"}},
+    seoTitle: "Cactus League letter warns Manfred over MLB lockout",
+    sources: [{"outlet":"Associated Press","url":"https://www.nbclosangeles.com/mlb/cactus-league-letter-lockout-spring-training/3981626/","published":"2026-12-10"},{"outlet":"ESPN","url":"https://www.espn.com/mlb/story/_/id/50746100/cactus-league-letter-warns-mlb-lockout-impact-arizona","published":"2026-12-10"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-12",
     slug: "house-democrats-letter-manfred-mlb-lockout-team-profits",
     day: "Saturday",

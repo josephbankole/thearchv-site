@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const tennisDays: DayEntry[] = [
   {
+    date: "2026-12-13",
+    slug: "nick-kyrgios-returns-from-cocaine-ban-melbourne",
+    day: "Sunday",
+    headline: "Nick Kyrgios wins on return from cocaine ban, eyes Australian Open wild card",
+    dek: "Nick Kyrgios won a one-set singles match near Melbourne on 12 December, his first event since his ban, and called himself \"a shadow of myself\".",
+    body: "Nick Kyrgios played his first competitive tennis since his cocaine ban on Saturday 12 December, at a team event on a club court south of Melbourne. The 2022 Wimbledon finalist won his singles match, lost his doubles, and afterwards was blunt about his level.\n\nThe event was a new state-versus-state competition in which every match was a single set. Kyrgios played for a combined New South Wales and Western Australia side. According to Agence France-Presse, he beat fellow Australian Omar Jasika in the singles, then lost the doubles alongside Matt Ebden to Marc Polmans and John Peers. The Associated Press placed the event at a regional club in Frankston.\n\n\"I'm definitely a shadow of myself,\" Kyrgios said in his on-court interview, as reported by AFP. \"I'm not the player I used to be but I've still got a lot to offer.\"\n\nThe ban followed a positive test for cocaine. Kyrgios announced in August that he had tested positive and called it a wake-up call, saying he had felt \"helpless and alone\" as injuries derailed his career, the AP reported. He accepted a one-month suspension from the International Tennis Integrity Agency. AFP reported that the test was taken at an ATP event in Mallorca in June and that he agreed to a treatment programme as part of the case.\n\nBefore Saturday, his last competitive match was a first-round doubles defeat at Wimbledon in July, partnering Alexander Bublik, according to AFP. The agency also noted his long list of injuries, including his elbow, wrist, knees and hip, and that he played only a handful of singles tournaments this year.\n\nThe Australian Open main draw starts on 17 January, and the AP described Saturday's outing as a possible first step toward a wild card. Citing the Australian Associated Press, the AP reported that a doubles wild card is more likely than a singles one. AFP reported that Tennis Australia chief executive Andrew Abdo has spoken of Kyrgios's \"strong interest\" in playing, and that his name is among those announced for the Kooyong Classic exhibition in January.\n\nTennis Australia has said it will name five more wild cards in each singles draw closer to the tournament.\n\nSources: The Associated Press, Agence France-Presse (via The Hindu), ESPN",
+    status: "verified",
+    publishedAt: "2026-12-13T08:31:21-05:00",
+    index: "index",
+    photo: {"src":"/photos/tennis-2026-12-13-nick-kyrgios-return-from-ban.webp","square":"/photos/sq/tennis-2026-12-13-nick-kyrgios-return-from-ban.webp","alt":"Nick Kyrgios walking to practice at the 2025 Washington Open, photographed July 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Nick_Kyrgios_(2025_DC_Open)_01.jpg","attribution":"Hameltion"}},
+    seoTitle: "Nick Kyrgios returns from cocaine ban with Melbourne win",
+    sources: [{"outlet":"The Associated Press","url":"https://www.heraldbulletin.com/sports/national_sports/nick-kyrgios-makes-a-low-key-return-after-cocaine-ban-eyeing-an-australian-open-tennis/article_f8a9e9bf-2336-5e69-b12c-428bf9bef4fd.html","published":"2026-12-12"},{"outlet":"The Hindu (AFP)","url":"https://www.thehindu.com/sport/tennis/a-shadow-of-myself-but-kyrgios-wins-on-return-from-doping-ban/article71809868.ece","published":"2026-12-13"},{"outlet":"ESPN","url":"https://www.espn.com/tennis/story/_/id/50726685/australian-open-releases-entry-list-men-women-singles","published":"2026-12-09"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-11",
     slug: "atp-doubles-prize-money-cut-masters-1000-draws-24-teams",
     day: "Friday",

@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const f1Days: DayEntry[] = [
   {
+    date: "2026-12-13",
+    slug: "kimi-antonelli-f1-trophy-fia-awards-shanghai-verstappen-absent",
+    day: "Sunday",
+    headline: "Kimi Antonelli collects F1 title trophy in Shanghai, Max Verstappen misses FIA gala",
+    dek: "Kimi Antonelli lifted the 2026 Formula 1 drivers' trophy at the FIA Awards in Shanghai on 12 December. Runner-up Max Verstappen sent a video instead.",
+    body: "Kimi Antonelli finally has the Formula 1 drivers' championship trophy in his hands. The Mercedes driver collected it at the FIA Awards in Shanghai on Saturday 12 December, weeks after he sealed the 2026 title at the Mexico City Grand Prix.\n\nThe wait is written into the rules. A Formula 1 champion does not receive the trophy on the day the title is decided. It is handed over at the FIA's end-of-season prize-giving, where the champions of every FIA world championship collect theirs on the same night.\n\nThe FIA's own account of the evening calls Antonelli the youngest Formula 1 world champion by more than three years. ESPN puts his age on the day he clinched it at 20 years and 68 days, against the 23 years and 134 days Sebastian Vettel set in 2010. He won 10 of the season's 23 races and finished on the podium 18 times, the FIA said.\n\nHe is also the first Italian champion since Alberto Ascari in 1953. Our page on that record: https://thearchv.ca/f1/questions/2026-09-21/\n\nGeorge Russell, his Mercedes teammate and third in the championship, joined him on stage. Toto Wolff, the team's chief executive and team principal, collected the constructors' trophy, the ninth Mercedes have won.\n\nThe driver in between them was not there. Max Verstappen finished second in the standings, 101 points behind Antonelli on ESPN's final table, and ESPN reported that he missed the gala for personal reasons. In a video message played at the ceremony, Verstappen said he could not attend \"due to personal circumstances\", according to ESPN. He also missed last year's ceremony through illness.\n\nESPN noted that Formula 1's sporting regulations require the top three drivers in the championship to attend the prize-giving. The FIA's report of the night does not mention Verstappen, and no penalty or ruling on his absence had been published by Sunday morning.\n\nVerstappen won the season finale in Abu Dhabi on 6 December with a tribute on his helmet to his uncle, Johan Geenen, who died in the days before the race, ESPN reported. Our report from that race: https://thearchv.ca/f1/questions/2026-12-06/who-won-the-2026-abu-dhabi-grand-prix/\n\nOther champions crowned in Shanghai included Pascal Wehrlein in Formula E, now a two-time champion, and Elfyn Evans with co-driver Scott Martin in the World Rally Championship, according to the FIA.\n\nAntonelli's Mercedes contract runs to the end of 2027, ESPN reported, and he is widely expected to sign a longer deal. The next thing to watch is whether Mercedes announce it before the 2027 cars run in pre-season testing.\n\nSources: FIA, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-13T08:10:57-05:00",
+    index: "index",
+    photo: {"src":"/photos/f1-2026-12-13-antonelli-fia-awards.webp","square":"/photos/sq/f1-2026-12-13-antonelli-fia-awards.webp","alt":"Kimi Antonelli in a white Mercedes cap at the Melbourne Walk, 2026 Australian Grand Prix","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Kimi_Antonelli_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A7923)_cropped.jpg","attribution":"Yu Chu Chin"}},
+    seoTitle: "Kimi Antonelli collects F1 trophy as Verstappen misses gala",
+    sources: [{"outlet":"FIA","url":"https://www.fia.com/news/fia-crowns-2026-world-champions-spectacular-shanghai-awards-show","published":"2026-12-12"},{"outlet":"ESPN","url":"https://www.espn.com/f1/story/_/id/50752394/kimi-antonelli-formula-1-championship-fia-max-verstappen","published":"2026-12-12"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-12",
     slug: "mclaren-right-of-review-rejected-norris-penalty",
     day: "Saturday",

@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const nflDays: DayEntry[] = [
   {
+    date: "2026-12-13",
+    slug: "matthew-stafford-ucl-sprain-throwing-elbow-rams",
+    day: "Sunday",
+    headline: "Matthew Stafford playing through UCL sprain in throwing elbow, reports say",
+    dek: "ESPN and NFL Network report the Los Angeles Rams quarterback has a sprained UCL in his right elbow and could need surgery after the season if it worsens.",
+    body: "Los Angeles Rams quarterback Matthew Stafford is playing through a sprained ulnar collateral ligament (UCL) in his right elbow, the one he throws with, ESPN reported on Sunday, 13 December 2026, citing sources. Pro Football Talk on NBC Sports carried the same news from NFL Network's Ian Rapoport, who reported that Stafford may need surgery after the season if the injury gets worse.\n\nThe sprain has not cost him a game. ESPN reported that he has barely missed a rep in practice, although the elbow has needed ice and other treatment during the week. The Rams have put him on the injury report every week since Week 9, each time as a full participant and never with a game designation.\n\nUntil Sunday the Rams had listed it only as a right elbow injury. Asked about it in early November, Stafford, 38, blamed the usual soreness of that stage of a season and said he was not too worried, according to ESPN. Head coach Sean McVay has called it soreness and sent questions on to his quarterback.\n\nElbow pain also cut his workload in training camp in 2022, ESPN noted, and he had to ease into that season.\n\nStafford is the reigning NFL MVP, and ESPN reported that the receivers around him have thinned out: Davante Adams is on injured reserve with a hamstring injury and Puka Nacua is out for the season with a knee injury. Pro Football Talk wrote that a season the Rams began as Super Bowl favourites has turned into a fight to make the playoffs. They are 7-5.\n\nStafford carries no designation for Sunday's game against the San Francisco 49ers, who are 11-1, at Levi's Stadium. Kick-off is at 4:25 p.m. ET on Fox.\n\nSources: ESPN, NBC Sports (Pro Football Talk)",
+    status: "verified",
+    publishedAt: "2026-12-13T07:53:20-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-13-matthew-stafford-rams.webp","square":"/photos/sq/nfl-2026-12-13-matthew-stafford-rams.webp","alt":"Los Angeles Rams quarterback Matthew Stafford running onto the field before a game against the Tennessee Titans at Nissan Stadium, September 2025","width":960,"height":1200,"licence":{"name":"CC BY 3.0","url":"https://creativecommons.org/licenses/by/3.0","source":"https://commons.wikimedia.org/wiki/File:2025_Rams_vs_Titans_Matthew_Stafford.png","attribution":"Tennessee Titans"}},
+    seoTitle: "Matthew Stafford elbow: Rams QB playing through UCL sprain",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50768782/rams-matthew-stafford-dealing-ucl-sprain-sources-say","published":"2026-12-13"},{"outlet":"NBC Sports","url":"https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-matthew-stafford-is-playing-through-a-ucl-sprain-may-need-surgery-after-season","published":"2026-12-13"}],
+    tier: "reported",
+  },
+  {
     date: "2026-12-12",
     slug: "bobby-wagner-lions-active-roster-titans-debut",
     day: "Saturday",

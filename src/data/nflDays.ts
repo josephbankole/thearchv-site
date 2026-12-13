@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-13",
+    slug: "brandon-aiyuk-not-activated-commanders-texans",
+    day: "Sunday",
+    headline: "Commanders keep Brandon Aiyuk on the practice squad for the Texans game",
+    dek: "Washington elevated Jaden Bradley instead. Aiyuk has not played an NFL game since tearing his ACL and MCL with the 49ers in October 2024.",
+    body: "The Washington Commanders did not elevate wide receiver Brandon Aiyuk from their practice squad for Sunday's game against the Houston Texans on 13 December 2026, NFL.com and ESPN reported on Saturday. Washington called up wide receiver Jaden Bradley and defensive tackle Byron Cowart for the game instead, and placed wide receiver Luke McCaffrey on injured reserve with a neck injury, according to NFL.com.\n\nAiyuk joined the practice squad on 26 November after the San Francisco 49ers released him. He has not played in an NFL game since he tore the ACL and MCL in his knee with the 49ers on 20 October 2024, ESPN reported.\n\nThe club wants him ready in body and in mind before it puts him on the field, ESPN reported. \"You want him to feel confident in what he's doing to have success,\" wide receivers coach Bobby Engram told ESPN. Engram said Aiyuk arrived in good shape, but that running routes on a practice field does not copy the sudden cuts, stops and starts of a game against a defender.\n\nHe has spent his first weeks learning a new offence at speed. ESPN reported that Engram has met him early in the morning and after practice, and that Aiyuk listened to the play calls during games to pick up the team's language.\n\nWashington is short at the position. Terry McLaurin tore a patellar tendon in Week 6, ESPN reported, and the team has ruled out rookie Antonio Williams with a knee injury. Commanders.com had listed Aiyuk on Thursday among the players who could be called up this weekend, and head coach Dan Quinn said the final roster decisions would come over the weekend.\n\nThe Commanders, 5-6-1, host the Texans, 5-7, at Northwest Stadium at 1 p.m. ET on CBS. Washington has given no date for Aiyuk's first game.\n\nSources: NFL.com, ESPN, Commanders.com",
+    status: "verified",
+    publishedAt: "2026-12-13T07:53:23-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-13-commanders-antonio-williams.webp","square":"/photos/sq/nfl-2026-12-13-commanders-antonio-williams.webp","alt":"Washington Commanders wide receiver Antonio Williams running with the ball against the Cincinnati Bengals at Northwest Stadium, November 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Commanders_vs_Bengals_-_Antonio_WIlliams.jpg","attribution":"All-Pro Reels"}},
+    seoTitle: "Brandon Aiyuk not activated by Commanders vs Texans",
+    sources: [{"outlet":"NFL.com","url":"https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-12","published":"2026-12-12"},{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50760711/brandon-aiyuk-activated-vs-texans-sources-say","published":"2026-12-12"},{"outlet":"Commanders.com","url":"https://www.commanders.com/news/game-status-commanders-texans-week-14","published":"2026-12-11"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-13",
     slug: "matthew-stafford-ucl-sprain-throwing-elbow-rams",
     day: "Sunday",
     headline: "Matthew Stafford playing through UCL sprain in throwing elbow, reports say",

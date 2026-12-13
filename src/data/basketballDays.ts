@@ -10,6 +10,22 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-13",
+    slug: "kyrie-irving-fractured-thumb-no-surgery-play-in-splint",
+    day: "Sunday",
+    headline: "Kyrie Irving to play through fractured thumb, no surgery needed",
+    dek: "Kyrie Irving has a fractured left thumb on his non-shooting hand. The Dallas Mavericks say he needs no surgery and will play through it in a splint.",
+    body: "Dallas Mavericks guard Kyrie Irving has a fractured left thumb but will not need surgery, coach Dusty May said on Saturday, 12 December. Irving is listed as day-to-day and the plan is for him to play through it in a splint.\n\nThe injury happened in Thursday's win over the Portland Trail Blazers. It is on Irving's left hand, his non-shooting hand, which is why the Mavericks think he can keep playing. ESPN reported that Irving wore a brace on the thumb at practice on Saturday.\n\n\"The plan is for him to play through it,\" May said, according to reporter Marc Stein, whose post NBA.com carried.\n\nIrving is in his first season back from the torn ACL in his left knee he suffered in March 2025, an injury that kept him out of all of last season. He has played 19 of Dallas' 23 games this season and is averaging 20.2 points and 5.0 assists while shooting 42.5% from the field.\n\nThe thumb arrives in the middle of a cold spell. ESPN reported that Irving's scoring and shooting have both dropped over his last six games, with Cooper Flagg, the reigning Rookie of the Year, carrying more of the load.\n\nIrving's first chance to play with the splint is Monday, 14 December, when the Mavericks host the Milwaukee Bucks. Whether he plays has not been confirmed.\n\nSources: ESPN, NBA.com",
+    status: "verified",
+    publishedAt: "2026-12-13T07:38:23-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-13-dusty-may.webp","square":"/photos/sq/basketball-2026-12-13-dusty-may.webp","alt":"Dusty May coaching Michigan against Northwestern at Welsh-Ryan Arena, February 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:20260211_Dusty_May_crop_01.jpg"}},
+    seoTitle: "Kyrie Irving fractured thumb: no surgery, plays in splint",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50761975/mavs-kyrie-irving-thumb-fracture-need-surgery","published":"2026-12-12"},{"outlet":"NBA.com","url":"https://www.nba.com/news/kyrie-irving-thumb-injury-dec-2026","published":"2026-12-12"}],
+    tier: "confirmed",
+    expires: "2026-12-14",
+  },
+  {
+    date: "2026-12-13",
     slug: "heat-beat-knicks-104-98-champions-lose-six-of-seven",
     day: "Sunday",
     headline: "Heat beat Knicks 104-98 as NBA champions lose six of seven",

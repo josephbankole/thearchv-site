@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const basketballDays: DayEntry[] = [
   {
+    date: "2026-12-13",
+    slug: "heat-beat-knicks-104-98-champions-lose-six-of-seven",
+    day: "Sunday",
+    headline: "Heat beat Knicks 104-98 as NBA champions lose six of seven",
+    dek: "The Miami Heat beat the New York Knicks 104-98 on 12 December, leaving the defending NBA champions with six losses in their last seven games.",
+    body: "The Miami Heat beat the New York Knicks 104-98 at Kaseya Center on Saturday, 12 December, and the defending NBA champions have now lost six of their last seven games. New York fell to 13-12. Miami moved to 16-8.\n\nGiannis Antetokounmpo led the Heat with 23 points and seven assists, and his 3-pointer with 2:01 left stopped the Knicks' late run. Tyler Kolek's 3 had cut Miami's lead to 95-93 with 2:26 to play. Antetokounmpo answered on the next trip down the floor, and New York never got closer.\n\nThe game turned in the third quarter. The Knicks were within four midway through it before an 18-5 Heat run stretched the lead to 17, the last nine points from three straight Bobby Portis Jr. 3-pointers inside 74 seconds, all three set up by Antetokounmpo, according to the Associated Press. Miami's bench outscored New York's 40-20, with Ryan Conwell scoring 17.\n\nJalen Brunson scored 24 for the Knicks but needed 26 shots to get there, making nine. OG Anunoby added 21, Mikal Bridges 16 and Karl-Anthony Towns 15 points and 15 rebounds. Towns picked up two fouls in the opening minutes, which broke up the title-winning starting five on the night it was finally back together. The AP reported it was the first time since 19 November that Brunson, Anunoby, Bridges, Josh Hart and Towns had started a game together. They lasted 1:51.\n\nIt was New York's second loss to Miami in two weeks. The Heat also won the first meeting, an NBA Cup game in New York.\n\nBrunson put part of it on himself. \"We have to pick it up, sooner rather than later,\" he told ESPN. \"I have to pick it up, sooner rather than later.\"\n\nCoach Mike Brown said he still had faith in his point guard. \"He's just got to keep shooting it,\" Brown told ESPN, and he pointed to last season, when the Knicks struggled against some opponents in the regular season and still won the title.\n\nNext for New York is a trip to the Houston Rockets on Monday, 14 December.\n\nSources: ESPN, AP via NBA.com",
+    status: "verified",
+    publishedAt: "2026-12-13T07:38:21-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-13-knicks-city-hall-brunson.webp","square":"/photos/sq/basketball-2026-12-13-knicks-city-hall-brunson.webp","alt":"Jalen Brunson at the New York Knicks' 2026 championship ceremony at New York City Hall, June 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:2026_NBA_Champions_New_York_Knicks_City_Hall_Ceremony_12.png","attribution":"NYC Mayor's Office"}},
+    seoTitle: "Heat beat Knicks 104-98 as champions lose six of seven",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50767822/brown-optimistic-knicks-struggles-east-elite-mount","published":"2026-12-13"},{"outlet":"AP via NBA.com","url":"https://www.nba.com/game/nyk-vs-mia-0022600345","published":"2026-12-12"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-12",
     slug: "mark-tatum-interim-wnba-commissioner-engelbert-successor-2027",
     day: "Saturday",

@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const combatDays: DayEntry[] = [
   {
+    date: "2026-12-13",
+    slug: "ufc-335-results-diego-lopes-knocks-out-charles-oliveira-bmf-title",
+    day: "Sunday",
+    headline: "UFC 335 results: Diego Lopes knocks out Charles Oliveira in 58 seconds to win BMF title",
+    dek: "Diego Lopes stopped Charles Oliveira with one left hook in round one in Las Vegas, and Alex Pereira knocked out Sergei Pavlovich in round two.",
+    body: "Diego Lopes knocked out Charles Oliveira 58 seconds into the first round at UFC 335 at T-Mobile Arena in Las Vegas on Saturday, 12 December 2026, and took the BMF title in his first UFC fight at lightweight. In the heavyweight co-main event, Alex Pereira knocked out Sergei Pavlovich at 2:28 of the second round. The UFC's official results list both as KO/TKO.\n\nIt took one left hook. Oliveira had his hands up and the punch still got through, ESPN's Brett Okamoto reported, and it put him out at once. Lopes, 31, moves to 29-8. Oliveira, 37, falls to 37-12 and to 2-2 in his last four fights. ESPN counts it as the seventh knockout loss of his career; he went in as the UFC's No. 3-ranked lightweight contender.\n\nLopes had spent 10 fights in the UFC at featherweight and lost both of his title shots there, the second a five-round decision against Alexander Volkanovski in January. He asked to move up after that loss, agreed to one more fight at 145 pounds on the UFC's White House card in June and knocked out Steve Garcia in the second round. \"I think everybody knows me now,\" he said on Saturday, quoted by ESPN.\n\nPereira, 39, lost his heavyweight debut to Ciryl Gane by second-round TKO in June and had said he would go back to light heavyweight if he lost again. A right hand to the temple left Pavlovich dazed and a left hook finished it. Pavlovich stayed down for several minutes and left the Octagon with help from his team, ESPN reported. Pereira, now 14-4, apologised afterwards for the way he celebrated over him. ESPN reported that a rematch with Gane, who beat Josh Hokit at UFC 334 last month, is the likely next step for him.\n\nTwo women's fights were on the card. Michelle Montague submitted Jacqueline Cavalcanti at 2:20 of the second round at bantamweight, and Angela Hill beat Shanelle Dyer by unanimous decision at strawweight. Further down, Brandon Moreno beat Charles Johnson on the cards at flyweight, Jared Gordon outpointed King Green, Damian Pinas knocked out Chris Ewert in the first round and Cody Haddon submitted Chris Gutierrez in the second. Chase Hooper against Chris Padilla was ruled a no contest at 1:28 of round two, the official record says.\n\nUFC 335 was the promotion's last event of 2026. Lightweight champion Justin Gaethje, who won the belt in June, has not said whether he will defend it in early 2027 or retire, ESPN reported.\n\nSources: UFC.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-13T09:16:10-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-13-ufc-335-results-diego-lopes.webp","square":"/photos/sq/combat-2026-12-13-ufc-335-results-diego-lopes.webp","alt":"Diego Lopes sits on top of the Octagon fence at UFC Freedom 250 at the White House, photographed June 2026","width":960,"height":1200,"licence":{"name":"Public domain","url":"https://creativecommons.org/publicdomain/mark/1.0/","source":"https://commons.wikimedia.org/wiki/File:UFC_Freedom_250,_the_mixed_martial_arts_event_produced_by_the_Ultimate_Fighting_Championship,_Sunday,_June_14,_2026,_at_the_White_House_-_31.jpg","attribution":"Official White House Photo by Daniel Torok"}},
+    seoTitle: "UFC 335 results: Lopes KOs Oliveira, Pereira KOs Pavlovich",
+    sources: [{"outlet":"UFC.com","url":"https://www.ufc.com/event/ufc-335","published":"2026-12-13"},{"outlet":"ESPN","url":"https://www.espn.com/mma/story/_/id/50767424/diego-lopes-wins-bmf-title-ko-charles-oliveira-ufc-335","published":"2026-12-13"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-12",
     slug: "martin-bakole-knocks-out-deontay-wilder-third-round-cardiff",
     day: "Saturday",

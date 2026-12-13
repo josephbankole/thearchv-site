@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const hockeyDays: DayEntry[] = [
   {
+    date: "2026-12-13",
+    slug: "ann-renee-desbiens-second-shutout-victoire-beat-sea-lions-4-0",
+    day: "Sunday",
+    headline: "Ann-Renée Desbiens makes it two shutouts in two as Victoire beat Sea Lions 4-0",
+    dek: "Desbiens stopped all 20 San Jose shots at Place Bell on 12 December, and Montréal became the first PWHL team to open a season with two shutouts.",
+    body: "Ann-Renée Desbiens stopped all 20 shots the San Jose Sea Lions sent at her on Saturday, 12 December 2026, and the Montréal Victoire won 4-0 in front of a sold-out crowd of 10,172 at Place Bell in Laval, Quebec. It was her second shutout in two games. The PWHL says no team in league history had opened a season with back-to-back shutouts before.\n\nThe goalie has now gone 129 minutes and 49 seconds without conceding in the regular season, by the league's count. The last player to beat her was Seattle's Alex Carpenter, in the third period of Montréal's final regular-season game on 25 April. Saturday's clean sheet was the 10th of her PWHL regular-season career, and it came five days after the league named her its Player of the Week.\n\nSan Jose, an expansion club playing its first road game, had the better of the opening minutes, and two Montréal penalties left the Victoire killing a five-on-three. Desbiens held. Then the Victoire scored twice in a little over a minute late in the first period. Rookie Avi Adam, a second-round pick out of Cornell, beat former Victoire goalie Sandra Abstreiter at 13:45 with her first shot in the league. Lina Ljungblom one-timed an Abby Roque pass from almost the same spot to make it 2-0.\n\nCatherine Dubois put in a rebound at 18:08 of the second period after Jessie Eldridge hit the post. Defender Tamara Giaquinto, in her second season and held off the scoresheet in 12 games last year, scored her first career goal at 10:37 of the third from a scramble in the crease.\n\nMontréal head coach Kori Cheverie told the league's reporters that Desbiens is \"playing some of the best hockey that I've seen in the last two games.\"\n\nThe shots finished 44-20 for the Victoire. San Jose managed two in the second period and went 22 minutes and 16 seconds without one across the first and second. The Sea Lions have scored two goals in three games and are the first expansion team in the league to lose their first three in regulation.\n\nMontréal, the defending champions, play the Boston Fleet in Boston on Wednesday, 16 December. San Jose's four-game road trip continues against the Ottawa Charge at the Canadian Tire Centre on Tuesday, 15 December.\n\nSources: PWHL (thepwhl.com)",
+    status: "verified",
+    publishedAt: "2026-12-13T09:34:11-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-13-ann-renee-desbiens-victoire.webp","square":"/photos/sq/hockey-2026-12-13-ann-renee-desbiens-victoire.webp","alt":"Montréal Victoire goalie Ann-Renée Desbiens makes a save, photographed December 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Tejralova_desbiens_1st_12_23_(55002392656).jpg","attribution":"Jenn G from Seattle, WA"}},
+    seoTitle: "Ann-Renée Desbiens shutout: Victoire beat Sea Lions 4-0",
+    sources: [{"outlet":"PWHL","url":"https://www.thepwhl.com/en/news/2026/december/12/desbiens-blanks-sea-lions-4-0-as-victoire-open-the-season-with-consecutive-shutouts","published":"2026-12-12"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-12",
     slug: "tyson-foerster-natural-hat-trick-flyers-beat-flames-4-0",
     day: "Saturday",

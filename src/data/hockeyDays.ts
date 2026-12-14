@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const hockeyDays: DayEntry[] = [
   {
+    date: "2026-12-14",
+    slug: "leo-carlsson-late-winner-ducks-beat-maple-leafs-4-3",
+    day: "Monday",
+    headline: "Leo Carlsson scores late winner as Ducks beat Maple Leafs 4-3",
+    dek: "Leo Carlsson scored twice, the winner with 6:09 left, after the Toronto Maple Leafs came back from 3-1 down at Scotiabank Arena on Sunday.",
+    body: "Leo Carlsson scored twice, the winner with 6:09 left in the third period, as the Anaheim Ducks beat the Toronto Maple Leafs 4-3 at Scotiabank Arena on Sunday, 13 December 2026. Toronto had come back from 3-1 down earlier in the period.\n\nAuston Matthews gave the Maple Leafs the lead at 19:11 of the first period, his 16th goal of the season, from Easton Cowan and Morgan Rielly. Carlsson answered 23 seconds later, unassisted at 19:34, and the teams went in level.\n\nAnaheim had the better of the second period. Judd Caulfield scored 35 seconds in, and Cutter Gauthier made it 3-1 at 18:26 with his 28th goal, set up by Carlsson and Jackson LaCombe. Gauthier is second in the NHL goals race, one behind Leon Draisaitl of the Edmonton Oilers, according to the Associated Press.\n\nToronto scored twice in 1:52 of the third to draw level. Gavin McKenna scored at 7:43, and Jack Roslovic deflected in the tying goal at 9:35. John Tavares assisted on both, which takes him to 1,201 career points.\n\nThe second assist on McKenna's goal went to Ben Danford, a 20-year-old defenceman playing his first NHL game. It was his first NHL point.\n\nCarlsson scored the winner at 13:51, his ninth goal of the season, from LaCombe and Gauthier. Ville Husso made 20 saves for Anaheim, Sergei Bobrovsky made 30 for Toronto, and the Ducks outshot the Maple Leafs 33-23.\n\nBoth teams were on the second night of a back-to-back. Toronto beat the Vegas Golden Knights 4-3 in overtime at home on Saturday, and Anaheim lost 3-2 in overtime in Buffalo.\n\nThe result leaves the Maple Leafs at 12-17-5 with 29 points, seventh in the Atlantic Division. Anaheim moved to 16-16-3 and 35 points, third in the Pacific.\n\nToronto plays the Minnesota Wild on the road on Tuesday, 15 December, then visits the New Jersey Devils on Thursday. Anaheim hosts the Vancouver Canucks on Wednesday, 16 December.\n\nSources: ESPN (Associated Press), NHL.com",
+    status: "verified",
+    publishedAt: "2026-12-14T09:32:46-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-14-leo-carlsson-ducks-beat-maple-leafs.webp","square":"/photos/sq/hockey-2026-12-14-leo-carlsson-ducks-beat-maple-leafs.webp","alt":"Leo Carlsson of the Anaheim Ducks in warm-up before a game, photographed March 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Leo_Carlsson_Anaheim_Ducks.jpg","attribution":"Pwinger"}},
+    seoTitle: "Leo Carlsson scores twice, Ducks beat Maple Leafs 4-3",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nhl/recap?gameId=401892924","published":"2026-12-13"},{"outlet":"NHL.com","url":"https://www.nhl.com/gamecenter/ana-vs-tor/2026/12/13/2026020529","published":"2026-12-13"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-13",
     slug: "marco-rossi-late-goal-canucks-end-losing-streak-beat-kings-3-2",
     day: "Sunday",

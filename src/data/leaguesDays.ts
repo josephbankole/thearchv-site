@@ -7,6 +7,20 @@ import type { DayEntry } from './worldCupDays';
 
 export const leaguesDays: DayEntry[] = [
   {
+    date: "2026-12-14",
+    day: "Monday",
+    headline: "Manchester United lose 2-1 at Crystal Palace and sit level on points with the bottom club",
+    dek: "Jean-Philippe Mateta scored twice for Crystal Palace, and Manchester United are 19th, level on 11 points with Palace and ahead only on goal difference.",
+    body: "Jean-Philippe Mateta scored in the 35th and 59th minutes at Selhurst Park on Sunday, both times from a Dario Osorio pass, and Crystal Palace beat Manchester United 2-1 for their first win under Thomas Frank. Bryan Mbeumo pulled one back in the 81st minute from a pass by Marcus Rashford, a half-time substitute making his first appearance since mid-October.\n\nUnited had 25 shots to Palace's nine and 64 per cent of the ball. Sky Sports called it the club's first defeat by the Premier League's bottom side in nearly six years. The two clubs are level on 11 points after 15 games, with United 19th on goal difference.\n\nPalace's second goal came after Ayden Heaven, cleared to play on after a clash of heads with Harry Maguire, was beaten to a long ball by Osorio. Mauricio Pochettino said the 20-year-old \"made a mistake but when that happens at Man Utd it looks bigger\", and that his squad is \"good enough\" to stay up. He also told TNT Sports the side may be lacking \"that will to compete\".\n\nManchester United play Arsenal, top of the table on 34 points, away on Saturday 20 December.\n\nSources: Sky Sports, The42",
+    status: "verified",
+    publishedAt: "2026-12-14T06:27:41-05:00",
+    index: "noindex",
+    photo: {"src":"/photos/leagues-2026-12-14-crystal-palace-2-1-manchester-united.webp","square":"/photos/sq/leagues-2026-12-14-crystal-palace-2-1-manchester-united.webp","alt":"Jean-Philippe Mateta in a Crystal Palace away kit, photographed 2025","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Fredrikstad_Fotballklubb_v_Crystal_Palace_FC,_28_August_2025_B11_(JP_Mateta).jpg","attribution":"MichaelEmilio"}},
+    seoTitle: "Crystal Palace 2-1 Manchester United: Mateta scores twice",
+    sources: [{"outlet":"Sky Sports","url":"https://www.skysports.com/football/news/13623511/manchester-united-mauricio-pochettino-says-squad-good-enough-to-avoid-premier-league-relegation-despite-crystal-palace-defeat","published":"2026-12-13"},{"outlet":"The42","url":"https://www.the42.ie/manchester-united-crystal-palace-pochettino-reaction-7257676-Dec2026/","published":"2026-12-13"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-11",
     day: "Friday",
     headline: "Manchester United go to bottom side Crystal Palace still chasing a first away win",

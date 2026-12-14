@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const golfDays: DayEntry[] = [
   {
+    date: "2026-12-14",
+    slug: "grant-thornton-invitational-2026-winners-lottie-woad-alex-fitzpatrick",
+    day: "Monday",
+    headline: "Lottie Woad and Alex Fitzpatrick win Grant Thornton Invitational by two",
+    dek: "The English pair closed with a 65 on Sunday to finish 28 under at Tiburón, two clear of Esther Henseleit and Jacob Bridgeman.",
+    body: "Lottie Woad and Alex Fitzpatrick won the Grant Thornton Invitational on Sunday, 13 December 2026, closing with a 7-under-par 65 in the modified four-ball to finish 28 under and two shots clear at Tiburón Golf Club in Naples, Florida. The English pair started the final round three shots ahead, having been one off the lead after Friday's scramble: https://thearchv.ca/golf/questions/2026-12-12/grant-thornton-invitational-2026-round-1-two-teams-share-lead/\n\nThe cushion went early. Woad and Fitzpatrick opened with a run of pars while the teams behind them went low, and Alison Lee and Kurt Kitayama posted a 13-under 59, the best round of the day, which put the Las Vegas pair in front for a spell.\n\nThe back nine at Tiburón had been the winners' stretch all week, and it was again. Fitzpatrick holed a birdie putt at the 13th, which Woad said got them going, and he closed it out with a long birdie putt on the 18th. Woad told the LPGA Tour that \"the back nine was better for us\" and that the plan was to stay patient. Fitzpatrick told the Associated Press, in the report ESPN carried, that once one putt dropped he expected a few more to follow.\n\nEsther Henseleit and Jacob Bridgeman, who shared the first-round lead, shot 63 to finish second on their own at 26 under. Ruoning Yin and Akshay Bhatia also shot 63 and were third at 25 under. Three teams tied for fourth at 24 under: Lee and Kitayama, Nelly Korda and Michael Brennan after a 63, and Kiara Romero and Jackson Koivun, who played in the final group with the winners and shot 66.\n\nFitzpatrick has now won both of the year's team events. He took the Zurich Classic of New Orleans earlier in 2026 with his older brother, Matt Fitzpatrick, ESPN noted.\n\nThe Grant Thornton pairs LPGA Tour players with PGA Tour players over 54 holes: a scramble on Friday, foursomes on Saturday and, on Sunday, a modified four-ball in which both players tee off, swap balls for the second shot and play that ball in, with the better score counting.\n\nNext on the calendar is the PNC Championship, the PGA Tour Champions family event in Orlando on 19 and 20 December, which Justin Thomas has already pulled out of with a back injury: https://thearchv.ca/golf/questions/2026-12-10/justin-thomas-withdraws-pnc-championship-back-injury/\n\nSources: LPGA Tour, ESPN (Associated Press)",
+    status: "verified",
+    publishedAt: "2026-12-14T08:51:03-05:00",
+    index: "index",
+    photo: {"src":"/photos/golf-2026-12-14-grant-thornton-invitational-winners.webp","square":"/photos/sq/golf-2026-12-14-grant-thornton-invitational-winners.webp","alt":"Jacob Bridgeman, runner-up with Esther Henseleit, on the tee at the 2025 Travelers Championship","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Jacob_Bridgeman_Travelers-093.jpg","attribution":"Bryan Berlin"}},
+    seoTitle: "Lottie Woad and Alex Fitzpatrick win Grant Thornton 2026",
+    sources: [{"outlet":"LPGA Tour","url":"https://www.lpga.com/news/2026/lottie-woad-alex-fitzpatrick-win-grant-thornton-invitational","published":"2026-12-13"},{"outlet":"ESPN (Associated Press)","url":"https://www.espn.com/golf/story/_/id/50773505/fitzpatrick-lottie-woad-win-grant-thornton-invitational","published":"2026-12-13"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-12",
     slug: "grant-thornton-invitational-2026-round-1-two-teams-share-lead",
     day: "Saturday",

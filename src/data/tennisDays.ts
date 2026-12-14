@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const tennisDays: DayEntry[] = [
   {
+    date: "2026-12-14",
+    slug: "itf-world-champions-2026-zverev-rybakina",
+    day: "Monday",
+    headline: "Alexander Zverev and Elena Rybakina named 2026 world champions by World Tennis",
+    dek: "World Tennis, the former ITF, named Alexander Zverev and Elena Rybakina its 2026 singles world champions after two Grand Slam titles each.",
+    body: "Alexander Zverev of Germany and Elena Rybakina of Kazakhstan were named the 2026 singles world champions by World Tennis on Friday, 11 December 2026. World Tennis is the sport's global governing body, the International Tennis Federation under the new name it took earlier this year.\n\nThe picks follow the rankings. Both players finished the season at No. 1, a place each reached for the first time in 2026, and both won two Grand Slam titles.\n\nZverev's two came at the French Open and the US Open, the first major titles of his career. Rybakina won the Australian Open and the US Open.\n\nKaterina Siniakova and Taylor Townsend took the women's doubles award. Reuters reports the pair won the French Open, the US Open and the WTA Finals together. Christian Harrison and Neal Skupski were named men's doubles champions after winning the Australian Open and the US Open and reaching the Paris Masters final, according to Reuters.\n\nThe Associated Press, carried by ESPN, listed the other winners. Tokito Oda of Japan won the men's wheelchair award, Diede de Groot of the Netherlands the women's and Niels Vink of the Netherlands the quad award. The junior awards went to Guto Miguel of Brazil, the first Brazilian to win the French Open boys' singles title, and Sun Xinran of China, who won the US Open girls' title after finishing runner-up at Roland Garros and Wimbledon.\n\nBoth singles champions head the entry list for the 2027 Australian Open, which Tennis Australia released on 9 December. Zverev is expected to be one of the top two men's seeds, and Rybakina returns as the defending women's champion. Mirra Andreeva, now ranked No. 2, can take Rybakina's top ranking in January, ESPN reported. The main draw runs from 17 to 31 January 2027 at Melbourne Park.\n\nSources: ESPN (The Associated Press), Flashscore (Reuters)",
+    status: "verified",
+    publishedAt: "2026-12-14T08:29:22-05:00",
+    index: "index",
+    photo: {"src":"/photos/tennis-2026-12-14-itf-world-champions-2026-zverev-rybakina.webp","square":"/photos/sq/tennis-2026-12-14-itf-world-champions-2026-zverev-rybakina.webp","alt":"Elena Rybakina serving at the 2026 Wimbledon Championships, photographed July 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Elena_Rybakina_at_the_2026_Wimbledon_Championships_(1)_(cropped).jpg","attribution":"danielcooper850"}},
+    seoTitle: "Zverev and Rybakina named World Tennis champions 2026",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/tennis/story/_/id/50750844/zverev-rybakina-named-world-tennis-champions-year","published":"2026-12-11"},{"outlet":"Flashscore (Reuters)","url":"https://www.flashscore.com/news/rybakina-and-zverev-named-2026-world-champions-by-world-tennis/EsqHif5j/","published":"2026-12-11"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-13",
     slug: "nick-kyrgios-returns-from-cocaine-ban-melbourne",
     day: "Sunday",

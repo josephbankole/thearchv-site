@@ -8,6 +8,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const combatDays: DayEntry[] = [
   {
+    date: "2026-12-14",
+    slug: "sean-strickland-nassourdine-imavov-ufc-337-middleweight-title",
+    day: "Monday",
+    headline: "Sean Strickland to defend UFC middleweight title against Nassourdine Imavov at UFC 337",
+    dek: "Strickland meets Imavov in Orlando on 20 February in a rematch, with Jorge Masvidal back from retirement to face Mike Perry on the card.",
+    body: "Sean Strickland will defend the UFC middleweight title against Nassourdine Imavov of France in the main event of UFC 337 on Saturday 20 February 2027 at the Kia Center in Orlando, Florida. The UFC lists the bout as a middleweight championship fight on its event page, and ESPN reported the booking on 13 December.\n\nJorge Masvidal comes out of retirement for the co-main event, a welterweight fight against Mike Perry. Masvidal announced his retirement from MMA in April 2023, ESPN reported, and has fought once since then, a boxing match with Nate Diaz in July 2024 that he lost by majority decision.\n\nStrickland had put his own title in doubt. In October, according to ESPN, he said publicly that he might vacate the belt, see out his UFC contract at light heavyweight and look for bigger purses in boxing. His complaint was fighter pay, sharpened by the contract Zuffa Boxing, the boxing promotion run by Dana White, signed with Conor Benn. He kept the belt and agreed to the defence instead.\n\nThe two men have fought before. Strickland beat Imavov by decision over five rounds in January 2023, ESPN reported. Strickland has since won the middleweight title twice, first by upsetting Israel Adesanya in 2023 and then by beating the previously unbeaten Khamzat Chimaev in May. Imavov is ranked third at middleweight on the UFC's event listing.\n\nThe UFC event page gives the preliminary card a 6:00 p.m. Eastern start and the main card 8:00 p.m. Eastern. Only two main-card fights are listed so far, so more bookings for Orlando are still to come before 20 February.\n\nSources: ESPN, UFC.com",
+    status: "verified",
+    publishedAt: "2026-12-14T09:15:09-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-14-strickland-imavov-ufc-337.webp","square":"/photos/sq/combat-2026-12-14-strickland-imavov-ufc-337.webp","alt":"Nassourdine Imavov during a video interview, photographed 2024","width":960,"height":1200,"licence":{"name":"CC BY 3.0","url":"https://creativecommons.org/licenses/by/3.0","source":"https://commons.wikimedia.org/wiki/File:Nassourdine_Imavov_2024.png","attribution":"ZACK"}},
+    seoTitle: "Strickland vs Imavov: UFC 337 middleweight title on Feb 20",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/mma/story/_/id/50767036/sean-strickland-defend-title-vs-nassourdine-imavov-ufc-337","published":"2026-12-13"},{"outlet":"UFC.com","url":"https://www.ufc.com/event/ufc-337"}],
+    tier: "confirmed",
+    expires: "2027-02-21",
+  },
+  {
     date: "2026-12-13",
     slug: "dmitry-bivol-beats-callum-smith-unanimous-decision-light-heavyweight",
     day: "Sunday",

@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const hockeyDays: DayEntry[] = [
   {
     date: "2026-12-14",
+    slug: "connor-mcdavid-200-point-pace-126-needed-49-games",
+    day: "Monday",
+    headline: "Connor McDavid needs 126 points in 49 games to reach 200",
+    dek: "Connor McDavid has 74 points in 35 games, a 177.6-point pace, so reaching 200 takes 2.57 points a game for the rest of the Oilers' season.",
+    body: "Connor McDavid has 74 points after 35 games of the 2026-27 NHL season, and to reach 200 he needs 126 more in the Edmonton Oilers' remaining 49 games. That is 2.57 points a game. He has averaged 2.11 so far, which ESPN's scoring tracker puts at a 177.6-point pace over the 84-game season.\n\nOn 10 December, after the 3-1 win over the Buffalo Sabres, he had 73 points in 34 games (https://thearchv.ca/hockey/questions/2026-12-11/connor-mcdavid-73-points-34-games-oilers-beat-sabres/). He added one assist against the Ottawa Senators on Saturday, 12 December, to reach 74. NHL.com lists him on 21 goals and 53 assists.\n\nOnly one player has scored 200 points in an NHL season, and he did it four times for the same franchise. Wayne Gretzky had 215 points for the Oilers in 1985-86, 212 in 1981-82, 208 in 1984-85 and 205 in 1983-84. Mario Lemieux came closest after that, with 199 for the Pittsburgh Penguins in 1988-89, according to ESPN. McDavid's own best is 153, set in 2022-23.\n\nThe pace moves after every game. Over the nine games ESPN's tracker lists most recently, McDavid's projection has ranged from 177.6 to 183.6 points. Two points in a night keeps him roughly where he is, and only three-point nights move him toward 200.\n\nHis recent run shows the gap. He has 10 points in his last five games, two a game, and that is still below the rate he now needs. NHL.com has him on 29 power-play points and 96 shots, scoring on 21.9 per cent of them, with a plus-35 rating.\n\nPassing Gretzky's record of 215 is a bigger ask again. It would take 141 points in 49 games, or 2.88 a game.\n\nEdmonton are 24-7-4 with 52 points, first in the Pacific Division, according to NHL.com.\n\nThe Oilers play the Montreal Canadiens at the Bell Centre on Monday, 14 December, then host the Dallas Stars on Thursday, 17 December.\n\nSources: NHL.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-14T09:33:58-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-11-connor-mcdavid-oilers.webp","square":"/photos/sq/hockey-2026-12-11-connor-mcdavid-oilers.webp","alt":"Connor McDavid of the Edmonton Oilers, number 97, during a game against the Seattle Kraken, photographed 2023","width":960,"height":1200,"licence":{"name":"CC BY-SA 2.0","url":"https://creativecommons.org/licenses/by-sa/2.0","source":"https://commons.wikimedia.org/wiki/File:Evans_mcdavid_10_2_(53232495354).jpg","attribution":"Jenn G from Seattle, WA"}},
+    seoTitle: "Connor McDavid 200-point pace: 126 needed in 49 games",
+    sources: [{"outlet":"NHL.com","url":"https://www.nhl.com/player/connor-mcdavid-8478402"},{"outlet":"ESPN","url":"https://www.espn.com/nhl/story/_/id/50502384/nhl-2026-27-connor-mcdavid-scoring-200-points-stats-record-wayne-gretzky","published":"2026-12-13"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-14",
     slug: "leo-carlsson-late-winner-ducks-beat-maple-leafs-4-3",
     day: "Monday",
     headline: "Leo Carlsson scores late winner as Ducks beat Maple Leafs 4-3",

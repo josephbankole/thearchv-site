@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const basketballDays: DayEntry[] = [
   {
+    date: "2026-12-14",
+    slug: "wembanyama-46-points-spurs-beat-clippers-111-106-overtime",
+    day: "Monday",
+    headline: "Wembanyama scores 46 as Spurs rally from 24 down to beat Clippers in overtime",
+    dek: "Victor Wembanyama had 46 points and 15 rebounds as the San Antonio Spurs came back from 24 down to beat the LA Clippers 111-106 in overtime.",
+    body: "Victor Wembanyama scored 46 points and took 15 rebounds as the San Antonio Spurs came back from 24 points down to beat the LA Clippers 111-106 in overtime at the Frost Bank Center on Sunday, 13 December. He added eight assists, three blocks and three steals.\n\nThe Clippers led 36-15 after the first quarter. San Antonio won each of the next three, but did not get in front until a Wembanyama layup with 1:25 left in regulation made it 96-95. The teams finished level at 97, and the Spurs took overtime 14-9.\n\nWembanyama made 18 of his 35 shots, 2 of 6 from three and 8 of 9 free throws in 39 minutes. Stephon Castle added 17 points and six assists. Rookie Ja'Kobi Gillespie matched Castle's 17 off the bench in 24 minutes, with 5 of 7 from three and five steals.\n\nDarius Garland led the Clippers with 28 points, along with eight turnovers. Brandon Ingram scored 22.\n\nSan Antonio played two days after losing the NBA Cup final 94-84 to the Boston Celtics, and without three of its rotation players. De'Aaron Fox strained his right hamstring in that final. ESPN's Shams Charania reported that Fox is expected to miss several weeks, and the Associated Press reported that the Spurs expect him out for at least three. \"Hamstring strains are not day-to-day,\" Spurs coach Mitch Johnson said on Sunday, according to ESPN. Dylan Harper sat out with a sore right ankle, and Keldon Johnson is still out with a strained right hamstring.\n\nTobias Harris made his Spurs debut, with six points and four rebounds in 15 minutes.\n\nThe win takes the Spurs to 21-5. They play the Cleveland Cavaliers in Cleveland on Tuesday, 15 December, and the Toronto Raptors in Toronto on Wednesday, 16 December.\n\nSources: ESPN, Associated Press via NBA.com",
+    status: "verified",
+    publishedAt: "2026-12-14T07:37:49-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-14-wembanyama-46-spurs-beat-clippers.webp","square":"/photos/sq/basketball-2026-12-14-wembanyama-46-spurs-beat-clippers.webp","alt":"Victor Wembanyama of the San Antonio Spurs dribbling at the 2025 NBA Cup in Las Vegas, photographed December 2025","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup_(cropped).jpg","attribution":"Daiei Onoguchi"}},
+    seoTitle: "Wembanyama scores 46 as Spurs beat Clippers 111-106 in OT",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50773886/sourcesspurs-fox-hamstring-strain-miss-several-weeks","published":"2026-12-13"},{"outlet":"AP via NBA.com","url":"https://www.nba.com/game/lac-vs-sas-0022600353","published":"2026-12-13"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-13",
     slug: "kyrie-irving-fractured-thumb-no-surgery-play-in-splint",
     day: "Sunday",

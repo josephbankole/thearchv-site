@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const nflDays: DayEntry[] = [
   {
+    date: "2026-12-14",
+    slug: "bills-beat-packers-40-37-josh-allen-17-point-comeback",
+    day: "Monday",
+    headline: "Josh Allen leads Bills back from 17 down to beat Packers 40-37",
+    dek: "Josh Allen threw four touchdowns, broke Jim Kelly's Bills record and ran in the winner late as Buffalo beat Green Bay 40-37 at Lambeau Field.",
+    body: "The Buffalo Bills came back from 17 points down to beat the Green Bay Packers 40-37 at Lambeau Field on Sunday night, 13 December 2026, in Week 14 of the NFL season. Josh Allen threw four touchdown passes and ran in the winner himself from a yard out with under a minute left.\n\nGreen Bay led 30-13 after Jordan Love found Christian Watson for a 9-yard touchdown on the opening drive of the third quarter. Buffalo then scored touchdowns on five straight drives, the first of them a 5-yard pass to Khalil Shakir just before half-time. Matthew Golden's second touchdown of the night, a 30-yard catch, put the Packers back in front 37-27 with 9:59 to play. Allen replied with a 10-yard pass to Tyrell Shavers, then took the last snap over the goal line on a sneak. The extra point was missed, so the margin stayed at three.\n\nAllen completed 28 of 34 passes for 256 yards, with four touchdowns and one interception, and ran 10 times for 49 yards. The four scores took him to 240 career touchdown passes and past Jim Kelly's 237, the most in Bills history, NFL.com reported. He tied Kelly with a 13-yard pass to James Cook III in the first quarter and passed him with the Shakir touchdown. ESPN noted it was his first four-touchdown passing game since Week 3 of the 2024 season. Love went 25 of 35 for 282 yards and three touchdowns, two of them to Golden.\n\nCook ran 14 times for 96 yards, including a 34-yard touchdown late in the third quarter. That gave him a rushing touchdown in 12 straight games, which ties the NFL record for a single season shared by Hall of Famers LaDainian Tomlinson (2004) and John Riggins (1983).\n\nPackers coach Matt LaFleur said afterwards that he regretted sending rookie kicker Trey Smack out for a 59-yard field goal late in the third quarter, with Green Bay up 30-20 and facing fourth-and-11. The kick missed, and Buffalo needed four plays to score from the short field. \"Wish we would've punted the football,\" LaFleur told ESPN. Tight end Tucker Kraft was carted off with a left knee injury in the first quarter; LaFleur said it was not his ACL and nothing long term, but could not say whether Kraft would play again in the regular season.\n\nBuffalo is 11-2 and keeps a one-game lead at the top of the AFC. Green Bay is 7-6 and hosts the Miami Dolphins next. The Bills host the Chicago Bears on Saturday, 19 December, at 8:20 p.m. ET.\n\nSources: ESPN, NFL.com",
+    status: "verified",
+    publishedAt: "2026-12-14T07:53:15-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-14-bills-beat-packers-40-37-josh-allen.webp","square":"/photos/sq/nfl-2026-12-14-bills-beat-packers-40-37-josh-allen.webp","alt":"Buffalo Bills quarterback Josh Allen celebrating a touchdown in front of the home crowd, photographed November 2025","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Josh-Allen-TD-celly-2025.jpg"}},
+    seoTitle: "Bills beat Packers 40-37 as Josh Allen leads comeback",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50736856/bills-beat-packers-sunday-night-football-josh-allen-jordan-love","published":"2026-12-14"},{"outlet":"NFL.com","url":"https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games","published":"2026-12-13"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-13",
     slug: "brandon-aiyuk-not-activated-commanders-texans",
     day: "Sunday",

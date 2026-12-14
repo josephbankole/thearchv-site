@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const f1Days: DayEntry[] = [
   {
+    date: "2026-12-14",
+    slug: "fred-vasseur-resigns-ferrari-team-principal",
+    day: "Monday",
+    headline: "Fred Vasseur resigns as Ferrari team principal, Benedetto Vigna takes interim charge",
+    dek: "Ferrari accepted Fred Vasseur's resignation on 14 December. Chief executive Benedetto Vigna runs the team until a successor is named before 2027.",
+    body: "Ferrari accepted Fred Vasseur's resignation as team principal and general manager of Scuderia Ferrari on Monday 14 December 2026, with immediate effect, eight days after the Formula 1 season finished in Abu Dhabi.\n\nVasseur gave personal reasons. \"After four years at the helm of Scuderia Ferrari HP, I have decided, for personal reasons, to bring my professional journey in Maranello to an end,\" he said in the team's statement, carried by Formula1.com. Ferrari chairman John Elkann thanked him for his four years in charge and said the company respected the decision.\n\nBenedetto Vigna, Ferrari's chief executive, takes interim charge of the team and of its work towards 2027. Ferrari said the search for a permanent team principal starts immediately, will look at candidates from inside and outside the company, and will be finished before the 2027 championship begins.\n\nVasseur arrived in January 2023 from the Sauber team, then racing as Alfa Romeo, to replace Mattia Binotto. Ferrari finished third in the constructors' championship in his first season, second in 2024, fourth in 2025 and second again in 2026, behind Mercedes. Formula1.com counts eight Grand Prix wins, 11 pole positions and 51 podiums across his 1,435 days in the job.\n\nHis biggest signing was Lewis Hamilton, who left Mercedes for Ferrari at the start of 2025. Hamilton has won once in red, at the Barcelona-Catalunya Grand Prix in June 2026. Charles Leclerc took the team's other 2026 win at Silverstone.\n\nThe second half of the season was harder to manage. ESPN reported that Hamilton and Leclerc clashed on the opening lap of the Italian Grand Prix at Monza, fought over the lead on the first lap in Mexico City while Max Verstappen went past both on his way to victory, and collided in Las Vegas. Vasseur called those incidents \"unacceptable\" and promised talks with both drivers.\n\nFerrari has named no candidates. ESPN linked two names to the job: Christian Horner, the former Red Bull team principal, who said in October that Ferrari would be his dream job, and Antonello Coletta, who runs Ferrari's World Endurance Championship programme, a team that has won the Le Mans 24 Hours twice under him.\n\nWhoever gets it inherits a long wait. Ferrari's last drivers' title was Kimi Raikkonen's in 2007 and its last constructors' title came in 2008. The 2027 season opens at the Bahrain Grand Prix on 12 to 14 March, and Ferrari wants its new team principal in place before then.\n\nSources: Formula1.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-14T08:10:57-05:00",
+    index: "index",
+    photo: {"src":"/photos/f1-2026-12-14-fred-vasseur-resigns-ferrari.webp","square":"/photos/sq/f1-2026-12-14-fred-vasseur-resigns-ferrari.webp","alt":"Fred Vasseur, Ferrari team principal, photographed in 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:MJXKPW_240117_SF_F1_FVasseur_Red_PR_AN_076161-1920x0_YRHUGH.jpg","attribution":"Race Service for Ferrari Spa"}},
+    seoTitle: "Fred Vasseur resigns as Ferrari F1 team principal",
+    sources: [{"outlet":"Formula1.com","url":"https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw","published":"2026-12-14"},{"outlet":"ESPN","url":"https://www.espn.com/f1/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton","published":"2026-12-14"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-13",
     slug: "kimi-antonelli-f1-trophy-fia-awards-shanghai-verstappen-absent",
     day: "Sunday",

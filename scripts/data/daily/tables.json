@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T10:49:12.091Z",
+  "updatedAt": "2026-12-14T10:49:13.410Z",
   "sports": {
     "football": {
       "blocks": [
@@ -9,12 +9,12 @@
           "kind": "standings",
           "league": "premier-league",
           "title": "Premier League table",
-          "asOf": "2026-12-13",
-          "fetchedAt": "2026-12-13T10:49:12.091Z",
+          "asOf": "2026-12-14",
+          "fetchedAt": "2026-12-14T10:49:13.410Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-13",
+          "lastFreshAsOf": "2026-12-14",
           "through": null,
           "throughLabel": null,
           "compactRows": 6,
@@ -56,9 +56,9 @@
               "short": "Arsenal",
               "cells": {
                 "pos": 1,
-                "p": 14,
-                "gd": 10,
-                "pts": 31
+                "p": 15,
+                "gd": 13,
+                "pts": 34
               }
             },
             {
@@ -72,10 +72,20 @@
               }
             },
             {
+              "name": "Brighton & Hove Albion FC",
+              "short": "Brighton",
+              "cells": {
+                "pos": 3,
+                "p": 15,
+                "gd": 17,
+                "pts": 27
+              }
+            },
+            {
               "name": "Liverpool FC",
               "short": "Liverpool",
               "cells": {
-                "pos": 3,
+                "pos": 4,
                 "p": 15,
                 "gd": 6,
                 "pts": 26
@@ -85,20 +95,10 @@
               "name": "Brentford FC",
               "short": "Brentford",
               "cells": {
-                "pos": 4,
+                "pos": 5,
                 "p": 15,
                 "gd": 15,
                 "pts": 25
-              }
-            },
-            {
-              "name": "Brighton & Hove Albion FC",
-              "short": "Brighton",
-              "cells": {
-                "pos": 5,
-                "p": 14,
-                "gd": 16,
-                "pts": 24
               }
             },
             {
@@ -122,12 +122,12 @@
               }
             },
             {
-              "name": "AFC Bournemouth",
-              "short": "Bournemouth",
+              "name": "Aston Villa FC",
+              "short": "Aston Villa",
               "cells": {
                 "pos": 8,
-                "p": 14,
-                "gd": 3,
+                "p": 15,
+                "gd": 4,
                 "pts": 22
               }
             },
@@ -142,10 +142,20 @@
               }
             },
             {
+              "name": "AFC Bournemouth",
+              "short": "Bournemouth",
+              "cells": {
+                "pos": 10,
+                "p": 15,
+                "gd": 0,
+                "pts": 22
+              }
+            },
+            {
               "name": "Hull City AFC",
               "short": "Hull City",
               "cells": {
-                "pos": 10,
+                "pos": 11,
                 "p": 14,
                 "gd": 5,
                 "pts": 21
@@ -155,20 +165,10 @@
               "name": "Tottenham Hotspur FC",
               "short": "Spurs",
               "cells": {
-                "pos": 11,
+                "pos": 12,
                 "p": 14,
                 "gd": 3,
                 "pts": 20
-              }
-            },
-            {
-              "name": "Aston Villa FC",
-              "short": "Aston Villa",
-              "cells": {
-                "pos": 12,
-                "p": 14,
-                "gd": -2,
-                "pts": 19
               }
             },
             {
@@ -176,29 +176,29 @@
               "short": "Everton",
               "cells": {
                 "pos": 13,
-                "p": 14,
-                "gd": -3,
+                "p": 15,
+                "gd": -4,
                 "pts": 18
-              }
-            },
-            {
-              "name": "Coventry City FC",
-              "short": "Coventry",
-              "cells": {
-                "pos": 14,
-                "p": 14,
-                "gd": -11,
-                "pts": 15
               }
             },
             {
               "name": "Nottingham Forest FC",
               "short": "Nott'm Forest",
               "cells": {
-                "pos": 15,
-                "p": 14,
+                "pos": 14,
+                "p": 15,
                 "gd": -5,
-                "pts": 14
+                "pts": 15
+              }
+            },
+            {
+              "name": "Coventry City FC",
+              "short": "Coventry",
+              "cells": {
+                "pos": 15,
+                "p": 15,
+                "gd": -17,
+                "pts": 15
               }
             },
             {
@@ -216,9 +216,9 @@
               "short": "Sunderland",
               "cells": {
                 "pos": 17,
-                "p": 14,
+                "p": 15,
                 "gd": -11,
-                "pts": 12
+                "pts": 13
               }
             },
             {
@@ -237,8 +237,8 @@
               "highlight": true,
               "cells": {
                 "pos": 19,
-                "p": 14,
-                "gd": -12,
+                "p": 15,
+                "gd": -13,
                 "pts": 11
               }
             },
@@ -247,9 +247,9 @@
               "short": "Palace",
               "cells": {
                 "pos": 20,
-                "p": 14,
-                "gd": -17,
-                "pts": 8
+                "p": 15,
+                "gd": -16,
+                "pts": 11
               }
             }
           ],
@@ -268,12 +268,12 @@
           "kind": "standings",
           "league": "champions-league",
           "title": "Champions League: league phase",
-          "asOf": "2026-12-13",
-          "fetchedAt": "2026-12-13T10:49:12.091Z",
+          "asOf": "2026-12-14",
+          "fetchedAt": "2026-12-14T10:49:13.410Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-13",
+          "lastFreshAsOf": "2026-12-14",
           "through": null,
           "throughLabel": "After matchday 6",
           "compactRows": 8,
@@ -687,25 +687,17 @@
           "kind": "fixtures",
           "league": null,
           "title": "Manchester United: next",
-          "asOf": "2026-12-13",
-          "fetchedAt": "2026-12-13T10:49:12.091Z",
+          "asOf": "2026-12-14",
+          "fetchedAt": "2026-12-14T10:49:13.410Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-13",
+          "lastFreshAsOf": "2026-12-14",
           "through": null,
           "throughLabel": null,
           "compactRows": null,
           "columns": [],
           "rows": [
-            {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T19:00:00Z",
-              "home": "Palace",
-              "away": "Man Utd",
-              "competition": "Premier League",
-              "round": "Matchday 15"
-            },
             {
               "date": "2026-12-20",
               "kickoff": "2026-12-20T16:30:00Z",
@@ -721,6 +713,14 @@
               "away": "Nott'm Forest",
               "competition": "Premier League",
               "round": "Matchday 17"
+            },
+            {
+              "date": "2026-12-30",
+              "kickoff": "2026-12-30T19:30:00Z",
+              "home": "Man Utd",
+              "away": "Sunderland",
+              "competition": "Premier League",
+              "round": "Matchday 18"
             }
           ],
           "source": {
@@ -738,17 +738,27 @@
           "kind": "results",
           "league": null,
           "title": "Manchester United: results",
-          "asOf": "2026-12-13",
-          "fetchedAt": "2026-12-13T10:49:12.091Z",
+          "asOf": "2026-12-14",
+          "fetchedAt": "2026-12-14T10:49:13.410Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-13",
-          "through": "2026-12-08",
+          "lastFreshAsOf": "2026-12-14",
+          "through": "2026-12-13",
           "throughLabel": null,
           "compactRows": null,
           "columns": [],
           "rows": [
+            {
+              "date": "2026-12-13",
+              "kickoff": "2026-12-13T19:00:00Z",
+              "home": "Palace",
+              "away": "Man Utd",
+              "competition": "Premier League",
+              "round": "Matchday 15",
+              "homeScore": 2,
+              "awayScore": 1
+            },
             {
               "date": "2026-12-08",
               "kickoff": "2026-12-08T20:00:00Z",
@@ -767,16 +777,6 @@
               "competition": "Premier League",
               "round": "Matchday 14",
               "homeScore": 3,
-              "awayScore": 1
-            },
-            {
-              "date": "2026-12-02",
-              "kickoff": "2026-12-02T20:15:00Z",
-              "home": "Newcastle",
-              "away": "Man Utd",
-              "competition": "Premier League",
-              "round": "Matchday 13",
-              "homeScore": 2,
               "awayScore": 1
             }
           ],
@@ -799,13 +799,13 @@
           "kind": "standings",
           "league": "nfl",
           "title": "NFL standings",
-          "asOf": "2026-12-13",
-          "fetchedAt": "2026-12-13T10:49:12.091Z",
+          "asOf": "2026-12-14",
+          "fetchedAt": "2026-12-14T10:49:13.410Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-13",
-          "through": "2026-12-10",
+          "lastFreshAsOf": "2026-12-14",
+          "through": "2026-12-13",
           "throughLabel": null,
           "compactRows": 1,
           "columns": [
@@ -845,10 +845,10 @@
               "name": "Buffalo Bills",
               "group": "AFC East",
               "cells": {
-                "w": 10,
+                "w": 11,
                 "l": 2,
                 "t": 0,
-                "pct": ".833"
+                "pct": ".846"
               }
             },
             {
@@ -866,9 +866,9 @@
               "group": "AFC East",
               "cells": {
                 "w": 4,
-                "l": 8,
+                "l": 9,
                 "t": 0,
-                "pct": ".333"
+                "pct": ".308"
               }
             },
             {
@@ -876,19 +876,19 @@
               "group": "AFC East",
               "cells": {
                 "w": 1,
-                "l": 11,
+                "l": 12,
                 "t": 0,
-                "pct": ".083"
+                "pct": ".077"
               }
             },
             {
               "name": "Cincinnati Bengals",
               "group": "AFC North",
               "cells": {
-                "w": 8,
+                "w": 9,
                 "l": 4,
                 "t": 0,
-                "pct": ".667"
+                "pct": ".692"
               }
             },
             {
@@ -905,10 +905,10 @@
               "name": "Cleveland Browns",
               "group": "AFC North",
               "cells": {
-                "w": 7,
+                "w": 8,
                 "l": 5,
                 "t": 0,
-                "pct": ".583"
+                "pct": ".615"
               }
             },
             {
@@ -916,9 +916,9 @@
               "group": "AFC North",
               "cells": {
                 "w": 4,
-                "l": 8,
+                "l": 9,
                 "t": 0,
-                "pct": ".333"
+                "pct": ".308"
               }
             },
             {
@@ -936,19 +936,19 @@
               "group": "AFC South",
               "cells": {
                 "w": 5,
-                "l": 7,
+                "l": 8,
                 "t": 0,
-                "pct": ".417"
+                "pct": ".385"
               }
             },
             {
               "name": "Indianapolis Colts",
               "group": "AFC South",
               "cells": {
-                "w": 3,
+                "w": 4,
                 "l": 9,
                 "t": 0,
-                "pct": ".250"
+                "pct": ".308"
               }
             },
             {
@@ -956,19 +956,19 @@
               "group": "AFC South",
               "cells": {
                 "w": 2,
-                "l": 10,
+                "l": 11,
                 "t": 0,
-                "pct": ".167"
+                "pct": ".154"
               }
             },
             {
               "name": "Denver Broncos",
               "group": "AFC West",
               "cells": {
-                "w": 9,
+                "w": 10,
                 "l": 3,
                 "t": 0,
-                "pct": ".750"
+                "pct": ".769"
               }
             },
             {
@@ -976,9 +976,9 @@
               "group": "AFC West",
               "cells": {
                 "w": 9,
-                "l": 3,
+                "l": 4,
                 "t": 0,
-                "pct": ".750"
+                "pct": ".692"
               }
             },
             {
@@ -986,19 +986,19 @@
               "group": "AFC West",
               "cells": {
                 "w": 5,
-                "l": 7,
+                "l": 8,
                 "t": 0,
-                "pct": ".417"
+                "pct": ".385"
               }
             },
             {
               "name": "Los Angeles Chargers",
               "group": "AFC West",
               "cells": {
-                "w": 1,
+                "w": 2,
                 "l": 11,
                 "t": 0,
-                "pct": ".083"
+                "pct": ".154"
               }
             },
             {
@@ -1006,19 +1006,19 @@
               "group": "NFC East",
               "cells": {
                 "w": 7,
-                "l": 4,
+                "l": 5,
                 "t": 1,
-                "pct": ".625"
+                "pct": ".577"
               }
             },
             {
               "name": "Washington Commanders",
               "group": "NFC East",
               "cells": {
-                "w": 5,
+                "w": 6,
                 "l": 6,
                 "t": 1,
-                "pct": ".458"
+                "pct": ".500"
               }
             },
             {
@@ -1036,19 +1036,29 @@
               "group": "NFC East",
               "cells": {
                 "w": 4,
-                "l": 8,
+                "l": 9,
                 "t": 0,
-                "pct": ".333"
+                "pct": ".308"
               }
             },
             {
               "name": "Chicago Bears",
               "group": "NFC North",
               "cells": {
-                "w": 10,
+                "w": 11,
                 "l": 2,
                 "t": 0,
-                "pct": ".833"
+                "pct": ".846"
+              }
+            },
+            {
+              "name": "Detroit Lions",
+              "group": "NFC North",
+              "cells": {
+                "w": 10,
+                "l": 3,
+                "t": 0,
+                "pct": ".769"
               }
             },
             {
@@ -1062,43 +1072,33 @@
               }
             },
             {
-              "name": "Detroit Lions",
-              "group": "NFC North",
-              "cells": {
-                "w": 9,
-                "l": 3,
-                "t": 0,
-                "pct": ".750"
-              }
-            },
-            {
               "name": "Green Bay Packers",
               "group": "NFC North",
               "cells": {
                 "w": 7,
-                "l": 5,
+                "l": 6,
                 "t": 0,
-                "pct": ".583"
+                "pct": ".538"
               }
             },
             {
               "name": "Carolina Panthers",
               "group": "NFC South",
               "cells": {
-                "w": 6,
+                "w": 7,
                 "l": 6,
                 "t": 0,
-                "pct": ".500"
+                "pct": ".538"
               }
             },
             {
               "name": "Tampa Bay Buccaneers",
               "group": "NFC South",
               "cells": {
-                "w": 4,
+                "w": 5,
                 "l": 8,
                 "t": 0,
-                "pct": ".333"
+                "pct": ".385"
               }
             },
             {
@@ -1106,9 +1106,9 @@
               "group": "NFC South",
               "cells": {
                 "w": 3,
-                "l": 9,
+                "l": 10,
                 "t": 0,
-                "pct": ".250"
+                "pct": ".231"
               }
             },
             {
@@ -1116,19 +1116,29 @@
               "group": "NFC South",
               "cells": {
                 "w": 3,
-                "l": 9,
+                "l": 10,
                 "t": 0,
-                "pct": ".250"
+                "pct": ".231"
               }
             },
             {
               "name": "San Francisco 49ers",
               "group": "NFC West",
               "cells": {
-                "w": 11,
+                "w": 12,
                 "l": 1,
                 "t": 0,
-                "pct": ".917"
+                "pct": ".923"
+              }
+            },
+            {
+              "name": "Seattle Seahawks",
+              "group": "NFC West",
+              "cells": {
+                "w": 8,
+                "l": 5,
+                "t": 0,
+                "pct": ".615"
               }
             },
             {
@@ -1136,19 +1146,9 @@
               "group": "NFC West",
               "cells": {
                 "w": 7,
-                "l": 5,
+                "l": 6,
                 "t": 0,
-                "pct": ".583"
-              }
-            },
-            {
-              "name": "Seattle Seahawks",
-              "group": "NFC West",
-              "cells": {
-                "w": 7,
-                "l": 5,
-                "t": 0,
-                "pct": ".583"
+                "pct": ".538"
               }
             },
             {
@@ -1177,121 +1177,17 @@
           "kind": "fixtures",
           "league": "nfl",
           "title": "NFL: week 14",
-          "asOf": "2026-12-13",
-          "fetchedAt": "2026-12-13T10:49:12.091Z",
+          "asOf": "2026-12-14",
+          "fetchedAt": "2026-12-14T10:49:13.410Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-13",
+          "lastFreshAsOf": "2026-12-14",
           "through": null,
           "throughLabel": null,
           "compactRows": null,
           "columns": [],
           "rows": [
-            {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T18:00:00.000Z",
-              "home": "Baltimore Ravens",
-              "away": "Tampa Bay Buccaneers",
-              "competition": "NFL",
-              "round": "Week 14"
-            },
-            {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T18:00:00.000Z",
-              "home": "Carolina Panthers",
-              "away": "New Orleans Saints",
-              "competition": "NFL",
-              "round": "Week 14"
-            },
-            {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T18:00:00.000Z",
-              "home": "Cleveland Browns",
-              "away": "Atlanta Falcons",
-              "competition": "NFL",
-              "round": "Week 14"
-            },
-            {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T18:00:00.000Z",
-              "home": "Detroit Lions",
-              "away": "Tennessee Titans",
-              "competition": "NFL",
-              "round": "Week 14"
-            },
-            {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T18:00:00.000Z",
-              "home": "Miami Dolphins",
-              "away": "Chicago Bears",
-              "competition": "NFL",
-              "round": "Week 14"
-            },
-            {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T18:00:00.000Z",
-              "home": "New York Jets",
-              "away": "Denver Broncos",
-              "competition": "NFL",
-              "round": "Week 14"
-            },
-            {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T18:00:00.000Z",
-              "home": "Philadelphia Eagles",
-              "away": "Indianapolis Colts",
-              "competition": "NFL",
-              "round": "Week 14"
-            },
-            {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T18:00:00.000Z",
-              "home": "Washington Commanders",
-              "away": "Houston Texans",
-              "competition": "NFL",
-              "round": "Week 14"
-            },
-            {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T18:00:00.000Z",
-              "home": "Cincinnati Bengals",
-              "away": "Kansas City Chiefs",
-              "competition": "NFL",
-              "round": "Week 14"
-            },
-            {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T21:05:00.000Z",
-              "home": "Las Vegas Raiders",
-              "away": "Los Angeles Chargers",
-              "competition": "NFL",
-              "round": "Week 14"
-            },
-            {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T21:25:00.000Z",
-              "home": "Seattle Seahawks",
-              "away": "New York Giants",
-              "competition": "NFL",
-              "round": "Week 14"
-            },
-            {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T21:25:00.000Z",
-              "home": "San Francisco 49ers",
-              "away": "Los Angeles Rams",
-              "competition": "NFL",
-              "round": "Week 14"
-            },
-            {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-14T01:20:00.000Z",
-              "home": "Green Bay Packers",
-              "away": "Buffalo Bills",
-              "competition": "NFL",
-              "round": "Week 14"
-            },
             {
               "date": "2026-12-14",
               "kickoff": "2026-12-15T01:15:00.000Z",
@@ -1316,12 +1212,12 @@
           "kind": "results",
           "league": "nfl",
           "title": "NFL: week 13 results",
-          "asOf": "2026-12-13",
-          "fetchedAt": "2026-12-13T10:49:12.091Z",
+          "asOf": "2026-12-14",
+          "fetchedAt": "2026-12-14T10:49:13.410Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-13",
+          "lastFreshAsOf": "2026-12-14",
           "through": "2026-12-07",
           "throughLabel": null,
           "compactRows": null,

@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-14",
+    slug: "49ers-clinch-nfc-west-27-12-win-over-rams",
+    day: "Monday",
+    headline: "49ers beat Rams 27-12 to clinch NFC West with four games left",
+    dek: "The San Francisco 49ers beat the Los Angeles Rams 27-12 to become the first NFL team to clinch a division and a playoff place in 2026.",
+    body: "The San Francisco 49ers clinched the NFC West on Sunday, 13 December 2026, beating the Los Angeles Rams 27-12 at Levi's Stadium in Week 14. They are the first NFL team this season to win a division and the first to secure a playoff place, with four regular-season games still to play.\n\nIt is the earliest the 49ers have won the NFC West since 2011, when they clinched in Week 13, according to NFL.com and ESPN. ESPN added that no NFC West team had clinched this early since the league moved to a 17-game regular season in 2021. At 12-1, San Francisco has tied the franchise record for wins through 13 games, first set in 1984 and matched in 1990. The one loss came against the Atlanta Falcons in Week 7, and the 49ers swept both the Rams and the Seattle Seahawks.\n\nBrock Purdy completed 20 of 28 passes for 217 yards and two touchdowns, a 13-yard throw to George Kittle in the first quarter and a 5-yarder to fullback Kyle Juszczyk in the second. Kaelon Black ran 24 yards for a touchdown early in the third quarter, and Eddy Pineiro added field goals from 51 and 42 yards. All 12 Rams points came from four Brandon McManus field goals.\n\nMatthew Stafford played for the Rams despite the throwing-elbow injury reported before the game (https://thearchv.ca/nfl/questions/2026-12-13/matthew-stafford-ucl-sprain-throwing-elbow-rams/). He finished 20 of 34 for 236 yards with two interceptions. Stafford told reporters the elbow was fine and he could make every throw, ESPN reported, while NFL.com said he would not go into detail about the injury. Los Angeles fell to 7-6.\n\nThe title guarantees San Francisco at least one home playoff game, and ESPN reported the 49ers can no longer finish lower than second in the NFC. It is their fourth division title since Kyle Shanahan became head coach in 2017. \"It feels good but that's definitely not our goal,\" Shanahan said, as quoted by ESPN. \"Now the next goal is to get that bye week.\" Only the top seed in each conference gets one.\n\nThe 49ers play the Los Angeles Chargers away on Thursday, 17 December, then travel to the Kansas City Chiefs on 27 December.\n\nSources: ESPN, NFL.com",
+    status: "verified",
+    publishedAt: "2026-12-14T07:53:18-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-14-49ers-clinch-nfc-west-27-12.webp","square":"/photos/sq/nfl-2026-12-14-49ers-clinch-nfc-west-27-12.webp","alt":"San Francisco 49ers quarterback Brock Purdy throwing at practice, photographed November 2026","width":960,"height":1200,"licence":{"name":"Public domain","source":"https://commons.wikimedia.org/wiki/File:Brock_Purdy_San_Francisco_49ers_Practice_at_USAFA_2026_(cropped).jpg","url":"https://creativecommons.org/publicdomain/mark/1.0/"}},
+    seoTitle: "49ers clinch NFC West with 27-12 win over the Rams",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50776812/49ers-beat-rams-clinch-nfc-west-4-games-left","published":"2026-12-14"},{"outlet":"NFL.com","url":"https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games","published":"2026-12-13"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-14",
     slug: "bills-beat-packers-40-37-josh-allen-17-point-comeback",
     day: "Monday",
     headline: "Josh Allen leads Bills back from 17 down to beat Packers 40-37",

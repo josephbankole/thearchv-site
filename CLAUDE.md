@@ -686,6 +686,7 @@ This supersedes the front-page sections below wherever they disagree.
   too). Any future change to SPORT_KEYS needs all four redeployed. Daily-push isolates each sport, and
   a 404 or empty feed gives a null lead and a skip. Everything else (hubs, lane fronts, entry pages, feeds, RSS, sitemaps, search
   entries, CSP checks) loops over SPORTS and needed no edit.
+- **AASA DONE 13 Dec 2026 (archv-app-weekly-update, founder's Roster note):** app 1.8.3 build 55 read READY_FOR_SALE on the ASC API, so `public/.well-known/apple-app-site-association` now lists /baseball/, /combat/ and /hockey/ dated Question Desk pages and the slugged `/<sport>/questions/<date>/*/` path for all eight non-football sports. The paragraph below is the history of why it waited.
 - **Not done here, on purpose.** `public/.well-known/apple-app-site-association` still lists neither
   baseball nor any slugged `/<sport>/questions/<date>/<slug>/` URL; adding combat and hockey there
   before the app's Router knows them would open the app on a page it cannot show, so it waits for

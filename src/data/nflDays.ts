@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const nflDays: DayEntry[] = [
   {
+    date: "2026-12-15",
+    slug: "trevor-lawrence-concussion-jaguars-beat-steelers-27-9",
+    day: "Tuesday",
+    headline: "Jaguars beat Steelers 27-9 as Trevor Lawrence enters concussion protocol",
+    dek: "Trevor Lawrence threw for 175 yards in the 27-9 win over Pittsburgh, then reported concussion symptoms. A win at Houston on Sunday clinches the AFC South.",
+    body: "Trevor Lawrence is in the NFL's concussion protocol after the Jacksonville Jaguars beat the Pittsburgh Steelers 27-9 on Monday Night Football on 14 December 2026, which leaves the Jaguars quarterback's status for Sunday's game at the Houston Texans open.\n\nESPN reported that Lawrence flagged the symptoms himself once he reached the locker room. It is not clear when the concussion happened. ESPN pointed to a late fourth-quarter play in which Lawrence tackled Steelers defensive tackle Cameron Heyward after Heyward's interception. The Jaguars' own game report confirmed the concussion and said that was why Lawrence did not speak to reporters after the game.\n\nAccording to ESPN, this is the third concussion of Lawrence's NFL career. One of the earlier two came against Houston, Sunday's opponent.\n\nLawrence finished 17 of 28 for 175 yards, with one touchdown and one interception, on a wet night at EverBank Stadium in front of 43,060. The touchdown was a 5-yard pass to Jakobi Meyers in the fourth quarter. It came straight after a Travis Hunter interception, his third of the season.\n\n\"He played tough,\" head coach Liam Coen said of Lawrence, in comments carried by Jaguars.com.\n\nThe running game did most of the work. Bhayshul Tuten, back after missing two games with a foot and ankle problem, carried 20 times for 79 yards and a touchdown. J.K. Dobbins, signed as a free agent a week earlier, ran for 47 yards on nine carries in his Jaguars debut and also scored. Pittsburgh came in with the best run defense in the league.\n\nThe Steelers trailed 17-6 at half-time after leading 3-0 and 6-3 early. They did not score a touchdown, settled for three field goals and were stopped on fourth down three times in the fourth quarter. Pittsburgh fall to 8-5, a game behind the Cincinnati Bengals in the AFC North.\n\nJacksonville are 9-4 and four games clear of Houston in the AFC South. A win at the Texans on Sunday, 20 December, clinches the division. If Lawrence cannot play, ESPN reported the Jaguars would likely turn to Quinn Ewers, the backup they acquired in a trade with the Miami Dolphins in August.\n\nSources: ESPN, Jaguars.com",
+    status: "verified",
+    publishedAt: "2026-12-15T07:51:43-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-15-jaguars-steelers-travis-hunter.webp","square":"/photos/sq/nfl-2026-12-15-jaguars-steelers-travis-hunter.webp","alt":"Travis Hunter, now a Jacksonville Jaguars cornerback, in his Colorado Buffaloes uniform, photographed October 2024","width":960,"height":1200,"licence":{"name":"CC BY 2.0","url":"https://creativecommons.org/licenses/by/2.0","source":"https://commons.wikimedia.org/wiki/File:Travis_Hunter_2024_(cropped).jpg","attribution":"Scott Tan"}},
+    seoTitle: "Trevor Lawrence concussion after Jaguars beat Steelers 27-9",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win","published":"2026-12-15"},{"outlet":"Jaguars.com","url":"https://www.jaguars.com/news/game-report-2026-week-14-jaguars-27-steelers-9","published":"2026-12-15"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-14",
     slug: "49ers-clinch-nfc-west-27-12-win-over-rams",
     day: "Monday",

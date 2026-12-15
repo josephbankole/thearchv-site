@@ -170,6 +170,8 @@ test("the checker itself catches the drift it exists for", () => {
   assert.equal(problems("StorefrontItem", { id: "1", name: "n", price: "p", image: "", url: "https://a.b" }, "s").length, 1);
 });
 
+// The own-brand licence name, as NO_CREDIT in scripts/shared/photo-credit.mjs spells it.
+const OWN_BRAND = /^© The ARCHV$/i;
 const PHOTO_KEYS = ["photo", "photoSquare", "photoAlt", "photoCredit", "photoLicence", "photoLicenceUrl", "photoSource"];
 
 /** Problems with one entry's photo fields: all or none, the photo shelf only, never in `image`. */
@@ -183,9 +185,18 @@ export function photoProblems(e, where) {
     // A registry photo always rides beside its illustration. An entry's own photo (D-2026-12-03a)
     // may have none, and then the app's share poster draws the house card; never the photo.
     // Only what the licence requires (26 Nov 2026): empty for CC0, else "Photo: …, <licence>, cropped".
-    if (/^(CC0|Public domain)\b/.test(e.photoLicence ?? "")) { if (e.photoCredit !== "") out.push(`${where}.photoCredit: a CC0 or public-domain photo carries no credit`); }
-    else if (!/^Photo: .+, CC BY(-SA)? [234]\.0, cropped$/.test(e.photoCredit ?? "")) out.push(`${where}.photoCredit: not a credit line`);
-    if (!/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/.test(e.photoSource ?? "")) out.push(`${where}.photoSource: not a Commons file page`);
+    // The brand's own logo, filed when no free-licence photo exists (founder, 3 Dec 2026; NO_CREDIT
+    // in scripts/shared/photo-credit.mjs), is "© The ARCHV" from thearchv.ca: no credit line and
+    // no Commons page. Only that exact licence name and our own domain qualify, so every
+    // third-party photo still needs its Commons page and its credit.
+    if (OWN_BRAND.test(e.photoLicence ?? "")) {
+      if (e.photoCredit !== "") out.push(`${where}.photoCredit: the brand's own logo carries no credit`);
+      if (!/^https:\/\/thearchv\.ca\/?$/.test(e.photoSource ?? "")) out.push(`${where}.photoSource: the brand's own logo comes from https://thearchv.ca`);
+    } else {
+      if (/^(CC0|Public domain)\b/.test(e.photoLicence ?? "")) { if (e.photoCredit !== "") out.push(`${where}.photoCredit: a CC0 or public-domain photo carries no credit`); }
+      else if (!/^Photo: .+, CC BY(-SA)? [234]\.0, cropped$/.test(e.photoCredit ?? "")) out.push(`${where}.photoCredit: not a credit line`);
+      if (!/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/.test(e.photoSource ?? "")) out.push(`${where}.photoSource: not a Commons file page`);
+    }
     if (/\b(NC|ND)\b/.test(e.photoLicence ?? "")) out.push(`${where}.photoLicence: ${e.photoLicence} is not allowed`);
   }
   if (typeof e.image === "string" && e.image.startsWith("/photos/")) out.push(`${where}.image: a photo in the illustration field`);
@@ -210,5 +221,13 @@ test("photo fields, where present, are a full set beside the illustration (21 No
   assert.deepEqual(photoProblems(good, "g"), []);
   assert.ok(photoProblems({ ...good, photoCredit: undefined }, "g").length > 0, "a photo with no credit must fail");
   assert.ok(photoProblems({ ...good, image: "/photos/x.webp" }, "g").length > 0, "a photo in image must fail");
+  // The brand's own logo standing in for a photo (founder, 3 Dec 2026): no credit, our own domain.
+  const logo = { photo: "/photos/x-archv.webp", photoSquare: "/photos/sq/x-archv.webp", photoAlt: "The ARCHV logo",
+    photoCredit: "", photoLicence: "© The ARCHV", photoLicenceUrl: "https://thearchv.ca", photoSource: "https://thearchv.ca" };
+  assert.deepEqual(photoProblems(logo, "g"), [], "the brand's own logo fallback must pass");
+  assert.ok(photoProblems({ ...logo, photoCredit: "Photo: The ARCHV" }, "g").length > 0, "the logo fallback carries no credit");
+  assert.ok(photoProblems({ ...logo, photoSource: "https://example.com" }, "g").length > 0, "the logo fallback comes from thearchv.ca only");
+  assert.ok(photoProblems({ ...logo, photoLicence: "© Getty Images" }, "g").length > 0, "another rights holder is not the brand");
+  assert.ok(photoProblems({ ...good, photoSource: "https://thearchv.ca" }, "g").length > 0, "a third-party photo still needs its Commons page");
   console.log(`# ${seen} feed entries carry a photo`);
 });

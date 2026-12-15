@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const basketballDays: DayEntry[] = [
   {
+    date: "2026-12-15",
+    slug: "indiana-fever-fire-stephanie-white-head-coach",
+    day: "Tuesday",
+    headline: "Indiana Fever fire Stephanie White after two seasons and a franchise-record 28 wins",
+    dek: "The Indiana Fever fired Stephanie White on 14 December, days after hiring GM Becky Bonner, ending a two-season spell that produced a club-record 28 wins.",
+    body: "The Indiana Fever fired head coach Stephanie White on Monday, 14 December 2026, ending her second spell in charge of the WNBA club after two seasons. The team said she will not return for 2027.\n\nGeneral manager Becky Bonner made the call less than a week after she was hired from the Orlando Magic. In the team's statement she thanked White for what she had given \"to basketball in Indiana\" and said the Fever have \"a strong foundation with elite talent and incredible fans.\" The search for a new head coach starts at once.\n\nThe whole bench goes with her. ESPN reported that assistants Briann January, Karima Christmas-Kelly and Austin Kelly will not be back for the 2027 season. ESPN also reported, citing sources, that White had one year left on her contract.\n\nThe firing finishes a clear-out that began in October. President Kelly Krauskopf announced on 23 October that she was stepping down, and the club fired general manager Amber Cox the same day. White was then a finalist for the New York Liberty job, which went to James Wade on 10 December.\n\nHer record does not read like a sacking. White went 52-36 across 2025 and 2026. In 2025 she won the Commissioner's Cup and took an injury-hit side to the WNBA semifinals, with Caitlin Clark playing only 13 games. In 2026 the Fever won 28 regular-season games, a franchise record, before losing in the first round as the No. 6 seed.\n\nThe scrutiny around the club was heavy all year. White told ESPN in September that there was \"a lot of negativity\" around anything fans did not want to see, and that it made the job hard to navigate.\n\nWhite is an Indiana native and a former Purdue star. She played four of her five WNBA seasons for the Fever, was an assistant from 2011 to 2014 and first coached the team in 2015 and 2016.\n\nIndiana now hires its third head coach since drafting Aliyah Boston and Caitlin Clark first overall in back-to-back years. It is the third coaching vacancy of this WNBA off-season, after the Liberty's and one still open with the Los Angeles Sparks.\n\nWhoever gets the job has a longer season to plan for. The 2027 schedule, released the same day, gives every team 50 games, and the Fever open away to the Atlanta Dream on 8 May before their home opener against the New York Liberty on 15 May.\n\nSources: Indiana Fever, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-15T07:36:35-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-15-indiana-fever-home-kit.webp","square":"/photos/sq/basketball-2026-12-15-indiana-fever-home-kit.webp","alt":"Indiana Fever players in their red home kit against the Golden State Valkyries at Gainbridge Fieldhouse, Indianapolis, May 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Golden_State_Valkyries_at_Indiana_Fever_-_May_2026_-_Sarah_Stierch_04.jpg"}},
+    seoTitle: "Indiana Fever fire head coach Stephanie White",
+    sources: [{"outlet":"Indiana Fever","url":"https://fever.wnba.com/news/indiana-fever-announce-stephanie-white-will-not-return-as-head-coach","published":"2026-12-14"},{"outlet":"ESPN","url":"https://www.espn.com/wnba/story/_/id/50782194/fever-fire-coach-stephanie-white-pivot-franchise","published":"2026-12-14"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-14",
     slug: "wembanyama-46-points-spurs-beat-clippers-111-106-overtime",
     day: "Monday",

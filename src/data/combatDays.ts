@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const combatDays: DayEntry[] = [
   {
+    date: "2026-12-15",
+    slug: "claressa-shields-usa-boxing-pathway-third-olympic-gold-la28",
+    day: "Tuesday",
+    headline: "Claressa Shields enters USA Boxing pathway to chase third Olympic gold",
+    dek: "The two-time Olympic champion has registered for USA Boxing's new Professional Pathway Tournament, aiming for the 2028 Los Angeles Games.",
+    body: "Claressa Shields, the two-time Olympic boxing champion and unbeaten professional, has registered for USA Boxing's Professional Pathway Tournament to chase a third gold medal at the 2028 Los Angeles Olympics, ESPN and Reuters reported on Sunday 13 December 2026.\n\nThe tournament is new. USA Boxing built it to give eligible professionals a way back into Olympic competition, and ESPN reported that it runs apart from the usual amateur national championships. Professionals have been allowed to box at the Games since 2016, Reuters noted, which was the year Shields won her second gold.\n\nShe won the first at London 2012 and the second at Rio de Janeiro 2016, then turned professional later in 2016. She is 31 and has not lost as a pro, and she has held undisputed world titles in more than one weight class.\n\nShields announced the bid on Instagram. \"There's still another dream in my heart,\" she wrote, according to Reuters, adding that the journey to Los Angeles \"officially begins today.\" ESPN said her representatives did not immediately answer a request for comment.\n\nOnly three boxers have won three Olympic golds, according to Reuters: the Cubans Teofilo Stevenson and Felix Savon and Hungary's Laszlo Papp. ESPN noted that no American boxer has ever won three. A third would make Shields the first woman and the first American on that list.\n\nRegistering does not put her on the team. ESPN reported that the tournament's winners are assessed at USA Boxing's 2027 Elite Team Evaluation and Selection Camp in Colorado Springs, Colorado. That camp is her next checkpoint.\n\nSources: ESPN, Reuters",
+    status: "verified",
+    publishedAt: "2026-12-15T09:15:47-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-15-claressa-shields-usa-boxing-pathway-la28.webp","square":"/photos/sq/combat-2026-12-15-claressa-shields-usa-boxing-pathway-la28.webp","alt":"Claressa Shields speaking on stage at the Collision conference in Toronto, photographed June 2022","width":960,"height":1200,"licence":{"name":"CC BY 2.0","url":"https://creativecommons.org/licenses/by/2.0","source":"https://commons.wikimedia.org/wiki/File:Claressa_GWOAT_Shields.jpg","attribution":"Piaras Ó Mídheach/Collision via Sportsfile"}},
+    seoTitle: "Claressa Shields targets third Olympic gold at LA 2028",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/boxing/story/_/id/50771630/claressa-shields-enters-usa-boxing-tournament","published":"2026-12-13"},{"outlet":"Reuters","url":"https://www.channelnewsasia.com/sport/shields-sets-sights-winning-third-olympic-gold-la-games-6714126","published":"2026-12-13"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-14",
     slug: "sean-strickland-nassourdine-imavov-ufc-337-middleweight-title",
     day: "Monday",

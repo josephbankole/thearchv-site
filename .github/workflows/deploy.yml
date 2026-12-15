@@ -11,14 +11,16 @@ on:
 permissions:
   contents: read
 
-# Queue, don't cancel. Desks push in bursts (two photos, then the data file, per entry). With
-# cancel-in-progress every push killed the run in flight, often mid-deploy, so on a busy morning
-# nothing shipped until the desks went quiet. Now the run in flight always finishes, and the
-# group keeps at most one waiting run: each new push replaces the waiting one, so a burst still
-# collapses into a single follow-up build of the newest main.
-concurrency:
-  group: pages
-  cancel-in-progress: false
+# Concurrency is per job, not per run (15 Dec 2026). Desks push in bursts: the square photo,
+# the photo, then the data file about a minute later. With one run-wide queue (PR 39) the
+# article's run waited for the whole photo-only run to build, deploy and verify (~5 min) before
+# starting its own ~5 min build, so a new article 404'd for ~10 min after its commit.
+# - data-guard and build share "pages-build" and cancel in progress: a newer push stops a build
+#   of an older main, which would be replaced anyway, and starts at once.
+# - deploy has "pages-deploy" and never cancels: the deploy in flight always finishes (the
+#   reason PR 39 stopped cancelling), and a newer deploy replaces any waiting one.
+# Builds take ~5 min since PR 39, and desk bursts last a minute or two with quiet gaps between,
+# so a superseded build is restarted at most once or twice per burst.
 
 jobs:
   # Runs before the build and blocks it: a push that shrinks or rewinds any desk-written data
@@ -28,6 +30,9 @@ jobs:
   # or a commit carries a Data-Shrink-OK trailer. The pre-push SHA is the fallback.
   data-guard:
     runs-on: ubuntu-latest
+    concurrency:
+      group: pages-build
+      cancel-in-progress: true
     permissions:
       contents: read
       actions: read
@@ -59,6 +64,9 @@ jobs:
   build:
     needs: data-guard
     runs-on: ubuntu-latest
+    concurrency:
+      group: pages-build
+      cancel-in-progress: true
     steps:
       - uses: actions/checkout@v4
       # Runs here, not in data-guard: data-guard's checkout is a blob-less partial clone, so the
@@ -91,6 +99,9 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    concurrency:
+      group: pages-deploy
+      cancel-in-progress: false
     permissions:
       pages: write
       id-token: write

@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const golfDays: DayEntry[] = [
   {
+    date: "2026-12-16",
+    slug: "scottie-scheffler-fifth-straight-pga-tour-player-of-the-year",
+    day: "Wednesday",
+    headline: "Scottie Scheffler wins fifth straight PGA Tour Player of the Year, matching Tiger Woods",
+    dek: "Scheffler's fifth Jack Nicklaus Award in a row ties Woods's record run. Norway's Kristoffer Reitan is the PGA Tour Rookie of the Year.",
+    body: "Scottie Scheffler was named PGA Tour Player of the Year for a fifth season in a row on Wednesday, 16 December 2026, which ties Tiger Woods for the longest unbroken run of Jack Nicklaus Awards. The PGA Tour announced it alongside its Rookie of the Year, Norway's Kristoffer Reitan.\n\nTour members vote on the award. Scheffler finished ahead of Wyndham Clark, Matt Fitzpatrick, Chris Gotterup and Cameron Young. Woods still holds the career record with 11.\n\nScheffler's three wins in 2026 sat at either end of the season. He won The American Express in January, then did not lift another official trophy until the FedEx Cup playoffs, where he took the St. Jude Championship and the Tour Championship at East Lake Golf Club in Atlanta. In between he was runner-up five times.\n\nHe led the tour in scoring average at 68.62 and ranked inside the top 10 in every strokes-gained category, according to ESPN and CBS Sports.\n\nPGA Tour chief executive Brian Rolapp leaned on the same point in the tour's statement. \"His sustained excellence over the last five seasons has placed him alongside Tiger Woods in what is an impressive accomplishment,\" Rolapp said.\n\nReitan is the first European to win the Arnold Palmer Award as the tour's Rookie of the Year. He won the Truist Championship and qualified for the Tour Championship. Members picked him over Alex Fitzpatrick, Ben James, Jackson Koivun and Marco Penge. Alex Fitzpatrick won the Grant Thornton Invitational with Lottie Woad on 13 December: https://thearchv.ca/golf/questions/2026-12-14/grant-thornton-invitational-2026-winners-lottie-woad-alex-fitzpatrick/\n\nScheffler also won the Hero World Challenge in the Bahamas earlier this month, an unofficial event that Woods hosts: https://thearchv.ca/golf/questions/2026-12-07/scottie-scheffler-wins-2026-hero-world-challenge/\n\nA sixth award in 2027 would give Scheffler the longest run on his own.\n\nSources: ESPN, CBS Sports",
+    status: "verified",
+    publishedAt: "2026-12-16T08:50:41-05:00",
+    index: "index",
+    photo: {"src":"/photos/golf-2026-12-16-scheffler-player-of-the-year.webp","square":"/photos/sq/golf-2026-12-16-scheffler-player-of-the-year.webp","alt":"Scottie Scheffler at the 2025 Ryder Cup","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Scottie_Scheffler_Ryder_Cup_2025_(cropped).jpg","attribution":"Bryan Berlin"}},
+    seoTitle: "Scheffler wins fifth straight PGA Tour Player of the Year",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/golf/story/_/id/50797787/scheffler-matches-woods-5th-straight-pga-tour-player-year","published":"2026-12-16"},{"outlet":"CBS Sports","url":"https://www.cbssports.com/golf/news/scottie-scheffler-tiger-woods-pga-tour-player-of-the-year/","published":"2026-12-16"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-14",
     slug: "grant-thornton-invitational-2026-winners-lottie-woad-alex-fitzpatrick",
     day: "Monday",

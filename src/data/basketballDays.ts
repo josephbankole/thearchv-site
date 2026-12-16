@@ -10,6 +10,21 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-16",
+    slug: "nikola-jokic-ja-morant-ejected-nuggets-beat-blazers-120-111",
+    day: "Wednesday",
+    headline: "Nikola Jokic scores 30, then he and Ja Morant are ejected as Nuggets beat Blazers 120-111",
+    dek: "Nikola Jokic and Ja Morant were thrown out with 2:45 left after a scuffle on an inbound play. Denver won 120-111, Portland's fourth defeat in a row.",
+    body: "Nikola Jokic scored 30 points for the Denver Nuggets before he and Portland Trail Blazers guard Ja Morant were both ejected with 2:45 left in Denver's 120-111 win at the Moda Center in Portland on Tuesday, 15 December 2026.\n\nMorant had just scored a layup to cut the gap to 12, Sportsnet reported. On the next Denver inbound he stayed tight to Jokic, and the two got tangled as Jokic tried to break free. Jokic grabbed back after the whistle, players from both teams piled in, and the scrum spilled towards the Portland bench. The officials called a double personal foul and a double technical, and threw both players out.\n\nThe game was fouled heavily long before that: the teams were called for 58 personal fouls between them, 30 on Portland and 28 on Denver, according to the box score.\n\nJokic finished with 30 points, five rebounds and six assists in 34 minutes. Morant had 21 points and seven rebounds in the same time.\n\nDenver controlled most of the game. The Nuggets led 56-45 at half-time and were up by 24 in the third quarter, The Associated Press reported. Portland got within 103-90 in the fourth, which brought Jokic back off the bench, and the run ended when centre Donovan Clingan fouled out. Deni Avdija led Portland with 25 points. Jamal Murray scored 20 for Denver and DeMar DeRozan added 17 off the bench.\n\nThe Nuggets are 14-10 and have won three of four since a three-game losing streak. The Blazers drop to 15-11. They were again without Damian Lillard, who is waiting for an NBA medical panel to clear him over a possible new blood clot in his right calf.\n\nPortland used the night to honour Rick Adelman, its former coach, who died on 1 June. His son, David Adelman, coaches the Nuggets.\n\nThe ejection came on the same day ESPN reported, citing sources, that Jokic is the one Nuggets player the club treats as untouchable in trade talks.\n\nDenver host the Atlanta Hawks on Thursday, 17 December. Portland visit the Indiana Pacers the same night.\n\nSources: ESPN, Sportsnet",
+    status: "verified",
+    publishedAt: "2026-12-16T07:42:10-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-16-jokic-morant-moda-center.webp","square":"/photos/sq/basketball-2026-12-16-jokic-morant-moda-center.webp","alt":"The Moda Center in Portland, Oregon, where the Nuggets beat the Trail Blazers, photographed at night in March 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Moda_Center,_Portland,_March_2026_-_01.jpg","attribution":"Another Believer"}},
+    seoTitle: "Nikola Jokic and Ja Morant ejected as Nuggets beat Blazers",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/recap?gameId=401910116","published":"2026-12-16"},{"outlet":"Sportsnet","url":"https://www.sportsnet.ca/nba/article/nuggets-jokic-trail-blazers-morant-ejected-after-late-scrum/","published":"2026-12-16"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-16",
     slug: "damian-lillard-says-no-blood-clot-nba-panel-review",
     day: "Wednesday",
     headline: "Damian Lillard says he has no blood clot as NBA panel reviews his return",

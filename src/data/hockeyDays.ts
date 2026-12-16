@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const hockeyDays: DayEntry[] = [
   {
     date: "2026-12-16",
+    slug: "mika-zibanejad-late-winner-rangers-end-devils-10-game-win-streak",
+    day: "Wednesday",
+    headline: "Mika Zibanejad scores with 12.5 seconds left as Rangers end Devils' 10-game win streak",
+    dek: "Mika Zibanejad scored with 12.5 seconds left as the New York Rangers came from 2-0 down to beat the New Jersey Devils 3-2 and end a 10-game win streak.",
+    body: "The New York Rangers ended the New Jersey Devils' 10-game winning streak on Tuesday, 15 December 2026, scoring three times in the third period to win 3-2 at Prudential Center in Newark. Mika Zibanejad scored the winner with 12.5 seconds left, his 11th goal of the season.\n\nThe Devils iced the puck seven seconds before it. Zibanejad won the faceoff back to Adam Fox, Fox found Alexis Lafrenière, and Zibanejad knocked in the rebound of Lafrenière's shot from in front of the right post while Vladimir Tarasenko screened Connor Hellebuyck. Zibanejad told NHL.com it was a set play, and called it \"one of the best regular-season wins feeling-wise\".\n\nFor two periods it looked like the third Devils rout of the season. Declan Chisholm scored at 5:11 of the first and Arseny Gritsyuk added his 14th at 6:12. Hellebuyck made 17 saves in the second period alone to keep it 2-0. New Jersey had beaten the Rangers 7-1 on 15 October and 9-2 at Madison Square Garden on 7 December.\n\nLafrenière scored at 4:26 of the third from a between-the-legs pass by Zibanejad, and Tye Kartye tied it at 12:14.\n\nThe Devils had been 20-0-0 this season when leading after two periods and had not lost since 21 November. Hellebuyck made 28 saves and is 15-2-0 since New Jersey traded for him from the Winnipeg Jets, according to ESPN. Devils coach Sheldon Keefe told NHL.com his team would improve more from this loss than from the 10 wins before it.\n\nJoonas Korpisalo made 19 saves for the Rangers, who have won three in a row and are 18-14-2. New Jersey is 25-9-0. Rangers defenceman Adam Fox left late in the first period after going face first into the boards following a collision with Connor Brown, and returned early in the second wearing a clear face shield. Devils forward Jesper Bratt was back after missing five games with a facial injury.\n\nThe Rangers visit the Philadelphia Flyers on Wednesday night. The Devils host the Toronto Maple Leafs on Thursday, 17 December.\n\nSources: NHL.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-16T09:37:12-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-16-mika-zibanejad-rangers-devils.webp","square":"/photos/sq/hockey-2026-12-16-mika-zibanejad-rangers-devils.webp","alt":"Mika Zibanejad of the New York Rangers on the ice, photographed 2023","width":960,"height":1200,"licence":{"name":"CC BY-SA 2.0","url":"https://creativecommons.org/licenses/by-sa/2.0","source":"https://commons.wikimedia.org/wiki/File:New_York_Rangers_at_Seattle_Kraken_-_October_21,_2023_-_Mika_Zibanejad_(53276886807).jpg","attribution":"Jenn G from Seattle, WA"}},
+    seoTitle: "Rangers beat Devils 3-2 to end 10-game win streak",
+    sources: [{"outlet":"NHL.com","url":"https://www.nhl.com/news/new-york-rangers-new-jersey-devils-game-recap-december-15-2026","published":"2026-12-15"},{"outlet":"ESPN","url":"https://www.espn.com/nhl/story/_/id/50795053/rangers-stun-devils-snap-10-game-win-streak-final-minute","published":"2026-12-15"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-16",
     slug: "katerina-mrazova-pwhl-shootout-record-charge-beat-sea-lions",
     day: "Wednesday",
     headline: "Kateřina Mrázová sets PWHL shootout record as Charge beat Sea Lions 3-2",

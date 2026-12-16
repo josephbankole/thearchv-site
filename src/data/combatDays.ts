@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const combatDays: DayEntry[] = [
   {
     date: "2026-12-16",
+    slug: "ciryl-gane-cain-velasquez-raf-18-fresno-wrestling",
+    day: "Wednesday",
+    headline: "Ciryl Gane to wrestle Cain Velasquez at RAF 18 in Fresno on 13 February",
+    dek: "The reigning UFC heavyweight champion makes his Real American Freestyle debut against the two-time former champion at the Save Mart Center.",
+    body: "Ciryl Gane, the reigning UFC heavyweight champion, will make his Real American Freestyle wrestling debut against Cain Velasquez, the former two-time UFC heavyweight champion, at RAF 18 in Fresno, California, on 13 February 2027, ESPN and Sherdog reported.\n\nESPN reported that Gane will be the first active UFC champion to compete in an RAF match. Gane is a striker walking into a wrestler's sport. He grew up playing football and basketball, has never wrestled competitively and rarely wrestles offensively in his mixed martial arts fights, Sherdog reported. His last fight was a five-round defence of the heavyweight title against Josh Hokit in the UFC 334 main event in New York, which ESPN reported he took command of late after a difficult start.\n\nVelasquez comes the other way: he was an NCAA Division I All-American wrestler at Arizona State University before his MMA career, and his UFC run was built on relentless wrestling. He retired from MMA in 2019 and has not competed in combat sports since a pro-wrestling appearance, according to Sherdog. ESPN reported that Velasquez served a prison sentence for shooting at the vehicle of a man accused of molesting his young son, and has since been released.\n\nESPN described the match as the headline bout, but RAF's own announcement, quoted by Sherdog, calls Gane against Velasquez the co-main event, with Demetrious Johnson, the retired UFC flyweight champion, making his RAF debut against Merab Dvalishvili, the former UFC bantamweight champion, at the top of the card.\n\nThe event is at the Save Mart Center, Sherdog reported. RAF said it will stream on Fox Nation in the United States and on the RAF YouTube channel elsewhere.\n\nSources: ESPN, Sherdog",
+    status: "verified",
+    publishedAt: "2026-12-16T09:17:41-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-16-ciryl-gane-ufc-weigh-in.webp","square":"/photos/sq/combat-2026-12-16-ciryl-gane-ufc-weigh-in.webp","alt":"Ciryl Gane on the scale at the UFC Freedom 250 ceremonial weigh-in in Washington, June 2026","width":960,"height":1200,"licence":{"name":"Public domain","source":"https://commons.wikimedia.org/wiki/File:UFC_Freedom_250_Ceremonial_Weigh_In_(9748626).jpg","url":"https://creativecommons.org/publicdomain/mark/1.0/"}},
+    seoTitle: "Ciryl Gane vs Cain Velasquez: RAF 18 wrestling, 13 February",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/mma/story/_/id/50776311/ciryl-gane-first-active-ufc-champion-compete-raf","published":"2026-12-13"},{"outlet":"Sherdog","url":"https://www.sherdog.com/news/news/Ciryl-Gane-takes-on-unexpected-challenge-with-Real-American-Freestyle-signing-203991","published":"2026-12-14"}],
+    tier: "confirmed",
+    expires: "2027-02-14",
+  },
+  {
+    date: "2026-12-16",
     slug: "imane-khelif-beats-elsa-hemat-sixth-round-tko-paris",
     day: "Wednesday",
     headline: "Imane Khelif stops Elsa Hemat in sixth round in first fight since Olympic gold",

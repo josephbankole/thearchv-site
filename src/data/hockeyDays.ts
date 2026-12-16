@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const hockeyDays: DayEntry[] = [
   {
     date: "2026-12-16",
+    slug: "nathan-mackinnon-injury-return-winter-classic-avalanche",
+    day: "Wednesday",
+    headline: "Nathan MacKinnon could return for Avalanche at Winter Classic, says Jared Bednar",
+    dek: "Avalanche coach Jared Bednar says Nathan MacKinnon has a \"pretty good chance\" of playing by the 31 December Winter Classic, inside a 12-week timeline.",
+    body: "Nathan MacKinnon could be back for the Colorado Avalanche by the NHL Winter Classic against the Utah Mammoth on 31 December, or sooner, coach Jared Bednar said on Tuesday, 15 December 2026. Asked about the outdoor game at Rice-Eccles Stadium in Salt Lake City, Bednar said it was \"probably a pretty good chance\".\n\nMacKinnon went down holding his right hip in the second period of a 4-3 overtime loss to the Ottawa Senators on 12 November; the club lists it as a lower-body injury. The Avalanche first expected him to miss about a month. On 21 November they said 12 weeks, which pointed to a return around the All-Star break in early February. He returned to practice on Friday, 11 December, and has been taking part in what Bednar called \"basically full practice\".\n\nBednar would not give a date. \"When he feels like it's ready to go, then he'll go,\" he told NHL.com. \"But I'm not setting a timeline on it.\" Captain Gabriel Landeskog said MacKinnon looked like he was in midseason form.\n\nThe Avalanche coped at first. They won nine of their first 10 games after the injury and have gone 0-2-1 since, including a 3-2 overtime loss to the Mammoth in Denver on Monday. That makes 9-3-1 in the 13 games he has missed. Colorado has scored five goals in its past four games, and Bednar said the offence has come down to defencemen shooting or Cale Makar making plays.\n\nMacKinnon, 31, led the Avalanche with 30 points (10 goals, 20 assists) in 20 games before the injury. He led the NHL with 53 goals last season, won the Hart Trophy in 2024 and the Stanley Cup in 2022.\n\nColorado (20-9-4) hosts the New York Islanders on Wednesday night and the Carolina Hurricanes on Friday. The Winter Classic starts at 6 p.m. ET on New Year's Eve.\n\nSources: NHL.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-16T09:37:15-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-16-nathan-mackinnon-winter-classic.webp","square":"/photos/sq/hockey-2026-12-16-nathan-mackinnon-winter-classic.webp","alt":"Nathan MacKinnon of the Colorado Avalanche on the ice, photographed 2020","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Nathan_MacKinnon_playing_with_the_Avalanche_in_2020_(Quintin_Soloviev).jpg","attribution":"Quintin Soloviev"}},
+    seoTitle: "Nathan MacKinnon injury: Winter Classic return possible",
+    sources: [{"outlet":"NHL.com","url":"https://www.nhl.com/news/colorado-avalanche-nathan-mackinnon-injury-status-update-december-15-2026","published":"2026-12-15"},{"outlet":"ESPN","url":"https://www.espn.com/nhl/story/_/id/50792131/avalanc-nathan-mackinnon-eyes-return-winter-classic","published":"2026-12-15"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-16",
     slug: "mika-zibanejad-late-winner-rangers-end-devils-10-game-win-streak",
     day: "Wednesday",
     headline: "Mika Zibanejad scores with 12.5 seconds left as Rangers end Devils' 10-game win streak",

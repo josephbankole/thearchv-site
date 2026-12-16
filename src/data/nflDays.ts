@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-16",
+    slug: "aj-brown-out-regular-season-patriots-treveyon-henderson-return",
+    day: "Wednesday",
+    headline: "A.J. Brown's regular season is over as Patriots bring back TreVeyon Henderson",
+    dek: "The New England Patriots used their last return-from-IR designation on TreVeyon Henderson, so A.J. Brown can come back only in the playoffs.",
+    body: "The New England Patriots designated running back TreVeyon Henderson to return from injured reserve on Tuesday, 15 December 2026. It was their eighth and last designation of the NFL regular season, so wide receiver A.J. Brown, on injured reserve with a hamstring injury, cannot play again until the playoffs, ESPN and NBC Sports' Pro Football Talk reported.\n\nTeams get eight return designations in the regular season and more in the postseason. Brown's year is paused rather than finished, as long as the Patriots get there.\n\nThe call came quickly. At his Tuesday press conference, head coach Mike Vrabel said \"a couple guys\" were up for \"that one spot\" and that the move would not happen that day. Hours later, Pro Football Talk reported, Henderson walked onto the practice field dressed to practise. ESPN said he took part in a walk-through.\n\nFor Henderson, the return follows a medical scare away from the field. In a social media post in early November, he said he had experienced \"an unexpected and unusual medical emergency involving a series of unexplained neurological symptoms\" in October. The Patriots placed him on injured reserve on 14 November, according to the team's transaction log. They now have 21 days to put him back on the active roster.\n\nBrown hurt his hamstring in the Patriots' loss to the Detroit Lions in Munich and went on injured reserve on 28 November, the team's log shows. New England acquired him from the Philadelphia Eagles before the season.\n\nThe Patriots are 7-6 and visit the Kansas City Chiefs (9-4) on Monday, 21 December. Quarterback Drake Maye remains out with a fractured right fibula, ESPN reported, and Tommy DeVito has been running the offense.\n\nSources: ESPN, NBC Sports, Patriots.com",
+    status: "verified",
+    publishedAt: "2026-12-16T07:53:07-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-16-patriots-henderson-brown-ir.webp","square":"/photos/sq/nfl-2026-12-16-patriots-henderson-brown-ir.webp","alt":"TreVeyon Henderson in his Ohio State kit after the College Football Playoff National Championship, photographed January 2025","width":960,"height":1200,"licence":{"name":"CC BY 3.0","url":"https://creativecommons.org/licenses/by/3.0","source":"https://commons.wikimedia.org/wiki/File:2025-0120_TreVeyon_Henderson.jpg","attribution":"Bobak Ha'Eri"}},
+    seoTitle: "A.J. Brown out for regular season as Henderson returns",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50791927/patriots-designate-henderson-return-brown-playoffs","published":"2026-12-15"},{"outlet":"NBC Sports","url":"https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-designate-treveyon-henderson-to-return-from-ir-ending-a-j-browns-regular-season","published":"2026-12-15"},{"outlet":"Patriots.com","url":"https://www.patriots.com/news/transcript-head-coach-mike-vrabel-press-conference-12-15-x0015","published":"2026-12-15"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-16",
     slug: "eagles-jonathan-greenard-jalyx-hunt-injured-reserve",
     day: "Wednesday",
     headline: "Eagles put Jonathan Greenard and Jalyx Hunt on injured reserve, ending both seasons",

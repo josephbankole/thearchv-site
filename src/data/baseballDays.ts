@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const baseballDays: DayEntry[] = [
   {
+    date: "2026-12-16",
+    slug: "ipsos-poll-mlb-lockout-baseball-fans-salary-cap",
+    day: "Wednesday",
+    headline: "Six in 10 baseball fans back a salary cap, Ipsos lockout poll finds",
+    dek: "An Ipsos poll taken days into the MLB lockout found 60% of baseball fans want a salary cap, and 34% would blame the owners more if games are lost.",
+    body: "Most baseball fans want the salary cap that Major League Baseball's owners are holding out for, and far more of them would blame the owners than the players if games are lost. An Ipsos poll taken 4 to 6 December, days after Major League Baseball's owners locked out the players on 2 December, found 60% of American baseball fans want professional leagues to limit what each team spends on player salaries. Ipsos released the results on 11 December.\n\nThe cap is the issue the lockout turns on. MLB wants a salary cap and a salary floor in the next collective bargaining agreement. The Major League Baseball Players Association, led by Bruce Meyer, argues a cap exists to raise owners' profits. ESPN reported that a recent owners' proposal would set the floor at around $180 million, a figure half of the 30 clubs did not reach in 2026.\n\nAmong people who call themselves sports fans of any kind, 54% back a cap. Floors draw less support: 49% of baseball fans and 41% of sports fans want one. Ipsos found both groups more likely to see a cap as a way to keep competition even than as a way for owners to make more money.\n\nThe blame splits differently. If no labour agreement is reached, 44% of baseball fans would hold the owners and players equally responsible, 34% would blame the owners more and 9% would blame the players more. Two in five baseball fans said they would be less likely to watch MLB in the future if some games are not played. If the whole 2027 season is cancelled, that rises to 51%.\n\nThree in four baseball fans told Ipsos it costs too much to attend a game in person, and two in three said big-market clubs have too much of an advantage over small-market ones. Overall, 32% of Americans called themselves baseball fans, against 47% for the NFL.\n\nIpsos surveyed 1,012 US adults through its probability-based KnowledgePanel. Baseball fans made up roughly 300 of them, according to ESPN, so the fan figures rest on a much smaller group than the full sample.\n\nMLB and the players' union met on 10 December for the first time since the lockout began and made no progress on the cap, ESPN reported, with more talks scheduled this week.\n\nSources: Ipsos, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-16T07:11:47-05:00",
+    index: "index",
+    photo: {"src":"/photos/baseball-2026-12-16-ipsos-poll-fenway-park.webp","square":"/photos/sq/baseball-2026-12-16-ipsos-poll-fenway-park.webp","alt":"Fans walking past the Welcome to Fenway Park sign outside the home of the Boston Red Sox, photographed June 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Fenway_Park_-_Boston_04.jpg","attribution":"Farragutful"}},
+    seoTitle: "MLB lockout poll: 60% of baseball fans back a salary cap",
+    sources: [{"outlet":"Ipsos","url":"https://www.ipsos.com/en-us/some-baseball-fans-would-turn-away-mlb-if-lockout-hits-regular-season","published":"2026-12-11"},{"outlet":"ESPN","url":"https://www.espn.com/mlb/story/_/id/50797691/poll-most-mlb-fans-think-salary-cap-important-level-playing-field","published":"2026-12-16"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-13",
     slug: "cactus-league-letter-manfred-mlb-lockout-spring-training",
     day: "Sunday",

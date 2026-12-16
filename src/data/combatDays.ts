@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const combatDays: DayEntry[] = [
   {
+    date: "2026-12-16",
+    slug: "imane-khelif-beats-elsa-hemat-sixth-round-tko-paris",
+    day: "Wednesday",
+    headline: "Imane Khelif stops Elsa Hemat in sixth round in first fight since Olympic gold",
+    dek: "The Algerian Paris 2024 champion beat the French veteran by technical knockout in Paris on Tuesday, more than two years after the eligibility dispute.",
+    body: "Imane Khelif, the Algerian who won Olympic welterweight gold at Paris 2024, beat French boxer Elsa Hemat by technical knockout in the sixth round of a super welterweight bout at the Maison de la Mutualité in Paris on Tuesday 15 December 2026, The Associated Press and BBC Sport reported. It was her first fight since the Games.\n\nThe referee stopped it in the sixth with Hemat under a flurry of punches, according to the AP report carried by ESPN. Khelif, 27, started fast and kept hitting hard; Hemat's rare advances were stopped and countered. A partisan Paris crowd, many of them from the Algerian diaspora, chanted her name from the walk to the ring onwards.\n\nShe did not dress up the time away. \"It was the worse two years of my life, two years without getting in a ring,\" Khelif said, as quoted by the AP. She told BBC Sport: \"It's a dream, because I suffered a lot for the past two years.\" She also said she was not at her best after so long without competition and would correct her mistakes.\n\nThe two reports differ on her record. The AP called Tuesday's fight her professional debut. BBC Sport's record has her winning a professional bout against Suwanun Antanai before the Paris Games.\n\nThe comeback follows an eligibility dispute that ran through the Paris Olympics. In 2023 the International Boxing Association disqualified Khelif and Lin Yu-ting of Taiwan from its world championships, saying both had failed an eligibility test for women's competition. The International Olympic Committee, which had withdrawn its recognition of the IBA, cleared her to box in Paris. Khelif has always fought in women's categories and has repeatedly said she is female, BBC Sport noted, and in an interview with L'Équipe earlier this year she said she naturally carries the SRY gene.\n\nShe turned professional after World Boxing, the body approved to run boxing at the 2028 Los Angeles Olympics, barred her from its events unless she underwent genetic sex testing, the AP reported. Professional boxing has no sex testing. Tuesday's bout was sanctioned by the French Boxing Federation, which licenses her to box professionally in France. The IOC has since brought in one-time SRY gene screening for athletes in women's events from Los Angeles 2028, according to BBC Sport.\n\nKhelif told the AP her aim is a world title, then unifying the belts at welterweight or super welterweight. Neither report named an opponent or a date for her next fight.\n\nSources: ESPN (The Associated Press), BBC Sport",
+    status: "verified",
+    publishedAt: "2026-12-16T09:17:36-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-16-imane-khelif-maison-mutualite.webp","square":"/photos/sq/combat-2026-12-16-imane-khelif-maison-mutualite.webp","alt":"The Maison de la Mutualité in Paris, where Imane Khelif fought Elsa Hemat, photographed July 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Maison_Mutualit%C3%A9_-_Paris_V_(FR75)_-_2026-07-04_-_1.jpg","attribution":"Chabe01"}},
+    seoTitle: "Imane Khelif beats Elsa Hemat by sixth-round TKO in Paris",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/boxing/story/_/id/50793372/imane-khelif-wins-pro-debut-olympic-sex-eligibility-dispute","published":"2026-12-15"},{"outlet":"BBC Sport","url":"https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro","published":"2026-12-16"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-15",
     slug: "claressa-shields-usa-boxing-pathway-third-olympic-gold-la28",
     day: "Tuesday",

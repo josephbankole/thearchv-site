@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const hockeyDays: DayEntry[] = [
   {
+    date: "2026-12-16",
+    slug: "katerina-mrazova-pwhl-shootout-record-charge-beat-sea-lions",
+    day: "Wednesday",
+    headline: "Kateřina Mrázová sets PWHL shootout record as Charge beat Sea Lions 3-2",
+    dek: "Kateřina Mrázová scored twice in the shootout to pass Marie-Philip Poulin for the PWHL record as the Ottawa Charge beat the San Jose Sea Lions 3-2.",
+    body: "Kateřina Mrázová became the PWHL's all-time leader in shootout goals on Tuesday, 15 December 2026, scoring twice as the Ottawa Charge beat the San Jose Sea Lions 3-2 in a shootout at Canadian Tire Centre in Ottawa. The Czech forward has 10 shootout goals from 15 attempts, which moves her past Marie-Philip Poulin for the league record.\n\nShe has not missed this season. Mrázová is 5 for 5 in shootouts after scoring three on Sunday, a league record for one shootout, in Ottawa's 3-2 win at the Hamilton Havoc. On Tuesday Sanni Ahola stopped all four San Jose shooters, so two goals were enough.\n\nMrázová said luck came into the second one. She told the league that on that attempt she \"didn't really know what to do\" and \"kind of got lucky\".\n\nJenna Buglioni opened the scoring early in the first period, tucking a pass from Jordan Ray past Tia Chan for her first PWHL goal in her 22nd game. Buglioni, a 2025 first-round pick, was traded to Ottawa from Seattle in June. Reichen Kirchmair answered late in the period with a backhand for her own first goal; San Jose took her in the sixth round of the 2026 draft. Dara Greig put Ottawa back in front 34 seconds later.\n\nThe lead held until the third period, when Maddi Wheeler batted in a puck Daniela Pejšová had sent toward the crease. Overtime settled nothing.\n\nOttawa outshot San Jose 35-13. Chan made a career-high 32 saves. Ahola stopped 11 of 13 shots in her first start of the season and took her first win. The Charge have scored first in all four of their games this season.\n\nSan Jose, one of this season's PWHL expansion clubs, earned its first point in the league and scored more than once in a game for the first time. Neither team has a power-play goal this season; they went a combined 0 for 5.\n\nThe Sea Lions play at the Hamilton Havoc on Thursday, 17 December, in the second meeting of two expansion clubs still looking for their first win, then visit the Toronto Sceptres on Sunday. Ottawa plays in New York on Saturday, 19 December, chasing a third straight win.\n\nSources: PWHL (thepwhl.com)",
+    status: "verified",
+    publishedAt: "2026-12-16T09:37:10-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-16-katerina-mrazova-shootout-record.webp","square":"/photos/sq/hockey-2026-12-16-katerina-mrazova-shootout-record.webp","alt":"Kateřina Mrázová of the Ottawa Charge celebrating a goal, photographed 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 2.0","url":"https://creativecommons.org/licenses/by-sa/2.0","source":"https://commons.wikimedia.org/wiki/File:Kate%C5%99ina_Mr%C3%A1zov%C3%A1_(ice_hockey).jpg","attribution":"John Mac (John McClellan)"}},
+    seoTitle: "Kateřina Mrázová breaks PWHL shootout goals record",
+    sources: [{"outlet":"PWHL","url":"https://www.thepwhl.com/en/news/2026/december/15/mr-zov-s-shootout-magic-leads-ottawa-over-san-jose","published":"2026-12-15"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-15",
     slug: "jonathan-huberdeau-returns-hip-surgery-flames-lose-sabres-overtime",
     day: "Tuesday",

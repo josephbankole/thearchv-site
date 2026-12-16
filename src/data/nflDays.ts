@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const nflDays: DayEntry[] = [
   {
+    date: "2026-12-16",
+    slug: "eagles-jonathan-greenard-jalyx-hunt-injured-reserve",
+    day: "Wednesday",
+    headline: "Eagles put Jonathan Greenard and Jalyx Hunt on injured reserve, ending both seasons",
+    dek: "The Philadelphia Eagles placed edge rushers Jonathan Greenard and Jalyx Hunt on injured reserve on 15 December, ending their 2026 seasons.",
+    body: "The Philadelphia Eagles placed outside linebackers Jonathan Greenard and Jalyx Hunt on injured reserve on Tuesday, 15 December 2026. ESPN reported that the moves end both players' 2026 seasons. To fill a spot, the Eagles re-signed A.J. Epenesa, the edge rusher they had waived on Saturday.\n\nGreenard is due to have ankle surgery on Monday, his agent, Drew Rosenhaus, told ESPN's Adam Schefter. Rosenhaus said surgery \"was always going to be required for him to make a full recovery.\" The team said Greenard had played through an ankle injury all season.\n\nHis first year in Philadelphia never got going. The Eagles traded their third-round picks in 2026 and 2027 to the Minnesota Vikings for Greenard and a 2026 seventh-round pick, according to the team. A pectoral injury he suffered just before training camp kept him out of the first two games. His first sack as an Eagle came in Week 9 against the New York Giants, and he added another the following week. ESPN puts his season total at two.\n\nHunt left Sunday's game against the Indianapolis Colts early in the first quarter with a hand injury, which ESPN reported as a broken right hand. He led the Eagles in sacks (6.5) and interceptions (3) in 2025. In 12 games this season he has 16 tackles, 29 quarterback pressures and eight quarterback hits. He has no sacks, and the team says that is because each one he made was wiped out by an off-ball penalty.\n\nEpenesa was a second-round pick of the Buffalo Bills in 2020 and had 24 sacks in six seasons there. He has played nine games for the Eagles this year and made four tackles.\n\nThe Eagles are 4-9. They host the Seattle Seahawks (8-5) at Lincoln Financial Field on Saturday, 19 December, the first of three home games in a row.\n\nSources: ESPN, PhiladelphiaEagles.com",
+    status: "verified",
+    publishedAt: "2026-12-16T07:53:05-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-16-eagles-greenard-hunt-injured-reserve.webp","square":"/photos/sq/nfl-2026-12-16-eagles-greenard-hunt-injured-reserve.webp","alt":"Lincoln Financial Field, home of the Philadelphia Eagles, before a Monday Night Football game, photographed September 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Lincoln_Financial_Field,_Philadelphia,_2024.jpg","attribution":"JJonahJackalope"}},
+    seoTitle: "Eagles put Jonathan Greenard, Jalyx Hunt on injured reserve",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50792551/eagles-put-jonathan-greenard-season-ending-ir","published":"2026-12-15"},{"outlet":"PhiladelphiaEagles.com","url":"https://www.philadelphiaeagles.com/news/eagles-sign-olb-a-j-epenesa-place-olb-jonathan-greenard-and-olb-jalyx-hunt-on-injured-reserve","published":"2026-12-15"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-15",
     slug: "trevor-lawrence-concussion-jaguars-beat-steelers-27-9",
     day: "Tuesday",

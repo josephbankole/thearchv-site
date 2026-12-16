@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const hockeyDays: DayEntry[] = [
   {
     date: "2026-12-15",
+    slug: "jonathan-huberdeau-returns-hip-surgery-flames-lose-sabres-overtime",
+    day: "Tuesday",
+    headline: "Jonathan Huberdeau returns from hip surgery as Flames lose 4-3 to Sabres in overtime",
+    dek: "Jonathan Huberdeau played 11:46 in his first game since hip surgery as the Calgary Flames lost 4-3 in overtime to the Buffalo Sabres on Tuesday.",
+    body: "Jonathan Huberdeau played his first NHL game in more than ten months on Tuesday, 15 December 2026, and the Calgary Flames lost 4-3 in overtime to the Buffalo Sabres in Buffalo. The 33-year-old left winger had been out since 4 February with a hip injury that needed surgery.\n\nHe played 11:46 over 15 shifts and had one shot on goal, according to NHL.com's box score. Before the game he said the recovery had good days and bad ones, and that he had waited until he was sure. \"I wanted to make sure I'm 100%, and here I am today,\" Huberdeau said, ESPN reported.\n\nHuberdeau got ready with a conditioning stint for the Calgary Wranglers in the AHL and had five points in two games. This is his 15th NHL season and his fifth with Calgary since the Florida Panthers took him third overall in the 2011 draft. ESPN puts him 37 games short of 1,000. He had 10 goals and 25 points in 50 games last season before the injury.\n\nCalgary trailed for almost the whole night. Jason Zucker gave Buffalo the lead at 7:08 of the first period and Josh Norris made it 2-0 late in the second. Yegor Sharangovich scored at 9:23 of the third, Zucker answered at 13:36, and Joel Farabee pulled the Flames back within one at 16:04. Aydar Suniev then tied it 3-3 with four seconds left in regulation.\n\nOvertime lasted 3:04. Tage Thompson scored his 20th goal of the season, set up by Rasmus Dahlin, to win it for Buffalo. Ukko-Pekka Luukkonen made 28 saves for the Sabres and Dustin Wolf made 26 for Calgary.\n\nThe overtime point leaves Calgary at 14-18-3 with 31 points, sixth in the Pacific Division. Buffalo is 16-13-5 with 37 points, sixth in the Atlantic.\n\nThe Flames visit the Tampa Bay Lightning on Thursday, 17 December. The Sabres host the Montreal Canadiens on Friday, 18 December. Montreal arrive off a 4-1 win over the Edmonton Oilers on Monday: https://thearchv.ca/hockey/questions/2026-12-15/canadiens-beat-oilers-4-1-dylan-larkin-ends-win-streak/\n\nSources: ESPN, NHL.com",
+    status: "verified",
+    publishedAt: "2026-12-15T22:27:23-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-15-jonathan-huberdeau-returns-flames-sabres.webp","square":"/photos/sq/hockey-2026-12-15-jonathan-huberdeau-returns-flames-sabres.webp","alt":"Jonathan Huberdeau, number 10 for the Calgary Flames, in a game against the Seattle Kraken, photographed 4 November 2023","width":960,"height":1200,"licence":{"name":"CC BY-SA 2.0","url":"https://creativecommons.org/licenses/by-sa/2.0","source":"https://commons.wikimedia.org/wiki/File:Calgary_Flames_at_Seattle_Kraken_-_November_4,_2023_-_Jonathan_Huberdeau,_Mikael_Backlund_and_Philipp_Grubauer_(53316880616).jpg","attribution":"Jenn G from Seattle, WA"}},
+    seoTitle: "Jonathan Huberdeau returns, Flames lose 4-3 in OT to Sabres",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nhl/story/_/id/50790959/flames-huberdeau-hip-surgery-make-season-debut","published":"2026-12-16"},{"outlet":"NHL.com","url":"https://www.nhl.com/gamecenter/cgy-vs-buf/2026/12/15/2026020537","published":"2026-12-15"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-15",
     slug: "canadiens-beat-oilers-4-1-dylan-larkin-ends-win-streak",
     day: "Tuesday",
     headline: "Canadiens beat Oilers 4-1 to end Edmonton's seven-game winning streak",

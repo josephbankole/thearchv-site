@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const f1Days: DayEntry[] = [
   {
+    date: "2026-12-16",
+    slug: "gianpiero-lambiase-mclaren-start-date-1-july-2027",
+    day: "Wednesday",
+    headline: "Gianpiero Lambiase to start at McLaren on 1 July 2027 as Red Bull name his replacements",
+    dek: "McLaren confirmed on 15 December that Max Verstappen's former race engineer joins as chief racing officer on 1 July 2027, after gardening leave.",
+    body: "Max Verstappen's old radio voice has a start date. McLaren confirmed on Tuesday 15 December 2026 that Gianpiero Lambiase, Verstappen's race engineer at Red Bull Racing from 2016 until this month, will begin work as McLaren's chief racing officer on 1 July 2027.\n\nThe date was the one thing missing when McLaren announced the move in April. The team said then only that he would arrive no later than 2028, the year his Red Bull contract was due to run out, according to ESPN and Formula1.com. The two teams have since agreed a period of gardening leave, which runs until his start date. We covered his final weekend with Verstappen on 5 December: https://thearchv.ca/f1/questions/2026-12-05/is-abu-dhabi-verstappens-last-race-with-gianpiero-lambiase/\n\nAt McLaren he will run the Formula 1 team day to day and report to team principal Andrea Stella. Stella has carried the chief racing officer's duties himself, on an interim basis, since he became team principal in 2023, ESPN reported.\n\nRed Bull named their replacements the same day. Tom McCullough starts as head of racing in January 2027, in charge of the race and car build departments and reporting to technical director Pierre Waché, Formula1.com said. McCullough has worked in Formula 1 since joining Williams in 2002 and spent the last stretch of that career at Aston Martin, where he was performance director until the end of 2024.\n\nTom Hart becomes Verstappen's race engineer from January, a job he has already done in part. Hart stood in for Lambiase at the United States, São Paulo, Las Vegas and Qatar Grands Prix this season, and he was on the radio when Verstappen won in Las Vegas. He joined Red Bull as a placement student in 2012 and had been Verstappen's performance engineer since 2021.\n\nLaurent Mekies, Red Bull's chief executive and team principal, thanked Lambiase \"for his dedication over more than a decade, in the good moments and in the more difficult moments.\"\n\nLambiase joined Red Bull in 2015 and was paired with Verstappen the following year, after the Dutchman's promotion from Toro Rosso. Together they won four drivers' championships, from 2021 to 2024, and their last race together ended with a Verstappen win at the Abu Dhabi Grand Prix on 6 December.\n\nMcCullough and Hart start in January, before the 2027 season opens at the Bahrain Grand Prix on 12 to 14 March. Lambiase's first day at McLaren is 1 July.\n\nSources: Formula1.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-16T08:11:38-05:00",
+    index: "index",
+    photo: {"src":"/photos/f1-2026-12-16-gianpiero-lambiase-mclaren-start-date.webp","square":"/photos/sq/f1-2026-12-16-gianpiero-lambiase-mclaren-start-date.webp","alt":"McLaren team principal Andrea Stella at the 2024 Chinese Grand Prix","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Andrea_Stella_2024.jpg","attribution":"Liauzh"}},
+    seoTitle: "Gianpiero Lambiase starts at McLaren on 1 July 2027",
+    sources: [{"outlet":"Formula1.com","url":"https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH","published":"2026-12-15"},{"outlet":"ESPN","url":"https://www.espn.com/f1/story/_/id/50790393/max-verstappen-gianpiero-lambiase-red-bull-mclaren","published":"2026-12-15"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-14",
     slug: "fred-vasseur-resigns-ferrari-team-principal",
     day: "Monday",

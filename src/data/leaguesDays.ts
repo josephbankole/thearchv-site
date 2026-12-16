@@ -7,6 +7,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const leaguesDays: DayEntry[] = [
   {
+    date: "2026-12-16",
+    day: "Wednesday",
+    headline: "Manchester United go to Arsenal with bottom place at Christmas in play",
+    dek: "Manchester United are 19th, level on points with Crystal Palace. Only four of 34 clubs bottom on Christmas Day have stayed up in the Premier League.",
+    body: "Manchester United go to Arsenal on Sunday 20 December 19th in the Premier League, level on points with Crystal Palace, the bottom club, after losing 2-1 at Selhurst Park on 13 December. BBC Sport's Simon Stone reports that United may need some kind of result at the Emirates to avoid being bottom on Christmas Day. Only four of the 34 Premier League clubs bottom at Christmas have survived.\n\nMauricio Pochettino said his side were the better team at Palace. Their conversion rate of 6.5% is the joint worst in the league, level with Nottingham Forest. The clearest miss was Joshua Zirkzee's, scooped over the bar with only former United goalkeeper Dean Henderson to beat. Danny Murphy told BBC Match of the Day: \"The basics just aren't being done. You can't win football matches defending like that.\"\n\nThe defence is down to two fit senior centre-backs. Matthijs de Ligt has joined Lisandro Martínez and Leny Yoro on the injured list, leaving Harry Maguire and Ayden Heaven. Heaven is 20 and has 37 senior appearances. He was caught dawdling on a loose ball before Palace's second goal and replaced four minutes later. Pochettino confirmed that neither he nor Maguire was concussed after their clash of heads.\n\nFifty-four years ago today, on 16 December 1972, United lost 5-0 at Crystal Palace in Frank O'Farrell's last match in charge. Tommy Docherty, appointed around Christmas, was given the job of keeping them in the top flight. Arsenal, the champions and title favourites, are next.\n\nSources: BBC Sport (Simon Stone), Manchester United",
+    status: "verified",
+    publishedAt: "2026-12-16T06:27:57-05:00",
+    index: "noindex",
+    photo: {"src":"/photos/leagues-2026-12-16-manchester-united-christmas.webp","square":"/photos/sq/leagues-2026-12-16-manchester-united-christmas.webp","alt":"Mauricio Pochettino with a hand on his chest at a match, photographed July 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_Belgium_v_USA_6_July_2026-263.jpg","attribution":"Bryan Berlin"}},
+    seoTitle: "Manchester United bottom at Christmas: 4 of 34 survived",
+    sources: [{"outlet":"BBC Sport (Simon Stone, via Yahoo Sports)","url":"https://sports.yahoo.com/soccer/articles/defensive-shambles-missed-chances-man-233211747.html","published":"2026-12-13"},{"outlet":"Manchester United","url":"https://www.manutd.com/en/club/history/history-by-decade/1970-1979-or-history-by-decade"}],
+    tier: "reported",
+    expires: "2026-12-20",
+  },
+  {
     date: "2026-12-14",
     day: "Monday",
     headline: "Manchester United lose 2-1 at Crystal Palace and sit level on points with the bottom club",

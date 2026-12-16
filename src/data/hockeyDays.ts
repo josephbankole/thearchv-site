@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const hockeyDays: DayEntry[] = [
   {
+    date: "2026-12-15",
+    slug: "canadiens-beat-oilers-4-1-dylan-larkin-ends-win-streak",
+    day: "Tuesday",
+    headline: "Canadiens beat Oilers 4-1 to end Edmonton's seven-game winning streak",
+    dek: "Dylan Larkin scored once and set up two goals as the Montreal Canadiens beat Connor McDavid's Edmonton Oilers 4-1 at the Bell Centre on 14 December.",
+    body: "The Montreal Canadiens beat the Edmonton Oilers 4-1 at the Bell Centre on Monday, 14 December 2026, ending Edmonton's seven-game winning streak on the last night of a five-game road trip. Dylan Larkin scored once and set up two more, and the Oilers lost for the first time since 27 November.\n\nMontreal won it with two power-play goals in just over two minutes of the first period. Noah Dobson opened the scoring at 10:42 when his point shot trickled through Oilers goaltender Devon Levi. Connor McDavid tied it at 12:43, tapping in a Leon Draisaitl pass at the edge of the crease for his 22nd goal of the season. Edmonton then took two penalties in the offensive zone. Larkin scored on the first power play at 14:26, and Juraj Slafkovsky put a loose puck in for 3-1 at 16:43, with Larkin on the assist.\n\nOliver Kapanen made it 4-1 at 8:18 of the second period. He took the puck from Mattias Ekholm, who had received a pass from Evan Bouchard while playing without a stick, and finished the play. Jakub Dobes was in goal for the win.\n\nMcDavid's first period went sideways twice. He was ruled offside on what would have been Vasily Podkolzin's opening goal, and the goal was overturned on review. He then took a minor penalty for a hit from behind that sent Montreal defenceman Alexandre Carrier into the end boards, and the cheers he got before the game turned to boos, the Associated Press reported.\n\nLarkin has now scored in four straight games, against the Vegas Golden Knights, Anaheim Ducks, Columbus Blue Jackets and Oilers. He has 14 points in 21 games this season, eight of them in 11 games since he joined Montreal from the Detroit Red Wings, according to NHL.com.\n\nMontreal is 17-12-6 with 40 points, fourth in the Atlantic Division, and has won two in a row after losing nine of ten. Edmonton is 24-8-4 with 52 points and still leads the Pacific Division.\n\nMcDavid's goal took him to 75 points in 36 games. In an 84-game season that leaves 48 games to find the 125 points he needs for 200, or 2.60 a game, up from 2.57 before Monday. The full arithmetic is at https://thearchv.ca/hockey/questions/2026-12-14/connor-mcdavid-200-point-pace-126-needed-49-games/\n\nThe Oilers host the Dallas Stars on Thursday, 17 December. The Canadiens visit the Buffalo Sabres on Friday, 18 December.\n\nSources: ESPN (Associated Press), NHL.com",
+    status: "verified",
+    publishedAt: "2026-12-15T21:03:07-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-15-canadiens-beat-oilers-4-1-larkin.webp","square":"/photos/sq/hockey-2026-12-15-canadiens-beat-oilers-4-1-larkin.webp","alt":"Edmonton Oilers captain Connor McDavid in a game against the New York Rangers at Rogers Place, Edmonton, photographed 9 November 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Connor_McDavid_in_2026.jpg","attribution":"Quintin Soloviev"}},
+    seoTitle: "Canadiens 4-1 Oilers: Dylan Larkin ends Edmonton win streak",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nhl/recap?gameId=401892928","published":"2026-12-15"},{"outlet":"NHL.com","url":"https://www.nhl.com/gamecenter/edm-vs-mtl/2026/12/14/2026020533","published":"2026-12-14"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-14",
     slug: "connor-mcdavid-200-point-pace-126-needed-49-games",
     day: "Monday",

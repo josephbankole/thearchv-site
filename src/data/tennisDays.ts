@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const tennisDays: DayEntry[] = [
   {
+    date: "2026-12-16",
+    slug: "cruz-hewitt-australian-open-2027-wildcard",
+    day: "Wednesday",
+    headline: "Cruz Hewitt gets Australian Open 2027 wildcard for his Grand Slam debut",
+    dek: "Lleyton Hewitt's 18-year-old son is in the 2027 Australian Open main draw on a wildcard, with Alexei Popyrin and Storm Hunter.",
+    body: "Cruz Hewitt, the 18-year-old son of two-time Grand Slam champion Lleyton Hewitt, has a wildcard into the main draw of the 2027 Australian Open. Tennis Australia announced it on Tuesday, 15 December, Melbourne time, so his Grand Slam main-draw debut comes at Melbourne Park in January.\n\nAlexei Popyrin and Storm Hunter got singles wildcards on the same day. The three of them take the number of Australians in the main draws to 15, on top of the 12 already on the entry lists released on 9 December.\n\nTennis Australia called his 2026 a breakthrough. He reached the boys' singles final at Wimbledon, won his first ATP Tour matches and took his ranking from 789th in March to a high of 314th in October. Tennis Australia counts 34 wins for him across the season.\n\nThe first tour-level win came at the ATP 500 event in Washington. He came through qualifying and beat Marcos Giron, then lost to Alex de Minaur, the Australian No. 1, in the second round. He also won a round at the ATP 250 in Winston-Salem and reached three Challenger quarterfinals.\n\nMelbourne has not been kind to him so far. He lost in the first round of qualifying there in each of the past two years, and his last appearance at Melbourne Park was in the junior event in 2025.\n\n\"I'm very grateful to Tennis Australia for the wildcard and the opportunity to compete at my home Slam,\" Hewitt said in a statement from Tennis Australia. \"It's a dream come true.\"\n\nThe surname sets a high bar. Lleyton Hewitt won the 2001 US Open and Wimbledon in 2002, played 20 Australian Opens and reached the final there in 2005. He is now Australia's Davis Cup captain.\n\nPopyrin, a former world No. 19 now ranked 128th, has not played since he ended his season after the US Open to rest his body. He has reached the third round in Melbourne three times. Hunter, a left-hander, came through qualifying at her past two Australian Opens and is back inside the top 150 after starting the year at No. 428.\n\nTwo French players, Moise Kouame and Clara Burel, also got main-draw wildcards under the reciprocal deal between Tennis Australia and the French Tennis Federation. The full list of who is already in is on our Australian Open 2027 entry list page: https://thearchv.ca/tennis/questions/2026-12-09/australian-open-2027-entry-list/\n\nQualifying runs from 10 to 16 January. The main draw starts on 17 January, and the final is on 31 January.\n\nSources: Tennis Australia (ausopen.com), ESPN",
+    status: "verified",
+    publishedAt: "2026-12-16T08:29:43-05:00",
+    index: "index",
+    photo: {"src":"/photos/tennis-2026-12-10-madison-keys-out-of-2027-australian-open.webp","square":"/photos/sq/tennis-2026-12-10-madison-keys-out-of-2027-australian-open.webp","alt":"Rod Laver Arena at Melbourne Park before the 2025 Australian Open women's doubles final, photographed 26 January 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Rod_Laver_Arena_before_the_2025_Australian_Open_Women%27s_Doubles_Final_-_26_January_2025.jpg","attribution":"CityBoy777"}},
+    seoTitle: "Cruz Hewitt gets Australian Open 2027 wildcard",
+    sources: [{"outlet":"Australian Open","url":"https://ausopen.com/articles/news/ao-2027-wildcards-hewitt-popyrin-hunter","published":"2026-12-15"},{"outlet":"ESPN","url":"https://www.espn.com/tennis/story/_/id/50783107/cruz-hewitt-son-lleyton-gets-australian-open-wild-card","published":"2026-12-14"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-14",
     slug: "itf-world-champions-2026-zverev-rybakina",
     day: "Monday",

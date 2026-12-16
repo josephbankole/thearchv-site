@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const basketballDays: DayEntry[] = [
   {
+    date: "2026-12-16",
+    slug: "damian-lillard-says-no-blood-clot-nba-panel-review",
+    day: "Wednesday",
+    headline: "Damian Lillard says he has no blood clot as NBA panel reviews his return",
+    dek: "Damian Lillard has not played since 25 November. An NBA medical panel is reviewing a possible new clot in his right calf; he says his tests found none.",
+    body: "Damian Lillard said on Tuesday, 15 December 2026, that he does not have a blood clot, hours after ESPN reported that an NBA medical panel was reviewing the Portland Trail Blazers guard over a possible new clot in his right calf.\n\nLillard has not played since 25 November against the San Antonio Spurs. He sat out again on Tuesday night, when Portland lost 120-111 at home to the Denver Nuggets. The team listed his absence as right calf injury management.\n\nShams Charania of ESPN reported, citing sources, that the league's Fitness to Play panel is assessing whether there is a new clot in the same calf, and that a ruling is expected soon. The panel is a group of physicians set up under the NBA's collective bargaining agreement to decide whether a player with a potentially life-threatening condition is fit to practise and play.\n\nLillard gave his own account before the Nuggets game, as reported by The Associated Press. He said he asked for the leg to be checked when he first felt tightness, because of his history, and that the checks came back clear: \"I don't have a clot.\" He listed blood tests, ultrasounds, CT scans and visits to specialists, and said the cautious approach was understandable but that he does not \"need to be protected.\"\n\nPortland coach Micah Nori would not describe the injury and called Lillard day-to-day. Nori said he would only state facts he knew to be confirmed, and that the team was still waiting for some.\n\nLillard was diagnosed with a blood clot in his right calf in March 2025, while he played for the Milwaukee Bucks. He came back for the playoffs, then tore his right Achilles tendon in the first round against the Indiana Pacers and missed the whole of the 2025-26 season. He rejoined Portland and played the first 18 games of this season, averaging 20.9 points and 4.2 assists.\n\nThe Blazers are 15-11 after four straight defeats.\n\nThe panel's ruling decides whether he is available when Portland visit the Indiana Pacers on Thursday, 17 December.\n\nSources: ESPN, Sportsnet (The Associated Press)",
+    status: "verified",
+    publishedAt: "2026-12-16T07:42:07-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-16-lillard-moda-center-rip-city.webp","square":"/photos/sq/basketball-2026-12-16-lillard-moda-center-rip-city.webp","alt":"The Rip City sign outside the Moda Center, home of the Portland Trail Blazers, photographed October 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Moda_Center,_Portland,_Oregon,_2025_-_04.jpg","attribution":"Another Believer"}},
+    seoTitle: "Damian Lillard says no blood clot as NBA panel reviews him",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50791460/sources-nba-reviewing-damian-lillard-possible-new-blood-clot","published":"2026-12-15"},{"outlet":"Sportsnet (The Associated Press)","url":"https://www.sportsnet.ca/nba/article/report-blazers-lillard-under-review-by-nba-over-possibility-of-new-blood-clot/","published":"2026-12-16"}],
+    tier: "reported",
+  },
+  {
     date: "2026-12-15",
     slug: "indiana-fever-fire-stephanie-white-head-coach",
     day: "Tuesday",

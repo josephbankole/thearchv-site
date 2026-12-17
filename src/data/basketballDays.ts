@@ -10,6 +10,21 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-17",
+    slug: "scottie-barnes-knee-injury-spurs-beat-raptors-106-93",
+    day: "Thursday",
+    headline: "Scottie Barnes hurts right knee as Spurs beat Raptors 106-93",
+    dek: "Scottie Barnes was helped off in the third quarter on 16 December and did not return as Victor Wembanyama's Spurs won 106-93 in Toronto.",
+    body: "Scottie Barnes was helped off the floor with a right knee injury late in the third quarter of the Toronto Raptors' 106-93 home loss to the San Antonio Spurs on Wednesday, 16 December 2026. He landed awkwardly after contesting a drive by Jordan McLaughlin, stayed down beyond the baseline holding his knee, and could not put weight on the leg as he was taken off, according to The Associated Press and theScore.\n\nTSN's Raegan Subban reported the injury as a right knee contusion, theScore said. Barnes had treatment, came back to the bench and did not re-enter the game. He had 15 points in 27 minutes. The Raptors had not given an update by Thursday morning, a day before they host the Golden State Warriors.\n\nEarlier this month Barnes scored 54 points to tie the Raptors' single-game record. Toronto are already without Kawhi Leonard, their big offseason acquisition, and Wednesday was their third straight defeat. They are 10-16.\n\nThe Spurs shot poorly from three in the first half and won anyway, because Victor Wembanyama had 26 points, 16 rebounds and eight blocks in 27 minutes. A night earlier he had closed out a comeback win at the Cleveland Cavaliers almost on his own in the fourth quarter.\n\nStephon Castle added 21 points and Dylan Harper, back after an ankle problem, scored 17. Jakob Poeltl led Toronto with 24 and RJ Barrett had 17.\n\nSan Antonio are 23-5, the best record in the NBA.\n\nSources: ESPN (The Associated Press), theScore",
+    status: "verified",
+    publishedAt: "2026-12-17T07:42:02-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-17-scottie-barnes-knee-spurs-raptors.webp","square":"/photos/sq/basketball-2026-12-17-scottie-barnes-knee-spurs-raptors.webp","alt":"Victor Wembanyama of the San Antonio Spurs at the 2025 NBA Cup, photographed December 2025","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup_(cropped).jpg","attribution":"Daiei Onoguchi"}},
+    seoTitle: "Scottie Barnes knee injury as Spurs beat Raptors 106-93",
+    sources: [{"outlet":"ESPN (The Associated Press)","url":"https://www.espn.com/nba/recap?gameId=401910123","published":"2026-12-17"},{"outlet":"theScore","url":"https://www.thescore.com/nba/news/3686108/raptors-barnes-helped-off-court-with-knee-injury-in-loss-to-spurs","published":"2026-12-17"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-17",
     slug: "luka-doncic-lakers-record-31-points-quarter-timberwolves",
     day: "Thursday",
     headline: "Luka Doncic scores Lakers-record 31 in a quarter, 42 in win over Timberwolves",

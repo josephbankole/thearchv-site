@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const combatDays: DayEntry[] = [
   {
+    date: "2026-12-17",
+    slug: "ufc-london-2027-o2-arena-20-march-tickets",
+    day: "Thursday",
+    headline: "UFC confirms London return at The O2 on 20 March 2027",
+    dek: "The UFC returns to The O2 in London on Saturday 20 March 2027, its 18th London event, with no fights booked yet and tickets on sale from 29 January.",
+    body: "The UFC will hold its next London card at The O2 on Saturday 20 March 2027, the promotion announced on Wednesday 16 December 2026. It will be the UFC's 18th event in the city, according to UFC.com. No fights have been booked yet.\n\nTickets go on general sale on 29 January through AXS. UFC Fight Club members get early access on 27 January, and fans who register their interest at ufc.com/London get a priority window on 28 January, the UFC said.\n\nUFC president and chief executive Dana White tied the date to an anniversary. \"Twenty-five years ago, we held our first-ever event in London,\" he said in the UFC's statement, adding that he \"can't wait to get back there in 2027.\"\n\nThat first visit was UFC 38 at the Royal Albert Hall in July 2002, ESPN noted. The O2 has been the UFC's usual British venue in recent years, though Co-op Live in Manchester staged UFC 304 in July 2024, headlined by the British fighters Leon Edwards and Tom Aspinall.\n\nThe last London card was a Fight Night at The O2 on 21 March 2026. Movsar Evloev beat Lerone Murphy by majority decision in the main event, ESPN reported, and London's Shanelle Dyer earned a Performance of the Night bonus with a second-round TKO on her UFC debut.\n\nThe UFC's statement named Paddy Pimblett and Lone'er Kavanagh as the faces of British MMA, without putting either on the card. The first fixed date is 27 January, when the Fight Club presale opens.\n\nSources: UFC.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-17T09:19:12-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-17-ufc-london-2027-o2-arena.webp","square":"/photos/sq/combat-2026-12-17-ufc-london-2027-o2-arena.webp","alt":"The O2 Arena in Greenwich, London, seen from a nearby car park, photographed April 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 2.0","url":"https://creativecommons.org/licenses/by-sa/2.0","source":"https://commons.wikimedia.org/wiki/File:Car_parking_near_the_O2_Arena_-_geograph.org.uk_-_8032568.jpg","attribution":"Alan Hughes"}},
+    seoTitle: "UFC London 2027: The O2 on 20 March, tickets 29 January",
+    sources: [{"outlet":"UFC.com","url":"https://www.ufc.com/news/ufc-returns-london-electric-night-o2-march-20","published":"2026-12-16"},{"outlet":"ESPN","url":"https://www.espn.com/ufc/story/_/id/50799271/ufc-london-mma-2027","published":"2026-12-16"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-16",
     slug: "ciryl-gane-cain-velasquez-raf-18-fresno-wrestling",
     day: "Wednesday",

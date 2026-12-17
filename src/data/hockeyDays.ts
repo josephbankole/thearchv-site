@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const hockeyDays: DayEntry[] = [
   {
     date: "2026-12-17",
+    slug: "rangers-reacquire-victor-mancini-canucks-vincent-iorio-trade",
+    day: "Thursday",
+    headline: "Rangers reacquire Victor Mancini from Canucks for Vincent Iorio and a conditional pick",
+    dek: "The New York Rangers sent defenceman Vincent Iorio and a conditional 2027 sixth-round pick to the Vancouver Canucks for Victor Mancini on 16 December.",
+    body: "The New York Rangers reacquired defenceman Victor Mancini from the Vancouver Canucks on Wednesday, 16 December 2026, sending defenceman Vincent Iorio and a conditional sixth-round pick in the 2027 NHL draft the other way. Both clubs announced the trade.\n\nMancini, 24, is going back to the organisation that drafted him. The Rangers took him in the fifth round of the 2022 draft, and he went to Vancouver in January 2025 as part of the package for J.T. Miller, alongside Filip Chytil and a conditional first-round pick.\n\nHe has 63 NHL games over three seasons, with two goals and nine assists. This season he has split his time between the Canucks and their American Hockey League affiliate, the Abbotsford Canucks.\n\nIorio comes home. He is from Coquitlam, British Columbia, and has played 36 NHL games for the Washington Capitals, the San Jose Sharks and the Rangers. This season he has three points in 20 games for the Hartford Wolf Pack, the Rangers' AHL affiliate. Vancouver general manager Ryan Johnson pointed out that he is a two-time Calder Cup champion.\n\n\"Giving Victor an opportunity to return to New York and continue his hockey career with the Rangers is a move that works well for both him and our hockey club,\" Johnson said, according to ESPN.\n\nThe Rangers lost 4-2 at the Philadelphia Flyers on Wednesday night. They host the Nashville Predators on Friday, 18 December. The Canucks host the San Jose Sharks on Saturday, 19 December.\n\nSources: NHL.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-17T09:34:55-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-17-rangers-mancini-trade.webp","square":"/photos/sq/hockey-2026-12-17-rangers-mancini-trade.webp","alt":"Victor Mancini with the Abbotsford Canucks during the 2025 Calder Cup Finals","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Victor_Mancini_during_2025_Calder_Cup_Finals_Game_3.jpg","attribution":"TheAHL"}},
+    seoTitle: "Rangers reacquire Victor Mancini from Canucks for Iorio",
+    sources: [{"outlet":"NHL.com (New York Rangers)","url":"https://www.nhl.com/rangers/news/rangers-acquire-victor-mancini-in-exchange-for-vincent-iorio-and-conditional-sixth-round-draft-pick-in-2027-draft","published":"2026-12-16"},{"outlet":"ESPN","url":"https://www.espn.com/nhl/story/_/id/50803060/rangers-add-victor-mancini-trade-vincent-iorio-canucks","published":"2026-12-16"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-17",
     slug: "celebrini-stenberg-11-game-point-streaks-pass-gretzky-kurri",
     day: "Thursday",
     headline: "Macklin Celebrini and Ivar Stenberg pass Gretzky and Kurri with 11-game point streaks",

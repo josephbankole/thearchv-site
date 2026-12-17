@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const baseballDays: DayEntry[] = [
   {
+    date: "2026-12-17",
+    slug: "mark-walter-guggenheim-federal-probe-declination-letter",
+    day: "Thursday",
+    headline: "Dodgers owner Mark Walter's Guggenheim no longer a target in federal fraud probe",
+    dek: "Federal prosecutors told Guggenheim Partners on 15 December it is no longer a target, but the wider inquiry into Mark Walter's businesses goes on.",
+    body: "Guggenheim Partners, the investment firm led by Los Angeles Dodgers controlling owner Mark Walter, said on 16 December 2026 that federal prosecutors in Manhattan no longer treat it as a subject or target of a fraud investigation. The wider inquiry into Walter's businesses is still open.\n\nGuggenheim's statement says it received a declination letter from the U.S. Attorney's Office for the Southern District of New York on 15 December. It covers three entities, Guggenheim Partners, Guggenheim Capital and GIH Borrower, and relates to an investigation into fraud connected with a Guggenheim subsidiary, Guggenheim Private Investments.\n\nThe same statement sets out what the letter does not do. It gives no immunity, and it is not a finding of factual innocence for Guggenheim, its parent or affiliated companies, or anyone who manages them. A separate investigation, the one behind requests for material about Guggenheim Life and Annuity Company, a former Guggenheim Capital subsidiary, is still going.\n\nGroup 1001, which oversees insurance companies at the centre of the probe, said it received a declination letter of its own on 9 November, ESPN reported. TWG Global Group, the holding company above both firms, said it \"continues to cooperate\" with the Southern District of New York and looks forward to \"fully resolving this matter\".\n\nThe New York Times read the letters as prosecutors narrowing the investigation rather than clearing Walter, according to ESPN.\n\nWalter has been under investigation by federal prosecutors in Manhattan and by the Securities and Exchange Commission for more than a year. ESPN reported that the inquiry followed a whistleblower complaint about loans between insurance companies in his portfolio and how those dealings were reported to insurance regulators.\n\nSince the probe became public in July, Walter has sold his stake in the Los Angeles Lakers and his stake in Chelsea, ESPN reported, and has reportedly agreed to sell the WNBA's Los Angeles Sparks. Those sales have fed talk that the Dodgers could be next. Dodgers chief executive Stan Kasten said twice during the 2026 season that the club was not for sale, and Walter told the California Post in October that he was keeping the team \"no matter what\", ESPN reported.\n\nTWG Global said it is still working with prosecutors to answer their remaining questions. It gave no timetable for that.\n\nSources: ESPN, Guggenheim Investments statement via GlobeNewswire",
+    status: "verified",
+    publishedAt: "2026-12-17T07:12:18-05:00",
+    index: "index",
+    photo: {"src":"/photos/baseball-2026-12-17-dodger-stadium-walter-probe.webp","square":"/photos/sq/baseball-2026-12-17-dodger-stadium-walter-probe.webp","alt":"Dodger Stadium in Los Angeles during a Chicago Cubs game against the Los Angeles Dodgers, photographed April 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Dodger_Stadium_and_Chavez_Ravine_far_view,_Chicago_Cubs_at_Los_Angeles_Dodgers,_(April_12,_2025).jpg","attribution":"Spatms"}},
+    seoTitle: "Mark Walter's Guggenheim no longer a federal probe target",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/mlb/story/_/id/50801424/dodgers-owner-told-two-companies-no-longer-being-investigated","published":"2026-12-16"},{"outlet":"Guggenheim Investments via GlobeNewswire","url":"https://finance.yahoo.com/markets/stocks/articles/guggenheim-announces-receipt-declination-letter-065400327.html","published":"2026-12-16"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-16",
     slug: "ipsos-poll-mlb-lockout-baseball-fans-salary-cap",
     day: "Wednesday",

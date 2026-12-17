@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const tennisDays: DayEntry[] = [
   {
+    date: "2026-12-17",
+    slug: "croatian-tennis-chief-vladimir-jovanoski-banned-18-years-wildcards",
+    day: "Thursday",
+    headline: "Former Croatian Tennis Association chief banned 18 years over corrupt wildcards",
+    dek: "The ITIA banned Vladimir Jovanoski for handing wildcards to players set to fix matches at a 2023 event in Osijek. Coach Marino Jakić got five years.",
+    body: "The International Tennis Integrity Agency (ITIA) has banned Vladimir Jovanoski, the former chief executive of the Croatian Tennis Association, from tennis for 18 years. The agency announced it on Wednesday, 16 December, and said Jovanoski handed out wildcards at a World Tennis (formerly ITF) tournament in Osijek, Croatia, in August 2023 to players whose matches were meant to be fixed and bet on.\n\nMarino Jakić, a Croatian coach who got one of those wildcards, was banned for five years and three months. He admitted fixing one match at the Osijek event and taking €3,500 for it. He also admitted he did not report corrupt approaches made to him in 2020 and 2022.\n\nBoth men accepted the sanctions directly with the ITIA. Neither went before an independent Anti-Corruption Hearing Officer, and the agency gave both a reduction for co-operating and admitting the breaches early.\n\nJovanoski organised the tournament and chose who got some of its wildcards, Jakić and the Serbian player Stefan Milićević among them. He admitted giving out some of those wildcards, and setting the match schedule, knowing it would make the fixing possible. He also admitted he never reported what he knew to the ITIA. He said he set the event up to give Croatia more professional tournaments and to raise money for the sport there.\n\nThe ITIA said it found no evidence that Jovanoski made any money from the scheme, and that not every wildcard at the event went out for corrupt reasons. Jovanoski left the federation in 2025.\n\nJovanoski was also fined $40,000, with $30,000 of it suspended. Jakić was fined $30,000, with $21,000 suspended.\n\nThe bans cover more than playing. Neither man may play, coach, officiate, hold any role at or attend any event run or sanctioned by World Tennis, the WTA, the ATP, the Grand Slams or any national association.\n\nThe agency said both cases came out of a wider investigation into match-fixing in professional tennis. Milićević, the other player Jovanoski picked for a wildcard, was suspended by the ITIA in October.\n\nSources: International Tennis Integrity Agency, ESPN (Associated Press)",
+    status: "verified",
+    publishedAt: "2026-12-17T08:30:59-05:00",
+    index: "index",
+    photo: {"src":"/photos/tennis-2026-12-17-croatian-tennis-club-courts.webp","square":"/photos/sq/tennis-2026-12-17-croatian-tennis-club-courts.webp","alt":"Clay courts at the Franjo Punčec Tennis Club in Čakovec, Croatia, photographed 2022","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Tereni_teniskog_kluba_Franjo_Pun%C4%8Dec,_%C4%8Cakovec.JPG","attribution":"Silverije"}},
+    seoTitle: "Vladimir Jovanoski banned 18 years over tennis wildcards",
+    sources: [{"outlet":"International Tennis Integrity Agency","url":"https://www.itia.tennis/news/sanctions/two-croatians-admit-to-corrupting-2023-tournament-accept-agreed-sanctions/","published":"2026-12-16"},{"outlet":"ESPN","url":"https://www.espn.com/tennis/story/_/id/50797679/ex-croatian-tennis-ceo-banned-18-years-corrupt-wild-cards","published":"2026-12-16"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-16",
     slug: "cruz-hewitt-australian-open-2027-wildcard",
     day: "Wednesday",

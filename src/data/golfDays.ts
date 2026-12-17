@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const golfDays: DayEntry[] = [
   {
+    date: "2026-12-17",
+    slug: "rory-mcilroy-to-co-design-2031-ryder-cup-course-in-spain",
+    day: "Thursday",
+    headline: "Rory McIlroy to co-design the 2031 Ryder Cup course in Spain",
+    dek: "McIlroy joins Gil Hanse and Jim Wagner on a new course at Camiral, north of Barcelona, due to open in late 2029. It is his first course design.",
+    body: "Rory McIlroy will help design the course that hosts the 2031 Ryder Cup, Ryder Cup Europe and the Camiral resort in Spain announced on Wednesday, 16 December 2026. He joins the golf course architects Gil Hanse and Jim Wagner on a new championship course at Camiral, the resort north of Barcelona formerly known as PGA Catalunya. It is McIlroy's first course design.\n\nThe work has already started. ESPN reported that the routing and design are under way, and RTÉ reported that the course is expected to open in late 2029. That gives it about two years to settle before Europe and the United States play on it.\n\nMcIlroy said in a statement carried by both outlets: \"Our ambition is to design a course that will create real drama for the Ryder Cup and which golfers from around the world will want to enjoy for years to come.\" He also pointed to Seve Ballesteros, saying Spain holds a special place in the event's history because of what Ballesteros did for European golf, RTÉ reported.\n\nHanse explained why a player is on the drawing board. \"Rory brings a perspective that very few people in golf can offer,\" he said, pointing to McIlroy's eight Ryder Cups and his record in every major championship. Hanse's firm designed the golf course for the 2016 Olympic Games in Rio de Janeiro and the East course at PGA Frisco in Texas, which hosts the PGA Championship in 2027, according to ESPN.\n\nMcIlroy will also oversee a short course, a putting course and the practice facilities at Camiral, both outlets reported. ESPN added that his production company, Firethorn Productions, will make a documentary about building a course for the Ryder Cup.\n\nCamiral is owned by Denis O'Brien and was confirmed as the 2031 venue in July 2025, RTÉ reported. The same report noted that the matches will be the first in Spain since 1997, which makes Spain the first country in continental Europe to host the Ryder Cup twice, and that the resort will stage the revived Estrella Damm Catalunya Championship on the DP World Tour in the years before.\n\nThe next Ryder Cup is at Adare Manor in Ireland in September 2027, followed by Hazeltine National Golf Club in Minnesota in 2029. The Camiral course is due to open late that same year.\n\nSources: ESPN, RTÉ",
+    status: "verified",
+    publishedAt: "2026-12-17T08:50:40-05:00",
+    index: "index",
+    photo: {"src":"/photos/golf-2026-12-17-rory-mcilroy-2031-ryder-cup-course.webp","square":"/photos/sq/golf-2026-12-17-rory-mcilroy-2031-ryder-cup-course.webp","alt":"Rory McIlroy watches his tee shot at the 2025 Ryder Cup at Bethpage Black, photographed September 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Rory_McIlroy_Ryder_Cup_2025-085.jpg","attribution":"Bryan Berlin"}},
+    seoTitle: "Rory McIlroy to co-design 2031 Ryder Cup course in Spain",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/golf/story/_/id/50800141/rory-mcilroy-help-design-golf-course-2031-ryder-cup","published":"2026-12-16"},{"outlet":"RTÉ","url":"https://www.rte.ie/sport/golf/2026/1216/1603131-mcilroy-joins-design-team-for-2031-ryder-cup-course/","published":"2026-12-16"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-16",
     slug: "scottie-scheffler-fifth-straight-pga-tour-player-of-the-year",
     day: "Wednesday",

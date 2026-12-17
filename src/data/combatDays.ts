@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const combatDays: DayEntry[] = [
   {
     date: "2026-12-17",
+    slug: "devin-haney-liam-paro-welterweight-unification-chase-center",
+    day: "Thursday",
+    headline: "Devin Haney and Liam Paro unify welterweight titles in San Francisco on Saturday",
+    dek: "Devin Haney defends his WBO welterweight title against IBF champion Liam Paro at Chase Center in San Francisco on Saturday 19 December 2026.",
+    body: "Devin Haney defends his WBO welterweight title against IBF welterweight champion Liam Paro of Australia over 12 rounds at Chase Center in San Francisco on Saturday 19 December 2026. ESPN lists it as the night's title fight on DAZN.\n\nThe winner leaves with two of the four recognised world titles at 147 pounds.\n\nHaney is unbeaten as a professional, the Australian Associated Press reported. The fight is close to home for him. He spent the first 14 years of his life across the bay in Oakland, Sports Illustrated reported, and Chase Center is where he beat Regis Prograis in 2023 to win a world title at 140 pounds. Sports Illustrated also reported, citing The Ring, that this is the first fight of his multi-fight deal with DAZN.\n\nParo, from Queensland, has lost once in 28 professional fights, to Richardson Hitchins, AAP reported. He won the IBF super lightweight title, lost it, then moved up to welterweight and won the IBF belt there. Since the pair sparred, he has also beaten two reigning champions, Subriel Matias in Matias's home of Puerto Rico and Lewis Crocker, and he comes in on three straight wins.\n\nThe two sparred in 2022. At their first face-off in San Francisco, Haney said of Paro, \"I think he's the same fighter that I sparred back then,\" AAP reported. Paro had said Hitchins was better than Haney in some areas, and he did not take it back: \"I've said what I've said. That's it. I stand by it.\"\n\nThe undercard, according to ESPN, includes Jesus Ramos Jr. against Francis Hogan for Ramos's WBC interim middleweight title, and Brian Norman Jr. against Abel Ramos at welterweight. The same night in Belfast, Anthony Cacace defends his WBA junior lightweight title against Nick Ball, and Crocker faces Owen Cooper.\n\nRyan Garcia holds the WBC welterweight belt and defends it against Teofimo Lopez in Las Vegas on 6 February, according to ESPN's schedule.\n\nSources: ESPN, AAP, Sports Illustrated",
+    status: "verified",
+    publishedAt: "2026-12-17T09:19:18-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-17-haney-paro-chase-center.webp","square":"/photos/sq/combat-2026-12-17-haney-paro-chase-center.webp","alt":"The curved glass exterior of Chase Center in San Francisco, photographed December 2022","width":960,"height":1200,"licence":{"name":"CC BY 2.0","url":"https://creativecommons.org/licenses/by/2.0","source":"https://commons.wikimedia.org/wiki/File:Chase_Center_(52698302729).jpg","attribution":"Dale Cruse from San Francisco, CA, USA"}},
+    seoTitle: "Haney vs Paro: WBO and IBF welterweight titles at stake",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/boxing/story/_/id/12508267/boxing-schedule","published":"2026-12-17"},{"outlet":"AAP (The Canberra Times)","url":"https://www.canberratimes.com.au/story/9390045/aussie-emboldened-after-fiery-san-francisco-face-off/","published":"2026-11-11"},{"outlet":"Sports Illustrated","url":"https://www.si.com/fannation/boxing/date-and-location-announced-for-devin-haney-vs-liam-paro-fight","published":"2026-10-27"}],
+    tier: "confirmed",
+    expires: "2026-12-20",
+  },
+  {
+    date: "2026-12-17",
     slug: "ufc-london-2027-o2-arena-20-march-tickets",
     day: "Thursday",
     headline: "UFC confirms London return at The O2 on 20 March 2027",

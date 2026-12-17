@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const basketballDays: DayEntry[] = [
   {
+    date: "2026-12-17",
+    slug: "nuggets-trade-aaron-gordon-clippers-hachimura-jones-dunn",
+    day: "Thursday",
+    headline: "Nuggets trade Aaron Gordon to Clippers for Hachimura, Jones Jr. and Dunn",
+    dek: "Denver sent Aaron Gordon, Zeke Nnaji and two future picks to the LA Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn on 16 December.",
+    body: "The Denver Nuggets traded Aaron Gordon to the LA Clippers on Wednesday, 16 December 2026, breaking up the starting group that won the franchise its only NBA title in 2023. Denver sent Gordon, forward Zeke Nnaji, a future first-round pick and a future second-round pick to Los Angeles for forwards Rui Hachimura and Derrick Jones Jr. and guard Kris Dunn. The Nuggets announced the deal that night; ESPN's Shams Charania reported it first.\n\nGordon is 31 and has spent two seasons fighting injuries since he helped beat the Miami Heat in the 2023 Finals. He is averaging 10.0 points this season, his lowest since the 2015-16 season, according to ESPN, and is in the second year of a four-year, $133 million extension he signed in October 2024. Denver acquired him from the Orlando Magic in March 2021.\n\nDenver were also the only team above the NBA's second apron, the payroll line past which building a roster gets hard, and both ESPN and The Associated Press report the trade takes them under it. Nnaji had barely played this season, and his contract was one Denver had been trying to move for months, ESPN reported.\n\nWhat comes back is shooting. Hachimura, 28, has started all 21 of his games for the Clippers and is averaging career highs of 14.4 points and 6.3 rebounds while making 41.4 percent of his threes, according to the Nuggets. Jones, 29, is averaging 11.0 points and making 44.4 percent from three, tied for ninth in the league. Dunn, 32, is averaging 6.4 points and 3.7 assists, and Denver is his seventh NBA team.\n\nDenver, 14-10 and seventh in the Western Conference, host the Atlanta Hawks on Thursday night, their first game since the trade. The Clippers play at the Miami Heat on Friday. They are 5-20, and on the night the trade went through they lost 109-86 at the Charlotte Hornets.\n\nSources: ESPN, NBA.com (The Associated Press), Denver Nuggets",
+    status: "verified",
+    publishedAt: "2026-12-17T07:41:50-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-17-nuggets-trade-aaron-gordon-clippers.webp","square":"/photos/sq/basketball-2026-12-17-nuggets-trade-aaron-gordon-clippers.webp","alt":"Denver Nuggets players at the free-throw line at Ball Arena in Denver, photographed March 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Knicks_@_Nuggets,_Ball_Arena,_2026.jpg","attribution":"MhcL947"}},
+    seoTitle: "Nuggets trade Aaron Gordon to Clippers in five-player deal",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50805584/sources-nuggets-trading-gordon-clippers-three-players","published":"2026-12-17"},{"outlet":"Denver Nuggets","url":"https://www.nba.com/nuggets/news/nuggets-acquire-rui-hachimura-derrick-jones-jr-and-kris-dunn","published":"2026-12-16"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-16",
     slug: "nikola-jokic-ja-morant-ejected-nuggets-beat-blazers-120-111",
     day: "Wednesday",

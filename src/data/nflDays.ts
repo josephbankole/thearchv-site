@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-17",
+    slug: "chuck-clark-suspension-upheld-lions-miss-vikings",
+    day: "Thursday",
+    headline: "Chuck Clark's suspension upheld, Lions safety to miss Vikings game",
+    dek: "Hearing officer Ron Rivera upheld Detroit Lions safety Chuck Clark's one-game ban, so he misses Sunday night's game at the Minnesota Vikings.",
+    body: "Detroit Lions safety Chuck Clark will miss Sunday night's game at the Minnesota Vikings after hearing officer Ron Rivera upheld his one-game suspension, the NFL announced on Wednesday, 16 December 2026.\n\nThe league suspended Clark without pay for unsportsmanlike conduct in Sunday's 31-24 win over the Tennessee Titans. He was thrown out in the second quarter after punching Titans offensive tackle JC Latham during a dead-ball altercation. The penalties on the two players offset each other, but the punch got Clark disqualified.\n\nRivera is one of the hearing officers the NFL and the NFL Players Association appoint and pay together to hear appeals of player discipline. ESPN noted he was recently hired as head coach at California.\n\nClark spoke after the game. \"I'm a human at the end of the day,\" he said, and he accepted that he could not react that way on the field.\n\nDetroit lose their leading tackler. Clark has 68 tackles and a team-high two interceptions, and Detroitlions.com expects Andre Cisco to play a bigger role on Sunday.\n\nThe Lions and the Vikings are both 10-3 and tied for second in the NFC North, ESPN reported. Kick-off in Minneapolis is 8:20pm ET on Sunday, 20 December, and NFL.com says Clark is eligible to return for the Week 16 game against the New York Giants on 28 December.\n\nSources: ESPN, NFL.com, Detroitlions.com",
+    status: "verified",
+    publishedAt: "2026-12-17T07:55:23-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-17-chuck-clark-suspension-upheld.webp","square":"/photos/sq/nfl-2026-12-17-chuck-clark-suspension-upheld.webp","alt":"Tennessee Titans offensive tackle JC Latham, the player Chuck Clark was ejected for punching, at Titans rookie minicamp in May 2024","width":960,"height":1200,"licence":{"name":"CC BY 3.0","url":"https://creativecommons.org/licenses/by/3.0","source":"https://commons.wikimedia.org/wiki/File:2024_Titans_Rookie_Mini-Camp_JC_Latham.png","attribution":"Tennessee Titans"}},
+    seoTitle: "Chuck Clark suspension upheld, misses Lions at Vikings",
+    sources: [{"outlet":"Detroitlions.com","url":"https://www.detroitlions.com/news/notebook-lions-weighing-tackle-options-ahead-of-sunday-at-minnesota-borom-hubbard-beachum","published":"2026-12-16"},{"outlet":"NFL.com","url":"https://www.nfl.com/news/lions-safety-chuck-clark-suspended-one-game-after-ejection-for-throwing-punch","published":"2026-12-14"},{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50800830/clark-miss-lions-game-vs-vikings-suspension-upheld","published":"2026-12-16"}],
+    tier: "confirmed",
+    expires: "2026-12-21",
+  },
+  {
+    date: "2026-12-17",
     slug: "sauce-gardner-injured-reserve-fractured-neck-vertebra-colts",
     day: "Thursday",
     headline: "Colts put Sauce Gardner on injured reserve with a fractured neck vertebra",

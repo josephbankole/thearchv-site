@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-17",
+    slug: "sauce-gardner-injured-reserve-fractured-neck-vertebra-colts",
+    day: "Thursday",
+    headline: "Colts put Sauce Gardner on injured reserve with a fractured neck vertebra",
+    dek: "The Indianapolis Colts ended Sauce Gardner's season on Wednesday; Shane Steichen said the fracture in his neck does not need surgery.",
+    body: "Sauce Gardner's season ended on Wednesday, 16 December 2026, when the Indianapolis Colts placed the cornerback on injured reserve with a fractured vertebra in his neck, an injury from Sunday's game against the Philadelphia Eagles.\n\nHead coach Shane Steichen said Gardner was hurt recovering a fumble in the first half of the 27-0 win in Philadelphia. He will not need surgery. \"That thing will heal on its own,\" Steichen said, according to Colts.com. Gardner will keep attending team meetings through the last game.\n\nInjured reserve rules him out of the Colts' last four games. He finishes 2026 with 35 tackles and seven passes defensed in 11 games, and no interceptions.\n\nThe Colts got Gardner, 25, from the New York Jets for two first-round draft picks before the 2025 trade deadline. The two-time All-Pro and 2022 Defensive Rookie of the Year has now missed six of 21 games with Indianapolis, most of them with calf injuries, ESPN reported.\n\nIndianapolis are 4-9. Charvarius Ward and Justin Walley already start at cornerback, and ESPN expects Cam Taylor-Britt to take Gardner's snaps. To fill the roster spot the Colts promoted tight end Harrison Bryant from the practice squad and signed cornerback Anthony Kendall to it.\n\nThe Colts visit the Tennessee Titans, who are 2-11, on Sunday, 20 December.\n\nSources: ESPN, Colts.com",
+    status: "verified",
+    publishedAt: "2026-12-17T07:55:21-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-17-sauce-gardner-injured-reserve.webp","square":"/photos/sq/nfl-2026-12-17-sauce-gardner-injured-reserve.webp","alt":"Cornerback Sauce Gardner in a New York Jets uniform at the team's 2025 media day, before his trade to the Indianapolis Colts","width":960,"height":1200,"licence":{"name":"CC BY 3.0","url":"https://creativecommons.org/licenses/by/3.0","source":"https://commons.wikimedia.org/wiki/File:2025_NYJ_Media_Day_Sauce_Gardner.png","attribution":"New York Jets"}},
+    seoTitle: "Sauce Gardner out for season with fractured neck vertebra",
+    sources: [{"outlet":"Colts.com","url":"https://www.colts.com/news/colts-place-cb-sauce-gardner-on-injured-reserve-sign-te-harrison-bryant-to-53-man-roster-from-practice-squad-sign-cb-anthony-kendall-to-practice-squad","published":"2026-12-16"},{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50801277/colts-sauce-gardner-neck-placed-ir-need-surgery","published":"2026-12-16"},{"outlet":"NFL.com","url":"https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-16","published":"2026-12-16"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-17",
     slug: "bucky-irving-excused-buccaneers-closing-a-chapter",
     day: "Thursday",
     headline: "Buccaneers excuse Bucky Irving after his 'closing a chapter' post",

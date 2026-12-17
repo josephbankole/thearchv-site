@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const nflDays: DayEntry[] = [
   {
+    date: "2026-12-17",
+    slug: "bucky-irving-excused-buccaneers-closing-a-chapter",
+    day: "Thursday",
+    headline: "Buccaneers excuse Bucky Irving after his 'closing a chapter' post",
+    dek: "Tampa Bay Buccaneers coach Todd Bowles said Bucky Irving was excused for personal reasons and that he never said the running back had retired.",
+    body: "The Tampa Bay Buccaneers excused running back Bucky Irving from team activities on Wednesday, 16 December 2026, for personal reasons, hours after he wrote on Instagram that he was \"closing a chapter\".\n\nHead coach Todd Bowles released a statement during practice. \"We are aware of Bucky's recent statements,\" it said. \"He has been excused from team activities today for personal reasons.\" It added that the club would keep working through it with him and supporting him.\n\nIrving, 24, wrote that the chapter he was closing had meant everything to him, then added that this was not the end of his story. He did not say he was retiring. A run of Instagram story posts that began on Tuesday had already raised the question of whether he would keep playing, and ESPN reported that he later deleted most of them.\n\nAsked whether Irving had retired, Bowles said: \"I never said he was retired.\" He called the situation fluid. He said he had spoken to Irving himself and would not go into detail.\n\nThere is an injury as well. Bowles said Irving finished Sunday's win over the Baltimore Ravens with a sore ankle, and Wednesday's injury report listed him as a non-participant for personal reasons and the ankle.\n\nHe was having the best season of his three in the league: 1,170 rushing yards, fourth in the NFL, and 10 rushing touchdowns, plus 194 receiving yards and two more scores, according to NFL.com. In 2025 he missed seven games with shoulder and foot injuries.\n\nQuarterback Baker Mayfield, who called Irving his best friend, said the players would support him whatever he decides.\n\nIf Irving is not available, Bowles said Sean Tucker and Josh Williams would share the backfield, with Craig Reynolds an option from the practice squad, Buccaneers.com reported. Tucker has 104 yards on 19 carries this season.\n\nTampa Bay host the New Orleans Saints on Sunday, 20 December. Thursday's injury report is the next official word on whether Irving is back in the building.\n\nSources: ESPN, Buccaneers.com, NFL.com",
+    status: "verified",
+    publishedAt: "2026-12-17T07:55:18-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-17-bucky-irving-excused.webp","square":"/photos/sq/nfl-2026-12-17-bucky-irving-excused.webp","alt":"Tampa Bay Buccaneers running back Bucky Irving carries the ball against the Washington Commanders at Raymond James Stadium, September 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 2.0","url":"https://creativecommons.org/licenses/by-sa/2.0","source":"https://commons.wikimedia.org/wiki/File:Washington_Commanders_at_Tampa_Bay_Buccaneers_(53989153328)_(cropped).jpg","attribution":"All-Pro Reels (Joe Glorioso)","title":"Washington Commanders at Tampa Bay Buccaneers"}},
+    seoTitle: "Bucky Irving excused by Buccaneers after 'closing a chapter'",
+    sources: [{"outlet":"Buccaneers.com","url":"https://www.buccaneers.com/news/todd-bowles-bucky-irving-status-fluid-has-team-support","published":"2026-12-16"},{"outlet":"NFL.com","url":"https://www.nfl.com/news/buccaneers-bucky-irving-excused-from-team-activities-following-recent-social-media-posts","published":"2026-12-16"},{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50800472/buccaneers-say-bucky-irving-excused-personal-reasons","published":"2026-12-16"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-16",
     slug: "aj-brown-out-regular-season-patriots-treveyon-henderson-return",
     day: "Wednesday",

@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const hockeyDays: DayEntry[] = [
   {
+    date: "2026-12-17",
+    slug: "celebrini-stenberg-11-game-point-streaks-pass-gretzky-kurri",
+    day: "Thursday",
+    headline: "Macklin Celebrini and Ivar Stenberg pass Gretzky and Kurri with 11-game point streaks",
+    dek: "The Sharks pair became the first NHL teammates aged 20 or younger to run 11-game point streaks at once, in a 4-3 shootout win at Vegas on 16 December.",
+    body: "Macklin Celebrini and Ivar Stenberg of the San Jose Sharks became the first teammates aged 20 or younger in NHL history to hold simultaneous 11-game point streaks, on Wednesday, 16 December 2026, in a 4-3 shootout win over the Vegas Golden Knights at T-Mobile Arena.\n\nThe mark they passed belonged to Wayne Gretzky and Jari Kurri. The Edmonton Oilers pair had overlapping 10-game streaks from 18 March to 4 April 1981. Celebrini and Stenberg drew level with them on Monday, in a 5-2 win over the Vancouver Canucks, and went past them two nights later in Las Vegas.\n\nCelebrini, 20, had one assist on Wednesday. He has 20 points in the streak, five goals and 15 assists, and 51 points in 36 games this season. Stenberg, 19, had two assists. He has 15 points in the streak, six goals and nine assists, and 31 points in 38 games.\n\nThe game itself took some chasing. Jeremy Lauzon put Vegas ahead at 2:08 of the first period, and Will Smith tied it at 7:13 with a one-timer from the low slot, set up by Celebrini, with Stenberg also credited on the play. Trevor Connelly and Shea Theodore scored power-play goals for Vegas either side of a Kiefer Sherwood equaliser. Tyler Toffoli tied it 3-3 on a power play 18 seconds into the third period, assisted by Stenberg. Both streak-holders then scored in the shootout against Adin Hill.\n\n\"Our young players are special,\" San Jose coach Ryan Warsofsky told NHL.com after the game, adding that \"when they're on and playing their game, it's lethal.\"\n\nStenberg is also the 10th teenager in NHL history to put together an 11-game point streak, according to NHL.com. Steven Stamkos holds the teenage record at 18 games, set in 2009-10.\n\nThe Sharks have now won three in a row for the first time this season and sit at 17-18-3. Yaroslav Askarov made 30 saves. Vegas, at 19-8-8, have gone three games without a win.\n\nBoth streaks are on the line on Saturday, 19 December, when the Sharks visit the Vancouver Canucks, the team they matched the old record against on Monday.\n\nSources: NHL.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-17T09:34:53-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-17-celebrini-stenberg-streaks.webp","square":"/photos/sq/hockey-2026-12-17-celebrini-stenberg-streaks.webp","alt":"Macklin Celebrini skating at a San Jose Sharks practice, photographed October 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Macklin_Celebrini_San_Jose_Sharks_Practice_2_Oct_2026_01.jpg","attribution":"Jesse Kornblum"}},
+    seoTitle: "Celebrini and Stenberg set NHL teen teammate streak record",
+    sources: [{"outlet":"NHL.com","url":"https://www.nhl.com/news/san-jose-sharks-vegas-golden-knights-game-recap-december-16-2026","published":"2026-12-17"},{"outlet":"ESPN","url":"https://www.espn.com/nhl/story/_/id/50806851/sharks-macklin-celebrini-ivar-stenberg-set-nhl-points-streak-mark","published":"2026-12-17"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-16",
     slug: "nathan-mackinnon-injury-return-winter-classic-avalanche",
     day: "Wednesday",

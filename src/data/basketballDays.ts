@@ -10,6 +10,21 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-17",
+    slug: "luka-doncic-lakers-record-31-points-quarter-timberwolves",
+    day: "Thursday",
+    headline: "Luka Doncic scores Lakers-record 31 in a quarter, 42 in win over Timberwolves",
+    dek: "Luka Doncic outscored Minnesota 31-30 in the first quarter on 16 December, a Lakers record, and finished with 42 in a 121-118 win.",
+    body: "Luka Doncic scored 31 points in the first quarter of the Los Angeles Lakers' 121-118 win at the Minnesota Timberwolves on Wednesday, 16 December 2026, the most points any Laker has scored in a quarter. Minnesota scored 30 in the same 12 minutes. Doncic finished with 42.\n\nHe had missed the previous two games with a bruised right calf. In the opening quarter he made seven of his 10 three-point attempts. The record had belonged to Kobe Bryant, who scored 30 in the third quarter against the Dallas Mavericks on 20 December 2005, the night he outscored Dallas 62-61 over three quarters and sat out the fourth.\n\nWalker Kessler, his centre, did the arithmetic afterwards. \"He was on pace for 120 points,\" Kessler told ESPN.\n\nHe was not, as it turned out. Doncic rested to start the second quarter, came back and missed all five of his shots from the floor, and reached halftime on 34 points thanks to three free throws. Minnesota came all the way back and took their first lead at 72-71, The Associated Press reported.\n\nAustin Reaves carried the finish with 35 points and 10 rebounds. LaMelo Ball's long three put Minnesota a point up late, but Doncic and Reaves each made two free throws, and the Timberwolves had the ball at the end with a chance to tie and could not get a shot to fall. Ayo Dosunmu led Minnesota with 28 points and 10 rebounds.\n\nDoncic came into the game leading the NBA at a career-best 35.9 points per game.\n\nThe two teams play again in Minneapolis on Friday night, and the Lakers visit a reshaped Denver Nuggets side on Saturday.\n\nSources: ESPN, NBA.com (The Associated Press)",
+    status: "verified",
+    publishedAt: "2026-12-17T07:41:56-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-17-luka-doncic-lakers-record-quarter.webp","square":"/photos/sq/basketball-2026-12-17-luka-doncic-lakers-record-quarter.webp","alt":"Luka Doncic of the Los Angeles Lakers, photographed January 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Luka_Doncic_(55095317361)_(cropped).jpg","attribution":"Erik Drost"}},
+    seoTitle: "Luka Doncic scores Lakers-record 31 points in one quarter",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50805800/lakers-luka-doncic-scores-31-points-first-quarter-vs-timberwolves","published":"2026-12-17"},{"outlet":"NBA.com (The Associated Press)","url":"https://www.nba.com/news/luka-doncic-lakers-record-1st-quarter","published":"2026-12-17"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-17",
     slug: "nuggets-trade-aaron-gordon-clippers-hachimura-jones-dunn",
     day: "Thursday",
     headline: "Nuggets trade Aaron Gordon to Clippers for Hachimura, Jones Jr. and Dunn",

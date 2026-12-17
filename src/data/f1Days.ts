@@ -8,6 +8,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const f1Days: DayEntry[] = [
   {
+    date: "2026-12-17",
+    slug: "ferrari-vigna-team-principal-search-sf-27-launch-17-february",
+    day: "Thursday",
+    headline: "Ferrari CEO says next team principal need not be a big name, launch set for 17 February",
+    dek: "Benedetto Vigna wants leadership over a famous name to replace Fred Vasseur, and Ferrari's 2027 car will be unveiled at Maranello on 17 February.",
+    body: "Ferrari chief executive Benedetto Vigna said on Wednesday, 16 December 2026, that the team's next principal does not have to be a big name, and confirmed that the 2027 car will be launched on 17 February. He spoke at Ferrari's annual Christmas lunch for the media in Maranello, two days after Fred Vasseur resigned and Vigna took temporary charge of the Formula 1 team. We covered the resignation on 14 December: https://thearchv.ca/f1/questions/2026-12-14/fred-vasseur-resigns-ferrari-team-principal/\n\n\"We don't need big names, we need leadership,\" Vigna said, as quoted by BBC Sport and Autosport. He said the quality he is looking for is \"confident humility\", and told BBC Sport that where a candidate was born does not matter. Autosport reported him saying the appointment will be announced before the 2027 season starts, the same deadline Ferrari set on Monday.\n\nHe gave no name. ESPN reported that he would not comment on links to Christian Horner, the former Red Bull team principal. BBC Sport reported that Massimo Rivola, a former Ferrari sporting director who left the team in 2016 and has run Aprilia's MotoGP team since 2019, is said to be the favourite, with Antonello Coletta, who runs Ferrari's World Endurance Championship team, and Horner also linked.\n\nVigna told BBC Sport that Vasseur left for personal reasons and that he did not ask for more detail. That matches the reason Vasseur gave in Ferrari's statement on Monday.\n\nAutosport reported that the 2027 car will be called the SF-27, after this year's SF-26. Ferrari will unveil it at Maranello on 17 February and run it at its Fiorano test track the same day, a short shakedown the regulations cap in distance. Autosport said the team will then join the other teams at Formula 1's season launch event in Milan the following night.\n\nCharles Leclerc and Lewis Hamilton will share those first laps at Fiorano, according to Autosport. Ferrari has given no date for the appointment beyond the start of the season, so it is not yet known who will be standing in the garage as team principal when they do.\n\nSources: BBC Sport, Autosport, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-17T08:12:40-05:00",
+    index: "index",
+    photo: {"src":"/photos/f1-2026-12-17-benedetto-vigna-ferrari.webp","square":"/photos/sq/f1-2026-12-17-benedetto-vigna-ferrari.webp","alt":"Ferrari chief executive Benedetto Vigna at the University of Urbino, photographed 2025","width":960,"height":1200,"licence":{"name":"CC BY 3.0","url":"https://creativecommons.org/licenses/by/3.0","source":"https://commons.wikimedia.org/wiki/File:Benedetto_Vigna_-_Universit%C3%A0_Urbino.jpg","attribution":"Rossini TV"}},
+    seoTitle: "Ferrari team principal search: Vigna wants leadership",
+    sources: [{"outlet":"BBC Sport","url":"https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo","published":"2026-12-17"},{"outlet":"Autosport","url":"https://www.autosport.com/f1/news/5pm-gmt-ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883314/","published":"2026-12-16"},{"outlet":"ESPN","url":"https://www.espn.com/f1/story/_/id/50798391/ferrari-f1-christian-horner-benedetto-vigna","published":"2026-12-16"}],
+    tier: "reported",
+    expires: "2027-02-17",
+  },
+  {
     date: "2026-12-16",
     slug: "gianpiero-lambiase-mclaren-start-date-1-july-2027",
     day: "Wednesday",

@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const combatDays: DayEntry[] = [
   {
+    date: "2026-12-18",
+    slug: "floyd-mayweather-creditors-15-7-million-bankruptcy-petition",
+    day: "Friday",
+    headline: "Floyd Mayweather Jr. creditors file $15.7 million bankruptcy petition in Nevada",
+    dek: "Three creditors holding default judgments asked a Nevada court on 14 December to push Floyd Mayweather Jr. into Chapter 7. His lawyer calls it a sham.",
+    body: "Three creditors filed an involuntary Chapter 7 bankruptcy petition against Floyd Mayweather Jr. in Nevada on Monday, 14 December 2026, saying the former five-division world champion owes them more than $15.7 million in civil-court default judgments from this year.\n\nThe petitioners are Nick Dossa, the Las Vegas luxury car dealership he owns, Vegas Auto Gallery, and Mike Michaely, according to ESPN and USA TODAY Sports. Every dollar in the claim comes from default judgments, the kind a court hands down when the other side does not turn up to defend the case.\n\nThe filing does not make Mayweather bankrupt. Federal law lets creditors ask for a Chapter 7 case when a debtor keeps failing to pay, and a bankruptcy judge then decides whether it goes ahead. If it does, Mayweather either shows the court he can cover what he owes or has his finances opened up under court supervision.\n\nHis lawyer, David Jonelis, told both outlets the petition has no basis. \"We staunchly dispute the legitimacy\" of the filing, he said, and he expects \"the sham proceeding will be thrown out of court once the true facts come to light.\"\n\nThe petition sits on top of a $7.2 million lien the IRS placed on Mayweather's property in March over unpaid taxes from 2018 and 2023, which both outlets also reported. Both put his career earnings at an estimated $1.2 billion. Mayweather, 49, retired from professional boxing in 2017 at 50-0 and has fought exhibitions since.\n\nHe is also suing in the other direction. ESPN reports that Mayweather has filed claims this year against Showtime, the network that once broadcast his fights, and against his former business manager Jona Rechnitz, saying money from his career went missing.\n\nNothing has been ordered yet. The next move is Mayweather's formal answer to the petition, and after that a bankruptcy judge in Nevada decides whether his creditors get to see the books.\n\nSources: ESPN, USA TODAY Sports",
+    status: "verified",
+    publishedAt: "2026-12-18T09:18:58-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-18-floyd-mayweather-bankruptcy-petition.webp","square":"/photos/sq/combat-2026-12-18-floyd-mayweather-bankruptcy-petition.webp","alt":"Floyd Mayweather Jr. at the official weigh-in for his May 2015 fight with Manny Pacquiao","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Floyd_Mayweather_jr_weigh-in.jpg"}},
+    seoTitle: "Floyd Mayweather Jr. faces $15.7M involuntary bankruptcy bid",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/boxing/story/_/id/50800424/creditors-file-157m-bankruptcy-petition-vs-floyd-mayweather","published":"2026-12-18"},{"outlet":"USA TODAY Sports","url":"https://sports.yahoo.com/sports-business/articles/three-creditors-seek-15-7-165919906.html","published":"2026-12-17"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-17",
     slug: "devin-haney-liam-paro-welterweight-unification-chase-center",
     day: "Thursday",

@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const baseballDays: DayEntry[] = [
   {
+    date: "2026-12-18",
+    slug: "mlb-lockout-final-2026-talks-no-deal",
+    day: "Friday",
+    headline: "MLB and the players' union end 2026 talks with no deal as the lockout runs into 2027",
+    dek: "The league and union met for about an hour in New York on 17 December, traded proposals on side issues, left the salary cap alone and set no next date.",
+    body: "Major League Baseball and the Major League Baseball Players Association held their last bargaining session of 2026 in New York on Thursday, 17 December, and came away without a deal to end the lockout. The salary cap, the issue that started the stoppage, was not discussed, ESPN and MLB.com both reported.\n\nIt was the second formal meeting since the owners locked the players out on 2 December. The two sides sat down at the union's offices for about an hour, according to ESPN's Alden Gonzalez. MLB.com's Mark Feinsand reported that the session stayed on non-economic subjects, sports betting and transactions among them.\n\nESPN's sources filled in the detail. The league answered the union's earlier proposals on sports betting. The union answered the league's earlier ideas on transactions: it turned down a set signing period for free agents, and it countered a plan to make clubs fix their rosters every Monday, a league idea meant to cut down on roster churn, ESPN reported. One union proposal would hold each club to one transaction a week, with exceptions for injuries, bereavement and doubleheaders.\n\nThe money did not move. MLB's latest proposal sets a payroll ceiling of $258.2 million and a floor of $180.2 million from 2028, ESPN reported, and the union regards any cap as a non-starter, according to MLB.com. Neither side has shown any sign of letting up, ESPN reported. At the first session on 10 December, the players turned down a 154-game season (https://thearchv.ca/baseball/questions/2026-12-11/mlb-lockout-talks-players-reject-154-game-season/).\n\nThe last lockout went much the same way at this stage. In December 2021 the two sides held small meetings on side issues and only returned to the core economics around the middle of January, ESPN noted. That stoppage ran 99 days (https://thearchv.ca/baseball/questions/2026-12-06/longest-mlb-lockout-in-history/).\n\nPittsburgh Pirates pitcher Paul Skenes, one of eight players on the union's executive subcommittee, described how he sees his part in it a day before the meeting. Speaking on The Pat McAfee Show on ESPN on 16 December, he said he was thinking about the rest of the union's roughly 1,200 players, \"1,199 of them,\" rather than himself.\n\nBoth sides now break for the holidays. MLB.com reported that talks will resume in January, and ESPN reported that no date has been set. Before then comes 23 December, the date by which 12 House Democrats asked Commissioner Rob Manfred to answer their questions about the lockout and club finances (https://thearchv.ca/baseball/questions/2026-12-12/house-democrats-letter-manfred-mlb-lockout-team-profits/).\n\nSources: ESPN, MLB.com",
+    status: "verified",
+    publishedAt: "2026-12-18T07:11:39-05:00",
+    index: "index",
+    photo: {"src":"/photos/baseball-2026-12-18-paul-skenes-indianapolis-2024.webp","square":"/photos/sq/baseball-2026-12-18-paul-skenes-indianapolis-2024.webp","alt":"Paul Skenes pitching for the Indianapolis Indians in a minor league game, photographed April 2024","width":960,"height":1200,"licence":{"name":"CC BY 2.0","url":"https://creativecommons.org/licenses/by/2.0","source":"https://commons.wikimedia.org/wiki/File:Paul_Skenes_(53676301571).jpg","attribution":"Minda Haas Kuhlmann"}},
+    seoTitle: "MLB lockout: final 2026 talks end with no deal",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/mlb/story/_/id/50811250/mlb-mlbpa-hold-final-cba-talks-year-no-movement","published":"2026-12-17"},{"outlet":"MLB.com","url":"https://www.mlb.com/news/mlb-mlbpa-hold-second-meeting-since-lockout","published":"2026-12-17"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-17",
     slug: "mark-walter-guggenheim-federal-probe-declination-letter",
     day: "Thursday",

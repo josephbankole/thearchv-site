@@ -10,6 +10,21 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-18",
+    slug: "joel-embiid-not-getting-traded-76ers-beat-mavericks-111-108",
+    day: "Friday",
+    headline: "'I'm not getting traded': Joel Embiid scores 30 as 76ers beat Mavericks 111-108",
+    dek: "Joel Embiid brushed off trade talk after the 76ers beat Dallas on 17 December, as Cooper Flagg got his first triple-double and a career-high 10 turnovers.",
+    body: "Joel Embiid scored 30 points and told reporters \"I'm not getting traded\" after the Philadelphia 76ers beat the Dallas Mavericks 111-108 on Thursday, 17 December 2026, at Xfinity Mobile Arena. Tyrese Maxey led Philadelphia with 31.\n\nThe question came from a report this week in Marc Stein's newsletter, The Stein Line, that named Philadelphia as a team to watch for Washington Wizards center Anthony Davis, with Embiid floated as the salary in any deal, ESPN reported. The Associated Press called the speculation unfounded so far. \"I'm loyal,\" Embiid said, according to ESPN, and he told the AP his goal has always been to win a championship in Philadelphia.\n\nHe went 11 of 19 from the field in 31 minutes. Coach Nick Nurse said Embiid was \"much more active defensively\", ESPN reported. Philadelphia had lost four in a row after an 18-5 start, the AP noted, and are now 19-9. Embiid is signed for two more seasons, with a player option for 2028-29, according to the AP.\n\nJaylen Brown came back for the Sixers after missing eight games with left hamstring management and scored 6 points on 3-of-11 shooting in 25 minutes.\n\nThe Sixers trapped Cooper Flagg from the opening minutes. The 19-year-old still finished with 19 points, 13 rebounds and 13 assists for Dallas, the first triple-double of his career, alongside a career-high 10 turnovers. Flagg said afterwards that he could learn from the way Philadelphia defended him. ESPN reported that he is the sixth teenager in NBA history to record a triple-double.\n\nSources: ESPN, The Associated Press (via TSN)",
+    status: "verified",
+    publishedAt: "2026-12-18T07:39:47-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-18-joel-embiid-76ers-mavericks.webp","square":"/photos/sq/basketball-2026-12-18-joel-embiid-76ers-mavericks.webp","alt":"Joel Embiid with the ball for the United States at the Paris Olympic Games, August 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Joel_Embiid,_Olympic_Games_2024.jpg","attribution":"Clément Bardot"}},
+    seoTitle: "Joel Embiid: 'I'm not getting traded' after 30 in 76ers win",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win","published":"2026-12-18"},{"outlet":"TSN","url":"https://www.tsn.ca/nba/article/76ers-embiid-tries-to-shut-down-swirling-trade-speculation-im-not-getting-traded/","published":"2026-12-17"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-18",
     slug: "kawhi-leonard-knee-surgery-raptors-all-star-break-update",
     day: "Friday",
     headline: "Kawhi Leonard has knee surgery, Raptors expect him back this season",

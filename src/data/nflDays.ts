@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const nflDays: DayEntry[] = [
   {
+    date: "2026-12-18",
+    slug: "49ers-beat-chargers-31-21-mike-evans-left-achilles",
+    day: "Friday",
+    headline: "49ers beat Chargers 31-21 for a 13-1 start but lose Mike Evans to a new Achilles injury",
+    dek: "Brock Purdy threw three touchdowns at SoFi Stadium. Mike Evans left in the third quarter with an injury to his left Achilles.",
+    body: "The San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday Night Football on 17 December 2026 to go 13-1, but wide receiver Mike Evans left in the third quarter with an injury to his left Achilles tendon and did not return.\n\nEvans had spent most of the season managing tendinitis in his right Achilles, so this is the other leg. \"It was his other Achilles, so we've got to wait and see,\" head coach Kyle Shanahan said after the game, ESPN reported. Evans went down after an incompletion, grabbed at his left foot and ankle, took his shoes off and walked slowly to the locker room.\n\nHe had already caught five passes for 106 yards, including a 42-yard ball in the third quarter. ESPN said that moved him to 14th on the NFL's all-time receiving yards list, on 13,798.\n\nDeebo Samuel Sr. went off early in the fourth quarter after landing hard on his right shoulder at the end of a 6-yard catch. Shanahan said it was the same shoulder injury he had been playing through. Samuel finished with four catches for 51 yards, according to the 49ers. Both receivers had been listed as questionable for the second week running.\n\nBrock Purdy completed 24 of 33 passes for 327 yards and three touchdowns. He also threw an interception and lost a strip-sack fumble to Khalil Mack, which ended the 49ers' run of points on their first 49 red-zone trips of the season. His 32 touchdown passes are a career high, and the Associated Press noted he is four short of Steve Young's franchise record of 36, set in 1998.\n\nChristian McCaffrey caught all seven of his targets for 113 yards, including a 50-yard touchdown on the opening drive. The 49ers said he passed 6,000 career receiving yards in the first quarter, the fifth running back in league history to get there. George Kittle, Kyle Juszczyk and rookie Kaelon Black also scored, and the defense took two fumbles and sacked Justin Herbert four times.\n\nIt was San Francisco's seventh straight win, four days after they clinched the NFC West against the Los Angeles Rams (https://thearchv.ca/nfl/questions/2026-12-14/49ers-clinch-nfc-west-27-12-win-over-rams/). The Chargers fall to 2-12 and 0-7 at home.\n\nThe 49ers have three days off before practice resumes on Monday. ESPN reported that rookie receiver De'Zhaun Stribling, out since Week 1 with an ankle injury, is likely to have his practice window opened next week. ESPN also reported that San Francisco clinch the NFC's top seed by winning their last two conference games, against the Philadelphia Eagles and the Arizona Cardinals.\n\nNext is the Kansas City Chiefs at Arrowhead Stadium on Sunday, 27 December, at 4:25 p.m. ET.\n\nSources: ESPN, 49ers.com, Associated Press",
+    status: "verified",
+    publishedAt: "2026-12-18T07:54:16-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-18-49ers-beat-chargers-mike-evans-achilles.webp","square":"/photos/sq/nfl-2026-12-18-49ers-beat-chargers-mike-evans-achilles.webp","alt":"San Francisco 49ers wide receiver Mike Evans, wearing number 5, against the Washington Commanders in October 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Mike_Evans_2026.jpg","attribution":"All-Pro Reels"}},
+    seoTitle: "49ers beat Chargers 31-21, Mike Evans hurts left Achilles",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers","published":"2026-12-18"},{"outlet":"49ers.com","url":"https://www.49ers.com/news/49ers-extend-winning-streak-to-seven-on-thursday-night-football-takeaways-from-sfvslac","published":"2026-12-18"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-17",
     slug: "chuck-clark-suspension-upheld-lions-miss-vikings",
     day: "Thursday",

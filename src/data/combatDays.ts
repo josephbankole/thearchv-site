@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const combatDays: DayEntry[] = [
   {
     date: "2026-12-18",
+    slug: "ufc-nagoya-2027-ig-arena-28-march-road-to-ufc",
+    day: "Friday",
+    headline: "UFC to return to Japan with Fight Night at Nagoya's IG Arena on 28 March",
+    dek: "The UFC's first Japan card since 2017 is set for IG Arena in Nagoya on 28 March 2027, a day after a relaunched Road to UFC show at the same venue.",
+    body: "The UFC will stage a Fight Night at IG Arena in Nagoya, Japan, on Sunday, 28 March 2027, its first event in the country since 2017. The promotion announced the weekend on 13 December: Road to UFC and the ceremonial weigh-ins fill the Saturday at the same arena, and the Fight Night card follows on the Sunday.\n\nNo bouts are booked yet. The UFC says both cards will be confirmed in the coming months.\n\nRoad to UFC arrives in Nagoya with a new shape. It began as a win-and-advance tournament for Asia-Pacific prospects, with a contract for the winner of each weight class. From 2027 it copies Dana White's Contender Series instead: each fighter gets one bout, and a contract can be handed out straight after the event to anyone who impresses the matchmakers.\n\nJapan has already fed that pipeline. Rei Tsuruya, Rinya Nakamura, Toshiomi Kazama and Keiichiro Nakamura all came through Road to UFC and on to the UFC roster.\n\nKevin Chang, the UFC's senior vice-president and head of Asia, called it \"our long-awaited return to Japan\" and named the partners: Aichi International Arena is the host, AEG Presents is the local promoter and U-NEXT carries the UFC in Japan.\n\nThe Nagoya weekend lands eight days after UFC London at the O2 Arena on 20 March, which the UFC confirmed this week.\n\nTickets are not on sale yet. UFC.com lists the 28 March Fight Night with no bouts on it, so the first name added to either card is the next piece of news from Nagoya.\n\nSources: UFC.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-18T09:19:04-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-18-ufc-nagoya-ig-arena.webp","square":"/photos/sq/combat-2026-12-18-ufc-nagoya-ig-arena.webp","alt":"IG Arena (Aichi International Arena) in Nagoya at dusk, photographed November 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Aichi_International_Arena_in_the_evening_-_2.jpg","attribution":"Kyu3a"}},
+    seoTitle: "UFC Nagoya 2027: Fight Night at IG Arena on 28 March",
+    sources: [{"outlet":"UFC.com","url":"https://www.ufc.com/news/ufc-returns-japan-first-time-10-years","published":"2026-12-13"},{"outlet":"ESPN","url":"https://www.espn.com/mma/ufc/story/_/id/50784413/ufc-returning-japan","published":"2026-12-15"}],
+    tier: "confirmed",
+    expires: "2027-03-28",
+  },
+  {
+    date: "2026-12-18",
     slug: "floyd-mayweather-creditors-15-7-million-bankruptcy-petition",
     day: "Friday",
     headline: "Floyd Mayweather Jr. creditors file $15.7 million bankruptcy petition in Nevada",

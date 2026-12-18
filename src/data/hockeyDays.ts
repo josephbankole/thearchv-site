@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const hockeyDays: DayEntry[] = [
   {
+    date: "2026-12-18",
+    slug: "hamilton-havoc-first-win-shootout-sea-lions-kayle-osborne",
+    day: "Friday",
+    headline: "Hamilton Havoc win for the first time, beating Sea Lions 3-2 in a shootout",
+    dek: "The Hamilton Havoc beat the San Jose Sea Lions 3-2 in a shootout on 17 December for their first PWHL win, with Kayle Osborne stopping all four attempts.",
+    body: "The Hamilton Havoc won a PWHL game for the first time on Thursday, 17 December, beating the San Jose Sea Lions 3-2 in a shootout at TD Coliseum in Hamilton. It was the first meeting between two of the league's expansion clubs, and the Havoc goaltender Kayle Osborne stopped all four San Jose shooters to settle it, according to the PWHL's game recap.\n\nHamilton had gone three games without a win, including a 10-2 loss at Toronto in the Sceptres' home opener, when [Kirsten Simms set a league record with five points](https://thearchv.ca/hockey/questions/2026-12-10/kirsten-simms-pwhl-record-five-points-sceptres-havoc/). After four games the Havoc's record reads one shootout win, one loss after regulation and two regulation losses.\n\nThe first period went to San Jose on everything except the scoreboard. The Sea Lions outshot Hamilton 14-4 and still went to the intermission at 0-0.\n\nNelli Laitinen opened the scoring on a power play early in the second, her first PWHL goal and the first lead Hamilton has held in its short history. Laitinen was the Havoc's sixth overall pick in the 2026 draft. Hamilton had gone 0 for 10 on the power play before Thursday and finished the night 1 for 2.\n\nNatálie Mlýnková tied it later in the second, pouncing on a loose puck in a scramble in front of Osborne. It was her first goal for San Jose since signing from the Montréal Victoire in June.\n\nSeven minutes into the third, Maddi Wheeler buried a rebound into an empty net after a Laila Edwards shot, which gave the Sea Lions their first lead of the season. It lasted 35 seconds. Allyson Simpson tied it with a one-timer from the point, and neither side scored again through overtime.\n\nOsborne made 24 saves on 26 shots through regulation and overtime, then turned away all four shootout attempts. Alina Müller and Elyssa Biederman scored for Hamilton in the shootout, with Biederman's attempt the winner. Tia Chan, playing in her hometown, made 22 saves on 24 shots for San Jose.\n\nMüller also had two assists, which took her to 42 in her PWHL career and put her alone at the top of the league's all-time assists list, one ahead of the Minnesota Frost's Taylor Fox, the league said.\n\nThe win was the first for Kris Sparre as Hamilton's first head coach. He was named the PWHL's Coach of the Year with the Boston Fleet in 2025-26. \"We needed this for the psyche of the group,\" Sparre said after the game, in comments published by the league.\n\nSan Jose took a point for the second game in a row but is still looking for its first win after five games, the most any PWHL club has played this season. The Sea Lions finish a four-game Canadian road trip at the Toronto Sceptres on Sunday, 20 December. Hamilton is off until Boxing Day, when it hosts Toronto at 7 p.m. ET on Saturday, 26 December.\n\nSources: PWHL (thepwhl.com)",
+    status: "verified",
+    publishedAt: "2026-12-18T09:36:11-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-18-hamilton-havoc-first-win.webp","square":"/photos/sq/hockey-2026-12-18-hamilton-havoc-first-win.webp","alt":"Goaltender Kayle Osborne in a New York Sirens jersey making a save, photographed December 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Kayle_Osborne.jpg","attribution":"Jenn G from Seattle, WA"}},
+    seoTitle: "Hamilton Havoc first win: 3-2 shootout over Sea Lions",
+    sources: [{"outlet":"PWHL","url":"https://www.thepwhl.com/en/news/2026/december/17/hamilton-makes-history-in-shootout-win-over-san-jose","published":"2026-12-17"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-17",
     slug: "rangers-reacquire-victor-mancini-canucks-vincent-iorio-trade",
     day: "Thursday",

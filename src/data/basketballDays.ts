@@ -10,6 +10,21 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-18",
+    slug: "celtics-sign-brad-stevens-multiyear-extension",
+    day: "Friday",
+    headline: "Celtics sign Brad Stevens to multiyear extension after NBA Cup win",
+    dek: "The Boston Celtics extended president of basketball operations Brad Stevens on 17 December, days after winning the NBA Cup. Terms were not disclosed.",
+    body: "The Boston Celtics have signed Brad Stevens, their president of basketball operations, to a multiyear contract extension, the team announced on Thursday, 17 December 2026. Under team policy, the terms were not disclosed.\n\nThe deal follows Boston's NBA Cup win over the San Antonio Spurs at Hinkle Fieldhouse, the Butler University gym where Stevens coached before he came to the NBA, ESPN reported (our report on the final: https://thearchv.ca/basketball/questions/2026-12-12/celtics-beat-spurs-94-84-win-2026-nba-cup/).\n\nStevens joined the Celtics as head coach in 2013 and moved to the front office in June 2021. The team won its 18th championship in 2024, and he was named NBA Executive of the Year for 2023-24 and 2025-26, the club said. Boston have made the playoffs in every season since he took the front-office job, with three trips to the Eastern Conference finals and two to the NBA Finals.\n\nChairman Bill Chisholm said in the release that Stevens' \"commitment to excellence has been a foundational part of the team's success\".\n\nSince Stevens arrived, Boston's regular-season record is 662-411, second in the NBA over that span behind the Golden State Warriors, according to ESPN. This season they are 19-8 and top of the Eastern Conference.\n\nThe Celtics host the Utah Jazz at TD Garden on Friday, 18 December, at 7:30 p.m. ET.\n\nSources: Boston Celtics (official release on NBA.com), ESPN",
+    status: "verified",
+    publishedAt: "2026-12-18T07:39:55-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-18-celtics-brad-stevens-extension.webp","square":"/photos/sq/basketball-2026-12-18-celtics-brad-stevens-extension.webp","alt":"Jayson Tatum in the Boston Celtics' green road kit against the Washington Wizards, December 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Celtics_at_Wizards_2024-12-044.jpg","attribution":"Hameltion"}},
+    seoTitle: "Brad Stevens signs multiyear extension with Boston Celtics",
+    sources: [{"outlet":"NBA.com","url":"https://www.nba.com/news/celtics-sign-brad-stevens-to-contract-extension","published":"2026-12-17"},{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50809331/celtics-re-sign-brad-stevens-multiyear-extension","published":"2026-12-17"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-18",
     slug: "joel-embiid-not-getting-traded-76ers-beat-mavericks-111-108",
     day: "Friday",
     headline: "'I'm not getting traded': Joel Embiid scores 30 as 76ers beat Mavericks 111-108",

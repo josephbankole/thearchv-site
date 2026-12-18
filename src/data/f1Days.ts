@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const f1Days: DayEntry[] = [
   {
+    date: "2026-12-18",
+    slug: "matteo-togninalli-leaves-ferrari-head-of-track-engineering",
+    day: "Friday",
+    headline: "Ferrari track engineering chief Matteo Togninalli leaves four days after Vasseur exit",
+    dek: "Ferrari confirmed on 18 December 2026 that Matteo Togninalli, head of track engineering since 2015, has left the team. No replacement was named.",
+    body: "Scuderia Ferrari confirmed on Friday 18 December 2026 that Matteo Togninalli, its head of track engineering, has left the Formula 1 team. The announcement came four days after Fred Vasseur resigned as team principal on Monday 14 December.\n\nFerrari's statement ran to two sentences. It said Togninalli \"has ended his collaboration with Ferrari\" and thanked him for his contribution over the years. It gave no reason for the move and, according to ESPN, no detail on who will take over the role.\n\nESPN described Togninalli as the most senior trackside engineer in the Ferrari garage. Since 2015 he had run the track engineering department, which handles the technical side of a Grand Prix weekend for both cars, and he also led the race performance engineering group at the factory in Maranello. Before that he had been head of race performance engineering from 2010, according to both Formula1.com and ESPN.\n\nFerrari's strategy and communication came under scrutiny through 2026, a season in which Lewis Hamilton and Charles Leclerc clashed on track more than once. The team still finished second in the Teams' Championship, as it did in 2024.\n\nVasseur left with immediate effect for what Ferrari called \"personal reasons\". On Friday he spoke publicly about the exit for the first time, in a statement posted on LinkedIn and carried by Formula1.com. \"It has been a privilege to work alongside so many talented and committed people, both at Maranello and at the track,\" he wrote, and he wished the team \"nothing but success\". Formula1.com puts his four seasons in charge at eight Grand Prix wins and 51 podium finishes.\n\nFerrari's chief executive, Benedetto Vigna, is acting as interim team principal while the team looks for Vasseur's successor among internal and external candidates. At a media session this week he played down the weight of that one appointment. \"The Team Principal doesn't build the car,\" Vigna said, as quoted by Formula1.com. \"The people do.\"\n\nFerrari expects to name the new team principal before the 2027 season starts. The SF-27 is due to be launched on 17 February, and pre-season testing in Bahrain runs from 24 to 27 February.\n\nSources: Formula1.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-18T08:11:12-05:00",
+    index: "index",
+    photo: {"src":"/photos/f1-2026-12-18-ferrari-togninalli-track-engineering.webp","square":"/photos/sq/f1-2026-12-18-ferrari-togninalli-track-engineering.webp","alt":"Charles Leclerc driving the Ferrari SF-26 past a Pirelli hoarding at the 2026 Italian Grand Prix at Monza","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Leclerc_Italian_Grand_Prix_2026.jpg","attribution":"Gzzz"}},
+    seoTitle: "Matteo Togninalli leaves Ferrari after Fred Vasseur exit",
+    sources: [{"outlet":"Formula1.com","url":"https://www.formula1.com/en/latest/article/ferrari-announce-another-senior-departure-in-the-wake-of-vasseurs-resignation.4X6FSLAq0doHVRa0GbZKqf","published":"2026-12-18"},{"outlet":"ESPN","url":"https://www.espn.com/f1/story/_/id/50817001/ferrari-matteo-togninalli-fred-vasseur","published":"2026-12-18"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-17",
     slug: "ferrari-vigna-team-principal-search-sf-27-launch-17-february",
     day: "Thursday",

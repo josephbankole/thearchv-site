@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const basketballDays: DayEntry[] = [
   {
+    date: "2026-12-18",
+    slug: "kawhi-leonard-knee-surgery-raptors-all-star-break-update",
+    day: "Friday",
+    headline: "Kawhi Leonard has knee surgery, Raptors expect him back this season",
+    dek: "The Toronto Raptors said on 17 December that Kawhi Leonard had arthroscopic surgery on his left knee, with the next update due after the All-Star break.",
+    body: "Kawhi Leonard has had arthroscopic surgery on his left knee, the Toronto Raptors announced on Thursday, 17 December 2026. Dr. Jonathan Glashow did the procedure at NYU Langone, the team said, and the next update on Leonard's recovery comes after the NBA All-Star break. The Raptors expect him to play again before the 2026-27 regular season ends.\n\nThe knee has kept Leonard, 35, off the floor since 23 October. He played the first two games of the season after Toronto acquired him from the LA Clippers, then the swelling started. According to the team, he finished a course of treatment in early November and spent six weeks working back, full-contact scrimmages included, before the swelling returned and the club moved on from conservative treatment to surgery.\n\nESPN reported that Leonard will miss at least two months. Toronto won both games he did play, their first 2-0 start since the 2019 title season, CBS Sports noted. To get him back from the Clippers they gave up Brandon Ingram, Gradey Dick and several draft picks, according to CBS Sports.\n\nWithout him the Raptors are 10-16, 11th in the Eastern Conference and on a three-game losing streak.\n\nScottie Barnes is the second knee to watch. He hurt his right knee in Wednesday's 106-93 home loss to the San Antonio Spurs (our report: https://thearchv.ca/basketball/questions/2026-12-17/scottie-barnes-knee-injury-spurs-beat-raptors-106-93/), missed practice on Thursday and needs an MRI, ESPN reported.\n\nToronto host the Golden State Warriors at Scotiabank Arena on Friday, 18 December, at 7 p.m. ET.\n\nSources: Toronto Raptors (official release on NBA.com), ESPN, CBS Sports",
+    status: "verified",
+    publishedAt: "2026-12-18T07:39:45-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-18-scotiabank-arena-leonard-surgery.webp","square":"/photos/sq/basketball-2026-12-18-scotiabank-arena-leonard-surgery.webp","alt":"Scotiabank Arena, home of the Toronto Raptors, in winter, photographed February 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Scotiabank_Arena_Exterior.jpg","attribution":"SamKramer123"}},
+    seoTitle: "Kawhi Leonard has knee surgery, Raptors expect return",
+    sources: [{"outlet":"NBA.com","url":"https://www.nba.com/news/raptors-star-kawhi-leonard-out-2-more-months-after-arthroscopic-surgery-on-knee","published":"2026-12-17"},{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50811668/raptors-leonard-two-months-undergoing-knee-procedure","published":"2026-12-17"},{"outlet":"CBS Sports","url":"https://www.cbssports.com/nba/news/kawhi-leonard-injury-update-raptors-knee-surgery/","published":"2026-12-17"}],
+    tier: "confirmed",
+    expires: "2027-03-01",
+  },
+  {
     date: "2026-12-17",
     slug: "scottie-barnes-knee-injury-spurs-beat-raptors-106-93",
     day: "Thursday",

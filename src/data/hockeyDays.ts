@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const hockeyDays: DayEntry[] = [
   {
     date: "2026-12-18",
+    slug: "alex-ovechkin-asks-off-nhl-all-star-ballot-2027",
+    day: "Friday",
+    headline: "Alex Ovechkin asks NHL to leave him off the 2027 All-Star ballot",
+    dek: "Washington Capitals captain Alex Ovechkin asked to be left off the 2027 NHL All-Star fan ballot, saying his numbers this season do not earn him a spot.",
+    body: "Alex Ovechkin, the Washington Capitals captain playing his final NHL season, asked the league to leave him off the fan ballot for the 2027 NHL All-Star Game, he told reporters on Thursday, 17 December. Fan voting opened the same day. ESPN reported that the NHL had wanted its all-time leading goal scorer in the event.\n\nOvechkin's reason was his own production. \"I don't think my numbers show that I deserve to be there,\" he said, as quoted by NHL.com. He added that taking a spot just to be there would not be fair to players having better seasons.\n\nThe numbers back him up. Ovechkin, 41, has three goals and eight assists in 32 games, according to NHL.com. ESPN reported that the three goals are his fewest through 31 games of any season of his career, and that his average ice time of 13 minutes 3 seconds a night is a career low. He went 21 games without a goal, the longest drought of his NHL career, before scoring in a 10-3 win at the Calgary Flames on 5 December.\n\nHe has picked up lately. NHL.com counts four points in his past six games, playing on a line with Dylan Strome and Anthony Beauvillier, including the winning goal in a 3-1 victory at the Dallas Stars on Tuesday. That was the 142nd game-winning goal of his career, an NHL record, and his 64th on the road, one more than Jaromir Jagr's previous league mark of 63.\n\nOvechkin pointed to teammates instead. NHL.com reported that he had several Capitals in mind, including goaltender Logan Thompson, rookie defenceman Cole Hutson and forwards Alex Tuch and Ryan Leonard. Thompson, on Canada's ballot, and Hutson, on the United States ballot, are the two Capitals listed.\n\nCapitals coach Spencer Carbery said he respected the decision, calling it \"true 'O' fashion\" in comments reported by both outlets.\n\nThe 2027 game is a three-on-three round-robin tournament between five teams (Canada, the United States, Sweden, Finland and a World team of players from other countries) at UBS Arena on Long Island on 6 February 2027.\n\nOvechkin has been chosen for 13 All-Star Games, a Capitals record, and has played in eight, according to ESPN. He served one-game suspensions for skipping the event in 2016, 2019 and 2020. He announced on 5 October that 2026-27 would be his last NHL season.\n\nThe Capitals are 18-14-0 after a 4-1 home loss to the Detroit Red Wings on Thursday, a game in which Ovechkin did not register a point. He has 1,698 career regular-season points, NHL.com said, two short of becoming the 10th player in league history to reach 1,700. Washington hosts the St. Louis Blues on Friday, 18 December.\n\nSources: NHL.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-18T09:36:13-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-18-alex-ovechkin-all-star-ballot.webp","square":"/photos/sq/hockey-2026-12-18-alex-ovechkin-all-star-ballot.webp","alt":"Alex Ovechkin, number 8 for the Washington Capitals, against the Florida Panthers, photographed March 2025","width":960,"height":1200,"licence":{"name":"CC BY 2.0","url":"https://creativecommons.org/licenses/by/2.0","source":"https://commons.wikimedia.org/wiki/File:Capitals_6_-_Florida_Panthers_3_(54406326281).jpg","attribution":"David"}},
+    seoTitle: "Alex Ovechkin asks to be left off NHL All-Star ballot",
+    sources: [{"outlet":"NHL.com","url":"https://www.nhl.com/news/washington-capitals-alex-ovechkin-asked-not-to-be-included-in-fan-ballot-for-2027-all-star-game","published":"2026-12-17"},{"outlet":"ESPN","url":"https://www.espn.com/nhl/story/_/id/50809771/sources-alex-ovechkin-asked-left-nhl-all-star-ballot","published":"2026-12-18"}],
+    tier: "confirmed",
+    expires: "2027-02-06",
+  },
+  {
+    date: "2026-12-18",
     slug: "hamilton-havoc-first-win-shootout-sea-lions-kayle-osborne",
     day: "Friday",
     headline: "Hamilton Havoc win for the first time, beating Sea Lions 3-2 in a shootout",

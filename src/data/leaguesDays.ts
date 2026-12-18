@@ -7,6 +7,20 @@ import type { DayEntry } from './worldCupDays';
 
 export const leaguesDays: DayEntry[] = [
   {
+    date: "2026-12-18",
+    day: "Friday",
+    headline: "Pochettino: January spending is not the only way for Manchester United to survive",
+    dek: "Mauricio Pochettino says heavy January spending is not the only way out of the bottom three. His Tottenham side signed nobody for 18 months.",
+    body: "Mauricio Pochettino says Manchester United do not need to spend heavily in the January transfer window to stay in the Premier League. Asked on Friday 18 December, before Sunday's trip to leaders Arsenal, whether major investment was the only way to survive, the United head coach said: \"Do you think that is the only way to survive? I don't believe that.\"\n\nHis evidence was his own Tottenham Hotspur. \"When we were at Tottenham we didn't spend £1 in 18 months,\" he said. \"We made a record of not signing a player and not selling and we got into the final of the Champions League.\"\n\nHe still expects a say in what United do next month. \"Now is the moment to be bold and say yes or no. I am going to be part of the decisions. If I am not then what am I going to do? I am the head coach and I need to explain and take the responsibility.\" The club has had no director of football since Jason Wilcox left the role on 1 December.\n\nPochettino also rejected the idea that 19th place puts players off. \"United is still more attractive than 90 per cent of the clubs in the world and we have to use that in a good way,\" he said.\n\nAyden Heaven is available at the Emirates after a clash of heads with Harry Maguire at Crystal Palace; Pochettino said he did not suffer concussion. Matthijs de Ligt, Lisandro Martínez and Matheus Cunha will be assessed after Saturday's training. Kick-off on Sunday 20 December is 16:30 UK time.\n\nSources: Hayters, The People's Person, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-18T06:29:06-05:00",
+    index: "noindex",
+    photo: {"src":"/photos/leagues-2026-12-18-pochettino-january-spending.webp","square":"/photos/sq/leagues-2026-12-18-pochettino-january-spending.webp","alt":"Mauricio Pochettino before Belgium v USA, photographed 6 July 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_Belgium_v_USA_6_July_2026-263.jpg","attribution":"Bryan Berlin"}},
+    seoTitle: "Pochettino: Manchester United need not spend big to stay up",
+    sources: [{"outlet":"Hayters","url":"https://hayters.com/pochettino-january-spending-is-not-the-only-answer-for-man-utd/","published":"2026-12-18"},{"outlet":"The People's Person","url":"https://thepeoplesperson.com/2026/12/18/mauricio-pochettino-gives-man-united-arsenal-team-news-325284/","published":"2026-12-18"},{"outlet":"ESPN","url":"https://global.espn.com/football/story/_/id/50653029/jason-wilcox-man-united-director-football","published":"2026-12-01"}],
+    tier: "reported",
+  },
+  {
     date: "2026-12-16",
     day: "Wednesday",
     headline: "Manchester United go to Arsenal with bottom place at Christmas in play",

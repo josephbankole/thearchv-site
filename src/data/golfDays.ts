@@ -8,6 +8,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const golfDays: DayEntry[] = [
   {
+    date: "2026-12-18",
+    slug: "patrick-reed-pga-tour-return-the-american-express",
+    day: "Friday",
+    headline: "Patrick Reed picks La Quinta for his first PGA Tour start since LIV Golf",
+    dek: "Patrick Reed will play The American Express in La Quinta, California, in January, his first PGA Tour start since he left for LIV Golf in 2022.",
+    body: "Patrick Reed's first PGA Tour start since he left for LIV Golf in 2022 will be The American Express in La Quinta, California, in January 2027. The tournament and the PGA Tour announced his entry on Thursday, 17 December 2026.\n\nThe Tour's release puts the event on 21 to 24 January as the opening tournament of the 2027 schedule, and says Reed will play The Sentry the following week.\n\nIt is familiar ground. Reed won the event in 2014, when it ran as the Humana Challenge, and he said in the Tour's statement that La Quinta is where he earned his Tour card in 2012.\n\n\"My family and I are so excited to be returning to the PGA Tour. It feels like coming home,\" Reed said in the statement.\n\nReed has nine PGA Tour wins, the 2018 Masters among them. He joined LIV Golf in 2022, chose not to renew his contract in January 2026 and spent the year on the DP World Tour. He was eligible for PGA Tour events again from August but passed on the FedEx Cup Fall to chase the Race to Dubai, and his fourth-place finish there earned him full PGA Tour status for 2027.\n\nThe card does not open every door. Under the Tour's rules for 2027, Reed can be given sponsor invitations to Signature Events, or play his way into them through the Aon Next 10 and Aon Swing 5 standings or by winning a full-field event, the Tour said.\n\nRound one of The American Express is on 21 January.\n\nSources: PGA Tour, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-18T08:51:47-05:00",
+    index: "index",
+    photo: {"src":"/photos/golf-2026-12-18-patrick-reed-la-quinta.webp","square":"/photos/sq/golf-2026-12-18-patrick-reed-la-quinta.webp","alt":"La Quinta Country Club in La Quinta, California, a host course of The American Express, photographed in 2010","width":960,"height":1200,"licence":{"name":"CC BY 2.0","url":"https://creativecommons.org/licenses/by/2.0","source":"https://commons.wikimedia.org/wiki/File:La_Quinta_Country_Club.jpg","attribution":"Supermac1961"}},
+    seoTitle: "Patrick Reed returns to PGA Tour at The American Express",
+    sources: [{"outlet":"PGA Tour","url":"https://www.pgatour.com/article/news/latest/2026/12/17/patrick-reed-to-play-american-express-the-sentry-to-begin-2027-season","published":"2026-12-17"},{"outlet":"ESPN","url":"https://www.espn.com/golf/story/_/id/50814200/patrick-reed-make-pga-tour-return-american-express","published":"2026-12-17"}],
+    tier: "confirmed",
+    expires: "2027-01-24",
+  },
+  {
     date: "2026-12-17",
     slug: "rory-mcilroy-to-co-design-2031-ryder-cup-course-in-spain",
     day: "Thursday",

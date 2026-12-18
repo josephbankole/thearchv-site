@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-18",
+    slug: "jahmyr-gibbs-ankle-90-95-percent-lions-vikings",
+    day: "Friday",
+    headline: "Jahmyr Gibbs says his ankle is at 90 to 95 per cent before Lions visit Vikings",
+    dek: "The NFL's leading rusher practised on Thursday after missing the win over the Titans and is trending toward playing at Minnesota on Sunday night.",
+    body: "Detroit Lions running back Jahmyr Gibbs said his sprained ankle feels \"90-95%\" after a limited practice on Thursday, 17 December 2026, and he is trending toward playing against the Minnesota Vikings on Sunday night, ESPN reported.\n\n\"Practiced today, really no problems, so that's good,\" Gibbs told reporters, according to Detroitlions.com. Wednesday's session was a walk-through, and he was limited in that too.\n\nGibbs suffered a low ankle sprain in the fourth quarter of the 20-12 win over the Atlanta Falcons on 6 December. He went through a limited practice before last week's game against the Tennessee Titans but was made inactive when the ankle was sore and a little swollen the next day. He said he lobbied head coach Dan Campbell to play and would \"for sure\" have pushed through it in a playoff game. Sione Vaki and Isiah Pacheco stood in for him in the 31-24 win.\n\nBefore that he had not missed a game since his rookie season in 2023. He leads the NFL with 1,337 rushing yards, and ESPN Research says his 56 career rushing touchdowns tie Terrell Davis for the most by any player in his first four seasons.\n\nThe Vikings have seen what he does. In Detroit's 19-15 win over Minnesota in Week 8, Gibbs ran for 153 yards and a touchdown, and the Lions rushed for 230 yards as a team.\n\nBoth clubs are 10-3, and Detroit will be without safety Chuck Clark, whose suspension was upheld this week (https://thearchv.ca/nfl/questions/2026-12-17/chuck-clark-suspension-upheld-lions-miss-vikings/). Gibbs compared the stakes to the Week 18 game of 2024, when the two sides met at 14-2. \"I can't wait to be out there,\" he said.\n\nKick-off at Minnesota is on Sunday, 20 December, on NBC. ESPN reported that the Lions clinch a playoff place with a win if the Green Bay Packers also lose to the Miami Dolphins earlier that day.\n\nSources: ESPN, Detroitlions.com",
+    status: "verified",
+    publishedAt: "2026-12-18T07:54:25-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-18-jahmyr-gibbs-ankle-lions-vikings.webp","square":"/photos/sq/nfl-2026-12-18-jahmyr-gibbs-ankle-lions-vikings.webp","alt":"Detroit Lions running back Jahmyr Gibbs at a store opening in Michigan, June 2026","width":960,"height":1200,"licence":{"name":"CC0 1.0","source":"https://commons.wikimedia.org/wiki/File:JahmyrGibbs.jpg","url":"https://creativecommons.org/publicdomain/zero/1.0/"}},
+    seoTitle: "Jahmyr Gibbs ankle update: 90-95% before Lions vs Vikings",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50812796/lions-rb-jahmyr-gibbs-trending-return-vs-vikings","published":"2026-12-18"},{"outlet":"Detroitlions.com","url":"https://www.detroitlions.com/news/notebook-gibbs-trending-in-the-right-direction-borom-beachum-hubbard","published":"2026-12-17"}],
+    tier: "confirmed",
+    expires: "2026-12-21",
+  },
+  {
+    date: "2026-12-18",
     slug: "49ers-beat-chargers-31-21-mike-evans-left-achilles",
     day: "Friday",
     headline: "49ers beat Chargers 31-21 for a 13-1 start but lose Mike Evans to a new Achilles injury",

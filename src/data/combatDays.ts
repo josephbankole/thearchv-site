@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const combatDays: DayEntry[] = [
   {
     date: "2026-12-19",
+    slug: "eddie-hearn-matchroom-sale-approaches-1bn-valuation",
+    day: "Saturday",
+    headline: "Eddie Hearn confirms approaches to buy Matchroom as a £1bn sale is explored",
+    dek: "Eddie Hearn says Matchroom takes offers to buy or invest in the company seriously, after the Financial Times reported a sale valued at more than £1bn.",
+    body: "Eddie Hearn has confirmed that Matchroom Sport, the boxing and darts promoter his father Barry Hearn founded in 1982, has had several approaches from investors and would-be buyers. The Financial Times reported on Wednesday, 16 December 2026, that the Hearn family is exploring a sale that could value the business at more than £1bn ($1.3bn).\n\n\"We have had a number of approaches about further minority investment and buying the company,\" Hearn, Matchroom's chairman, said in a statement to ESPN, the same words he gave the Financial Times. \"We take these seriously and work with a number of advisers in this space.\"\n\nThe family could sell the whole company or another minority stake in it. According to the Financial Times report, as summarised by BoxingScene, a formal sale process is expected to start in January, and CVC's Global Sport Group and the investment firm KKR were named as possible bidders. Neither firm commented to the FT.\n\nThe company already has an outside shareholder. In May, the American sports investment firm Bruin Capital bought a minority stake that reportedly valued Matchroom at more than £1bn, and Bruin took a seat on the board. Financial terms were not made public.\n\nOn the boxing side, Matchroom has worked with Anthony Joshua and Katie Taylor and has promoted Saul \"Canelo\" Alvarez in recent years. The wider group runs the Professional Darts Corporation, whose stars include Luke Littler, and has interests in snooker and pool.\n\nMatchroom has not named a bidder. The next marker is January, when the FT expects the formal sale process to begin.\n\nSources: ESPN, BoxingScene",
+    status: "verified",
+    publishedAt: "2026-12-19T09:17:41-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-19-matchroom-sale-luke-littler.webp","square":"/photos/sq/combat-2026-12-19-matchroom-sale-luke-littler.webp","alt":"Luke Littler, a star of Matchroom's Professional Darts Corporation, at Premier League Darts in Berlin, March 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:2026-03-26_Premier_League_Darts_%E2%80%93_Night_8_%E2%80%93_Berlin_2026_by_Sandro_Halank%E2%80%93170.jpg","attribution":"Sandro Halank, Wikimedia Commons"}},
+    seoTitle: "Matchroom sale: Eddie Hearn confirms £1bn buyer approaches",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/boxing/story/_/id/50799898/eddie-hearn-matchroom-sale-seriously","published":"2026-12-17"},{"outlet":"BoxingScene","url":"https://www.boxingscene.com/articles/eddie-and-barry-hearn-exploring-1-billion-sale-of-matchroom","published":"2026-12-16"}],
+    tier: "reported",
+  },
+  {
+    date: "2026-12-19",
     slug: "skye-nicolson-mvp-extension-wbc-title-defence-dubai",
     day: "Saturday",
     headline: "Skye Nicolson signs multi-year MVP extension before WBC title defence in Dubai",

@@ -8,6 +8,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const nflDays: DayEntry[] = [
   {
+    date: "2026-12-19",
+    slug: "quinn-ewers-first-jaguars-start-texans-afc-south",
+    day: "Saturday",
+    headline: "Quinn Ewers to make first Jaguars start at Houston with AFC South on the line",
+    dek: "Trevor Lawrence is out with a concussion, so Quinn Ewers starts for Jacksonville on Sunday. A win over the Houston Texans clinches the AFC South.",
+    body: "Quinn Ewers will start at quarterback for the Jacksonville Jaguars against the Houston Texans on Sunday, 20 December 2026, after head coach Liam Coen ruled Trevor Lawrence out with a concussion on Friday. It will be Ewers' first start for Jacksonville and the fourth of his NFL career.\n\nJacksonville (9-4) lead the AFC South, Houston (5-8) are second, and a Jaguars win at Reliant Stadium clinches the division, ESPN and Jaguars.com both reported.\n\nLawrence went into the concussion protocol after Monday night's 27-9 win over the Pittsburgh Steelers. Coen said the short week cost him the game. \"I think if we weren't on a short week, [Lawrence] may have been able to make it,\" he said, ESPN reported. \"He's definitely gotten better and better each and every day.\"\n\nEwers arrived in a trade with the Miami Dolphins in August, after training camp, and had to learn Coen's offense on the go. He has appeared in two games for Jacksonville this season and took the first-team snaps in practice all week with Lawrence sidelined.\n\n\"I feel super comfortable with the plan,\" Ewers said on Friday. \"It's fun being back out there, for sure.\" He called learning a second offense in two seasons a challenge, then added: \"Who doesn't love a challenge?\"\n\nCoen started with the arm. \"He can spin it. He's got unbelievable arm talent,\" Coen said. \"It's going to be more about the operation, making sure that we're giving him good playcalls that he can go out and execute.\"\n\nThe Dolphins took Ewers in the seventh round of the 2025 draft. He started three games for them as a rookie and threw for 622 yards, with three touchdowns and three interceptions.\n\nLinebacker Jalen McLeod, ruled out with a concussion of his own, was the only other Jaguars player out, Jaguars.com reported. Our report on Lawrence's injury is here: https://thearchv.ca/nfl/questions/2026-12-15/trevor-lawrence-concussion-jaguars-beat-steelers-27-9/\n\nKick-off at Reliant Stadium is 1 p.m. ET on Sunday, with three weeks of the regular season left after this one.\n\nSources: ESPN, Jaguars.com",
+    status: "verified",
+    publishedAt: "2026-12-19T07:54:29-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-19-quinn-ewers-jaguars-start.webp","square":"/photos/sq/nfl-2026-12-19-quinn-ewers-jaguars-start.webp","alt":"Quinn Ewers throwing a pass for the Miami Dolphins against the Washington Commanders, photographed August 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Quinn_Ewers_-_2026_Commanders_vs_Dolphins.jpg","attribution":"All-Pro Reels"}},
+    seoTitle: "Quinn Ewers to start for Jaguars vs Texans, Lawrence out",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans","published":"2026-12-18"},{"outlet":"Jaguars.com","url":"https://www.jaguars.com/news/jaguars-friday-ewers-super-comfortable-entering-sunday","published":"2026-12-18"}],
+    tier: "confirmed",
+    expires: "2026-12-21",
+  },
+  {
     date: "2026-12-18",
     slug: "jahmyr-gibbs-ankle-90-95-percent-lions-vikings",
     day: "Friday",

@@ -8,6 +8,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const combatDays: DayEntry[] = [
   {
+    date: "2026-12-19",
+    slug: "skye-nicolson-mvp-extension-wbc-title-defence-dubai",
+    day: "Saturday",
+    headline: "Skye Nicolson signs multi-year MVP extension before WBC title defence in Dubai",
+    dek: "Skye Nicolson has extended with Most Valuable Promotions and defends her WBC super bantamweight title against Narymane Benloucif Berche on 24 December.",
+    body: "Skye Nicolson, the Australian who holds the WBC super bantamweight world title, has signed a multi-year extension with Most Valuable Promotions, the company run by Jake Paul and Nakisa Bidarian. Her next fight is on Thursday, 24 December 2026, when she defends the belt against Narymane Benloucif Berche of France at Coca-Cola Arena in Dubai.\n\nNo terms were published. Boxing News reported the deal on 15 December and ESPN followed with statements from both sides. Nicolson (17-1, 3 KOs) joined MVP earlier this year, and Paul and Bidarian called her the first fighter to sign under MVP's alliance with Eddie Hearn's Matchroom Boxing.\n\nNicolson said MVP's \"commitment to elevating women's boxing and giving female fighters the platform and opportunities we deserve speaks for itself.\" She added that she feels she is \"only just scratching the surface\" of what she can do.\n\nShe had wanted an undisputed fight with Ellie Scotney of England, ESPN reports, but Scotney gave up her belts to move up to featherweight, which opened the WBC title to Nicolson. She is a two-division world champion: she held the WBC featherweight title before losing it to Tiara Brown in March 2025.\n\nThe Dubai card is built around Paul's fight with Cédric Doumbé, the former kickboxing world champion. MVP added 10 bouts to it on 9 December, according to the Khaleej Times, and all four of the world title fights in that announcement are women's fights. Besides Nicolson's, Tammara Thibeault of Canada defends her unified WBO and IBF middleweight titles against fellow Canadian Melinda Watpool; Mizuki Hiruta of Japan, a super flyweight world champion, meets Stephanie Silva of Italy; and Yokasta Valle of Costa Rica, the WBC minimumweight champion, faces Brook Sibrian.\n\nNicolson against Benloucif Berche is on Thursday, 24 December, at Coca-Cola Arena, with Paul against Doumbé in the main event.\n\nSources: ESPN, Khaleej Times, Boxing News",
+    status: "verified",
+    publishedAt: "2026-12-19T09:17:39-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-19-skye-nicolson-coca-cola-arena.webp","square":"/photos/sq/combat-2026-12-19-skye-nicolson-coca-cola-arena.webp","alt":"Coca-Cola Arena in Dubai, the venue for Skye Nicolson's 24 December title defence, photographed November 2019","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Coca-Cola_Arena_-_15_Nov_2019_.jpg","attribution":"Ninoksha Maria"}},
+    seoTitle: "Skye Nicolson extends MVP deal, defends WBC title 24 Dec",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/boxing/story/_/id/50789766/skye-nicolson-boxing-jake-paul-mvp","published":"2026-12-17"},{"outlet":"Khaleej Times","url":"https://www.khaleejtimes.com/four-world-title-fights-added-to-jake-paul-doumbe-card-in-dubai","published":"2026-12-09"},{"outlet":"Boxing News","url":"https://boxingnews.com/news/skye-nicolson-mvp-deal","published":"2026-12-15"}],
+    tier: "confirmed",
+    expires: "2026-12-25",
+  },
+  {
     date: "2026-12-18",
     slug: "ufc-nagoya-2027-ig-arena-28-march-road-to-ufc",
     day: "Friday",

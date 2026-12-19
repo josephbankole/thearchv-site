@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const baseballDays: DayEntry[] = [
   {
+    date: "2026-12-19",
+    slug: "mlb-pride-night-uniforms-manfred-memo",
+    day: "Saturday",
+    headline: "MLB ends Pride Night uniform exceptions for the Dodgers and Giants",
+    dek: "Commissioner Rob Manfred told all 30 clubs on 18 December that rainbow caps and patches are out, while Pride Nights themselves can carry on.",
+    body: "Major League Baseball will no longer let any club wear special uniforms, caps or patches for Pride Night, Commissioner Rob Manfred told all 30 teams in a memo on Friday, 18 December 2026. The order ends the exceptions the Los Angeles Dodgers and San Francisco Giants had held since 2023, MLB.com and ESPN reported.\n\nThe memo restates the uniform rule the league set in 2023. Clubs cannot change uniforms or caps for local celebration days unless the Commissioner's Office approves a narrow baseball tribute, such as honouring a member of the game who has died or marking a milestone. The Dodgers and Giants had been allowed rainbow-themed gear for their Pride Nights, and Manfred wrote that those exceptions \"will no longer be granted.\"\n\nHis reason, quoted by both outlets, was that the exceptions \"caused needless, counterproductive controversy among players and the general public, overshadowing the good intentions of the initiative.\" He added that players \"should not be compelled to participate in club-specific promotions by wearing modified uniform elements.\"\n\nPride Nights are not cancelled. The memo encourages clubs to keep holding them through fan giveaways, group ticket discounts, scoreboard videos, broadcast features and ceremonial first pitches, as long as the players' kit stays as it is.\n\nAt the Giants' Pride Night in June 2026, pitchers Landen Roupp, JT Brubaker and Ryan Walker wrote Bible verses on their rainbow-themed caps, and left-hander Sam Hentges wore the standard black cap, ESPN reported. Writing on a cap breaks league policy, and MLB issued a warning about future violations. In a letter to Missouri Senator Josh Hawley, Manfred said the Giants' communication with players about the caps being optional was \"inadequate and not clear,\" according to ESPN.\n\nThe Giants said on Friday night that they would follow the directive. \"We understand that on field uniform decisions are made by MLB and we will comply,\" the club said, adding that it would keep working with the LGBTQ+ community as it plans Pride Night for June.\n\nThe 13 leaguewide days on which every club wears modified uniforms or caps are unchanged, MLB.com reported. They include Mother's Day and Father's Day, Memorial Day, Independence Day and September 11, Players' Weekend, and the tribute days for Jackie Robinson, Lou Gehrig and Roberto Clemente.\n\nThe first Pride Nights under the rule fall in June 2027, if there is a season by then. The owners' lockout has run since the start of December, and the league and the union ended their 2026 talks on 17 December without setting a date to meet again.\n\nSources: ESPN, MLB.com",
+    status: "verified",
+    publishedAt: "2026-12-19T07:11:59-05:00",
+    index: "index",
+    photo: {"src":"/photos/baseball-2026-12-19-mlb-pride-night-uniforms-oracle-park.webp","square":"/photos/sq/baseball-2026-12-19-mlb-pride-night-uniforms-oracle-park.webp","alt":"Fans in the stands below the giant bottle and glove beyond left field at Oracle Park, home of the San Francisco Giants, photographed July 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Coca_Cola_and_Glove_at_Oracle_Park.jpg"}},
+    seoTitle: "MLB ends Pride Night uniforms for Dodgers and Giants",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy","published":"2026-12-19"},{"outlet":"MLB.com","url":"https://www.mlb.com/news/mlb-uniforms-promotions","published":"2026-12-18"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-18",
     slug: "mlb-lockout-final-2026-talks-no-deal",
     day: "Friday",

@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const basketballDays: DayEntry[] = [
   {
+    date: "2026-12-19",
+    slug: "quickley-30-raptors-beat-warriors-115-112-barnes-bone-bruise",
+    day: "Saturday",
+    headline: "Immanuel Quickley scores 30 as Raptors beat Warriors 115-112 without Scottie Barnes",
+    dek: "Immanuel Quickley scored a season-high 30 and RJ Barrett hit the winner with 51 seconds left while Scottie Barnes sat out with a bone bruise.",
+    body: "The Toronto Raptors beat the Golden State Warriors 115-112 at Scotiabank Arena on Friday, 18 December 2026, without Scottie Barnes. Immanuel Quickley scored a season-high 30 points and RJ Barrett put Toronto ahead for good with 51 seconds left.\n\nBarnes sat with a bone bruise in his right knee, The Associated Press reported. He was helped off the floor after a heavy fall in Wednesday's 106-93 home loss to the San Antonio Spurs (our report: https://thearchv.ca/basketball/questions/2026-12-17/scottie-barnes-knee-injury-spurs-beat-raptors-106-93/). It was Toronto's first game since learning Kawhi Leonard will be out beyond the All-Star break after surgery on his left knee (https://thearchv.ca/basketball/questions/2026-12-18/kawhi-leonard-knee-surgery-raptors-all-star-break-update/).\n\nThe list got longer during the game. Jakob Poeltl started and did not come back after half-time because of a strained right oblique, according to the AP.\n\nToronto scored the first 13 points of the night. Golden State answered with a 17-2 run to open the second quarter, and took the lead without a point from Stephen Curry, who missed all three of his shots in the first half. Curry scored 14 in the third quarter and finished with 19, all after the break, in his first game back from the inflamed right elbow that kept him out at Indiana on Wednesday.\n\nBarrett finished with 19 points, eight rebounds and six assists, the Warriors' own game report said. Collin Murray-Boyles added 17 and Ja'Kobe Walter 16. Gary Payton II added 18 for Golden State.\n\nBrandin Podziemski had the last shot, a 3-pointer to tie it, and missed with two seconds left. The win ended a three-game losing run for Toronto. Golden State have lost three in a row and are 4-11 on the road.\n\nCurry's 19 points took him past Hakeem Olajuwon and DeMar DeRozan into 15th place on the NBA's career scoring list, NBA.com reported. DeRozan had moved past Olajuwon only the night before.\n\nBarnes and Poeltl were both listed as day to day in the AP's preview of Toronto's next game. The Raptors host the Houston Rockets at Scotiabank Arena on Sunday, 20 December, at 3:30 p.m. ET.\n\nSources: ESPN (The Associated Press), Golden State Warriors, NBA.com",
+    status: "verified",
+    publishedAt: "2026-12-19T07:40:15-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-19-stephen-curry-raptors-warriors.webp","square":"/photos/sq/basketball-2026-12-19-stephen-curry-raptors-warriors.webp","alt":"Stephen Curry of the Golden State Warriors, playing for the United States at the Paris 2024 Olympic Games, photographed August 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Stephen_Curry,_Olympic_Games_2024.jpg","attribution":"Clément Bardot"}},
+    seoTitle: "Raptors 115, Warriors 112: Quickley 30, Barnes bone bruise",
+    sources: [{"outlet":"ESPN (The Associated Press)","url":"https://www.espn.com/nba/recap?gameId=401910139","published":"2026-12-19"},{"outlet":"Golden State Warriors","url":"https://www.nba.com/warriors/news/gameday-recap-20261218","published":"2026-12-19"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-18",
     slug: "celtics-sign-brad-stevens-multiyear-extension",
     day: "Friday",

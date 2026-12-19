@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-19",
+    slug: "trey-hendrickson-injured-reserve-ravens-elbow",
+    day: "Saturday",
+    headline: "Ravens put Trey Hendrickson on injured reserve, ending his first Baltimore season",
+    dek: "The Baltimore Ravens pass rusher hurt his elbow at Houston on 29 November and has not practised since. Whether he needs surgery is still undecided.",
+    body: "The Baltimore Ravens are placing outside linebacker Trey Hendrickson on injured reserve with an elbow injury, head coach Jesse Minter said on Friday, 18 December 2026. The move ends Hendrickson's first season in Baltimore.\n\nHendrickson hurt the elbow in Houston against the Texans on 29 November and has not practised since. \"It's not something he can continue to play with,\" Minter said, ESPN reported. \"It's the best interest for us. It's the best interest for him to go on IR for the rest of the year.\" Minter said the club has not yet decided whether Hendrickson needs surgery.\n\nThe Ravens signed Hendrickson in free agency this year on a four-year contract worth a reported $112 million. He finishes with three sacks in 10 games, BaltimoreRavens.com and ESPN both reported.\n\nThe elbow was the second injury of his season. He hurt a finger in the opener against the Indianapolis Colts, played through it for two weeks with the hand taped, then missed two games after surgery. ESPN noted that this is the second season in a row he has finished on injured reserve, after his last year with the Cincinnati Bengals ended with a core muscle procedure.\n\nMinter defended what Hendrickson gave the team. \"Trey has played well. He has impacted the game,\" he said. \"He has battled through a lot of little things this year.\"\n\nThe pass rush now belongs to the younger players. Second-year outside linebacker Mike Green leads Baltimore with 10 sacks, and BaltimoreRavens.com reported that rookies Zion Young and Ethan Burke have played well in bigger roles since Hendrickson went down.\n\nBaltimore play the Pittsburgh Steelers in Pittsburgh at 1 p.m. ET on Sunday, 20 December.\n\nSources: ESPN, BaltimoreRavens.com",
+    status: "verified",
+    publishedAt: "2026-12-19T07:54:37-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-19-ravens-mt-bank-stadium.webp","square":"/photos/sq/nfl-2026-12-19-ravens-mt-bank-stadium.webp","alt":"M&T Bank Stadium in Baltimore during the Baltimore Ravens' home game against the Cleveland Browns, photographed September 2025","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Cleveland_Browns_at_Baltimore_Ravens_-_54789802674.jpg","attribution":"Polly Irungu, MDGovpics"}},
+    seoTitle: "Ravens place Trey Hendrickson on IR with elbow injury",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50820296/ravens-place-trey-hendrickson-elbow-ir","published":"2026-12-19"},{"outlet":"BaltimoreRavens.com","url":"https://www.baltimoreravens.com/news/trey-hendrickson-injured-reserve-ravens-elbow-injury-ending-season","published":"2026-12-18"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-19",
     slug: "quinn-ewers-first-jaguars-start-texans-afc-south",
     day: "Saturday",
     headline: "Quinn Ewers to make first Jaguars start at Houston with AFC South on the line",

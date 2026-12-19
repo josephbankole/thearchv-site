@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const hockeyDays: DayEntry[] = [
   {
+    date: "2026-12-19",
+    slug: "sabres-beat-canadiens-4-3-fourth-straight-overtime-win",
+    day: "Saturday",
+    headline: "Sabres beat Canadiens 4-3 for record fourth straight overtime win",
+    dek: "Zach Benson scored 13 seconds into overtime as the Buffalo Sabres beat the Montreal Canadiens 4-3, their fourth straight win and all four in overtime.",
+    body: "The Buffalo Sabres beat the Montreal Canadiens 4-3 in overtime at KeyBank Center on Friday, 18 December, when Zach Benson scored 13 seconds into the extra period. It was Buffalo's fourth straight win and the fourth straight settled in overtime, which The Associated Press reported no NHL team had done before.\n\nNHL.com's game records lay out the run. Owen Power won it 48 seconds into overtime against the Anaheim Ducks on 12 December (3-2). Konsta Helenius scored at 2:02 of overtime in Ottawa against the Senators on 14 December (4-3). Tage Thompson finished the Calgary Flames at 3:04 on 15 December (4-3). None of the four went to a shootout.\n\nMontreal led from early in the second period until the last minute of regulation. Nick Suzuki and Cole Caufield scored 3 minutes 16 seconds apart early in the second period. Jack Quinn pulled one back on a Buffalo power play at 17:40 of the second, and Oliver Kapanen made it 3-1 at 8:01 of the third.\n\nZach Metsa, with his first goal of the season, cut it to 3-2 at 10:29. Thompson tied it at 19:00 of the third, his 21st goal of the season, and Benson ended it on Buffalo's first shot of overtime, a snap shot past Jakub Dobes, AP reported.\n\nBenson finished with a goal and an assist and Thompson with a goal and two assists, NHL.com's box score shows. Dobes made 30 saves on 34 shots. Colten Ellis made 23 on 26 at the other end, as Buffalo outshot Montreal 34-26.\n\nSabres forward Jason Zucker left in the second period with an upper-body injury and did not return, AP reported.\n\nThe win moves Buffalo to 17-13-5 and 39 points, sixth in the Atlantic Division, according to NHL.com standings. Montreal, 17-12-7, took a point from the overtime loss and sits fourth with 41. The Senators lead the division on 49.\n\nMontreal plays at the Minnesota Wild on Saturday, 19 December. Buffalo hosts the Los Angeles Kings on Sunday, 20 December.\n\nSources: NHL.com, ESPN (The Associated Press)",
+    status: "verified",
+    publishedAt: "2026-12-19T09:37:27-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-19-sabres-fourth-straight-overtime-win.webp","square":"/photos/sq/hockey-2026-12-19-sabres-fourth-straight-overtime-win.webp","alt":"Tage Thompson of the Buffalo Sabres in a United States jersey before a game in Düsseldorf, photographed May 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:2025-05-04_Deutschland_gegen_USA_(Eishockey-L%C3%A4nderspiel)_by_Sandro_Halank%E2%80%93026.jpg","attribution":"Sandro Halank, Wikimedia Commons"}},
+    seoTitle: "Sabres beat Canadiens 4-3, fourth straight overtime win",
+    sources: [{"outlet":"NHL.com","url":"https://www.nhl.com/gamecenter/mtl-vs-buf/2026/12/18/2026020559","published":"2026-12-18"},{"outlet":"ESPN","url":"https://www.espn.com/nhl/recap?gameId=401892954","published":"2026-12-19"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-18",
     slug: "alex-ovechkin-asks-off-nhl-all-star-ballot-2027",
     day: "Friday",

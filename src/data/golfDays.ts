@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const golfDays: DayEntry[] = [
   {
+    date: "2026-12-19",
+    slug: "masters-2027-invitations-world-ranking-puig-penge-smotherman",
+    day: "Saturday",
+    headline: "David Puig, Marco Penge and Austin Smotherman earn 2027 Masters invitations",
+    dek: "The final 2026 world ranking put David Puig, Marco Penge and Austin Smotherman in the top 50. Rickie Fowler and Corey Conners finished outside it.",
+    body: "David Puig, Marco Penge and Austin Smotherman are going to the 2027 Masters Tournament. All three finished 2026 inside the top 50 of the Official World Golf Ranking, and Augusta National invites everyone in that group when the final ranking of the calendar year comes out. That ranking was published on Sunday, 13 December.\n\nGolf Channel's running field list puts nine new names in that category: Alex Norén, Ben Griffin, Eugenio Chacarra, Marco Penge, Shane Lowry, Kurt Kitayama, Sepp Straka, David Puig and Austin Smotherman. The Associated Press, in its report carried by ESPN, also counts Nicolai Højgaard and Harris English, who both sit inside the top 50 on the world ranking. Golf Channel puts the field at 83 players as of 14 December.\n\nPuig took the longest road. The Spaniard left Arizona State early to sign with LIV Golf, and he climbed into the top 50 by winning the Nedbank Golf Challenge in South Africa on 6 December. The AP says it will be his first Masters.\n\nPenge, from England, was close to losing his PGA Tour card in November when he won the RSM Classic at Sea Island in a playoff. It was the last event of the Tour season, it kept Penge's card, and he finished the year at No. 39 in the world.\n\nSmotherman, an American, took the Bank of Utah Championship and then the Butterfield Bermuda Championship, two straight wins in the FedEx Cup Fall, and held his place in the top 50 to the end of the year.\n\nRickie Fowler, Keegan Bradley, Corey Conners and the teenager Blades Brown all finished outside the top 50 and are not in the field yet. Conners, the Canadian, has not missed a Masters since 2018, according to the AP.\n\nA player who wins a PGA Tour event that offers full FedEx Cup points before the Masters gets an invitation. So does the winner of the South African Open, one of the national opens Augusta National and The R&A agreed to keep as qualifiers, and the winner of the Latin America Amateur Championship. The world ranking gets one more say, too: anyone in the top 50 of the ranking published the week before the tournament gets in.\n\nThe 2027 Masters is played from 8 to 11 April at Augusta National Golf Club in Georgia. Fowler, Bradley, Conners and Brown have until that last ranking to win or climb their way in.\n\nSources: Associated Press via ESPN, Golf Channel, Official World Golf Ranking",
+    status: "verified",
+    publishedAt: "2026-12-19T08:53:32-05:00",
+    index: "index",
+    photo: {"src":"/photos/golf-2026-12-19-masters-2027-invitations-augusta.webp","square":"/photos/sq/golf-2026-12-19-masters-2027-invitations-augusta.webp","alt":"The 12th green at Augusta National Golf Club, with the Hogan Bridge behind it, photographed in 2006","width":960,"height":1200,"licence":{"name":"CC BY-SA 3.0","url":"https://creativecommons.org/licenses/by-sa/3.0/","source":"https://commons.wikimedia.org/wiki/File:AGNC-12.jpg","attribution":"Florian Fritsch"}},
+    seoTitle: "2027 Masters invitations: who got in on the world ranking",
+    sources: [{"outlet":"ESPN (Associated Press)","url":"https://www.espn.com/golf/story/_/id/50775544/puig-penge-smotherman-11-added-2027-masters-field","published":"2026-12-13"},{"outlet":"Golf Channel","url":"https://www.golfchannel.com/pga-tour/news/current-field-list-for-2027-masters-tournament-and-how-players-qualified","published":"2026-12-14"},{"outlet":"Official World Golf Ranking","url":"https://www.owgr.com/current-world-ranking","published":"2026-12-19"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-18",
     slug: "patrick-reed-pga-tour-return-the-american-express",
     day: "Friday",

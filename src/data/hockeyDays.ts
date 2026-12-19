@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const hockeyDays: DayEntry[] = [
   {
     date: "2026-12-19",
+    slug: "blackhawks-beat-senators-5-1-dusseldorf-oliver-moore-two-goals",
+    day: "Saturday",
+    headline: "Oliver Moore scores twice as Blackhawks beat Senators 5-1 in Germany",
+    dek: "Oliver Moore scored twice as the Chicago Blackhawks beat the Ottawa Senators 5-1 in Düsseldorf to open the NHL Global Series and end a six-game losing run.",
+    body: "The Chicago Blackhawks beat the Ottawa Senators 5-1 at the PSD Bank Dome in Düsseldorf, Germany, on Friday, 18 December, in the first of two NHL Global Series games in the city. Oliver Moore scored twice, and the win ended a run of six straight regulation losses for Chicago.\n\nIt also ended Ottawa's six-game point streak. The Atlantic Division leaders had four wins and two overtime losses in that run, according to NHL.com's schedule.\n\nTyler Bertuzzi gave Chicago the lead at 15:56 of the first period. The second period was scoreless, though not for lack of an Ottawa goal: AP reported that Nikolas Matinpalo appeared to tie it early in the period before a Chicago challenge had it ruled offside.\n\nThe third belonged to Chicago. Moore scored at 1:30 on a backhand set up by Frank Nazar, and Artyom Levshunov one-timed the third goal at 11:33. Andre Burakovsky, who played for Chicago last season, answered for Ottawa at 12:43. Moore added an empty-net goal at 17:16, and Teuvo Teravainen scored on a power play with a second left.\n\nNazar had two assists, and Teravainen finished with a goal and an assist, NHL.com's box score shows. Moore's two goals were his fourth and fifth of the season. Drew Commesso stopped 22 of 23 shots for Chicago. Linus Ullmark made 25 saves on 29 for Ottawa, which was outshot 30-23. Tim Stützle, the German-born Senators centre, went without a point in front of a sold-out home-country crowd, AP reported.\n\nThe NHL is using the series to reach a German audience. AP reported that the league sees Germany as a market to grow beyond its familiar European ground in Finland, Sweden and the Czech Republic.\n\nChicago is 13-20-2 and last in the Central Division with 28 points. Ottawa stays top of the Atlantic at 22-10-5 with 49 points, per NHL.com standings.\n\nThe teams play again at the same arena on Sunday, 20 December, with Chicago listed as the home side. Ottawa's next game after that is at the New York Islanders on 27 December.\n\nSources: NHL.com, ESPN (The Associated Press)",
+    status: "verified",
+    publishedAt: "2026-12-19T09:37:29-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-19-blackhawks-senators-dusseldorf.webp","square":"/photos/sq/hockey-2026-12-19-blackhawks-senators-dusseldorf.webp","alt":"Teuvo Teravainen of the Chicago Blackhawks during a game against the Seattle Kraken, photographed November 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 2.0","url":"https://creativecommons.org/licenses/by-sa/2.0","source":"https://commons.wikimedia.org/wiki/File:Teuvo_Ter%C3%A4v%C3%A4inen_November_2024_(541401262021).jpg","attribution":"Jenn G from Seattle, WA"}},
+    seoTitle: "Blackhawks beat Senators 5-1 in Düsseldorf, Moore scores 2",
+    sources: [{"outlet":"NHL.com","url":"https://www.nhl.com/gamecenter/chi-vs-ott/2026/12/18/2026020560","published":"2026-12-18"},{"outlet":"ESPN","url":"https://www.espn.com/nhl/recap?gameId=401891810","published":"2026-12-18"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-19",
     slug: "sabres-beat-canadiens-4-3-fourth-straight-overtime-win",
     day: "Saturday",
     headline: "Sabres beat Canadiens 4-3 for record fourth straight overtime win",

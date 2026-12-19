@@ -10,6 +10,21 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-19",
+    slug: "wizards-beat-knicks-108-105-mike-brown-calls-out-starters",
+    day: "Saturday",
+    headline: "Wizards beat Knicks 108-105 without Anthony Davis, Mike Brown calls out his starters",
+    dek: "The New York Knicks have lost seven of their last 10 after Friday's 108-105 defeat in Washington, and coach Mike Brown put it on his starting five.",
+    body: "The Washington Wizards beat the New York Knicks 108-105 at Capital One Arena on Friday, 18 December 2026, without Anthony Davis, and Knicks coach Mike Brown aimed his criticism at his own starting lineup. The defending champions have lost seven of their last 10 games.\n\nDavis missed the game with a back problem. Washington scored 35 points in the first quarter anyway and led 35-26 after it. New York never held the lead, The Associated Press reported. The Knicks came back from 14 points down to tie the game in the third quarter, then fell 14 behind again in the fourth.\n\nThey still had a chance at the end. With New York trailing 104-101 and 9.5 seconds left, Jalen Brunson was fouled on a 3-point attempt and missed two of his three free throws. On the last possession Kyshawn George blocked Brunson's corner 3 before the buzzer.\n\nBrown's complaint was about the first quarter. He told reporters the starting five \"has to do a better job of trying to put their foot on somebody's neck and maintain it,\" a line carried by both ESPN and the AP. He called the 35 first-quarter points \"unacceptable,\" the AP reported.\n\nHe was specific about the defence. Players on the weak side were watching the ball, Brown said, and losing the man cutting behind them to the rim. It happened \"time after time after time,\" he said in remarks the AP carried. Both outlets quoted him saying the \"competitive spirit\" is not always there, and he put physicality and effort on the same list.\n\nIt is the second time in less than two weeks that Washington have beaten New York. Davis had 37 points and 16 rebounds in a 115-112 Wizards win earlier this month, according to the AP.\n\nKarl-Anthony Towns said, in remarks carried by ESPN, that the team has to be better than it was last season \"because we're not a surprise to anybody anymore.\" Brunson said the Knicks looked \"lax\" at the start, ESPN reported, and that he did not think it was deliberate.\n\nThe Knicks play the Cleveland Cavaliers at Rocket Arena on Monday, 21 December, at 7 p.m. ET.\n\nSources: ESPN, theScore (The Associated Press)",
+    status: "verified",
+    publishedAt: "2026-12-19T07:40:18-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-19-capital-one-arena-wizards-knicks.webp","square":"/photos/sq/basketball-2026-12-19-capital-one-arena-wizards-knicks.webp","alt":"Capital One Arena in Washington, D.C., home of the Washington Wizards, photographed at night in November 2025","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Capital_One_Arena_at_night.jpg"}},
+    seoTitle: "Mike Brown calls out Knicks starters after loss to Wizards",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50825105/knicks-wade-too-many-dry-spells-loss-wizards","published":"2026-12-19"},{"outlet":"theScore (The Associated Press)","url":"https://www.thescore.com/nba/news/3687766/unacceptable-brown-calls-out-knicks-starters-after-another-loss-to-wizards","published":"2026-12-19"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-19",
     slug: "quickley-30-raptors-beat-warriors-115-112-barnes-bone-bruise",
     day: "Saturday",
     headline: "Immanuel Quickley scores 30 as Raptors beat Warriors 115-112 without Scottie Barnes",

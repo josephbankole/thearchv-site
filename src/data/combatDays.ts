@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const combatDays: DayEntry[] = [
   {
     date: "2026-12-20",
+    slug: "anthony-cacace-beats-nick-ball-retains-wba-title-belfast",
+    day: "Sunday",
+    headline: "Anthony Cacace beats Nick Ball on points in Belfast and calls for O'Shaquie Foster next",
+    dek: "Anthony Cacace kept his WBA junior lightweight title on scores of 116-114, 116-112 and 115-113, then asked for O'Shaquie Foster in Las Vegas.",
+    body: "Anthony Cacace beat Nick Ball by unanimous decision in Belfast on Saturday 19 December 2026 to keep his WBA junior lightweight title, also called super featherweight. The judges scored it 116-114, 116-112 and 115-113, according to ESPN and The Irish Times. It was Cacace's first defence of the belt.\n\nCacace is 37 and was fighting in his home city for the first time since 2023. Ball, from Liverpool, is eight years younger and eight inches shorter, and he came in off the first loss of his career, a 12th-round knockout in February that cost him the WBA featherweight title.\n\nCacace won the first three rounds at range behind the jab, then lost the middle of the fight. From the fourth Ball raised the pace and roughed him up in the clinch, and by the sixth he had Cacace pinned on the ropes. At the end of the sixth Cacace told his corner he was \"knackered\", ESPN reported, while Ball stood up between rounds.\n\nThe eighth turned it back. Cacace landed an uppercut and then a left hand that hurt Ball, and he worked the body over the closing rounds while the crowd got louder. Both corners climbed into the ring at the final bell sure they had won.\n\nThe Irish Times counts his last five wins as James Dickens, Joe Cordina, Josh Warrington, Leigh Wood and now Ball, every one of them against British opposition. Cacace said in the ring that he still does not get the credit in the UK.\n\nHe wants O'Shaquie Foster, the American who holds the WBC, WBO and IBF titles at 130 pounds, and he wants him in Las Vegas. \"Nobody else,\" Cacace said, ESPN reported.\n\nOn the undercard Lewis Crocker, the former IBF welterweight champion, knocked out Owen Cooper, and Tyrone McKenna retired after losing to Henry Turner, The Irish Times reported.\n\nCacace's promoter, George Warren, said there had been early talks with Top Rank, Foster's promoter. \"I think it happens in the States,\" Warren said.\n\nSources: ESPN, The Irish Times",
+    status: "verified",
+    publishedAt: "2026-12-20T09:19:56-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-20-cacace-ball-belfast-odyssey.webp","square":"/photos/sq/combat-2026-12-20-cacace-ball-belfast-odyssey.webp","alt":"The Odyssey complex on Queen's Quay in Belfast, home of the city's indoor arena, photographed in 2012","width":960,"height":1200,"licence":{"name":"CC BY-SA 2.0","url":"https://creativecommons.org/licenses/by-sa/2.0","source":"https://commons.wikimedia.org/wiki/File:The_Odyssey_-_Belfast.jpg","attribution":"William Murphy"}},
+    seoTitle: "Anthony Cacace beats Nick Ball, retains WBA title",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/boxing/story/_/id/50830645/boxing-anthony-cacace-nick-ball-oshaquie-foster","published":"2026-12-19"},{"outlet":"The Irish Times","url":"https://www.irishtimes.com/sport/boxing/2026/12/19/anthony-cacace-wins-unanimous-decision-over-nick-ball-to-retain-world-title-in-belfast/","published":"2026-12-19"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-20",
     slug: "devin-haney-beats-liam-paro-unifies-wbo-ibf-welterweight-titles",
     day: "Sunday",
     headline: "Devin Haney beats Liam Paro on all three cards to unify WBO and IBF welterweight titles",

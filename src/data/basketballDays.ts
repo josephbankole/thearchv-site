@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const basketballDays: DayEntry[] = [
   {
+    date: "2026-12-20",
+    slug: "bucks-lose-two-first-round-picks-gary-trent-jr-cap-circumvention",
+    day: "Sunday",
+    headline: "NBA strips Bucks of two first-round picks, fines them $15 million over Trent deal",
+    dek: "The NBA found the Milwaukee Bucks broke its salary cap circumvention rules with Gary Trent Jr. and suspended general manager Jon Horst.",
+    body: "The NBA has taken the Milwaukee Bucks' 2031 and 2032 first-round draft picks and fined the club $15 million after finding it broke the league's salary cap circumvention rules in its dealings with guard Gary Trent Jr. The league announced the penalties on Saturday, 19 December 2026.\n\nAccording to the league's findings, the Bucks, Trent and his representatives agreed in June 2025 that he would sign a discounted contract for the 2025-26 season in return for a promise of a bigger four-year deal the following summer, when Milwaukee would have more cap room. The Bucks kept that promise in July 2026, when Trent signed for four years and $64 million. The collective bargaining agreement bars a team and a player from agreeing a future contract in advance. The NBA said every party cooperated and that the Bucks accepted full responsibility.\n\nGeneral manager Jon Horst is suspended without pay through 31 August 2027 for proposing, negotiating and entering into the agreement, the league said. ESPN reported that the Bucks are reviewing their basketball leadership, Horst's position included, while they settle on an interim head of operations.\n\nTrent's deal is cut back to a one-year contract for 2026-27, and he will not be paid for the three seasons that were voided. The full value still counts against Milwaukee's salary cap through 2029-30. The Bucks cannot trade the one-year contract and cannot re-sign or reacquire Trent later, though he is free to sign with any other team once he becomes a free agent.\n\nThe National Basketball Players Association is suspending the agent certification of Trent's representative, Lucas Newton, through 30 June 2027. His agency, Klutch Sports Group, has agreed to a $750,000 fine, which the league said matches its fees on the Trent contracts tied to the arrangement.\n\n\"Conduct that violates these rules will be met with severe consequences,\" NBA general counsel Rick Buchanan said. The Bucks said in a statement that they \"accept the NBA's findings and take full responsibility.\" Trent, in a statement released through the players' union and reported by ESPN, said he \"never intended to violate any rules.\"\n\nIt is the league's second salary cap circumvention ruling this year, after the case against the Los Angeles Clippers over their dealings with Kawhi Leonard in September. Milwaukee's next decision is who runs its basketball operations while Horst is out.\n\nSources: NBA.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-20T07:40:36-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-20-bucks-fiserv-forum.webp","square":"/photos/sq/basketball-2026-12-20-bucks-fiserv-forum.webp","alt":"Fiserv Forum, home of the Milwaukee Bucks, photographed in 2024","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Fiserv_Forum_IMG_0255.jpg","attribution":"SecretName101"}},
+    seoTitle: "Bucks lose two first-round picks over Gary Trent Jr. deal",
+    sources: [{"outlet":"NBA.com","url":"https://www.nba.com/news/nba-announces-penalties-milwaukee-bucks","published":"2026-12-19"},{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention","published":"2026-12-19"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-19",
     slug: "wizards-beat-knicks-108-105-mike-brown-calls-out-starters",
     day: "Saturday",

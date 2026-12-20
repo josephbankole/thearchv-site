@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const combatDays: DayEntry[] = [
   {
+    date: "2026-12-20",
+    slug: "devin-haney-beats-liam-paro-unifies-wbo-ibf-welterweight-titles",
+    day: "Sunday",
+    headline: "Devin Haney beats Liam Paro on all three cards to unify WBO and IBF welterweight titles",
+    dek: "Devin Haney won 118-109, 117-110 and 119-108 in San Francisco, added Liam Paro's IBF belt to his WBO title and named Ryan Garcia as his next target.",
+    body: "Devin Haney beat Liam Paro by unanimous decision at Chase Center in San Francisco on Saturday 19 December 2026, keeping his WBO welterweight title and taking Paro's IBF belt. The judges scored it 118-109, 117-110 and 119-108, according to The Ring and ESPN.\n\nHaney is now 34-0 with 15 knockouts. Paro, from Brisbane, falls to 28-2. It was the first defence of the IBF title Paro won from Lewis Crocker in June, The Ring reported, and Haney's first fight in a year. It was also his first since the death of his mother, April Clay, in August.\n\nFor four rounds the two mostly circled and feinted. Haney then put Paro down in the fifth, and the pace picked up from there, with Haney the one pressing, ESPN reported. By the middle of the fight Paro's left eye had swollen from the counter right hands.\n\nESPN's punch count had Haney landing 82 of 262, a 31 per cent rate, against Paro's 59 of 389. Haney never landed more than nine punches in a round. Midway through the 10th, with Paro holding back and Haney waiting to counter, the Chase Center crowd booed.\n\nMoments later a Haney jab sent Paro forward to the canvas. Referee Thomas Taylor gave a count, then ruled after the round that it was not a knockdown because Haney had stepped on Paro's foot. Paro needed a stoppage over the last two rounds and did not come close to one.\n\nHaney was born in San Francisco and grew up across the bay in Oakland. Two of the four recognised welterweight titles are now his. The other two meet in Las Vegas: Ryan Garcia, the WBC champion, fights Teofimo Lopez, who holds the WBA belt.\n\nHaney wants the winner, and he would rather it were Garcia. Garcia beat him by majority decision in April 2024, and the result was overturned after Garcia tested positive for a banned substance. \"It's the biggest fight in boxing, me and Ryan,\" Haney said after the fight, ESPN reported.\n\nGarcia and Lopez fight at MGM Grand Garden Arena on 6 February.\n\nSources: ESPN, The Ring",
+    status: "verified",
+    publishedAt: "2026-12-20T09:19:45-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-20-devin-haney-beats-liam-paro.webp","square":"/photos/sq/combat-2026-12-20-devin-haney-beats-liam-paro.webp","alt":"Devin Haney in a blue hooded top, photographed in 2024","width":960,"height":1200,"licence":{"name":"CC BY 3.0","url":"https://creativecommons.org/licenses/by/3.0","source":"https://commons.wikimedia.org/wiki/File:Devin_Haney_in_2024.jpg","attribution":"MILLION DOLLAZ WORTH OF GAME"}},
+    seoTitle: "Devin Haney beats Liam Paro, unifies WBO and IBF titles",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/boxing/story/_/id/50835403/devin-haney-unifies-belts-wants-ryan-garcia-teofimo-lopez-winner","published":"2026-12-20"},{"outlet":"The Ring","url":"https://www.ringmagazine.com/news/haney-dominates-paro-unifies-welterweight-titles-Djf95dflMgIXeEt7otzQs","published":"2026-12-20"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-19",
     slug: "eddie-hearn-matchroom-sale-approaches-1bn-valuation",
     day: "Saturday",

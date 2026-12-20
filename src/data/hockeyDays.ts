@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const hockeyDays: DayEntry[] = [
   {
+    date: "2026-12-20",
+    slug: "antti-niemi-blackhawks-2010-stanley-cup-goalie-dies-at-43",
+    day: "Sunday",
+    headline: "Antti Niemi, Blackhawks' 2010 Stanley Cup goalie, dies at 43",
+    dek: "Antti Niemi, the first Finland-born goalie to win the Stanley Cup, died on Saturday at 43. He backstopped the Chicago Blackhawks to the 2010 title.",
+    body: "Antti Niemi, the goaltender who carried the Chicago Blackhawks to the 2010 Stanley Cup and became the first Finland-born goalie to win it, has died at 43. NHL.com reported that he died on Saturday, 19 December.\n\nKiekko-Vantaa, the Finnish club Niemi owned a majority of, confirmed the death on Sunday, ESPN reported. \"Antti's passing is a huge loss for the entire Finnish hockey community,\" club chairman Anssi Aura said in a statement on the club's website. Niemi's father-in-law, Timo Nummelin, told the Finnish outlet Iltalehti that Niemi died at his home in Finland. No cause of death had been given as of Sunday morning, according to ESPN.\n\nNiemi's road to the NHL ran through the ice resurfacer. NHL.com notes he once drove a Zamboni, went undrafted, and made his NHL debut with Chicago on 27 February 2009. A season later he started all 22 of Chicago's playoff games and went 16-6 with a 2.63 goals-against average, a .910 save percentage and two shutouts, both in the first round against the Nashville Predators. He made 24 saves in Game 6 of the Stanley Cup Final on 9 June 2010, a 4-3 overtime win that ended a Chicago title drought dating to 1961.\n\n\"Our fans will always remember his remarkable 2010 Stanley Cup Playoffs run,\" the Blackhawks said in a statement on Sunday.\n\nNiemi signed with the San Jose Sharks as a free agent on 2 September 2010 and spent five seasons there, with four playoff appearances. His best season came in 2012-13: 24 wins, the most of any NHL goalie that year, a 2.16 goals-against average and a .924 save percentage, good for third in voting for the Vezina Trophy, per NHL.com.\n\nSan Jose traded him to the Dallas Stars on 27 June 2015 for a seventh-round pick. In his first game for Dallas, on 8 October 2015, he stopped all 37 shots in a 3-0 win over the Pittsburgh Penguins and assisted on the first two Stars goals. He later played for the Penguins, the Florida Panthers and the Montreal Canadiens before leaving the NHL in 2019, ESPN reported.\n\nAcross 464 regular-season games with six teams, Niemi went 242-140-57 with a 2.57 goals-against average and a .912 save percentage, NHL.com's record shows. His 242 wins rank sixth among Finland-born goalies; Nashville's Juuse Saros moved past him into fifth with a win over the New York Rangers on Friday. In the playoffs he was 36-29.\n\nThe Blackhawks and the Ottawa Senators held a moment of silence for Niemi on Sunday before the second NHL Global Series game at the PSD Bank Dome in Düsseldorf, Germany.\n\nSources: NHL.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-20T09:35:03-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-20-antti-niemi.webp","square":"/photos/sq/hockey-2026-12-20-antti-niemi.webp","alt":"Antti Niemi in a Pittsburgh Penguins jersey before a game at PPG Paints Arena, photographed October 2017","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Anti_Niemi_4_2017-10-04.jpg","attribution":"Michael Miller"}},
+    seoTitle: "Antti Niemi, 2010 Stanley Cup winning goalie, dies at 43",
+    sources: [{"outlet":"NHL.com","url":"https://www.nhl.com/news/former-nhl-goalie-antti-niemi-dies-at-age-43","published":"2026-12-20"},{"outlet":"ESPN","url":"https://www.espn.com/nhl/story/_/id/50837060/former-nhl-goaltender-antti-niemi-dies-age-43","published":"2026-12-20"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-19",
     slug: "blackhawks-beat-senators-5-1-dusseldorf-oliver-moore-two-goals",
     day: "Saturday",

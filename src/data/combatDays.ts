@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const combatDays: DayEntry[] = [
   {
     date: "2026-12-20",
+    slug: "taylor-lapilus-stops-mitch-mckee-16-seconds-pfl-bantamweight-title",
+    day: "Sunday",
+    headline: "Taylor Lapilus stops Mitch McKee in 16 seconds to win the first PFL bantamweight title",
+    dek: "Taylor Lapilus beat unbeaten Mitch McKee 16 seconds in at PFL Lyon, the last card under the PFL name before the MVP brand takes over on 1 January.",
+    body: "Taylor Lapilus beat Mitch McKee 16 seconds into the first round at PFL Lyon on Saturday 19 December 2026, according to ESPN's fight results, to become the first PFL bantamweight world champion. The fight topped the card at the LDLC Arena in Lyon-Décines, France.\n\nThe PFL billed the main event as the fight to crown its first champion at 135 pounds. Lapilus, a Frenchman and former UFC bantamweight, came in at 25-4 on six straight wins and ranked third. McKee, ranked first, was unbeaten in 11 fights. He leaves 11-1. Lapilus is 26-4.\n\nMcKee was a two-time All-American wrestler at the University of Minnesota and trains under Robbie Lawler at Kill Cliff FC, the PFL said before the fight.\n\nIt was also the last event under the PFL name. From 1 January 2027 every card moves to the Most Valuable Promotions brand, after the summer merger of the PFL and Jake Paul's MVP. Nakisa Bidarian, the MVP chief executive, had promised a crowd of more than 10,000.\n\nLower down the card, Bryan Battle beat Boris Mbarga Atangana in the middleweight co-main event, the first loss of Atangana's career after nine wins. Fabian Edwards, a former PFL middleweight title challenger, beat Ilian Bouafia on Bouafia's PFL debut. Abdoul Abdouraguimov beat Andreeas Binder at welterweight, and Alex Lohoré beat the unbeaten Oualy Tandia. Mathilde Aschenbrenner beat Miracle Chipito at women's strawweight.\n\nSources: ESPN, PFL",
+    status: "verified",
+    publishedAt: "2026-12-20T09:20:02-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-20-pfl-lyon-ldlc-arena.webp","square":"/photos/sq/combat-2026-12-20-pfl-lyon-ldlc-arena.webp","alt":"Crowds arriving at the LDLC Arena in Décines-Charpieu near Lyon, photographed in 2023","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2023-12-28_-_1.jpg","attribution":"Chabe01"}},
+    seoTitle: "Taylor Lapilus wins PFL bantamweight title in 16 seconds",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/mma/fightcenter/_/id/600061422/league/pfl","published":"2026-12-19"},{"outlet":"PFL","url":"https://pflmma.com/news/pfl-lyon-full-card-confirmed-for-december-19-at-ldlc-arena","published":"2026-11-23"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-20",
     slug: "anthony-cacace-beats-nick-ball-retains-wba-title-belfast",
     day: "Sunday",
     headline: "Anthony Cacace beats Nick Ball on points in Belfast and calls for O'Shaquie Foster next",

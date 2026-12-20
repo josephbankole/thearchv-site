@@ -10,6 +10,21 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-20",
+    slug: "cooper-flagg-48-points-mavericks-beat-bulls-128-107",
+    day: "Sunday",
+    headline: "Cooper Flagg scores 48 in his last game as a teenager as Mavericks beat Bulls 128-107",
+    dek: "Cooper Flagg, who turns 20 on Monday, had 48 points, seven rebounds and eight assists and sat out the last five minutes with 50 within reach.",
+    body: "Cooper Flagg scored 48 points in his final NBA game as a teenager as the Dallas Mavericks beat the Chicago Bulls 128-107 at American Airlines Center on Saturday, 19 December 2026. Flagg, who turns 20 on Monday, added seven rebounds and eight assists.\n\nIt was a season high and three points short of his career best, the 51 he scored against the Orlando Magic in April 2026. That game is still the most points any teenager has scored in an NBA game.\n\nHe checked out with 5:05 left and Dallas well clear, and part of the crowd booed because 50 was in reach. NBA.com noted that he came out seconds after picking up his fifth foul. Flagg told reporters, as quoted by ESPN, that he saw no reason to stay in, adding: \"I have had 50 before.\"\n\nThe night closes the books on his teenage seasons. Flagg finishes with 2,165 points in 96 games before his 20th birthday, and only LeBron James, with 2,362, scored more at that age. He also tied James for the most 30-point games by a teenager, with 20.\n\nTwo nights earlier Flagg had his first NBA triple-double in the Mavericks' 111-108 loss to the Philadelphia 76ers (https://thearchv.ca/basketball/questions/2026-12-18/joel-embiid-not-getting-traded-76ers-beat-mavericks-111-108/). Dallas are 16-11 and play next at the Golden State Warriors on Tuesday, 22 December.\n\nSources: ESPN, NBA.com",
+    status: "verified",
+    publishedAt: "2026-12-20T07:40:47-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-20-cooper-flagg.webp","square":"/photos/sq/basketball-2026-12-20-cooper-flagg.webp","alt":"Cooper Flagg warming up with Duke at the Dean E. Smith Center, March 2025","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Duke_at_UNC,_Mar_2025,_Flagg.jpg"}},
+    seoTitle: "Cooper Flagg scores 48 as Mavericks beat Bulls 128-107",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory","published":"2026-12-19"},{"outlet":"NBA.com","url":"https://www.nba.com/news/cooper-flagg-scores-48-teenager-epic-start","published":"2026-12-19"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-20",
     slug: "bucks-lose-two-first-round-picks-gary-trent-jr-cap-circumvention",
     day: "Sunday",
     headline: "NBA strips Bucks of two first-round picks, fines them $15 million over Trent deal",

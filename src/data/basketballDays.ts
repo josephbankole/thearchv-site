@@ -10,6 +10,22 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-20",
+    slug: "ajay-mitchell-out-for-season-torn-acl-mcl-thunder",
+    day: "Sunday",
+    headline: "Thunder's Ajay Mitchell out for the season with torn ACL and MCL",
+    dek: "The Oklahoma City Thunder guard tore two ligaments in his left knee against the Charlotte Hornets on Friday and will need surgery.",
+    body: "Oklahoma City Thunder guard Ajay Mitchell will miss the rest of the 2026-27 NBA season after tearing the anterior cruciate and medial collateral ligaments in his left knee, the team announced on Saturday, 19 December 2026.\n\nMitchell was hurt in the second quarter of Friday's loss to the Charlotte Hornets, when his left leg gave way as he drove to the basket. \"Mitchell will miss the remainder of the 2026-27 season, and an update will be provided following surgery, which has yet to be scheduled,\" the team said.\n\nHe was averaging a career-best 17.2 points in his first season as a full-time starter.\n\nHe joins a long list. Jalen Williams has a lower-leg injury, Chet Holmgren has been out with a knee problem and Cason Wallace has a shoulder injury, so the Thunder have now lost four of their regular rotation to injury this season. Coach Mark Daigneault said after Friday's game that the season had \"tested our mettle and our resilience and will continue to.\"\n\nOklahoma City won the 2025 NBA championship. They are 14-13, ninth in the Western Conference, and play the Atlanta Hawks on the road on Sunday, 20 December.\n\nSources: NBA.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-20T07:40:59-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-20-ajay-mitchell.webp","square":"/photos/sq/basketball-2026-12-20-ajay-mitchell.webp","alt":"Ajay Mitchell in an Oklahoma City Thunder uniform at the 2025 NBA Cup in Las Vegas","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Ajay_Mitchell_OKCThunder_2025_at_the_NBA_Cup.jpg","attribution":"Daiei Onoguchi"}},
+    seoTitle: "Ajay Mitchell out for season with torn ACL and MCL",
+    sources: [{"outlet":"NBA.com","url":"https://www.nba.com/news/ajay-mitchell-suffers-season-ending-acl-mcl-injury","published":"2026-12-19"},{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50829048/thunder-lose-ajay-mitchell-season-torn-acl-mcl","published":"2026-12-19"}],
+    tier: "confirmed",
+    expires: "2027-06-30",
+  },
+  {
+    date: "2026-12-20",
     slug: "cooper-flagg-48-points-mavericks-beat-bulls-128-107",
     day: "Sunday",
     headline: "Cooper Flagg scores 48 in his last game as a teenager as Mavericks beat Bulls 128-107",

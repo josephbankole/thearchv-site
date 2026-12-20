@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-20",
+    slug: "dolphins-activate-malik-willis-injured-reserve-packers",
+    day: "Sunday",
+    headline: "Dolphins activate Malik Willis from injured reserve before Packers game",
+    dek: "The Miami Dolphins activated quarterback Malik Willis from injured reserve on Saturday, clearing him to face his former club, the Green Bay Packers.",
+    body: "The Miami Dolphins activated quarterback Malik Willis from injured reserve on Saturday 19 December, clearing him to play against the Green Bay Packers at Lambeau Field on Sunday at 1 p.m. ET. Willis has missed Miami's last five games with a groin injury, according to ESPN.\n\nThe club also signed running back Carlos Washington Jr. to the active roster from the practice squad and elevated safety Major Burns and defensive lineman Junior Tafuna for the game, the Dolphins announced.\n\nSunday is a return to Green Bay for Willis and for head coach Jeff Hafley, who were both with the Packers in 2024 and 2025. In 11 appearances there, Willis completed 78.7 per cent of his passes for 972 yards and six touchdowns and ran for 261 yards and three more, ESPN reported.\n\nWillis went back to practice as soon as he was eligible last week, but Hafley kept him out of the loss to the Chicago Bears, calling it an \"easy decision\" because Willis was not physically ready. This week he was a limited participant in all three practices.\n\nMiami are in the running for the first pick in next year's draft, and Hafley has said throughout that a healthy Willis would play regardless. \"We have a healthy player who is our starting quarterback,\" Hafley said last week, adding that Willis \"deserves the right to go play football\".\n\nWillis signed a three-year, $67.5 million contract in the offseason, the only multiyear deal Miami handed out in free agency. In eight games for the Dolphins he has completed 58.2 per cent of his passes for 1,396 yards, six touchdowns and six interceptions. Across five seasons with the Tennessee Titans, the Packers and Miami, he has thrown for 2,718 yards, 12 touchdowns and nine interceptions and run for seven scores, according to the club.\n\nIf Willis cannot go, Kyle McCord would make his sixth straight start. McCord came to Miami from Green Bay in an August trade and has thrown for 1,006 yards, three touchdowns and three interceptions as the stand-in.\n\nSources: ESPN, MiamiDolphins.com",
+    status: "verified",
+    publishedAt: "2026-12-20T07:53:39-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-20-malik-willis-activated.webp","square":"/photos/sq/nfl-2026-12-20-malik-willis-activated.webp","alt":"Miami Dolphins quarterback Malik Willis against the Washington Commanders, photographed 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Malik_Willis_-_2026_Commanders_vs_Dolphins_(cropped).jpg","attribution":"All-Pro Reels"}},
+    seoTitle: "Dolphins activate Malik Willis from injured reserve",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50829137/dolphins-activate-qb-malik-willis-injured-reserve","published":"2026-12-20"},{"outlet":"MiamiDolphins.com","url":"https://www.miamidolphins.com/news/dolphins-make-roster-moves-x3664","published":"2026-12-19"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-20",
     slug: "jaxon-smith-njigba-seahawks-touchdown-record-eagles",
     day: "Sunday",
     headline: "Jaxon Smith-Njigba breaks Seahawks touchdown record in 25-17 win over Eagles",

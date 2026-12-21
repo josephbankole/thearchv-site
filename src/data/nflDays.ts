@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-21",
+    slug: "lions-beat-vikings-27-24-tie-bears-nfc-north",
+    day: "Monday",
+    headline: "Lions beat Vikings 27-24 to draw level with Bears at top of NFC North",
+    dek: "Jahmyr Gibbs ran for 133 yards and two touchdowns as the Detroit Lions won 27-24 in Minneapolis to sit 11-3, level with the Chicago Bears.",
+    body: "The Detroit Lions beat the Minnesota Vikings 27-24 at U.S. Bank Stadium on Sunday Night Football, 20 December 2026, and are now 11-3, level with the Chicago Bears at the top of the NFC North. ESPN reports that Chicago hold the head-to-head tiebreaker, so the Bears still lead the division on paper.\n\nJahmyr Gibbs missed the previous game with an ankle injury and said last week it was at 90 to 95 per cent (https://thearchv.ca/nfl/questions/2026-12-18/jahmyr-gibbs-ankle-90-95-percent-lions-vikings/). On Sunday he ran for 133 yards and two touchdowns. His 57-yard run in the third quarter was his 21st touchdown of the season, a Lions single-season record with three games still to play.\n\nDetroit's defence sacked Kirk Cousins seven times. Early in the fourth quarter D.J. Reed returned an interception for a touchdown to make it 24-17, and after T.J. Hockenson's late touchdown catch cut the lead to three, Andre Cisco intercepted Cousins to finish it. The result completes a regular-season sweep of Minnesota.\n\nHead coach Dan Campbell called it \"a massive win\" after the game, according to ESPN. The Lions played without both starting tackles, Penei Sewell and Blake Miller, whose seasons are over, and lost wide receiver Amon-Ra St. Brown to a rib injury in the first half. ESPN reports St. Brown will be examined again on Monday and that Campbell does not believe it is long term.\n\nMinnesota fall to 10-4, a game behind both clubs. Cousins, acquired last month, threw three touchdown passes but was intercepted twice in the fourth quarter.\n\nNext up: the Lions host the New York Giants on 28 December at 8:15 p.m. ET. Their last two games are both against division opponents.\n\nSources: DetroitLions.com, ESPN, NFL.com",
+    status: "verified",
+    publishedAt: "2026-12-21T07:55:29-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-21-jahmyr-gibbs-lions-beat-vikings.webp","square":"/photos/sq/nfl-2026-12-21-jahmyr-gibbs-lions-beat-vikings.webp","alt":"Detroit Lions running back Jahmyr Gibbs catching a pass during offseason training in Los Angeles, July 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Jahmyr_Gibbs_during_offseason_training_in_Los_Angeles_-_2026-07-21.jpg","attribution":"FinleySim"}},
+    seoTitle: "Lions beat Vikings 27-24, tie Bears for NFC North lead",
+    sources: [{"outlet":"DetroitLions.com","url":"https://www.detroitlions.com/news/recap-lions-at-vikings-goff-gibbs-reed","published":"2026-12-20"},{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50810794/lions-beat-vikings-nfc-north-showdown-jahmyr-gibbs-pass-rush","published":"2026-12-21"},{"outlet":"NFL.com","url":"https://www.nfl.com/news/jahmyr-gibbs-on-57-yard-td-run-vs-vikings-my-grandma-could-have-run-through-that-hole","published":"2026-12-21"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-21",
     slug: "jaguars-beat-texans-16-10-clinch-afc-south",
     day: "Monday",
     headline: "Jaguars beat Texans 16-10 to win back-to-back AFC South titles",

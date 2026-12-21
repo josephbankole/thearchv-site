@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const tennisDays: DayEntry[] = [
   {
+    date: "2026-12-21",
+    slug: "wimbledon-expansion-court-of-appeal-save-wimbledon-park",
+    day: "Monday",
+    headline: "Wimbledon expansion cleared as Court of Appeal rejects campaigners",
+    dek: "The Court of Appeal ruled on 21 December that London's planning authority lawfully approved the All England Club's plan to build on Wimbledon Park.",
+    body: "The Court of Appeal on Monday, 21 December 2026, threw out Save Wimbledon Park's challenge to the All England Lawn Tennis Club's plan to expand the Wimbledon Championships onto the former Wimbledon Park Golf Club. Three judges ruled that the Greater London Authority acted lawfully when it granted planning permission in September 2024.\n\nThe scheme puts more than 30 new courts and an 8,000-seat show court on the old golf course next to the club's existing SW19 grounds. For the club, the main gain is a permanent home for the Championships' qualifying event on its own site. The plans also turn the course into public parkland, with a boardwalk around and across the lake, the BBC reported.\n\nSave Wimbledon Park lost a judicial review in the High Court in July 2025 and came back for a second go. At an October hearing it argued that the authority failed to weigh whether the scheme could actually be delivered, and paid only \"lip service\" to the old restrictions on the park, a Grade II*-listed landscape partly designed by Lancelot \"Capability\" Brown, according to the BBC.\n\nLord Justice Holgate, sitting with Lord Justice Dingemans and Lady Justice King, rejected that. In a 30-page ruling, he said it was \"plain\" the planning officers had taken the statutory trust into account when they assessed the loss of open space.\n\nDeborah Jevans, chair of the All England Club, said the club was \"delighted that the Court of Appeal has upheld the High Court's decision\" and that the project had been through \"extensive and careful scrutiny since the application was submitted in 2021,\" City AM reported. Sadiq Khan, the Mayor of London, called the ruling \"very welcome news.\"\n\nThe campaigners called the ruling disappointing and said they may try to take the case to the Supreme Court, the BBC reported. A separate appeal, over whether Wimbledon Park is held under a statutory trust, is still to come, and City AM reported that it is set to be heard in January.\n\nSources: BBC News, City AM",
+    status: "verified",
+    publishedAt: "2026-12-21T08:31:06-05:00",
+    index: "index",
+    photo: {"src":"/photos/tennis-2026-12-21-wimbledon-expansion-court-of-appeal.webp","square":"/photos/sq/tennis-2026-12-21-wimbledon-expansion-court-of-appeal.webp","alt":"Canada geese on Wimbledon Park Lake in south-west London, beside the former golf course, photographed 2016","width":960,"height":1200,"licence":{"name":"CC BY 3.0","url":"https://creativecommons.org/licenses/by/3.0","source":"https://commons.wikimedia.org/wiki/File:Wimbledon_Park_Lake_-_panoramio.jpg","attribution":"Alexey Komarov"}},
+    seoTitle: "Wimbledon expansion: Court of Appeal rejects campaigners",
+    sources: [{"outlet":"BBC News","url":"https://www.bbc.co.uk/news/articles/c5744lry7g0po","published":"2026-12-21"},{"outlet":"City AM","url":"https://www.cityam.com/wimbledon-200m-expansion-plan-gets-major-boost-after-court-decision/","published":"2026-12-21"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-20",
     slug: "federer-wawrinka-beat-murray-monfils-geneva-farewell",
     day: "Sunday",

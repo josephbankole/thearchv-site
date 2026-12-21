@@ -7,6 +7,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const leaguesDays: DayEntry[] = [
   {
+    date: "2026-12-21",
+    day: "Monday",
+    headline: "Manchester United bottom at Christmas as Pochettino says 'don't create a drama'",
+    dek: "The 3-2 defeat at Arsenal leaves Manchester United 20th going into Christmas. Mauricio Pochettino calls the bottom three a disaster but says the side are not going down.",
+    body: "Manchester United are bottom of the Premier League going into Christmas after a 3-2 defeat by leaders Arsenal at the Emirates on Sunday 20 December. Christos Tzolis and Piero Hincapié put Arsenal 2-0 up, Bruno Fernandes scored a penalty in first-half stoppage time, Kai Havertz made it 3-1 and Fernandes scored again on 53 minutes.\n\nHistory is against them. According to Sky Sports, the side in 20th place at Christmas has been relegated in 10 of the last 11 years, and only 12 per cent of Premier League teams bottom on 25 December have stayed up.\n\nMauricio Pochettino would not accept the framing. \"Don't create a drama,\" he said. \"It's the same being bottom or second bottom. When you are in the bottom three, that is a disaster. It's a disaster for a club, for Manchester United.\" He pointed out that the side were already in the bottom three when he arrived four weeks ago, and added: \"For sure we are not going to be there at the end of the season, because we have the quality and the club is so strong, we are going to fight.\" Fernandes, the captain, also said he was confident United would stay up.\n\nThe defence is the problem Pochettino named. United have conceded 49 goals this season, the most of any team in Europe's top five leagues, and have not won in 12 away games in all competitions. \"In four weeks that we have been here, we conceded too many goals like this that we should not concede at this level,\" he said.\n\nUnited's penalty came after referee Jarred Gillett and VAR judged that Gabriel had fouled Harry Maguire at a Fernandes free-kick. Mikel Arteta called it \"a really sad incident\" and said he had not seen a penalty like it in 24 years in the league.\n\nUnited host Nottingham Forest at Old Trafford on 27 December and Sunderland on 30 December.\n\nSources: Sky Sports, NBC Sports",
+    status: "verified",
+    publishedAt: "2026-12-21T06:28:36-05:00",
+    index: "noindex",
+    photo: {"src":"/photos/leagues-2026-12-21-united-bottom-at-christmas.webp","square":"/photos/sq/leagues-2026-12-21-united-bottom-at-christmas.webp","alt":"Bruno Fernandes in Manchester United kit, pre-season match against Paris Saint-Germain, 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Bruno_Fernandes_v_PSG_preseason_2026.jpg","attribution":"Jahrenvisuals"}},
+    seoTitle: "Manchester United bottom at Christmas after Arsenal defeat",
+    sources: [{"outlet":"Sky Sports","url":"https://www.skysports.com/football/news/13626285/arsenal-3-2-man-utd-mauricio-pochettino-says-being-in-bottom-three-at-christmas-a-disaster-as-mikel-arteta-fumes-at-penalty","published":"2026-12-21"},{"outlet":"NBC Sports","url":"https://www.nbcsports.com/soccer/live/arsenal-vs-manchester-united-live-updates-score-goals-highlights-stats-2026-december-20","published":"2026-12-20"}],
+    tier: "confirmed",
+    expires: "2026-12-27",
+  },
+  {
     date: "2026-12-18",
     day: "Friday",
     headline: "Pochettino: January spending is not the only way for Manchester United to survive",

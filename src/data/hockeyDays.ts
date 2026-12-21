@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const hockeyDays: DayEntry[] = [
   {
     date: "2026-12-21",
+    slug: "nathan-mackinnon-scores-twice-return-avalanche-beat-kraken-overtime",
+    day: "Monday",
+    headline: "Nathan MacKinnon scores twice in return as Avalanche beat Kraken 5-4 in overtime",
+    dek: "Back from a lower-body injury after 15 games out, MacKinnon tied it with 24 seconds left before Nazem Kadri won it for Colorado in overtime.",
+    body: "Nathan MacKinnon scored twice in his first game back from injury on Sunday, 20 December 2026, including the tying goal with 24 seconds left in regulation, and the Colorado Avalanche beat the Seattle Kraken 5-4 in overtime at Ball Arena in Denver. Nazem Kadri scored the winner 2:03 into overtime.\n\nMacKinnon had missed 15 games with a lower-body injury he sustained on 12 November, according to NHL.com, which reported that he was first expected to be out for 12 weeks. ESPN reported that the Avalanche activated him from the injured list on Sunday. As this site reported on 16 December, coach Jared Bednar had given him a \"pretty good chance\" of playing by the 31 December Winter Classic. MacKinnon beat that date by 11 days.\n\nIt took him 10 minutes 16 seconds to score. With Colorado on a 5-on-3 power play at 10:16 of the first period, MacKinnon took a pass from T.J. Hughes, cut to the top of the left circle and beat Philipp Grubauer with a wrist shot through a screen.\n\nMatthew Wood and Brandon Montour scored 83 seconds apart in the first to put Seattle ahead 2-1. Zachary L'Heureux and Sam Malinski, each scoring for the first time this season, turned it into a 3-2 Colorado lead in the second. Jared McCann tied it 24 seconds into the third, and Matty Beniers gave the Kraken a 4-3 lead at 6:27.\n\nMacKinnon tied it at 19:36 with goaltender Ilya Nabokov on the bench for an extra attacker, shooting through a screen from above the left circle. In overtime Kadri went in alone, faked a wrist shot and lifted the puck over Grubauer's glove.\n\n\"Tough to jump back in,\" MacKinnon said, per NHL.com, adding that his legs and cardio came back as the game went on. Bednar said MacKinnon looked \"a little out of sorts at times\" and put it down to rust.\n\nCale Makar had three assists and reached 400 career assists in his 502nd game. NHL.com said only Bobby Orr (437 games), Paul Coffey (464) and Quinn Hughes (484) got there faster among defencemen. Nabokov made 27 saves and Grubauer made 28.\n\nThe win moved Colorado to 22-9-5 after four losses in five games. Seattle fell to 15-13-7 and finished a four-game road trip with one win and three overtime or shootout losses.\n\nThe Avalanche do not play again until they visit the Anaheim Ducks at Honda Center on Sunday, 27 December, at 8 p.m. ET.\n\nSources: NHL.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-21T09:36:37-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-21-mackinnon-return-kraken.webp","square":"/photos/sq/hockey-2026-12-21-mackinnon-return-kraken.webp","alt":"Nathan MacKinnon of the Colorado Avalanche on the ice between two Seattle Kraken players in Seattle, photographed October 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 2.0","url":"https://creativecommons.org/licenses/by-sa/2.0","source":"https://commons.wikimedia.org/wiki/File:Montour_during_Oct._22,_2024_Colorado_Avalanche_at_Seattle_Kraken_game_(54088098777).jpg","attribution":"Jenn G from Seattle, WA"}},
+    seoTitle: "Nathan MacKinnon scores twice in return, Avalanche win in OT",
+    sources: [{"outlet":"NHL.com","url":"https://www.nhl.com/news/seattle-kraken-colorado-avalanche-game-recap-december-20-2026","published":"2026-12-20"},{"outlet":"ESPN","url":"https://www.espn.com/nhl/story/_/id/50843163/mackinnon-back-avalanc-lineup-rapid-recovery","published":"2026-12-21"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-21",
     slug: "san-jose-sea-lions-first-win-5-3-toronto-sceptres",
     day: "Monday",
     headline: "San Jose Sea Lions earn first PWHL win, 5-3 over Toronto Sceptres",

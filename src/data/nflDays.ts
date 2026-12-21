@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-21",
+    slug: "jaguars-beat-texans-16-10-clinch-afc-south",
+    day: "Monday",
+    headline: "Jaguars beat Texans 16-10 to win back-to-back AFC South titles",
+    dek: "The Jacksonville Jaguars won 16-10 in Houston on Sunday without Trevor Lawrence and are AFC South champions for a second straight season.",
+    body: "The Jacksonville Jaguars clinched the AFC South on Sunday, 20 December 2026, with a 16-10 win over the Houston Texans at Reliant Stadium in Week 15. It is their second division title in a row and, according to NFL.com, the first time the club has won the AFC South in back-to-back seasons.\n\nJacksonville are 10-4 and the second AFC team to secure a playoff place this season, after the Buffalo Bills clinched the AFC East on Saturday. ESPN notes it is the first time the Jaguars have reached the playoffs in consecutive seasons since 1998 and 1999.\n\nThey did it without Trevor Lawrence. The starting quarterback sat out after entering the concussion protocol following last Monday's win over the Pittsburgh Steelers, so Quinn Ewers made his first start for Jacksonville, as this site reported on Saturday: https://thearchv.ca/nfl/questions/2026-12-19/quinn-ewers-first-jaguars-start-texans-afc-south/ Ewers had a quiet afternoon under heavy Houston pressure, and the game was won at the other end of the field.\n\nJosh Hines-Allen's strip-sack in the first half set up the only touchdown, a run by Bhayshul Tuten, and Cam Little kicked three field goals. Houston converted one of 13 third downs, and Jaguars.com reports that cornerback Travis Hunter intercepted C.J. Stroud at the Jacksonville 20 on the final play. The Jaguars also ran for 161 yards, which kept the ball away from Stroud for long stretches.\n\nHead coach Liam Coen pointed at the preseason forecasts. \"I know we were a big regression candidate, so glad that it worked out,\" he said after the game, as quoted by NFL.com.\n\nCoen has now won the division in both of his seasons in charge. The Texans had won it in 2023 and 2024 under DeMeco Ryans. Jacksonville have also guaranteed at least one home playoff game at EverBank Stadium, where they are unbeaten this season.\n\nThree games remain: at the Dallas Cowboys in Week 16, the Washington Commanders at home in Week 17 and the Indianapolis Colts away in Week 18. After Sunday, NFL.com, citing Next Gen Stats, puts Jacksonville's chance of the AFC's No. 2 seed at 29 per cent.\n\nSources: NFL.com, ESPN, Jaguars.com",
+    status: "verified",
+    publishedAt: "2026-12-21T07:55:20-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-19-quinn-ewers-jaguars-start.webp","square":"/photos/sq/nfl-2026-12-19-quinn-ewers-jaguars-start.webp","alt":"Quinn Ewers throwing a pass for the Miami Dolphins against the Washington Commanders, photographed August 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Quinn_Ewers_-_2026_Commanders_vs_Dolphins.jpg","attribution":"All-Pro Reels"}},
+    seoTitle: "Jaguars clinch AFC South with 16-10 win over Texans",
+    sources: [{"outlet":"NFL.com","url":"https://www.nfl.com/news/jaguars-clinch-afc-south-win-texans","published":"2026-12-20"},{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50843045/jaguars-clinch-second-straight-afc-south-title","published":"2026-12-21"},{"outlet":"Jaguars.com","url":"https://www.jaguars.com/news/game-report-2026-week-15-jaguars-16-texans-10","published":"2026-12-20"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-21",
     slug: "ravens-steelers-13-13-tie-ravens-eliminated",
     day: "Monday",
     headline: "Ravens eliminated from playoff race after first-ever tie with Steelers",

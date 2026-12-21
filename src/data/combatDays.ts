@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const combatDays: DayEntry[] = [
   {
     date: "2026-12-21",
+    slug: "jarrell-miller-knocks-out-tony-yoka-round-four-accra",
+    day: "Monday",
+    headline: "Jarrell Miller gets up from a first-round knockdown to stop Tony Yoka in Accra",
+    dek: "arrell Miller knocked out Tony Yoka at 2:13 of round four in Accra on 20 December after being dropped in the first, and stays the WBA's No. 1 contender.",
+    body: "Jarrell Miller knocked out Tony Yoka in the fourth round in Accra, Ghana, on Sunday 20 December 2026, under three rounds after Yoka had put him on the floor. Referee Erasmus Owoo stopped the scheduled 12-rounder at 2:13 of the fourth, The Ring reported.\n\nYoka, the French 2016 Olympic super heavyweight champion, landed first. With just under 35 seconds left in the opening round, a right hand came around Miller's left glove and dropped him face first, according to The Ring. Miller was up at six and spent the rest of the round moving and ducking to reach the bell.\n\nYoka kept finding Miller with the right hook in the second, ESPN reported, but Miller started going to the body late in the third and Yoka slowed. In the fourth Miller pinned him on the ropes, dug in two quick shots to the body and finished with a right uppercut that snapped Yoka's head back. Yoka tried to beat the count and could not.\n\n\"I've never been dropped. Not even in sparring,\" Miller told DAZN after the fight.\n\nMiller, from Brooklyn, is 29-1-2 with 23 knockouts per The Ring. It was the first time Yoka had been stopped and his fourth defeat, ESPN reported; he is 16-4. He is 34 and had won five in a row.\n\nThe result keeps Miller at No. 1 in the WBA heavyweight rankings. The WBA belt belongs to Anthony Joshua, who beat Tyson Fury by majority decision in Cardiff on 12 December, and Murat Gassiev, who holds the WBA's \"regular\" title, is Joshua's mandatory challenger, according to ESPN.\n\nMiller was due to fight Joshua in 2019. That fight was cancelled after Miller failed a drug test. Asked about Joshua on Sunday, he said: \"I would love to fight Anthony Joshua but at the same time, he's the money man, he's the boss,\" ESPN reported.\n\nJoshua has not named his first opponent as WBA champion.\n\nSources: ESPN, The Ring",
+    status: "verified",
+    publishedAt: "2026-12-21T09:19:33-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-21-jarrell-miller-tony-yoka-accra.webp","square":"/photos/sq/combat-2026-12-21-jarrell-miller-tony-yoka-accra.webp","alt":"Jarrell Miller, in a black T-shirt and gold chain, at a face-off with Anthony Joshua in New York, February 2019","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Anthony_Joshua_and_Jarrell_Miller.jpg","attribution":"JazzyJoeyD"}},
+    seoTitle: "Jarrell Miller knocks out Tony Yoka in round four in Accra",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/boxing/story/_/id/50842175/jarrell-miller-tony-yoka-boxing","published":"2026-12-20"},{"outlet":"The Ring","url":"https://www.ringmagazine.com/news/miller-gets-off-canvas-to-knock-out-yoka-in-fourth-1Gw8JNxksXTFkQgg8aD4XH","published":"2026-12-21"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-21",
     slug: "jake-paul-cedric-doumbe-dubai-christmas-eve-card-start-time",
     day: "Monday",
     headline: "Jake Paul v Cédric Doumbé in Dubai: Christmas Eve card, start time and how to watch",

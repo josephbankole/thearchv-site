@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const hockeyDays: DayEntry[] = [
   {
+    date: "2026-12-21",
+    slug: "san-jose-sea-lions-first-win-5-3-toronto-sceptres",
+    day: "Monday",
+    headline: "San Jose Sea Lions earn first PWHL win, 5-3 over Toronto Sceptres",
+    dek: "The expansion Sea Lions won at the sixth attempt and handed the Toronto Sceptres their first regulation loss of the season at Coca-Cola Coliseum.",
+    body: "The San Jose Sea Lions won for the first time in their history on Sunday, 20 December 2026, beating the Toronto Sceptres 5-3 at Coca-Cola Coliseum in Toronto. It was the expansion club's sixth game in the Professional Women's Hockey League, and it gave Toronto their first regulation loss of the 2026-27 season, according to the league's game recap.\n\nSix games is the longest any PWHL team has waited for its first win. The old mark belonged to the Seattle Torrent, who opened their first season, 2025-26, with two losses.\n\nKirsten Simms scored first for Toronto at 13:27 of the first period. Kristin O'Neill, San Jose's first captain, tied it 81 seconds into the second. Jamie Nelson put Toronto back in front at 9:39 with a shorthanded goal, only the second scored by any team in the league this season.\n\nSan Jose then scored three in a row. Lily Shannon converted on the power play at 18:45 of the second, Maddi Wheeler scored with less than 30 seconds left in the period, and Maggie Connors made it 4-2 just 56 seconds into the third. Emma Gentry pulled Toronto within one at 10:28, and Shannon finished it with an empty-net goal in the last 17 seconds.\n\nShannon's power-play goal was San Jose's first in 17 attempts this season, and the first Toronto had allowed in eight times shorthanded. Sandra Abstreiter stopped 27 of 30 shots for the win. Raygan Kirk made 23 saves on 27 shots in the loss, her first regulation defeat of the season.\n\nConnors, who scored the winner, played all 84 of Toronto's games over her first three PWHL seasons before joining San Jose. Troy Ryan, the Sea Lions' general manager and head coach, coached Toronto through their first three seasons. \"Love the response from the power play,\" Ryan said afterwards, in remarks published by the league.\n\nRookies Laila Edwards and Sloane Matthews each had three assists, sharing the club's single-game points record. Wheeler has scored in three straight games, which already matches her goal total from 29 games as a rookie.\n\nToronto played without defender Ella Shelton, who was serving the first of a two-game suspension for a check from behind against the Boston Fleet. The Sceptres have 6 points and sit tied for second in the Eastern Conference. San Jose have 5 points and are tied for fifth in the Western Conference.\n\nToronto host the New York Sirens at Coca-Cola Coliseum on Tuesday, 22 December, at 7 p.m. ET. San Jose's next game is at SAP Center against the same Sirens on Sunday, 27 December.\n\nSources: PWHL",
+    status: "verified",
+    publishedAt: "2026-12-21T09:36:35-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-21-sea-lions-first-win.webp","square":"/photos/sq/hockey-2026-12-21-sea-lions-first-win.webp","alt":"Kristin O'Neill, now captain of the San Jose Sea Lions, celebrating in a Montreal jersey, photographed January 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 2.0","url":"https://creativecommons.org/licenses/by-sa/2.0","source":"https://commons.wikimedia.org/wiki/File:Kristin_O%27Neill_2024.jpg","attribution":"John Mac"}},
+    seoTitle: "San Jose Sea Lions beat Toronto Sceptres 5-3 for first win",
+    sources: [{"outlet":"PWHL","url":"https://www.thepwhl.com/en/news/2026/december/20/san-jose-earns-first-win-in-team-history-5-3-over-toronto","published":"2026-12-20"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-20",
     slug: "maple-leafs-fans-chant-fire-hiller-lightning-win-5-1",
     day: "Sunday",

@@ -10,6 +10,21 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-21",
+    slug: "tyrese-haliburton-out-three-weeks-pacers-beat-clippers-132-124",
+    day: "Monday",
+    headline: "Tyrese Haliburton out at least three weeks as Pacers beat Clippers 132-124",
+    dek: "The Indiana Pacers guard aggravated his left hamstring and has played eight games this season. Pascal Siakam scored 24 in the win in Los Angeles.",
+    body: "Indiana Pacers guard Tyrese Haliburton will be re-evaluated in three weeks after aggravating his left hamstring, coach Rick Carlisle confirmed on Saturday, 19 December 2026. The next night the Pacers beat the Los Angeles Clippers 132-124 at Intuit Dome without him.\n\nHaliburton left Wednesday's game against the Golden State Warriors in the third quarter. It is the same hamstring he strained on 26 October, an injury that kept him out for five weeks before he returned on 1 December.\n\nHe has played eight games this season, averaging 19.9 points and 7.9 assists. Haliburton missed all of the 2025-26 season after tearing his Achilles tendon in Game 7 of the 2025 NBA Finals.\n\nIn Los Angeles, Pascal Siakam scored 24 points, 11 of them in the fourth quarter, and Andrew Nembhard had 21 points and 10 assists. Ivica Zubac had 16 points and 13 rebounds against the Clippers, the team that traded him to Indiana last February. Aaron Nesmith and Obi Toppin scored 16 each.\n\nThe Pacers led 117-114 with 5:23 left. A Larry Nance Jr. dunk and a Nesmith 3-pointer made it 122-114, and two Siakam baskets pushed the lead to 12 with 1:35 to go.\n\nMax Strus made seven 3-pointers and scored a season-high 25 for the Clippers, who have lost seven in a row and are 1-14 since 17 November. Aaron Gordon, acquired from the Denver Nuggets last week (https://thearchv.ca/basketball/questions/2026-12-17/nuggets-trade-aaron-gordon-clippers-hachimura-jones-dunn/), was on the bench but not active.\n\nIndiana have won six of their last eight and are 12-16. They play the Los Angeles Lakers on Monday, 21 December, the second stop on a five-game trip through the Western Conference, and Haliburton, who has played eight of their 28 games, will not be in the lineup.\n\nSources: NBA.com, ESPN (The Associated Press)",
+    status: "verified",
+    publishedAt: "2026-12-21T07:43:07-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-21-tyrese-haliburton.webp","square":"/photos/sq/basketball-2026-12-21-tyrese-haliburton.webp","alt":"Tyrese Haliburton of the Indiana Pacers in Washington, March 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:1_tyrese_haliburton_2025_(cropped).jpg","attribution":"Chensiyuan"}},
+    seoTitle: "Tyrese Haliburton out 3 weeks, Pacers beat Clippers 132-124",
+    sources: [{"outlet":"NBA.com","url":"https://www.nba.com/news/tyrese-haliburton-out-3-weeks-hamstring-injury","published":"2026-12-19"},{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50820283/sources-pacers-haliburton-hamstring-miss-extended","published":"2026-12-18"},{"outlet":"ESPN","url":"https://www.espn.com/nba/recap/_/gameId/401910158","published":"2026-12-21"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-21",
     slug: "aja-wilson-bam-adebayo-engaged-expecting-first-child",
     day: "Monday",
     headline: "A'ja Wilson and Bam Adebayo are engaged and expecting their first child",

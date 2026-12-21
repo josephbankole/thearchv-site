@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const nflDays: DayEntry[] = [
   {
+    date: "2026-12-21",
+    slug: "ravens-steelers-13-13-tie-ravens-eliminated",
+    day: "Monday",
+    headline: "Ravens eliminated from playoff race after first-ever tie with Steelers",
+    dek: "The Baltimore Ravens and Pittsburgh Steelers drew 13-13 in overtime on Sunday, and the result ended Baltimore's playoff hopes with three games left.",
+    body: "The Baltimore Ravens were eliminated from NFL playoff contention on Sunday, 20 December 2026, after a 13-13 overtime tie with the Pittsburgh Steelers at Acrisure Stadium in Week 15. Both clubs say it is the first tie in the history of the rivalry.\n\nBaltimore are now 4-9-1. The draw ended an eight-game losing streak, but the Ravens have still not won since 11 October, and three games are not enough to make up the ground.\n\nThe overtime finish turned on a replay review. With Pittsburgh facing fourth-and-1 near midfield, tight end Pat Freiermuth took a direct snap and pushed into the pile. The officials on the field ruled him short, which would have handed the Ravens the ball with a chance to win. The replay official overturned it. Pittsburgh kept the ball for the rest of overtime, and a short throw on the final play left the score level.\n\nRavens coach Jesse Minter questioned the reversal afterwards. \"That was what the call was on the field, from the guy looking right down the line,\" he told reporters, according to ESPN. ESPN also reported that the Ravens were unhappy with an earlier overtime holding call on guard John Simpson, which wiped out a third-down conversion; Baltimore punted on that drive and never got the ball back.\n\nRegulation ended the way most of this series does, with very little room to move. Michael Badgley put Pittsburgh ahead with a field goal late in the fourth quarter, and Tyler Loop answered from 43 yards in the final seconds to force overtime.\n\nThe tie leaves the Steelers at 8-5-1, alone in second place in the AFC North behind the Cincinnati Bengals (9-5) and ahead of the Cleveland Browns (8-6). Both of those clubs lost on Sunday, so Pittsburgh missed a chance to take first place. \"Anything short of a win is a loss in our book,\" Steelers captain Cameron Heyward said on Steelers.com.\n\nESPN notes the Ravens began the season among the betting favourites for the Super Bowl. They now play only as spoilers. Their last three games are all inside the division, starting with the Browns at M&T Bank Stadium on Sunday, 27 December, at 1 p.m. ET, then the Bengals away and the Steelers at home. Minter pointed out that all three opponents are in playoff position, and told ESPN the Ravens want to \"wreck their seasons\".\n\nSources: ESPN, BaltimoreRavens.com, Steelers.com",
+    status: "verified",
+    publishedAt: "2026-12-21T07:55:12-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-21-kyle-hamilton-ravens-steelers-tie.webp","square":"/photos/sq/nfl-2026-12-21-kyle-hamilton-ravens-steelers-tie.webp","alt":"Baltimore Ravens safety Kyle Hamilton at Ravens training camp in Owings Mills, Maryland, July 2024","width":960,"height":1200,"licence":{"name":"CC BY 2.0","url":"https://creativecommons.org/licenses/by/2.0","source":"https://commons.wikimedia.org/wiki/File:Kyle_Hamilton_(53880437431).jpg","attribution":"Maryland GovPics"}},
+    seoTitle: "Ravens eliminated after 13-13 overtime tie with Steelers",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50843399/ravens-take-issue-officials-calls-ot-vs-steelers","published":"2026-12-21"},{"outlet":"BaltimoreRavens.com","url":"https://www.baltimoreravens.com/news/game-recap-ravens-tie-steelers-pittsburgh-week-15","published":"2026-12-20"},{"outlet":"Steelers.com","url":"https://www.steelers.com/news/steelers-play-ravens-to-13-13-tie","published":"2026-12-20"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-20",
     slug: "dolphins-activate-malik-willis-injured-reserve-packers",
     day: "Sunday",

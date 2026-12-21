@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const golfDays: DayEntry[] = [
   {
+    date: "2026-12-21",
+    slug: "david-duval-brady-duval-win-pnc-championship",
+    day: "Monday",
+    headline: "David Duval and son Brady shoot 59 to win PNC Championship by three",
+    dek: "David Duval and his son Brady closed with a 59 in Orlando on Sunday to win the PNC Championship at 27 under, three shots clear of Henrik and Karl Stenson.",
+    body: "David Duval and his son Brady won the PNC Championship at the Ritz-Carlton Golf Club in Orlando, Florida, on Sunday, 20 December 2026, closing with a 59 to finish 27 under par, three shots clear of Henrik Stenson and his son Karl.\n\nThe Duvals went round in 58 and 59 for a 36-hole total of 117, according to the official PGA Tour leaderboard. They started Sunday one shot ahead, and within an hour four teams were tied for the lead, the Associated Press reported. The Duvals answered with six birdies in a row on the front nine, and their 59 was the lowest score of the final round.\n\nDuval won this event once before, in 2016, with his stepson Nick Karavites. The AP noted he is now the fourth player to win the PNC with a different son. Brady caddied for Nick that year; this time he was the one hitting the tee shots.\n\nA 59 on Duval's card sends people straight back to 1999, when he shot the same number in the California desert. He rose to No. 1 in the world in those years and won the 2001 Open Championship. The length in the family now belongs to the son. Brady, 21, is a junior at Lander University in South Carolina, and Stenson had said the only player he has seen hit it further is Bryson DeChambeau.\n\nDuval explained the division of labour to the AP: his job was to find the fairway \"and then let the kid go.\" Brady said he was still trying not to cry.\n\nThe Stensons pushed them on the back nine. Karl, 16, is a high school junior who has committed to play at the University of Florida. A long eagle putt on the par-5 14th brought the pair within one shot, but they finished with three pars for a 61 and ended at 24 under.\n\nPlayers champion Cameron Young made his PNC debut with his father, David, and shot 60 to tie for third at 23 under with two-time U.S. Open champion Retief Goosen and his son Leo. Steve Stricker and his daughter Izzi played their first eight holes in 8 under, then cooled off to a 60 and a share of fifth at 22 under. Annika Sorenstam's team tied for seventh at 21 under.\n\nThe PNC is a 36-hole scramble for major champions and Players Championship winners, each paired with a child or a parent.\n\nBrady Duval plans to turn professional after this college season, the AP reported.\n\nSources: ESPN (Associated Press), PGA Tour",
+    status: "verified",
+    publishedAt: "2026-12-21T08:51:20-05:00",
+    index: "index",
+    photo: {"src":"/photos/golf-2026-12-21-david-duval-brady-duval-win-pnc-championship.webp","square":"/photos/sq/golf-2026-12-21-david-duval-brady-duval-win-pnc-championship.webp","alt":"The Ritz-Carlton Grande Lakes resort near Orlando, Florida, home of the PNC Championship's host course, photographed February 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Ritz-Carlton_Grande_Lakes_02.jpg","attribution":"Dclemens1971"}},
+    seoTitle: "David Duval and son Brady win 2026 PNC Championship",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/golf/story/_/id/50842331/david-duval-son-brady-win-pnc-championship-3-shots","published":"2026-12-20"},{"outlet":"PGA Tour","url":"https://www.pgatour.com/pgatour-champions/tournaments/2026/pnc-championship/S2026600/leaderboard","published":"2026-12-20"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-19",
     slug: "masters-2027-invitations-world-ranking-puig-penge-smotherman",
     day: "Saturday",

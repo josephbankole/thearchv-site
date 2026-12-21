@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const basketballDays: DayEntry[] = [
   {
+    date: "2026-12-21",
+    slug: "raptors-beat-rockets-108-106-murray-boyles-barnes-out-week",
+    day: "Monday",
+    headline: "Collin Murray-Boyles leads Raptors back from 16 down to beat Rockets 108-106",
+    dek: "Collin Murray-Boyles scored 20 and the go-ahead basket as the Raptors beat the Houston Rockets without Scottie Barnes, Jakob Poeltl and Kawhi Leonard.",
+    body: "Collin Murray-Boyles scored the go-ahead basket with 28 seconds left as the Toronto Raptors came back from 16 points down to beat the Houston Rockets 108-106 at Scotiabank Arena on Sunday, 20 December 2026. He finished with 20 points, eight rebounds, six assists, five blocks and three steals.\n\nHouston led 72-56 after a Fred VanVleet 3-pointer with 9:12 left in the third quarter. Toronto went on a 26-7 run from there, with Jamison Battle scoring eight, and took an 82-79 lead into the fourth.\n\nAlperen Sengun's driving basket with 50 seconds left put the Rockets ahead by one. Murray-Boyles answered with a reverse layup from an RJ Barrett pass, and VanVleet and Kevin Durant both missed 3-pointers in the final 16 seconds. Durant had 21 points but none in the fourth quarter, with Murray-Boyles guarding him in the closing minutes, The Canadian Press reported.\n\nMurray-Boyles, 21, started at centre because Jakob Poeltl was out with a right oblique strain. Across Friday's 115-112 win over the Golden State Warriors and this one he has 16 blocks and steals combined. The Canadian Press said no Raptors player had reached that over two games since Hakeem Olajuwon had 18 in November 2001. \"CMB, he's everywhere, with deflections, with blocked shots, with energy,\" coach Darko Rajakovic said.\n\nImmanuel Quickley scored 18, Ja'Kobe Walter had 17 off the bench and Barrett added 16. Sengun led Houston with 26 points and 10 rebounds, and VanVleet scored 22 against his former team. Rockets forward Jabari Smith Jr. left in the second quarter with a sprained right ankle and did not return.\n\nScottie Barnes missed his second straight game with a hyperextended right knee. Rajakovic said before tip-off that Barnes has no structural damage in the knee and will miss at least a week before he is re-evaluated, TSN reported. Barnes is averaging a career-best 28.1 points a game. Kawhi Leonard is out after surgery on his left knee (https://thearchv.ca/basketball/questions/2026-12-18/kawhi-leonard-knee-surgery-raptors-all-star-break-update/), and Poeltl is listed as day-to-day.\n\nThe win was Toronto's second in a row and moved them to 12-16. The Raptors play the Washington Wizards in Washington on Tuesday, 22 December.\n\nSources: ESPN (The Associated Press), TSN, The Canadian Press",
+    status: "verified",
+    publishedAt: "2026-12-21T07:42:52-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-21-raptors-rockets-scotiabank-arena.webp","square":"/photos/sq/basketball-2026-12-21-raptors-rockets-scotiabank-arena.webp","alt":"Scotiabank Arena, home of the Toronto Raptors, seen from Bay Street in Toronto, May 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Scotiabank_Arena_along_Bay_Street,_May_13_2026_(01).jpg","attribution":"Dillan Payne"}},
+    seoTitle: "Raptors beat Rockets 108-106, Murray-Boyles scores 20",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/recap/_/gameId/401910150","published":"2026-12-20"},{"outlet":"TSN","url":"https://www.tsn.ca/nba/article/raptors-barnes-knee-avoids-structural-damage-but-will-miss-at-least-a-week/","published":"2026-12-20"},{"outlet":"The Canadian Press","url":"https://www.tsn.ca/nba/article/murray-boyles-stepping-up-for-raptors-with-barnes-leonard-poeltl-all-out/","published":"2026-12-20"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-20",
     slug: "ajay-mitchell-out-for-season-torn-acl-mcl-thunder",
     day: "Sunday",

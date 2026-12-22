@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-22",
+    slug: "rashod-bateman-indicted-georgia-grand-jury-ravens",
+    day: "Tuesday",
+    headline: "Ravens receiver Rashod Bateman indicted by Georgia grand jury in family violence case",
+    dek: "A Georgia grand jury has indicted Baltimore Ravens wide receiver Rashod Bateman, and the Ravens say the case remains under NFL review.",
+    body: "Baltimore Ravens wide receiver Rashod Bateman has been indicted by a Georgia grand jury in the family violence case that followed his arrest in June, ESPN and The Baltimore Sun reported on Monday, 21 December 2026. ESPN said the indictment was returned on Friday, 18 December.\n\nThe charges are criminal damage to property, reckless conduct and family violence battery, according to court records cited by ESPN. They match the counts listed on the warrants when he was arrested. Bateman will be scheduled for an arraignment, where he can enter a plea.\n\nThe Ravens said in a statement that they were aware of the indictment and in contact with Bateman and the NFL. \"The matter is still under league review, and we will have no further comment,\" the team said.\n\nBateman was arrested in Walton County, Georgia, after an incident on 3 June. Police said he broke the windshield and driver's door of a car carrying the mother of his child and their infant daughter. The woman later recanted her account and told a Georgia official he \"did not push me or put hands on me in any way,\" The Baltimore Sun reported in August.\n\nUnder the NFL's personal conduct policy, a family violence violation can bring an unpaid suspension of at least six games. The league has not announced any decision.\n\nBateman, 27, was the 27th pick of the 2021 draft. The Ravens were eliminated from playoff contention after their 13-13 tie with the Pittsburgh Steelers on Sunday.\n\nNo arraignment date has been made public, and the NFL has not said when its review will end.\n\nSources: ESPN, The Baltimore Sun",
+    status: "verified",
+    publishedAt: "2026-12-22T07:56:06-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-22-rashod-bateman-indicted.webp","square":"/photos/sq/nfl-2026-12-22-rashod-bateman-indicted.webp","alt":"Rashod Bateman in his Baltimore Ravens number 7 practice jersey at training camp, July 2024","width":960,"height":1200,"licence":{"name":"CC BY 2.0","url":"https://creativecommons.org/licenses/by/2.0","source":"https://commons.wikimedia.org/wiki/File:Rashod_Bateman_-_2024_Ravens_Training_Camp_(cropped).jpg","attribution":"Maryland GovPics"}},
+    seoTitle: "Rashod Bateman indicted by Georgia grand jury",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50851930/ravens-rashod-bateman-indicted-domestic-violence-case","published":"2026-12-21"},{"outlet":"The Baltimore Sun","url":"https://www.baltimoresun.com/2026/12/21/ravens-rashod-bateman-indicted/","published":"2026-12-21"}],
+    tier: "reported",
+    reviewBy: "2027-01-31",
+  },
+  {
+    date: "2026-12-22",
     slug: "patriots-beat-chiefs-23-20-devito-henry-late-touchdown",
     day: "Tuesday",
     headline: "Patriots beat Chiefs 23-20 as Tommy DeVito finds Hunter Henry with eight seconds left",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T10:49:37.165Z",
+  "updatedAt": "2026-12-22T10:49:20.853Z",
   "sports": {
     "football": {
       "blocks": [
@@ -9,12 +9,12 @@
           "kind": "standings",
           "league": "premier-league",
           "title": "Premier League table",
-          "asOf": "2026-12-21",
-          "fetchedAt": "2026-12-21T10:49:37.165Z",
+          "asOf": "2026-12-22",
+          "fetchedAt": "2026-12-22T10:49:20.853Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-21",
+          "lastFreshAsOf": "2026-12-22",
           "through": null,
           "throughLabel": null,
           "compactRows": 6,
@@ -112,10 +112,20 @@
               }
             },
             {
+              "name": "Aston Villa FC",
+              "short": "Aston Villa",
+              "cells": {
+                "pos": 7,
+                "p": 16,
+                "gd": 6,
+                "pts": 25
+              }
+            },
+            {
               "name": "Newcastle United FC",
               "short": "Newcastle",
               "cells": {
-                "pos": 7,
+                "pos": 8,
                 "p": 16,
                 "gd": 4,
                 "pts": 25
@@ -125,7 +135,7 @@
               "name": "Hull City AFC",
               "short": "Hull City",
               "cells": {
-                "pos": 8,
+                "pos": 9,
                 "p": 16,
                 "gd": 6,
                 "pts": 24
@@ -135,9 +145,9 @@
               "name": "Chelsea FC",
               "short": "Chelsea",
               "cells": {
-                "pos": 9,
-                "p": 15,
-                "gd": 3,
+                "pos": 10,
+                "p": 16,
+                "gd": 1,
                 "pts": 23
               }
             },
@@ -145,20 +155,10 @@
               "name": "AFC Bournemouth",
               "short": "Bournemouth",
               "cells": {
-                "pos": 10,
+                "pos": 11,
                 "p": 16,
                 "gd": 0,
                 "pts": 23
-              }
-            },
-            {
-              "name": "Aston Villa FC",
-              "short": "Aston Villa",
-              "cells": {
-                "pos": 11,
-                "p": 15,
-                "gd": 4,
-                "pts": 22
               }
             },
             {
@@ -268,12 +268,12 @@
           "kind": "standings",
           "league": "champions-league",
           "title": "Champions League: league phase",
-          "asOf": "2026-12-21",
-          "fetchedAt": "2026-12-21T10:49:37.165Z",
+          "asOf": "2026-12-22",
+          "fetchedAt": "2026-12-22T10:49:20.853Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-21",
+          "lastFreshAsOf": "2026-12-22",
           "through": null,
           "throughLabel": "After matchday 6",
           "compactRows": 8,
@@ -687,12 +687,12 @@
           "kind": "fixtures",
           "league": null,
           "title": "Manchester United: next",
-          "asOf": "2026-12-21",
-          "fetchedAt": "2026-12-21T10:49:37.165Z",
+          "asOf": "2026-12-22",
+          "fetchedAt": "2026-12-22T10:49:20.853Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-21",
+          "lastFreshAsOf": "2026-12-22",
           "through": null,
           "throughLabel": null,
           "compactRows": null,
@@ -738,12 +738,12 @@
           "kind": "results",
           "league": null,
           "title": "Manchester United: results",
-          "asOf": "2026-12-21",
-          "fetchedAt": "2026-12-21T10:49:37.165Z",
+          "asOf": "2026-12-22",
+          "fetchedAt": "2026-12-22T10:49:20.853Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-21",
+          "lastFreshAsOf": "2026-12-22",
           "through": "2026-12-20",
           "throughLabel": null,
           "compactRows": null,
@@ -799,13 +799,13 @@
           "kind": "standings",
           "league": "nfl",
           "title": "NFL standings",
-          "asOf": "2026-12-21",
-          "fetchedAt": "2026-12-21T10:49:37.165Z",
+          "asOf": "2026-12-22",
+          "fetchedAt": "2026-12-22T10:49:20.853Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-21",
-          "through": "2026-12-20",
+          "lastFreshAsOf": "2026-12-22",
+          "through": "2026-12-21",
           "throughLabel": null,
           "compactRows": 1,
           "columns": [
@@ -855,10 +855,10 @@
               "name": "New England Patriots",
               "group": "AFC East",
               "cells": {
-                "w": 7,
+                "w": 8,
                 "l": 6,
                 "t": 0,
-                "pct": ".538"
+                "pct": ".571"
               }
             },
             {
@@ -976,9 +976,9 @@
               "group": "AFC West",
               "cells": {
                 "w": 9,
-                "l": 4,
+                "l": 5,
                 "t": 0,
-                "pct": ".692"
+                "pct": ".643"
               }
             },
             {
@@ -1176,25 +1176,145 @@
           "id": "nfl-week",
           "kind": "fixtures",
           "league": "nfl",
-          "title": "NFL: week 15",
-          "asOf": "2026-12-21",
-          "fetchedAt": "2026-12-21T10:49:37.165Z",
+          "title": "NFL: week 16",
+          "asOf": "2026-12-22",
+          "fetchedAt": "2026-12-22T10:49:20.853Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-21",
+          "lastFreshAsOf": "2026-12-22",
           "through": null,
           "throughLabel": null,
           "compactRows": null,
           "columns": [],
           "rows": [
             {
-              "date": "2026-12-21",
-              "kickoff": "2026-12-22T01:15:00.000Z",
-              "home": "Kansas City Chiefs",
+              "date": "2026-12-24",
+              "kickoff": "2026-12-25T01:15:00.000Z",
+              "home": "Philadelphia Eagles",
+              "away": "Houston Texans",
+              "competition": "NFL",
+              "round": "Week 16"
+            },
+            {
+              "date": "2026-12-25",
+              "kickoff": "2026-12-25T18:00:00.000Z",
+              "home": "Chicago Bears",
+              "away": "Green Bay Packers",
+              "competition": "NFL",
+              "round": "Week 16"
+            },
+            {
+              "date": "2026-12-25",
+              "kickoff": "2026-12-25T21:30:00.000Z",
+              "home": "Denver Broncos",
+              "away": "Buffalo Bills",
+              "competition": "NFL",
+              "round": "Week 16"
+            },
+            {
+              "date": "2026-12-25",
+              "kickoff": "2026-12-26T01:15:00.000Z",
+              "home": "Seattle Seahawks",
+              "away": "Los Angeles Rams",
+              "competition": "NFL",
+              "round": "Week 16"
+            },
+            {
+              "date": "2026-12-26",
+              "kickoff": "2026-12-26T21:30:00.000Z",
+              "home": "Indianapolis Colts",
+              "away": "Cincinnati Bengals",
+              "competition": "NFL",
+              "round": "Week 16"
+            },
+            {
+              "date": "2026-12-26",
+              "kickoff": "2026-12-27T01:00:00.000Z",
+              "home": "Minnesota Vikings",
+              "away": "Washington Commanders",
+              "competition": "NFL",
+              "round": "Week 16"
+            },
+            {
+              "date": "2026-12-27",
+              "kickoff": "2026-12-27T18:00:00.000Z",
+              "home": "Atlanta Falcons",
+              "away": "Tampa Bay Buccaneers",
+              "competition": "NFL",
+              "round": "Week 16"
+            },
+            {
+              "date": "2026-12-27",
+              "kickoff": "2026-12-27T18:00:00.000Z",
+              "home": "Baltimore Ravens",
+              "away": "Cleveland Browns",
+              "competition": "NFL",
+              "round": "Week 16"
+            },
+            {
+              "date": "2026-12-27",
+              "kickoff": "2026-12-27T18:00:00.000Z",
+              "home": "Miami Dolphins",
+              "away": "Los Angeles Chargers",
+              "competition": "NFL",
+              "round": "Week 16"
+            },
+            {
+              "date": "2026-12-27",
+              "kickoff": "2026-12-27T18:00:00.000Z",
+              "home": "New Orleans Saints",
+              "away": "Arizona Cardinals",
+              "competition": "NFL",
+              "round": "Week 16"
+            },
+            {
+              "date": "2026-12-27",
+              "kickoff": "2026-12-27T18:00:00.000Z",
+              "home": "New York Jets",
               "away": "New England Patriots",
               "competition": "NFL",
-              "round": "Week 15"
+              "round": "Week 16"
+            },
+            {
+              "date": "2026-12-27",
+              "kickoff": "2026-12-27T18:00:00.000Z",
+              "home": "Pittsburgh Steelers",
+              "away": "Carolina Panthers",
+              "competition": "NFL",
+              "round": "Week 16"
+            },
+            {
+              "date": "2026-12-27",
+              "kickoff": "2026-12-27T21:05:00.000Z",
+              "home": "Las Vegas Raiders",
+              "away": "Tennessee Titans",
+              "competition": "NFL",
+              "round": "Week 16"
+            },
+            {
+              "date": "2026-12-27",
+              "kickoff": "2026-12-27T21:25:00.000Z",
+              "home": "Kansas City Chiefs",
+              "away": "San Francisco 49ers",
+              "competition": "NFL",
+              "round": "Week 16"
+            },
+            {
+              "date": "2026-12-27",
+              "kickoff": "2026-12-28T01:20:00.000Z",
+              "home": "Dallas Cowboys",
+              "away": "Jacksonville Jaguars",
+              "competition": "NFL",
+              "round": "Week 16"
+            },
+            {
+              "date": "2026-12-28",
+              "kickoff": "2026-12-29T01:15:00.000Z",
+              "home": "Detroit Lions",
+              "away": "New York Giants",
+              "competition": "NFL",
+              "round": "Week 16"
             }
           ],
           "source": {
@@ -1211,167 +1331,177 @@
           "id": "nfl-results",
           "kind": "results",
           "league": "nfl",
-          "title": "NFL: week 14 results",
-          "asOf": "2026-12-21",
-          "fetchedAt": "2026-12-21T10:49:37.165Z",
+          "title": "NFL: week 15 results",
+          "asOf": "2026-12-22",
+          "fetchedAt": "2026-12-22T10:49:20.853Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-21",
-          "through": "2026-12-14",
+          "lastFreshAsOf": "2026-12-22",
+          "through": "2026-12-21",
           "throughLabel": null,
           "compactRows": null,
           "columns": [],
           "rows": [
             {
-              "date": "2026-12-10",
-              "kickoff": "2026-12-11T01:15:00.000Z",
-              "home": "New England Patriots",
-              "away": "Minnesota Vikings",
+              "date": "2026-12-17",
+              "kickoff": "2026-12-18T01:15:00.000Z",
+              "home": "Los Angeles Chargers",
+              "away": "San Francisco 49ers",
               "competition": "NFL",
-              "round": "Week 14",
-              "homeScore": 9,
-              "awayScore": 10
+              "round": "Week 15",
+              "homeScore": 21,
+              "awayScore": 31
             },
             {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T18:00:00.000Z",
-              "home": "Baltimore Ravens",
-              "away": "Tampa Bay Buccaneers",
+              "date": "2026-12-19",
+              "kickoff": "2026-12-19T22:00:00.000Z",
+              "home": "Philadelphia Eagles",
+              "away": "Seattle Seahawks",
               "competition": "NFL",
-              "round": "Week 14",
-              "homeScore": 32,
-              "awayScore": 33
+              "round": "Week 15",
+              "homeScore": 17,
+              "awayScore": 25
             },
             {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T18:00:00.000Z",
-              "home": "Carolina Panthers",
-              "away": "New Orleans Saints",
-              "competition": "NFL",
-              "round": "Week 14",
-              "homeScore": 52,
-              "awayScore": 35
-            },
-            {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T18:00:00.000Z",
-              "home": "Cleveland Browns",
-              "away": "Atlanta Falcons",
-              "competition": "NFL",
-              "round": "Week 14",
-              "homeScore": 27,
-              "awayScore": 13
-            },
-            {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T18:00:00.000Z",
-              "home": "Detroit Lions",
-              "away": "Tennessee Titans",
-              "competition": "NFL",
-              "round": "Week 14",
-              "homeScore": 31,
-              "awayScore": 24
-            },
-            {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T18:00:00.000Z",
-              "home": "Miami Dolphins",
+              "date": "2026-12-19",
+              "kickoff": "2026-12-20T01:20:00.000Z",
+              "home": "Buffalo Bills",
               "away": "Chicago Bears",
               "competition": "NFL",
-              "round": "Week 14",
-              "homeScore": 23,
-              "awayScore": 29
+              "round": "Week 15",
+              "homeScore": 34,
+              "awayScore": 28
             },
             {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T18:00:00.000Z",
-              "home": "New York Jets",
-              "away": "Denver Broncos",
+              "date": "2026-12-20",
+              "kickoff": "2026-12-20T18:00:00.000Z",
+              "home": "Carolina Panthers",
+              "away": "Cincinnati Bengals",
               "competition": "NFL",
-              "round": "Week 14",
-              "homeScore": 22,
-              "awayScore": 24
-            },
-            {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T18:00:00.000Z",
-              "home": "Philadelphia Eagles",
-              "away": "Indianapolis Colts",
-              "competition": "NFL",
-              "round": "Week 14",
-              "homeScore": 0,
-              "awayScore": 27
-            },
-            {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T18:00:00.000Z",
-              "home": "Washington Commanders",
-              "away": "Houston Texans",
-              "competition": "NFL",
-              "round": "Week 14",
-              "homeScore": 22,
-              "awayScore": 19
-            },
-            {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T18:00:00.000Z",
-              "home": "Cincinnati Bengals",
-              "away": "Kansas City Chiefs",
-              "competition": "NFL",
-              "round": "Week 14",
-              "homeScore": 30,
+              "round": "Week 15",
+              "homeScore": 45,
               "awayScore": 20
             },
             {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T21:05:00.000Z",
-              "home": "Las Vegas Raiders",
-              "away": "Los Angeles Chargers",
-              "competition": "NFL",
-              "round": "Week 14",
-              "homeScore": 18,
-              "awayScore": 41
-            },
-            {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T21:25:00.000Z",
-              "home": "Seattle Seahawks",
-              "away": "New York Giants",
-              "competition": "NFL",
-              "round": "Week 14",
-              "homeScore": 38,
-              "awayScore": 10
-            },
-            {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-13T21:25:00.000Z",
-              "home": "San Francisco 49ers",
-              "away": "Los Angeles Rams",
-              "competition": "NFL",
-              "round": "Week 14",
-              "homeScore": 27,
-              "awayScore": 12
-            },
-            {
-              "date": "2026-12-13",
-              "kickoff": "2026-12-14T01:20:00.000Z",
+              "date": "2026-12-20",
+              "kickoff": "2026-12-20T18:00:00.000Z",
               "home": "Green Bay Packers",
-              "away": "Buffalo Bills",
+              "away": "Miami Dolphins",
               "competition": "NFL",
-              "round": "Week 14",
-              "homeScore": 37,
-              "awayScore": 40
+              "round": "Week 15",
+              "homeScore": 28,
+              "awayScore": 7
             },
             {
-              "date": "2026-12-14",
-              "kickoff": "2026-12-15T01:15:00.000Z",
-              "home": "Jacksonville Jaguars",
-              "away": "Pittsburgh Steelers",
+              "date": "2026-12-20",
+              "kickoff": "2026-12-20T18:00:00.000Z",
+              "home": "Houston Texans",
+              "away": "Jacksonville Jaguars",
               "competition": "NFL",
-              "round": "Week 14",
-              "homeScore": 27,
-              "awayScore": 9
+              "round": "Week 15",
+              "homeScore": 10,
+              "awayScore": 16
+            },
+            {
+              "date": "2026-12-20",
+              "kickoff": "2026-12-20T18:00:00.000Z",
+              "home": "New York Giants",
+              "away": "Cleveland Browns",
+              "competition": "NFL",
+              "round": "Week 15",
+              "homeScore": 21,
+              "awayScore": 13
+            },
+            {
+              "date": "2026-12-20",
+              "kickoff": "2026-12-20T18:00:00.000Z",
+              "home": "Pittsburgh Steelers",
+              "away": "Baltimore Ravens",
+              "competition": "NFL",
+              "round": "Week 15",
+              "homeScore": 13,
+              "awayScore": 13
+            },
+            {
+              "date": "2026-12-20",
+              "kickoff": "2026-12-20T18:00:00.000Z",
+              "home": "Tampa Bay Buccaneers",
+              "away": "New Orleans Saints",
+              "competition": "NFL",
+              "round": "Week 15",
+              "homeScore": 20,
+              "awayScore": 32
+            },
+            {
+              "date": "2026-12-20",
+              "kickoff": "2026-12-20T18:00:00.000Z",
+              "home": "Tennessee Titans",
+              "away": "Indianapolis Colts",
+              "competition": "NFL",
+              "round": "Week 15",
+              "homeScore": 20,
+              "awayScore": 14
+            },
+            {
+              "date": "2026-12-20",
+              "kickoff": "2026-12-20T18:00:00.000Z",
+              "home": "Washington Commanders",
+              "away": "Atlanta Falcons",
+              "competition": "NFL",
+              "round": "Week 15",
+              "homeScore": 21,
+              "awayScore": 22
+            },
+            {
+              "date": "2026-12-20",
+              "kickoff": "2026-12-20T21:05:00.000Z",
+              "home": "Arizona Cardinals",
+              "away": "New York Jets",
+              "competition": "NFL",
+              "round": "Week 15",
+              "homeScore": 14,
+              "awayScore": 35
+            },
+            {
+              "date": "2026-12-20",
+              "kickoff": "2026-12-20T21:25:00.000Z",
+              "home": "Los Angeles Rams",
+              "away": "Dallas Cowboys",
+              "competition": "NFL",
+              "round": "Week 15",
+              "homeScore": 30,
+              "awayScore": 23
+            },
+            {
+              "date": "2026-12-20",
+              "kickoff": "2026-12-20T21:25:00.000Z",
+              "home": "Las Vegas Raiders",
+              "away": "Denver Broncos",
+              "competition": "NFL",
+              "round": "Week 15",
+              "homeScore": 30,
+              "awayScore": 31
+            },
+            {
+              "date": "2026-12-20",
+              "kickoff": "2026-12-21T01:20:00.000Z",
+              "home": "Minnesota Vikings",
+              "away": "Detroit Lions",
+              "competition": "NFL",
+              "round": "Week 15",
+              "homeScore": 24,
+              "awayScore": 27
+            },
+            {
+              "date": "2026-12-21",
+              "kickoff": "2026-12-22T01:15:00.000Z",
+              "home": "Kansas City Chiefs",
+              "away": "New England Patriots",
+              "competition": "NFL",
+              "round": "Week 15",
+              "homeScore": 20,
+              "awayScore": 23
             }
           ],
           "source": {

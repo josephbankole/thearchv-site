@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-22",
+    slug: "carnell-tate-low-ankle-sprain-week-to-week-titans",
+    day: "Tuesday",
+    headline: "Titans rookie Carnell Tate week-to-week with low ankle sprain, report says",
+    dek: "Carnell Tate hurt his left ankle in the first quarter of the Tennessee Titans' 20-14 win over the Indianapolis Colts and is reported week-to-week.",
+    body: "Tennessee Titans rookie wide receiver Carnell Tate has a low-grade sprain of his left ankle and is expected to be week-to-week, a source told ESPN's Adam Schefter on Monday, 21 December 2026. The Titans have not given a timeline.\n\nAccording to Tennesseetitans.com, Tate was hurt in the first quarter of Sunday's 20-14 win over the Indianapolis Colts at Nissan Stadium, when cornerback Justin Walley tackled him. He stayed down for some time, limped to the medical tent and did not return.\n\n\"Knock on wood, nothing's broken,\" coach Robert Saleh said after the game. He had no further update on Monday. \"We're hopeful that his MRI and all the things he's getting checked up on come out clean,\" Saleh said.\n\nSaleh also said he wanted Tate to finish the season, partly because the rookie is \"very, very close to some cool individual accolades.\" Tate, the fourth pick of April's draft, had three straight 100-yard games before Sunday, including 187 yards against the Washington Commanders earlier this month.\n\nQuarterback Cam Ward said he spoke to Tate in the locker room. \"If he can go next week, he's going to try to go,\" Ward said.\n\nThe Titans play the Las Vegas Raiders away on Sunday, 27 December. The first Titans injury report of the week will show whether Tate practises.\n\nSources: ESPN, Tennesseetitans.com",
+    status: "verified",
+    publishedAt: "2026-12-22T07:56:08-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-22-carnell-tate-ankle.webp","square":"/photos/sq/nfl-2026-12-22-carnell-tate-ankle.webp","alt":"Carnell Tate in a Tennessee Titans cap, with his number 1 Titans jersey behind him, April 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Carnell_Tate_2026_(cropped).png","attribution":"Tennessee Titans"}},
+    seoTitle: "Carnell Tate ankle injury: Titans rookie week-to-week",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50848741/titans-star-rookie-wr-carnell-tate-low-ankle-sprain","published":"2026-12-21"},{"outlet":"Tennesseetitans.com","url":"https://www.tennesseetitans.com/news/six-things-that-stood-out-for-the-titans-in-sunday-s-20-14-win-over-the-colts","published":"2026-12-20"}],
+    tier: "reported",
+    expires: "2026-12-27",
+  },
+  {
+    date: "2026-12-22",
     slug: "rashod-bateman-indicted-georgia-grand-jury-ravens",
     day: "Tuesday",
     headline: "Ravens receiver Rashod Bateman indicted by Georgia grand jury in family violence case",

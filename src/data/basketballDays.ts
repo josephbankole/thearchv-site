@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const basketballDays: DayEntry[] = [
   {
+    date: "2026-12-22",
+    slug: "jalen-brunson-wrist-cavaliers-beat-knicks-107-100-josh-hart-trades",
+    day: "Tuesday",
+    headline: "Jalen Brunson misses first game as Cavaliers beat Knicks 107-100",
+    dek: "The New York Knicks guard sat out in Cleveland with a sore left wrist. Josh Hart said afterwards that trades could follow if the team does not improve.",
+    body: "Jalen Brunson missed his first game of the season on Monday, 21 December 2026, and the New York Knicks lost 107-100 to the Cleveland Cavaliers in Cleveland without him. The reigning NBA Finals MVP sat out with soreness in his left wrist.\n\nKnicks coach Mike Brown called Brunson day to day, and NBA.com reports he will be evaluated again on Tuesday. ESPN's Vincent Goodwill, citing a league source, reported that Brunson had a cortisone shot in the wrist, which has already been operated on. Brunson is averaging 25.4 points a game, per NBA.com.\n\nTyler Kolek started in his place and scored 13 on 4-of-11 shooting. Karl-Anthony Towns had 22 points and 19 rebounds, his 27th double-double in 27 games this season. OG Anunoby added 15 and Mikal Bridges 14.\n\nCleveland led from start to finish. Sam Merrill made eight 3-pointers on his way to a season-high 26 points, Evan Mobley had 22 points and 12 rebounds, and Donovan Mitchell scored 18. New York swept Cleveland in last season's Eastern Conference finals and had won six of the last seven meetings before Monday. Between them the two teams took 107 3-pointers, the most in any NBA game this season.\n\nThe Knicks are 15-14 and seventh in the East. They have lost eight of their last 11, and the last two defeats came against teams with losing records, the Washington Wizards and now Cleveland.\n\nJosh Hart did not hide from it. \"If you're not achieving, trades will be made, trades will happen,\" he told ESPN. Hart said he wants to stay in New York and that his own form worries him more than any trade talk. ESPN reported that league sources describe only Brunson and Towns as untouchable.\n\nNew York were also without Landry Shamet (right calf strain), Jordan Clarkson (right plantar fasciitis) and Miles McBride (sports hernia).\n\nThe Knicks host the Utah Jazz at Madison Square Garden on Wednesday, 23 December. On Christmas Day they play the San Antonio Spurs, the team they beat in five games in June to win the title.\n\nSources: NBA.com (The Associated Press), ESPN",
+    status: "verified",
+    publishedAt: "2026-12-22T07:38:50-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-22-knicks-championship-city-hall.webp","square":"/photos/sq/basketball-2026-12-22-knicks-championship-city-hall.webp","alt":"The New York Knicks' 2026 NBA championship ceremony at New York City Hall, June 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:2026_NBA_Champions_New_York_Knicks_City_Hall_Ceremony_12.png","attribution":"Unknown author"}},
+    seoTitle: "Jalen Brunson out as Cavaliers beat Knicks 107-100",
+    sources: [{"outlet":"NBA.com","url":"https://www.nba.com/news/jalen-brunson-wrist-misses-game-vs-cavaliers","published":"2026-12-22"},{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50855095/hart-warns-knicks-improve-trades-made","published":"2026-12-22"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-21",
     slug: "tyrese-haliburton-out-three-weeks-pacers-beat-clippers-132-124",
     day: "Monday",

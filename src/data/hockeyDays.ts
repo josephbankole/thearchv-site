@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const hockeyDays: DayEntry[] = [
   {
     date: "2026-12-22",
+    slug: "rangers-complain-gary-bettman-missed-calls-overtime-loss-islanders",
+    day: "Tuesday",
+    headline: "Rangers complain to Gary Bettman over missed calls in overtime loss to Islanders",
+    dek: "The New York Rangers say a missed high stick and a missed too-many-men call led to Matthew Schaefer's winner in the Islanders' 4-3 overtime win.",
+    body: "The New York Rangers have lodged a complaint with NHL commissioner Gary Bettman over two calls they say the officials missed before Matthew Schaefer's overtime winner in the New York Islanders' 4-3 win at UBS Arena on Sunday, 20 December.\n\nThe club put out a statement on Monday, carried by ESPN and Sportsnet. \"New York Rangers management abhors the obvious missed high stick and too many men calls in last night's game against the Islanders leading directly to the winning goal in overtime,\" it said. \"We have lodged a complaint directly with the commissioner and expect the league will take it seriously.\"\n\nSportsnet reported that the Islanders appeared to have too many players on the ice seconds before the winning sequence. Schaefer then blocked an Alexis Lafrenière shot in his own zone and batted the deflected puck down with his stick, apparently above his shoulders. He moved it to Simon Holmstrom, who was stopped on a breakaway, and Schaefer put in the rebound at 1:47 of overtime, according to the NHL.com scoring summary.\n\nRangers coach Mike Sullivan could do nothing about it at the time. A coach's challenge for a missed stoppage covers only the offensive zone before a goal, not the defensive zone, ESPN reported. \"We can't challenge it, and it's not reviewable,\" Sullivan said, per Sportsnet. \"It's clear, in my mind: It's over his head.\"\n\nThe NHL declined to comment on the Rangers' statement, ESPN reported.\n\nThe Rangers led 2-0 through Gabe Perreault, in his first game back from a lower-body injury, and an Alexis Lafrenière power-play goal. Schaefer, Quinn Finley and Jean-Gabriel Pageau, shorthanded, put the Islanders in front before Lafrenière tied it 3-3 at 18:15 of the third, NHL.com reported. Schaefer, 19, scored twice and played 33:38.\n\nThe point the Rangers got for the overtime loss leaves them on 39 points, two behind the Islanders, who are third in the Metropolitan Division, in the NHL standings on Tuesday. The Rangers are 18-16-3 and have lost three straight (0-2-1).\n\nThe Rangers host the New Jersey Devils at Madison Square Garden on Tuesday, 22 December.\n\nSources: NHL.com, ESPN, Sportsnet",
+    status: "verified",
+    publishedAt: "2026-12-22T09:35:48-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-22-matthew-schaefer.webp","square":"/photos/sq/hockey-2026-12-22-matthew-schaefer.webp","alt":"New York Islanders defenceman Matthew Schaefer during warmups, photographed February 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Schaefer2026.jpg","attribution":"The Kip"}},
+    seoTitle: "Rangers complain to NHL over missed calls vs Islanders",
+    sources: [{"outlet":"NHL.com","url":"https://www.nhl.com/news/new-york-rangers-new-york-islanders-game-recap-december-20-2026","published":"2026-12-20"},{"outlet":"ESPN","url":"https://www.espn.com/nhl/story/_/id/50850841/rangers-lodge-complaint-nhl-missed-calls-vs-isles","published":"2026-12-21"},{"outlet":"Sportsnet","url":"https://www.sportsnet.ca/nhl/article/rangers-abhor-missed-calls-in-loss-to-islanders-file-complaint-with-bettman/","published":"2026-12-21"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-22",
     slug: "jim-hiller-benches-william-nylander-capitals-shut-out-maple-leafs-3-0",
     day: "Tuesday",
     headline: "Jim Hiller benches William Nylander as Capitals shut out Maple Leafs 3-0",

@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const nflDays: DayEntry[] = [
   {
+    date: "2026-12-22",
+    slug: "patriots-beat-chiefs-23-20-devito-henry-late-touchdown",
+    day: "Tuesday",
+    headline: "Patriots beat Chiefs 23-20 as Tommy DeVito finds Hunter Henry with eight seconds left",
+    dek: "Tommy DeVito's 9-yard touchdown pass to Hunter Henry won it at Arrowhead and moved the New England Patriots, now 8-6, into the AFC's seventh seed.",
+    body: "The New England Patriots beat the Kansas City Chiefs 23-20 at Arrowhead Stadium on Monday Night Football, 21 December 2026. Tommy DeVito threw the winning touchdown, 9 yards to tight end Hunter Henry, with eight seconds left.\n\nThe result takes the Patriots to 8-6 and into the AFC's seventh and last playoff place, ahead of the Cleveland Browns, also 8-6, on the tiebreaker, according to NFL.com. The Patriots' own game notes say they are the first visiting team to win in Kansas City this season.\n\nKansas City had the game in hand until its last possession. Needing one first down to run out the clock, the Chiefs went for it on fourth-and-1 instead of punting, and linebacker Darius Muasau broke up Patrick Mahomes' pass. DeVito got the ball back in the final two minutes and walked the Patriots down the field.\n\nDeVito finished 23 of 36 for 255 yards with two touchdowns and no interceptions. He was starting in place of Drake Maye and playing through a rib injury, ESPN reported. \"Listen, that was a street fight,\" he told reporters afterwards.\n\nThe New England defence held Mahomes to 13 completions from 27 attempts for 109 yards and no touchdowns. Kenneth Walker III carried the Chiefs' offence with 113 rushing yards and two touchdowns.\n\nFor the Chiefs, the defeat ends any realistic chase of the Denver Broncos for the AFC West title, ESPN reported.\n\nThe Patriots visit the New York Jets on Sunday, 27 December, at 1 p.m. ET, then finish at home against the Denver Broncos and the Miami Dolphins.\n\nSources: ESPN, NFL.com, Patriots.com",
+    status: "verified",
+    publishedAt: "2026-12-22T07:56:03-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-22-patriots-chiefs-arrowhead.webp","square":"/photos/sq/nfl-2026-12-22-patriots-chiefs-arrowhead.webp","alt":"Aerial view of Arrowhead Stadium in Kansas City, home of the Kansas City Chiefs, photographed at dusk in 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Arrowhead_Stadium_(Kansas_City).jpg","attribution":"Quintin Soloviev"}},
+    seoTitle: "Patriots beat Chiefs 23-20 on late Tommy DeVito touchdown",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50855580/devito-patriots-control-playoff-hopes-upset-chiefs","published":"2026-12-22"},{"outlet":"NFL.com","url":"https://www.nfl.com/news/patriots-chiefs-on-monday-night-football-what-we-learned-from-new-england-s-23-20-win","published":"2026-12-22"},{"outlet":"Patriots.com","url":"https://www.patriots.com/news/game-notes-patriots-become-first-team-to-win-in-kansas-city-in-2026","published":"2026-12-22"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-21",
     slug: "lions-beat-vikings-27-24-tie-bears-nfc-north",
     day: "Monday",

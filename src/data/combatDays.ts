@@ -8,6 +8,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const combatDays: DayEntry[] = [
   {
+    date: "2026-12-22",
+    slug: "naoya-inoue-bruce-carrington-wbc-featherweight-tokyo-dome",
+    day: "Tuesday",
+    headline: "Naoya Inoue to challenge Bruce Carrington for WBC featherweight title in Tokyo",
+    dek: "Naoya Inoue, 33-0, moves up to featherweight to face unbeaten WBC champion Bruce Carrington at Tokyo Dome on 9 March 2027, live on Netflix.",
+    body: "Naoya Inoue will challenge Bruce Carrington for the WBC featherweight title at Tokyo Dome on 9 March 2027, on a card that streams on Netflix. Win, and Inoue holds a world title in a fifth weight division.\n\nNeither man has lost as a professional. Inoue is 33-0 with 27 knockouts and is the undisputed junior featherweight champion. Carrington is 18-0 with 10 knockouts. He took the WBC belt by stopping Carlos Castro in the ninth round in January, ESPN reported, and this will be his second defence.\n\nESPN reports that a win would make Inoue only the third male boxer to take world titles in five weight classes without a defeat, after Floyd Mayweather Jr. and Terence Crawford. Inoue framed it closer to home at the press conference announcing the fight, saying he wants \"to become the first Japanese fighter to win a title in five divisions,\" The Ring reported.\n\nInoue is 33 and fought once in 2026, beating Junto Nakatani on a unanimous decision at Tokyo Dome on 2 May. Talks over a fight with the bantamweight champion Jesse Rodriguez broke down earlier in December, according to ESPN, and Inoue turned to featherweight straight away. He told the press conference that 126 pounds will be his last division, per The Ring.\n\nCarrington joined by video. He said the pandemic had cost him his shot at qualifying for the Tokyo 2020 Olympics, which is why a fight in Japan means so much to him. It will be the first time he has boxed outside the United States, The Ring reported.\n\nJLE Cinema Group and TKO promote the card with Ohashi Promotions, according to ESPN. Hideyuki Ohashi has promoted Inoue for his whole career, per The Ring. Turki Alalshikh, chairman of Saudi Arabia's General Entertainment Authority, welcomed the match in a statement carried by ESPN.\n\nNaoya's younger brother is on the bill too. Takuma Inoue is close to a deal to defend his WBC bantamweight title against his mandatory challenger, Andrew Cain of Liverpool, as the Netflix co-feature, sources told The Ring. Cain is 15-1 with 13 knockouts and has never fought for a world title.\n\nThe rest of the undercard is still being settled. Inoue and Carrington meet at Tokyo Dome on Tuesday 9 March.\n\nSources: ESPN, The Ring",
+    status: "verified",
+    publishedAt: "2026-12-22T09:16:22-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-22-naoya-inoue-bruce-carrington-tokyo-dome.webp","square":"/photos/sq/combat-2026-12-22-naoya-inoue-bruce-carrington-tokyo-dome.webp","alt":"Naoya Inoue, blond hair and gold trunks, waits for the ring call at Tokyo Dome as his team holds up his belts, 2 May 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Naoya_Inoue_20260502.png"}},
+    seoTitle: "Naoya Inoue v Bruce Carrington: Tokyo Dome, 9 March 2027",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/boxing/story/_/id/50844630/naoya-inoue-challenge-bruce-shu-shu-carrington-tokyo","published":"2026-12-21"},{"outlet":"The Ring","url":"https://www.ringmagazine.com/news/naoya-inoue-bruce-carrington-confirmed-for-march-9-at-tokyo-dome-2G77emPv9ft1M2orJ6HdGa","published":"2026-12-21"}],
+    tier: "confirmed",
+    expires: "2027-03-10",
+  },
+  {
     date: "2026-12-21",
     slug: "jarrell-miller-knocks-out-tony-yoka-round-four-accra",
     day: "Monday",

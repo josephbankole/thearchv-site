@@ -10,6 +10,21 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-22",
+    slug: "klay-thompson-3000th-3-pointer-heat-beat-bulls-128-122",
+    day: "Tuesday",
+    headline: "Klay Thompson makes his 3,000th 3-pointer as Heat beat Bulls 128-122",
+    dek: "The Miami Heat guard joined Stephen Curry and James Harden as the only players in NBA history to make 3,000 3-pointers.",
+    body: "Klay Thompson made the 3,000th 3-pointer of his career on Monday, 21 December 2026, in the Miami Heat's 128-122 win over the Chicago Bulls at Kaseya Center. He is the third player in NBA history to reach the mark, after Stephen Curry and James Harden.\n\nThe shot came with 2:07 left and tied the game at 120-120. Chicago had just turned an 18-point deficit into a three-point lead with a 34-13 run. Davion Mitchell's layup put Miami back in front with 1:06 to play, Bam Adebayo blocked Norman Powell at the other end, and Giannis Antetokounmpo's two free throws with 23.4 seconds left made it 124-120.\n\nThompson made all four of his 3-point attempts and scored 18. Per NBA.com, Curry leads the all-time list with 4,325 and Harden, now with the Cleveland Cavaliers, has 3,470. Thompson passed Ray Allen for third place on 3 December against the Washington Wizards (https://thearchv.ca/basketball/questions/2026-12-04/klay-thompson-passes-ray-allen-third-career-3-pointers/).\n\n\"The 3,000, that's just a crazy number,\" Heat coach Erik Spoelstra said, as reported by ESPN and NBA.com.\n\nThompson is in his 14th season, not counting the two he lost to a torn ACL and a torn Achilles tendon. Earlier on Monday he made his 100th 3-pointer of this season, in his 28th game. He went into the season as the only player to make at least 200 3-pointers in each of the previous four seasons.\n\nAdebayo and Antetokounmpo scored 24 points each and Pelle Larsson had 20. Powell scored 40 for Chicago against the team he played for last season, and Josh Giddey had 14 points, 10 rebounds and 14 assists.\n\nThe Heat and Bulls meet again in Miami on Wednesday, 23 December. At 20-9 Miami sit a game clear of the Philadelphia 76ers for second in the Eastern Conference, and they have won 20 of their last 25 games since starting the season 0-4.\n\nSources: NBA.com (The Associated Press), ESPN",
+    status: "verified",
+    publishedAt: "2026-12-22T07:38:52-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-22-heat-kaseya-center-portis.webp","square":"/photos/sq/basketball-2026-12-22-heat-kaseya-center-portis.webp","alt":"Miami Heat forward Bobby Portis on court at Kaseya Center, November 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Bobby_Portis_with_the_Miami_Heat_in_November_2026.jpg","attribution":"Gatorfan252525"}},
+    seoTitle: "Klay Thompson makes 3,000th 3-pointer, Heat beat Bulls",
+    sources: [{"outlet":"NBA.com","url":"https://www.nba.com/news/klay-thompson-3000-career-3-pointers","published":"2026-12-22"},{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50854132/heat-klay-thompson-reaches-3000-career-3-pointers","published":"2026-12-22"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-22",
     slug: "jalen-brunson-wrist-cavaliers-beat-knicks-107-100-josh-hart-trades",
     day: "Tuesday",
     headline: "Jalen Brunson misses first game as Cavaliers beat Knicks 107-100",

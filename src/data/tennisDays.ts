@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const tennisDays: DayEntry[] = [
   {
+    date: "2026-12-22",
+    slug: "us-to-host-billie-jean-king-cup-finals-from-2027",
+    day: "Tuesday",
+    headline: "United States to host Billie Jean King Cup Finals from 2027",
+    dek: "World Tennis gave the US a multi-year deal to stage the eight-nation women's team finals, starting in the week of 20 September 2027.",
+    body: "The United States will host the Billie Jean King Cup Finals from 2027 under a multi-year deal, World Tennis announced on Monday 21 December 2026. The eight-nation finals of the women's world team competition are set for the week starting 20 September 2027, in a city still to be named.\n\nThe country with more titles than anyone, 18 of them, gets the finals at home for the first time since 2010. That year Italy beat the United States in the final in San Diego.\n\nIt will also be the first American edition since the finals took their current shape in 2021, with eight nations playing a knockout at one venue. China staged the last two, in Shenzhen. As hosts, the United States qualify automatically.\n\n\"Following two great editions in China, taking the event to the USA will allow us to continue its growth in a country with a deep connection with this competition,\" World Tennis president David Haggerty said in the governing body's announcement, as carried by ESPN.\n\nThe competition was called the Fed Cup before it was renamed in honour of Billie Jean King. Czechia are the holders after winning the 2026 finals in Shenzhen in September.\n\nNext comes the host city, which World Tennis has promised to name early in 2027.\n\nSources: ESPN, BBC Sport",
+    status: "verified",
+    publishedAt: "2026-12-22T08:30:39-05:00",
+    index: "index",
+    photo: {"src":"/photos/tennis-2026-12-22-us-to-host-billie-jean-king-cup-finals.webp","square":"/photos/sq/tennis-2026-12-22-us-to-host-billie-jean-king-cup-finals.webp","alt":"Billie Jean King, in a blue jacket, speaking into a microphone in the stands at a women's hockey final in St. Paul, Minnesota, May 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 2.0","url":"https://creativecommons.org/licenses/by-sa/2.0","source":"https://commons.wikimedia.org/wiki/File:240526_MN_Boston_Finals_gm4_JohnMc018_(53748136197).jpg","attribution":"John Mac"}},
+    seoTitle: "US to host Billie Jean King Cup Finals from 2027",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/tennis/story/_/id/50848146/us-host-billie-jean-king-cup-final-8-starting-2027","published":"2026-12-21"},{"outlet":"BBC Sport","url":"https://www.bbc.co.uk/sport/tennis/articles/c6877g28vw4qo","published":"2026-12-21"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-21",
     slug: "wimbledon-expansion-court-of-appeal-save-wimbledon-park",
     day: "Monday",

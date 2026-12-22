@@ -114,6 +114,15 @@
       "was": "The section on where to get the prints named the shop that had sold the poster bundle.",
       "now": "The sentence no longer names a shop, because The ARCHV now sells only through its own shop at shop.thearchv.ca. The dated note that the Canada prints are no longer for sale is unchanged.",
       "source": "The ARCHV, 3 December 2026."
+    },
+    {
+      "at": "2026-12-22T12:30:00-05:00",
+      "kind": "correction",
+      "path": "/reads/vladimir-jovanoski-banned-18-years-by-the-itia-over-wildcards/",
+      "title": "Vladimir Jovanoski banned 18 years by the ITIA over wildcards",
+      "was": "\"240. That is how many touchdown passes Josh Allen has now thrown, three past Jim Kelly's Buffalo Bills record\".",
+      "now": "244, seven past Jim Kelly's 237. The 240 was Allen's total after the Packers game on 13 December; he threw four more against the Bears on 19 December, the day before the page went up.",
+      "source": "NFL.com career statistics; Pro Football Reference; NFL.com game log, 19 December 2026."
     }
   ]
 }

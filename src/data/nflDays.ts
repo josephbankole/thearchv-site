@@ -8,6 +8,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const nflDays: DayEntry[] = [
   {
+    date: "2026-12-23",
+    slug: "nfl-week-16-playoff-clinching-scenarios-2026",
+    day: "Wednesday",
+    headline: "NFL Week 16 playoff picture: five teams can clinch, Bills and 49ers chase No. 1 seeds",
+    dek: "The Broncos, Bears, Lions, Vikings and Giants can all clinch in Week 16, while the Bills and 49ers can lock up the top seeds.",
+    body: "Five NFL teams can clinch a playoff place in Week 16 of the 2026 season, which runs from Thursday, 24 December to Monday, 28 December. They are the Denver Broncos, Chicago Bears, Detroit Lions, Minnesota Vikings and New York Giants. The Buffalo Bills and San Francisco 49ers, already in, can each secure a No. 1 seed, according to the scenarios published by NFL.com.\n\nThe Bears (11-3) go first. They host the Green Bay Packers on Friday, Christmas Day, at 1 p.m. ET, and a win or a tie puts them in.\n\nA Packers defeat would also send the Lions (11-3) through without playing. Otherwise Detroit need a win or a tie at home to the Giants on Monday night, or a tie in the Bears game.\n\nAt 4:30 p.m. ET on Friday, the Bills (12-2) visit the Broncos (11-3). Denver are in with a win or a tie, and there are other ways through: a loss or tie for the New England Patriots, Cincinnati Bengals or Cleveland Browns would do it, and so would a loss for the Pittsburgh Steelers. To win the AFC West this week, the Broncos must beat Buffalo and have the Kansas City Chiefs lose or tie, or tie and have the Chiefs lose.\n\nBuffalo take the AFC's No. 1 seed if they win in Denver and the Jacksonville Jaguars lose or tie at the Dallas Cowboys on Sunday night. The top seed in each conference gets the only first-round bye and home-field advantage. The Bills lost 33-30 in overtime in Denver in last season's divisional round, ESPN noted.\n\nThe Vikings (10-4) host the Washington Commanders on Saturday at 8 p.m. ET. A win clinches. So does a tie, if the Packers have lost or tied.\n\nThe 49ers (13-1) earn the NFC's top seed by winning at the Chiefs on Sunday if the Bears and Lions both fail to win. A 49ers tie would need both to lose.\n\nThe Giants (8-5-1) can take the NFC East in Detroit on Monday. They need a win and a Commanders loss or tie, or a tie and a Commanders loss.\n\nFour divisions are settled: the Bills in the AFC East, the Jaguars in the AFC South, the Carolina Panthers in the NFC South and the 49ers in the NFC West. Fourteen teams are out. In the AFC, eight teams are left for seven places. NFL.com says the conference has never been down to one spare team with three weeks to play.\n\nThe Bears and Packers kick off at Soldier Field at 1 p.m. ET on Friday.\n\nSources: NFL.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-23T07:53:44-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-23-bo-nix-broncos.webp","square":"/photos/sq/nfl-2026-12-23-bo-nix-broncos.webp","alt":"Denver Broncos quarterback Bo Nix, in an orange number 10 jersey, looks to throw against the Tennessee Titans in Denver, September 2025","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Titans_at_Broncos_18.png","attribution":"Tennessee Titans"}},
+    seoTitle: "NFL Week 16 playoff clinching scenarios for every team",
+    sources: [{"outlet":"NFL.com","url":"https://www.nfl.com/news/playoff-clinching-scenarios-for-week-16-of-2026-nfl-season"},{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50850102/nfl-playoff-picture-2026-clinching-scenarios-week-16","published":"2026-12-22"}],
+    tier: "confirmed",
+    expires: "2026-12-28",
+  },
+  {
     date: "2026-12-22",
     slug: "carnell-tate-low-ankle-sprain-week-to-week-titans",
     day: "Tuesday",

@@ -10,6 +10,21 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-23",
+    slug: "nba-approves-las-vegas-expansion-team-laurie-2029-30",
+    day: "Wednesday",
+    headline: "NBA owners vote unanimously to put a team in Las Vegas for 2029-30",
+    dek: "The NBA has awarded Las Vegas an expansion team, owned by a group led by Nancy and Bill Laurie, on a $13 billion bid. Play starts in 2029-30.",
+    body: "The NBA board of governors voted unanimously on Tuesday, 22 December 2026, to award an expansion team in Las Vegas to an ownership group led by Nancy Walton Laurie and her husband, Bill Laurie. The team will begin play in the 2029-30 season, according to NBA.com.\n\nThe winning bid is worth $13 billion. NBA.com breaks that into a $10.5 billion expansion fee and $2.5 billion to build a new arena. CBS Sports puts the fee at $350 million for each of the 30 existing teams, and says players get no cut because expansion money does not count as basketball-related income.\n\nThis site reported on 11 December that the league's expansion committee was recommending the Laurie bid (https://thearchv.ca/basketball/questions/2026-12-11/nba-expansion-committee-recommends-walton-laurie-las-vegas-bid/). Tuesday's vote makes it official.\n\nNancy Walton Laurie is the daughter of Walmart co-founder James \"Bud\" Walton. Her husband used to own the St. Louis Blues of the NHL. Her sister, Ann Walton Kroenke, is married to Denver Nuggets owner Stan Kroenke, ESPN notes.\n\n\"Bringing an NBA franchise to Las Vegas is a tremendous honor,\" the Lauries said in a statement. NBA commissioner Adam Silver said the couple \"have deep ties to the Las Vegas community, which they have called home for two decades.\"\n\nThe league last expanded in December 2002, when it awarded a team to Charlotte. That club started as the Bobcats in 2004-05 and took the NBA to 30 teams, where it has stayed since.\n\nLas Vegas has been asking since at least 1999, when then-mayor Oscar Goodman travelled to New York to make the case to commissioner David Stern. The city had no major league teams at the time. It now has the Raiders in the NFL, the Golden Knights in the NHL and the Aces in the WNBA, and baseball's Athletics are due in 2028.\n\nThe new team has no players yet. If the NBA follows its past practice, NBA.com says, an expansion draft in the summer of 2029 will let Las Vegas pick from players the other clubs leave unprotected.\n\nSeattle could follow. A group led by Samantha Holloway, who owns the NHL's Seattle Kraken, is the front-runner there, with a likely fee of $8 billion. ESPN's sources say the league wants to hold that vote early in 2027. If it passes, Seattle would also join in 2029-30, and the NBA would have 32 teams.\n\nSources: NBA.com, ESPN, CBS Sports",
+    status: "verified",
+    publishedAt: "2026-12-23T07:41:14-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-23-las-vegas-expansion-adam-silver.webp","square":"/photos/sq/basketball-2026-12-23-las-vegas-expansion-adam-silver.webp","alt":"NBA commissioner Adam Silver at All-Star Weekend in Indianapolis, February 2024","licence":{"name":"Public domain","source":"https://commons.wikimedia.org/wiki/File:Eric_Holcomb_2024_NBA_All_Star_Game_Indiana_with_Adam_Silver.jpg","attribution":"Governor Eric Holcomb","url":"https://creativecommons.org/publicdomain/mark/1.0/"},"width":960,"height":1200},
+    seoTitle: "NBA approves Las Vegas expansion team for 2029-30",
+    sources: [{"outlet":"NBA.com","url":"https://www.nba.com/news/nba-awards-expansion-franchise-to-las-vegas-which-will-join-for-2029-30-season","published":"2026-12-22"},{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team","published":"2026-12-23"},{"outlet":"CBS Sports","url":"https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-seattle/","published":"2026-12-16"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-23",
     slug: "nike-drops-kevin-durant-futures-league-lebron-james",
     day: "Wednesday",
     headline: "Nike drops Kevin Durant over rival youth league, LeBron James expected to leave it",

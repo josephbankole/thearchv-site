@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const hockeyDays: DayEntry[] = [
   {
     date: "2026-12-23",
+    slug: "canada-usa-generic-jerseys-2027-world-juniors-iihf-dispute",
+    day: "Wednesday",
+    headline: "Canada and U.S. to wear generic jerseys at world juniors as IIHF dispute goes on",
+    dek: "Hockey Canada says the IIHF barred its national team jerseys from the tournament in Edmonton and Red Deer unless the IIHF could commercialize them.",
+    body: "Canada and the United States will wear generic jerseys at the 2027 IIHF World Junior Championship, which starts on Saturday, 26 December, in Edmonton and Red Deer, Alberta. Canada's players will not have the Maple Leaf crest on their chests at a tournament in their own country.\n\nHockey Canada said on Tuesday that the International Ice Hockey Federation had told it a day earlier that its teams could not use their national jerseys unless it let the IIHF \"commercialize any jersey Canadian teams wear at IIHF events moving forward,\" according to The Canadian Press.\n\nThe IIHF answered the same day. \"This is a commercial dispute,\" it said in a statement carried by CBC Sports. \"It is not, and never has been, about preventing Canadian athletes from wearing the Maple Leaf or representing their country with pride.\" It called Hockey Canada's account misleading.\n\nThe argument is over who gets to sell the shirt. In October 2025 the IIHF announced True Hockey as exclusive supplier of uniforms for all its member associations at international events from the 2026-27 season. Hockey Canada already had a contract with Bauer, and USA Hockey had one with CCM.\n\nBoth federations point to an IIHF bylaw that says members \"retain all rights related to their national team logo, emblem and uniform design.\" The IIHF has final approval of the designs. In September a Swiss court lifted temporary orders that had held the IIHF back, TSN reported. Hockey Canada said then that there had been no ruling on the merits, and the case continues.\n\nTeam captain Cole Reschny, a Calgary Flames prospect, spoke for the players. \"It does suck to a point,\" he told reporters in Edmonton, per TSN. \"It was a dream to play in this tournament and wear the jersey one day.\"\n\nUSA Hockey's position was already known. General manager John Vanbiesbrouck confirmed on 17 December that the Americans would not be in their usual CCM jerseys, Daily Faceoff reported.\n\nBoth countries wore generic jerseys at the women's world championship in Denmark in November. Hockey Canada says the decision also covers its team at the under-18 women's world championship in Ostrava, Czechia, from 8 to 16 January.\n\nCanada opens against Switzerland at Rogers Place on 26 December, then plays Latvia, Norway and Czechia in Group B. The medal games are on 5 January.\n\nSources: TSN (The Canadian Press), CBC Sports, ESPN (Associated Press), Daily Faceoff",
+    status: "verified",
+    publishedAt: "2026-12-23T09:35:44-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-23-rogers-place-edmonton.webp","square":"/photos/sq/hockey-2026-12-23-rogers-place-edmonton.webp","alt":"Rogers Place in Edmonton, where Canada plays its 2027 world juniors games, photographed September 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Rogers_Place,_Edmonton,_Alberta,_2026-09-27_01.jpg","attribution":"Chris Woodrich"}},
+    seoTitle: "Why Canada will wear generic jerseys at 2027 world juniors",
+    sources: [{"outlet":"TSN","url":"https://www.tsn.ca/hockey-canada/article/canada-to-wear-generic-jerseys-at-world-juniors/","published":"2026-12-22"},{"outlet":"CBC Sports","url":"https://www.cbc.ca/sports/hockey/canadian-hockey-players-generic-jerseys-world-juniors-9.7471934","published":"2026-12-22"},{"outlet":"ESPN","url":"https://www.espn.com/olympics/story/_/id/50861583/us-canada-wear-generic-jerseys-world-juniors","published":"2026-12-22"},{"outlet":"Daily Faceoff","url":"https://www.dailyfaceoff.com/news/usa-hockey-confirms-team-wear-generic-jersey-2027-world-junior-championships-iihf-true-hockey","published":"2026-12-17"}],
+    tier: "confirmed",
+    expires: "2027-01-05",
+  },
+  {
+    date: "2026-12-23",
     slug: "matthew-schaefer-two-goals-first-two-shifts-islanders-bruins",
     day: "Wednesday",
     headline: "Matthew Schaefer scores on his first two shifts as Islanders beat Bruins 5-2",

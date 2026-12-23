@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const basketballDays: DayEntry[] = [
   {
+    date: "2026-12-23",
+    slug: "milwaukee-bucks-fire-general-manager-jon-horst",
+    day: "Wednesday",
+    headline: "Bucks fire general manager Jon Horst three days after NBA suspension",
+    dek: "Jon Horst is out after nine years as Milwaukee Bucks general manager. The 5-26 team will not name an interim, the Journal Sentinel reports.",
+    body: "The Milwaukee Bucks fired general manager Jon Horst on Tuesday, 22 December 2026, three days after the NBA suspended him over the club's contract dealings with guard Gary Trent Jr.\n\n\"This decision reflects a broader evaluation of our basketball operations,\" co-owners Wes Edens and Jimmy Haslam said in a statement carried by the Associated Press. They thanked Horst for his part in the 2021 championship and said the search for a permanent replacement starts immediately.\n\nThe league ruled on Saturday that Milwaukee had broken its salary cap circumvention rules by promising Trent a bigger contract later if he took a discount in 2025. It suspended Horst through 31 August 2027, fined the Bucks $15 million and took away their first-round picks in 2031 and 2032. The full ruling is here: https://thearchv.ca/basketball/questions/2026-12-20/bucks-lose-two-first-round-picks-gary-trent-jr-cap-circumvention/\n\nESPN's sources describe the Trent case as the last straw. They say the owners had spent months reviewing Horst's work, including the 2025 offseason, the draft record and the handling of Giannis Antetokounmpo, who was traded to the Miami Heat last summer.\n\nHorst joined the Bucks in 2008 as director of basketball operations and became general manager in 2017. He was named NBA Executive of the Year in 2019. He traded for Jrue Holiday in 2020, and Milwaukee won its first title in 50 years in 2021.\n\nThe later moves went worse. Holiday left in the deal that brought Damian Lillard to Milwaukee. Lillard tore his Achilles tendon in the 2025 playoffs, and Horst waived him and spread the remaining $113 million over five years. That money and the voided years of Trent's contract both stay on the Bucks' salary cap.\n\nMilwaukee will not appoint an interim general manager, according to the Milwaukee Journal Sentinel, citing a league source. The front office will work through roster decisions as a group, with Edens and Haslam having the final say. ESPN names assistant general manager Milt Newton, Dave Dean and Samer Jassar as the three sharing Horst's duties. The club says head coach Taylor Jenkins, hired in April, has its \"full support\".\n\nThe Bucks are 5-26, last in the Eastern Conference, and have lost eight in a row. They host the Minnesota Timberwolves on Wednesday night at 8 p.m. ET. The trade deadline is 11 February.\n\nSources: Associated Press via NBA.com, ESPN, Milwaukee Journal Sentinel via Yahoo Sports, CBS Sports",
+    status: "verified",
+    publishedAt: "2026-12-23T07:41:09-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-23-bucks-fiserv-forum.webp","square":"/photos/sq/basketball-2026-12-23-bucks-fiserv-forum.webp","alt":"The Milwaukee Bucks playing the Cleveland Cavaliers at Fiserv Forum in Milwaukee, March 2026","licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Cleveland_Cavaliers_vs._Milwaukee_Bucks_March_2026_06_(in-game_action).jpg","attribution":"Michael Barera"},"width":960,"height":1200},
+    seoTitle: "Milwaukee Bucks fire general manager Jon Horst",
+    sources: [{"outlet":"AP via NBA.com","url":"https://www.nba.com/news/milwaukee-bucks-relieve-jon-horst-of-his-role-as-gm","published":"2026-12-22"},{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50862295/bucks-fire-gm-horst-wake-suspension-trent-deal","published":"2026-12-23"},{"outlet":"Milwaukee Journal Sentinel via Yahoo Sports","url":"https://sports.yahoo.com/nba/articles/milwaukee-bucks-not-name-interim-003627148.html","published":"2026-12-23"},{"outlet":"CBS Sports","url":"https://www.cbssports.com/nba/news/bucks-fire-gm-jon-horst-gary-trent-jr-salary-cap-circumvention/","published":"2026-12-23"}],
+    tier: "confirmed",
+    expires: "2027-02-11",
+  },
+  {
     date: "2026-12-22",
     slug: "klay-thompson-3000th-3-pointer-heat-beat-bulls-128-122",
     day: "Tuesday",

@@ -7,6 +7,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const leaguesDays: DayEntry[] = [
   {
+    date: "2026-12-23",
+    day: "Wednesday",
+    headline: "Manchester United fans plan green and gold protest over new stadium at Nottingham Forest game",
+    dek: "Five supporters' groups want Manchester United to pause the new stadium. Fans will raise green and gold placards against Forest on 27 December.",
+    body: "Manchester United supporters are planning a protest at Old Trafford on Sunday 27 December, when Nottingham Forest visit in the Premier League. Fans inside the ground will be asked to raise green and gold placards, and supporters elsewhere have been invited to print their own and join in. The organisers call it Global Green and Gold Day.\n\nThe campaign runs through PBLUnited.org and has five groups behind it: The 1958, South Stand United, Retro Reds 1878, Matchgoers United and the Manchester United Youth Supporters' Club. ESPN reports that they want the owners to pause plans for a new stadium \"until the club has properly consulted supporters, Trafford Council and other key stakeholders\". They also want a clear comparison between refurbishing Old Trafford and replacing it.\n\n\"Our message to the club is clear,\" a PBLUnited spokesperson said. \"Halt the new stadium plans, give supporters a proper say and show us what can be done to keep and improve Old Trafford.\" The Manchester Evening News, cited by GOAL, reports that 20,000 placards have been printed.\n\nSupport for a new ground has fallen. In the club's own survey in September 2024, 52 per cent of 50,534 fans preferred a new stadium and 31 per cent wanted the current one redeveloped. In the Manchester United Supporters' Trust's latest poll of more than 10,700 fans, reported on 14 December, 24 per cent preferred a new stadium, down from 47 per cent in June. The share who would rather upgrade Old Trafford rose from 45 to 63 per cent.\n\nThe trust pointed to funding. \"The club is already over-burdened with the £1bn+ Glazer debt and fans are hugely concerned that more debt will be taken on and investment in the teams will suffer,\" a spokesperson said. The planned ground would hold 100,000 and was initially estimated to cost around £2 billion. In July the club said they hoped to be playing in it by 2035.\n\nGreen and gold were the team's founding colours, and fans have often worn them to show dissent against the owners. Before the Coventry City match earlier this month, supporters blocked the team bus as it left the Carrington training ground, and kick-off was delayed.\n\nMauricio Pochettino's side are bottom of the table after losing 3-2 at Arsenal on 20 December. Kick-off against Forest is at 4.30pm GMT.\n\nSources: ESPN, GOAL, The Irish News",
+    status: "verified",
+    publishedAt: "2026-12-23T06:28:56-05:00",
+    index: "noindex",
+    photo: {"src":"/photos/leagues-2026-12-23-old-trafford-protest.webp","square":"/photos/sq/leagues-2026-12-23-old-trafford-protest.webp","alt":"Outside Old Trafford, Manchester United's stadium, photographed in August 2021","width":960,"height":1200,"licence":{"name":"CC BY 2.0","url":"https://creativecommons.org/licenses/by/2.0","source":"https://commons.wikimedia.org/wiki/File:Outside_Old_Trafford_(51399306366).jpg","attribution":"Daniel from Glasgow, United Kingdom"}},
+    seoTitle: "Manchester United protest v Nottingham Forest: 27 December",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/soccer/story/_/id/50859804/manchester-united-fans-plan-protest-nottingham-forest","published":"2026-12-22"},{"outlet":"GOAL","url":"https://www.goal.com/en-us/news/man-utd-fans-raise-20000-green-and-gold-placards-old-trafford-nottingham-forest-protest-owners-new-stadium-plans/blt063eed6ec15c94fe","published":"2026-12-22"},{"outlet":"The Irish News","url":"https://www.irishnews.com/sport/soccer/must-red-devils-build-new-old-trafford-most-supporters-say-no-V5PSLSOD7ZAQJCYYAJGI4SZAAY/","published":"2026-12-14"}],
+    tier: "confirmed",
+    expires: "2026-12-27",
+  },
+  {
     date: "2026-12-21",
     day: "Monday",
     headline: "Manchester United bottom at Christmas as Pochettino says 'don't create a drama'",

@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-23",
+    slug: "tanner-mckee-start-eagles-texans-joe-milton-ankle",
+    day: "Wednesday",
+    headline: "Tanner McKee to start for Eagles against Texans with Joe Milton III injured",
+    dek: "Nick Sirianni said McKee will start on Christmas Eve after Joe Milton III suffered a high ankle sprain against the Seattle Seahawks.",
+    body: "Tanner McKee will start at quarterback for the Philadelphia Eagles against the Houston Texans on Thursday, 24 December 2026, in place of the injured Joe Milton III. Coach Nick Sirianni confirmed the change on 94 WIP radio on Tuesday.\n\n\"Tanner is going to be our guy,\" Sirianni said, in comments reported by ESPN. \"It's looking like Joe will be out.\"\n\nMilton has a high ankle sprain, ESPN and NFL Network reported. He hurt his left ankle in the fourth quarter of Saturday's 25-17 defeat by the Seattle Seahawks, when Byron Murphy II sacked him, and left the sideline on a cart. NFL.com said the injury is likely to keep him out of the last three games.\n\nHe had been playing well when it happened: 235 passing yards and a touchdown, plus 34 yards and another score on the ground. The Eagles have gone 2-4 in his six starts since they signed him from the Dallas Cowboys' practice squad in October.\n\nMcKee, 26, started three games earlier this season after Jalen Hurts was ruled out with blood clots. The Eagles lost all three. He completed 63.2 per cent of his passes for 638 yards, with two touchdowns and two interceptions, before Sirianni turned to Milton in Week 9. On Saturday he came on for the final drive and went 2 of 6 for 19 yards, with an interception on a Hail Mary.\n\n\"There was never a loss of faith in Tanner,\" Sirianni said. McKee's contract is up at the end of the season and he is set to become a free agent.\n\nRookie Cole Payton is the other quarterback on the roster. Running back Saquon Barkley, who left the Seahawks game with a stinger, was listed as a non-participant with a neck injury on Tuesday.\n\nNeither team can reach the playoffs. The Eagles are 4-10 and the Texans 5-9.\n\nKick-off at Lincoln Financial Field is 8:15 p.m. ET on Thursday, on Prime Video. The Eagles then visit the San Francisco 49ers on 3 January and finish away to the New York Giants.\n\nSources: ESPN, NFL.com, PhiladelphiaEagles.com",
+    status: "verified",
+    publishedAt: "2026-12-23T07:53:52-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-23-tanner-mckee-eagles.webp","square":"/photos/sq/nfl-2026-12-23-tanner-mckee-eagles.webp","alt":"Philadelphia Eagles quarterback Tanner McKee, in number 16, holds the ball as Washington Commanders number 90 tackles him, 1 November 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Washington_Commanders_vs._Philadelphia_Eagles_(55683862796).jpg","attribution":"All-Pro Reels"}},
+    seoTitle: "Tanner McKee to start for Eagles vs Texans, Milton out",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured","published":"2026-12-22"},{"outlet":"NFL.com","url":"https://www.nfl.com/news/eagles-qb-joe-milton-high-ankle-sprain-out-2026-season-tanner-mckee","published":"2026-12-20"},{"outlet":"PhiladelphiaEagles.com","url":"https://www.philadelphiaeagles.com/news/how-to-watch-stream-and-listen-texans-vs-eagles-nfl-week-16-tanner-mckee-cj-stroud-devonta-smith-nico-collins","published":"2026-12-22"}],
+    tier: "confirmed",
+    expires: "2026-12-24",
+  },
+  {
+    date: "2026-12-23",
     slug: "nfl-week-16-playoff-clinching-scenarios-2026",
     day: "Wednesday",
     headline: "NFL Week 16 playoff picture: five teams can clinch, Bills and 49ers chase No. 1 seeds",

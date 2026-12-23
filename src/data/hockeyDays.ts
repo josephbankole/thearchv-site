@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const hockeyDays: DayEntry[] = [
   {
     date: "2026-12-23",
+    slug: "matthew-schaefer-two-goals-first-two-shifts-islanders-bruins",
+    day: "Wednesday",
+    headline: "Matthew Schaefer scores on his first two shifts as Islanders beat Bruins 5-2",
+    dek: "The 19-year-old had two goals in 2:32, and the Associated Press says no defenceman had posted back-to-back multigoal games before turning 20.",
+    body: "Matthew Schaefer scored on each of his first two shifts as the New York Islanders beat the Boston Bruins 5-2 at UBS Arena on Tuesday, 22 December. The 19-year-old defenceman had both goals before the game was three minutes old.\n\nThe first came 54 seconds in, from the edge of the crease, after Ondrej Palat found him on a 3-on-2 rush. The second was a power-play shot from high in the slot that beat Jeremy Swayman on the glove side at 2:32.\n\nOnly one NHL defenceman has opened a game with two quicker goals, according to NHL.com. Rick Chartraw did it in 49 seconds for the Montreal Canadiens on 8 March 1980, more than 27 years before Schaefer was born.\n\nSchaefer also scored twice on Sunday, including the overtime winner against the New York Rangers that led to [a Rangers complaint to the league](https://thearchv.ca/hockey/questions/2026-12-22/rangers-complain-gary-bettman-missed-calls-overtime-loss-islanders/). The Associated Press reported that he is the first defenceman to have consecutive multigoal games before turning 20, and that he has passed Phil Housley and Larry Murphy for the most five-game point streaks by a teenager at the position.\n\nBefore Sunday he had gone 15 games without a goal, back to a hat trick on 17 November. He now has 13 goals and 22 assists in 37 games.\n\n\"I know he went through that little streak, and I use the word maturity, but I thought he handled that with such maturity,\" Islanders coach Peter DeBoer said, as quoted by the AP.\n\nSchaefer has 94 career points, one short of Bryan Trottier's total for the most by a teenager in Islanders history, NHL.com reported. He turns 20 in September.\n\nJJ Peterka pulled Boston back to 2-1 seven seconds into the second period, but Kyle MacLean and Quinn Finley scored before it ended. Pavel Zacha got one back for the Bruins in the third and Simon Holmstrom finished it. Semyon Varlamov made 17 saves.\n\nThe Islanders have won three in a row, and were without captain Bo Horvat and goaltender Ilya Sorokin on Tuesday. They are third in the Metropolitan Division with 43 points. Boston has lost four straight.\n\nThe teams meet again on Saturday, 26 December, in Boston.\n\nSources: NHL.com, ESPN (Associated Press)",
+    status: "verified",
+    publishedAt: "2026-12-23T09:35:41-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-22-matthew-schaefer.webp","square":"/photos/sq/hockey-2026-12-22-matthew-schaefer.webp","alt":"New York Islanders defenceman Matthew Schaefer during warmups, photographed February 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Schaefer2026.jpg","attribution":"The Kip"}},
+    seoTitle: "Matthew Schaefer scores twice in 2:32, Islanders beat Bruins",
+    sources: [{"outlet":"NHL.com","url":"https://www.nhl.com/news/boston-bruins-new-york-islanders-game-recap-december-22-2026","published":"2026-12-23"},{"outlet":"ESPN","url":"https://www.espn.com/nhl/story/_/id/50864675/islanders-teen-schaefer-2-goals-2-shifts-sets-records","published":"2026-12-23"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-23",
     slug: "tye-kartye-rangers-four-year-18-million-contract",
     day: "Wednesday",
     headline: "Tye Kartye signs four-year, $18 million contract with Rangers",

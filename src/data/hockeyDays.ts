@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const hockeyDays: DayEntry[] = [
   {
+    date: "2026-12-23",
+    slug: "tye-kartye-rangers-four-year-18-million-contract",
+    day: "Wednesday",
+    headline: "Tye Kartye signs four-year, $18 million contract with Rangers",
+    dek: "The forward New York claimed off waivers from Seattle in February has 10 goals this season, and the deal averages $4.5 million a year from 2027-28.",
+    body: "Tye Kartye signed a four-year, $18 million contract with the New York Rangers on Tuesday, 22 December, ten months after the club claimed him off waivers. The deal carries an average annual value of $4.5 million and starts next season, NHL.com reported.\n\nThe 25-year-old forward is on the last year of a two-year, $2.5 million contract he signed with the Seattle Kraken in July 2025. That pays him an average of $1.25 million a season. He could have become a restricted free agent in the summer.\n\nSeattle put him on waivers last season and the Rangers claimed him on 27 February. He has 10 goals and eight assists in 37 games this season, which the Associated Press lists among the team's leading totals, and 15 goals and 17 assists in 61 games since he arrived in New York.\n\n\"It's a wild path,\" Kartye said, per NHL.com. \"When I first started my career, I didn't even know if I was going to play in the NHL.\"\n\nNo club drafted him. The Kraken signed him as a free agent in March 2022, and he has 35 goals and 38 assists in 241 regular-season games for the two teams.\n\n\"He hasn't been handed anything,\" Rangers coach Mike Sullivan told NHL.com. The AP recalled a night in late November when Kartye fought Andrei Svechnikov of the Carolina Hurricanes over a late hit on Rangers defenceman Marcus Pettersson.\n\nThe Rangers have stayed in the playoff race without goaltender Igor Shesterkin, who is out for the season with a knee injury, the AP reported.\n\nHours after the signing they beat the New Jersey Devils 3-2 at Madison Square Garden to end a three-game losing run, two days after the overtime defeat that led to [their complaint to commissioner Gary Bettman](https://thearchv.ca/hockey/questions/2026-12-22/rangers-complain-gary-bettman-missed-calls-overtime-loss-islanders/). Mika Zibanejad got the winner, his 700th point for the club.\n\nNew York goes into the holiday break at 19-16-3 with 41 points, two behind the New York Islanders and the Buffalo Sabres in the NHL standings. The Rangers play the St. Louis Blues in St. Louis on Sunday, 27 December.\n\nSources: NHL.com, ESPN (Associated Press)",
+    status: "verified",
+    publishedAt: "2026-12-23T09:35:33-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-23-tye-kartye.webp","square":"/photos/sq/hockey-2026-12-23-tye-kartye.webp","alt":"Tye Kartye on the ice with the Seattle Kraken, his club before the New York Rangers, photographed January 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 2.0","url":"https://creativecommons.org/licenses/by-sa/2.0","source":"https://commons.wikimedia.org/wiki/File:Tye_Kartye_Seattle_Kraken_1-6-2025.jpg","attribution":"Jenn G"}},
+    seoTitle: "Tye Kartye signs 4-year, $18 million Rangers contract",
+    sources: [{"outlet":"NHL.com","url":"https://www.nhl.com/news/tye-kartye-signs-4-year-contract-with-new-york-rangers","published":"2026-12-22"},{"outlet":"ESPN","url":"https://www.espn.com/nhl/story/_/id/50858473/rangers-forward-tye-kartye-agrees-4-year-extension","published":"2026-12-22"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-22",
     slug: "rangers-complain-gary-bettman-missed-calls-overtime-loss-islanders",
     day: "Tuesday",

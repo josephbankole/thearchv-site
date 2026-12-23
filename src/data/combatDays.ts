@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const combatDays: DayEntry[] = [
   {
+    date: "2026-12-23",
+    slug: "dana-white-buys-goated-crypto-casino-sportsbook-ufc-bets",
+    day: "Wednesday",
+    headline: "Dana White buys crypto casino and sportsbook that will not take UFC bets",
+    dek: "UFC chief executive Dana White says he has bought Goated.com. The UFC calls it a personal investment and says the site will not take combat sports bets.",
+    body: "Dana White, the president and chief executive of the UFC, says he has bought an online casino and sportsbook called Goated.com. He announced it on his social media accounts on Monday 21 December 2026. The site runs on cryptocurrency.\n\nA UFC spokesperson told ESPN the purchase is a personal investment by White and was not made in his role with the promotion. The spokesperson also said the site does not accept bets from customers in the United States and will not offer betting on combat sports, the UFC included. ESPN reported that it has taken bets on the UFC in the past.\n\n\"If you know anything about me, you know I love blackjack,\" White said in the video. \"So, I bought an online casino and sportsbook.\"\n\nHe did not say what he paid. Casino.org, which covers the gambling industry, also reported that no terms were given.\n\nThe announcement came 11 days after federal prosecutors in Brooklyn unsealed a fight-fixing indictment, which The ARCHV reported on 11 December. It charges the former UFC fighter and coach James Krause and two fighters he trained, Darrick Minner and Jeff Molina, over an alleged scheme to fix UFC bouts for gamblers. A fourth fighter, Isaac Dulgarian, is also charged. None of them has been convicted.\n\nThe UFC changed its own rules after the Minner fight in 2022 that is at the centre of the case. Fighters, coaches and others around them may not bet on UFC bouts.\n\nWhite is not the first person in American sport to own part of a betting business. ESPN noted that Jerry Jones of the Dallas Cowboys and Robert Kraft of the New England Patriots were early investors in DraftKings.\n\nGoated.com's licence comes from Anjouan, an island in the Indian Ocean. The regulator there licensed the site's parent company, Mirai Kaze Ltd., in 2024, ESPN reported from the regulator's website. Casino.org said the company holds no state licence for online casino games or sports betting in the United States, where it runs a separate site selling digital packs of trading cards.\n\nSources: ESPN, Casino.org",
+    status: "verified",
+    publishedAt: "2026-12-23T09:18:56-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-23-dana-white-goated.webp","square":"/photos/sq/combat-2026-12-23-dana-white-goated.webp","alt":"UFC chief executive Dana White, photographed in June 2025","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Dana_White_in_June_2025_(cropped).jpg","attribution":"President.az"}},
+    seoTitle: "Dana White buys Goated.com crypto casino and sportsbook",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/mma/story/_/id/50853372/ufc-ceo-dana-white-announces-purchased-online-casino","published":"2026-12-22"},{"outlet":"Casino.org","url":"https://www.casino.org/news/ufc-boss-dana-white-acquires-internet-casino-goated/","published":"2026-12-21"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-22",
     slug: "naoya-inoue-bruce-carrington-wbc-featherweight-tokyo-dome",
     day: "Tuesday",

@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-23",
+    slug: "vikings-sign-darius-slayton-practice-squad",
+    day: "Wednesday",
+    headline: "Vikings sign former Giants receiver Darius Slayton to practice squad",
+    dek: "Darius Slayton, 29, joins a 10-4 Minnesota Vikings team that has gone through several options at third receiver this season.",
+    body: "The Minnesota Vikings signed wide receiver Darius Slayton to their practice squad on Tuesday, 22 December 2026, the team announced. Receiver Dayton Wade was released from the practice squad in a corresponding move.\n\nSlayton, 29, spent his first seven NFL seasons with the New York Giants, who drafted him in the fifth round in 2019. He played 106 games for them, starting 78, and caught 296 passes for 4,435 yards and 22 touchdowns, according to Vikings.com.\n\nThe Giants released him on 7 September. He joined the Indianapolis Colts on 22 September and was let go on 16 October without playing a snap, ESPN reported.\n\nMinnesota have spent months looking for a dependable receiver behind Justin Jefferson and Jordan Addison. They waived Jauan Jennings on 30 November and claimed Cody White off waivers the same day. White has mostly filled the third receiver role since, with Myles Price also getting regular snaps, according to ESPN.\n\nOdell Beckham Jr. was another attempt. He played two snaps in his Vikings debut in November, had his contract terminated the next day and re-signed to the practice squad two days later. ESPN reported on Tuesday that he has been away from the team because of a personal matter.\n\nA practice squad player has to be elevated or signed to the active roster before he can play, and the Vikings have not said when Slayton might be ready.\n\nThe Vikings are 10-4 after Sunday's 27-24 defeat by the Detroit Lions. They host the Washington Commanders at U.S. Bank Stadium on Saturday at 8 p.m. ET, and a win would put them in the playoffs.\n\nSources: Vikings.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-23T07:53:55-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-23-us-bank-stadium-vikings.webp","square":"/photos/sq/nfl-2026-12-23-us-bank-stadium-vikings.webp","alt":"U.S. Bank Stadium in Minneapolis, home of the Minnesota Vikings, photographed in April 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Minneapolis_April_2025_18_(U.S._Bank_Stadium).jpg","attribution":"Michael Barera"}},
+    seoTitle: "Vikings sign Darius Slayton to practice squad",
+    sources: [{"outlet":"Vikings.com","url":"https://www.vikings.com/news/darius-slayton-wide-receiver-practice-squad-roster-move","published":"2026-12-22"},{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50858521/vikings-reach-deal-wr-darius-slayton","published":"2026-12-22"}],
+    tier: "confirmed",
+    expires: "2026-12-26",
+  },
+  {
+    date: "2026-12-23",
     slug: "tanner-mckee-start-eagles-texans-joe-milton-ankle",
     day: "Wednesday",
     headline: "Tanner McKee to start for Eagles against Texans with Joe Milton III injured",

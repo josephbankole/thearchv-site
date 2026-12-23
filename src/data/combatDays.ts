@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const combatDays: DayEntry[] = [
   {
     date: "2026-12-23",
+    slug: "tammara-thibeault-melinda-watpool-wbo-ibf-middleweight-titles-dubai",
+    day: "Wednesday",
+    headline: "Thibeault and Watpool meet in all-Canadian middleweight title fight in Dubai on Thursday",
+    dek: "Tammara Thibeault puts her WBO and IBF middleweight titles up against Melinda Watpool of Barrie, Ontario, in Dubai on Thursday 24 December.",
+    body: "Tammara Thibeault defends her WBO and IBF middleweight titles against Melinda Watpool at the Coca-Cola Arena in Dubai on Thursday 24 December 2026. Both women are Canadian and both have boxed for the national team. CBC Sports called it the most significant Canadian professional women's boxing match ever made.\n\nThe fight is on the main card beneath Jake Paul against Cédric Doumbé. It is set for 10 three-minute rounds at 160 pounds, and the main card starts at 2 p.m. ET on Prime Video and DAZN pay-per-view.\n\nThibeault, 29, is a southpaw from Shawinigan, Quebec, who now lives and trains in Sheffield, England. It took her five professional fights to win two world titles: in August she won all 10 rounds against Australia's Desley Robinson to take the belts. This is her first defence, and she is 5-0 with three knockouts.\n\n\"I'm determined to put on a big show, make a statement, and finish the year in style as I look to then headline back home in Canada next summer,\" Thibeault said in a news release carried by CBC Sports.\n\nWatpool is 37, comes from Barrie, Ontario, and trains in Mississauga. She won the Canadian Olympic trials in 2019. She has had one world title shot already, against Shadasia Green in November 2024 on the undercard of Paul's win over Mike Tyson, and lost it by split decision. That is the only defeat in a 9-1 record with four knockouts.\n\nShe has boxed twice in 2026 and neither fight got past the third round. FIGHTMAG has her stopping Szilvia Szabados in the first in February and Maria Dolores Hernandez Garcia in the third in September.\n\nThibeault has a second career running beside this one. She has been boxing as an amateur again since last November, CBC Sports reported, because she wants to be at the 2028 Olympics in Los Angeles. Her aim is to be the first reigning professional world champion to win Olympic boxing gold. She went to Paris in 2024 as Pan American champion and lost her opening bout to Cindy Ngamba of Great Britain.\n\nThere are more women's title fights further down the bill, on ESPN's schedule. Skye Nicolson defends her WBC super bantamweight belt against Narymane Benloucif Berche, and Mizuki Hiruta her WBO super flyweight belt against Stephanie Silva. In the co-main event, Chantelle Cameron defends her WBA and WBO super welterweight titles in a rematch with Mikaela Mayer.\n\nSources: CBC Sports, ESPN, FIGHTMAG, Yahoo Sports",
+    status: "verified",
+    publishedAt: "2026-12-23T09:19:04-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-23-thibeault-watpool-dubai.webp","square":"/photos/sq/combat-2026-12-23-thibeault-watpool-dubai.webp","alt":"The Coca-Cola Arena in Dubai lit red at night, photographed in January 2020","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Coca-Cola_Arena_during_the_Dubai_Shopping_Festival_Closing_Celebrations.jpg","attribution":"Ninoksha Maria"}},
+    seoTitle: "Tammara Thibeault vs Melinda Watpool: titles, time, Dubai",
+    sources: [{"outlet":"CBC Sports","url":"https://www.cbc.ca/sports/olympics/tamara-thibeault-boxing-2026-9.7420300","published":"2026-12-08"},{"outlet":"ESPN","url":"https://www.espn.com/boxing/story/_/id/12508267/boxing-schedule","published":"2026-12-23"},{"outlet":"FIGHTMAG","url":"https://www.fightmag.com/tammara-thibeault-vs-melinda-watpool-joins-paul-doumbe-undercard/","published":"2026-12-08"},{"outlet":"Yahoo Sports","url":"https://sports.yahoo.com/boxing/articles/jake-paul-vs-cedric-doumbe-114035120.html","published":"2026-12-23"}],
+    tier: "confirmed",
+    expires: "2026-12-24",
+  },
+  {
+    date: "2026-12-23",
     slug: "dana-white-buys-goated-crypto-casino-sportsbook-ufc-bets",
     day: "Wednesday",
     headline: "Dana White buys crypto casino and sportsbook that will not take UFC bets",

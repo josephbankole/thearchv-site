@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const combatDays: DayEntry[] = [
   {
     date: "2026-12-23",
+    slug: "chris-eubank-jr-kell-brook-ao-arena-manchester-6-march-2027",
+    day: "Wednesday",
+    headline: "Kell Brook ends retirement at 40 to fight Chris Eubank Jr. in Manchester on 6 March",
+    dek: "Kell Brook, 40, meets Chris Eubank Jr. at super middleweight at Manchester's AO Arena on 6 March, his first fight since beating Amir Khan in 2022.",
+    body: "Kell Brook will come out of retirement to fight Chris Eubank Jr. at the AO Arena in Manchester on Saturday 6 March 2027. The bout is at super middleweight, 168 pounds, and ESPN and Sky Sports both reported it as confirmed on 22 December. ESPN's schedule has it down for 12 rounds. DAZN will show it on pay-per-view.\n\nBrook is 40. He last boxed in February 2022, when he stopped Amir Khan in the sixth round, and retired afterwards. By the time he walks out in Manchester he will have been away for more than five years.\n\nHe will also be a long way from the weight that made him. Brook won the IBF welterweight title from Shawn Porter in 2014, and welterweights box at 147 pounds, 21 below the limit for this one. Sky Sports counts a single previous fight for him as high as middleweight: the night in 2016 when Gennady Golovkin stopped him at The O2 in London.\n\nThat is where the bad blood with Eubank started. Eubank criticised Brook after the Golovkin defeat, according to ESPN, and Brook has not hidden his dislike of him since. A fight between them was explored in 2022 and came to nothing, Yahoo Sports reported.\n\n\"I'm glad Eubank has finally found his pen and signed to fight me,\" Brook said. \"It's been a long time coming, and for me, it's personal.\"\n\nEubank, 37, was no warmer. \"He's had a lot to say over the years. Now he'll have to back up those words in the ring,\" he said.\n\nEubank has been out for a while too, if not on Brook's scale. He beat Conor Benn in April 2025, lost the rematch on points that November and did not box in 2026. Both Benn fights were at middleweight, and he now moves up to 168 pounds. His record is 35-4.\n\nBrook is 40-3, and the three defeats came against Golovkin, Errol Spence Jr. and Terence Crawford. ESPN rated his career the better of the two but said his age and inactivity leave him at a significant disadvantage.\n\nPromoter Ben Shalom, whose company Boxxer is staging the show, called it \"one of the biggest unresolved rivalries in British boxing\". ESPN's schedule does not list it as a title fight. The undercard has still to be announced.\n\nSources: ESPN, Sky Sports, Yahoo Sports",
+    status: "verified",
+    publishedAt: "2026-12-23T09:19:07-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-23-brook-eubank-ao-arena.webp","square":"/photos/sq/combat-2026-12-23-brook-eubank-ao-arena.webp","alt":"Manchester Arena, now called the AO Arena, seen from Trinity Way in May 2019","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Manchester_Arena_exterior,_(1)_May19.jpg","attribution":"G-13114"}},
+    seoTitle: "Chris Eubank Jr. vs Kell Brook: 6 March 2027, AO Arena",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/boxing/story/_/id/50858787/kell-brook-chris-eubank-boxing-fight-march","published":"2026-12-22"},{"outlet":"Sky Sports","url":"https://www.skysports.com/boxing/news/13626868/kell-brook-comes-out-of-retirement-to-fight-chris-eubank-jr-in-super-middleweight-bout-on-march-6-in-manchester","published":"2026-12-22"},{"outlet":"Yahoo Sports","url":"https://sports.yahoo.com/boxing/article/chris-eubank-jr-vs-kell-brook-longtime-british-rivals-officially-set-to-fight-in-march-163513044.html","published":"2026-12-22"}],
+    tier: "confirmed",
+    expires: "2027-03-06",
+  },
+  {
+    date: "2026-12-23",
     slug: "tammara-thibeault-melinda-watpool-wbo-ibf-middleweight-titles-dubai",
     day: "Wednesday",
     headline: "Thibeault and Watpool meet in all-Canadian middleweight title fight in Dubai on Thursday",

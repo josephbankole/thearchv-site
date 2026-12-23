@@ -10,6 +10,22 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-23",
+    slug: "nike-drops-kevin-durant-futures-league-lebron-james",
+    day: "Wednesday",
+    headline: "Nike drops Kevin Durant over rival youth league, LeBron James expected to leave it",
+    dek: "Nike ended Kevin Durant's lifetime deal over his Futures League stake. LeBron James is expected to give up his backing and stay, ESPN reports.",
+    body: "Nike ended its lifetime deal with Houston Rockets forward Kevin Durant on Monday, 21 December 2026, and Durant says the reason is his investment in the Futures Basketball League, a new youth competition. LeBron James, another investor, is expected to drop his backing of the league and stay with Nike, ESPN's sources say.\n\n\"He is no longer a Nike athlete, effective immediately,\" the company said in a statement to the Associated Press. It gave no reason. Durant gave his the same night, saying he was \"shocked and saddened\" to be cut over \"an investment in a youth basketball league.\"\n\nThe Futures League plans to start in April with 120 of the best under-18 boys in the United States on 12 regional teams, CBS Sports reports. Players would earn name, image and likeness money. That puts it up against the Elite Youth Basketball League, the circuit Nike runs. Durant has backed a team in Nike's circuit for years and said he had planned to keep doing so.\n\nBloomberg, in a report relayed by Reuters, said Nike told Durant, James and Orlando Magic forward Paolo Banchero that partnering with the new league would break their contracts. Bloomberg also said Nike had discussed dropping James if he kept his stake, and that James was in talks to sell it. Reuters said it could not immediately verify the report. ESPN's sources expect Banchero, who is with Nike's Jordan Brand, to leave the league as well.\n\nJames has not announced a decision. A spokesperson told ESPN on Monday that he \"is proud to be a Nike athlete.\" He signed his lifetime deal in 2015. Durant got his in 2023, joining James and Michael Jordan as the only athletes to have one.\n\nDurant's side is contesting the split. His attorney, Alex Spiro, accused Nike on Tuesday of \"improperly terminating a legend\" and said the company \"will have to answer for that.\" Nike had no immediate comment, according to ESPN.\n\nDurant, 38, had been with Nike since he entered the NBA in 2007 and has 19 signature shoes with the company. He is fifth on the league's all-time scoring list, and the AP had him 424 points behind Kobe Bryant in fourth as of Monday.\n\nThe Rockets play James's Philadelphia 76ers in Philadelphia on Wednesday at 7:30 p.m. ET. James will miss the game as the 76ers manage his lower back, ESPN reports. Durant ended his statement by looking ahead to it: \"I'll see you all Wednesday in Philly.\"\n\nSources: Associated Press via WSB-TV, ESPN, Reuters via WTAQ, CBS Sports",
+    status: "verified",
+    publishedAt: "2026-12-23T07:41:12-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-23-kevin-durant-rockets-wizards.webp","square":"/photos/sq/basketball-2026-12-23-kevin-durant-rockets-wizards.webp","alt":"Kevin Durant, right, of the Houston Rockets beside AJ Dybantsa of the Washington Wizards, November 2026","licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Kevin_Durant_and_AJ_Dybantsa_Washington_Wizards_vs._Houston_Rockets_2026.jpg","attribution":"All-Pro Reels"},"width":960,"height":1200},
+    seoTitle: "Why Nike dropped Kevin Durant, and what LeBron James does",
+    sources: [{"outlet":"AP via WSB-TV","url":"https://www.wsbtv.com/sports/nike-terminates/4TYQF5RAX42P7PUXABC5Y7XPOM/","published":"2026-12-21"},{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50858715/sources-lebron-expected-remove-backing-youth-circuit","published":"2026-12-22"},{"outlet":"Reuters via WTAQ","url":"https://wtaq.com/2026/12/22/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports/","published":"2026-12-22"},{"outlet":"CBS Sports","url":"https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/","published":"2026-12-22"}],
+    tier: "reported",
+    expires: "2027-01-15",
+  },
+  {
+    date: "2026-12-23",
     slug: "milwaukee-bucks-fire-general-manager-jon-horst",
     day: "Wednesday",
     headline: "Bucks fire general manager Jon Horst three days after NBA suspension",

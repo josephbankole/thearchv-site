@@ -8,6 +8,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const tennisDays: DayEntry[] = [
   {
+    date: "2026-12-27",
+    slug: "australian-open-2027-dates-draw-qualifying-finals",
+    day: "Sunday",
+    headline: "Australian Open 2027: dates for qualifying, the draw, the main event and the finals",
+    dek: "Qualifying starts on 11 January, the draw is on 14 January and the main draw begins on Sunday 17 January. The singles finals are on 30 and 31 January.",
+    body: "The 2027 Australian Open main draw starts on Sunday 17 January at Melbourne Park and finishes with the men's final on Sunday 31 January. It is the fourth year in a row that the tournament has started on a Sunday.\n\nThere is a week of tennis before that. Opening Week runs from 10 to 16 January and begins with Kids Tennis Day, which has moved to the Sunday for 2027.\n\nQualifying starts on Monday 11 January. There are 128 players in the men's singles draw and 128 in the women's, and 16 from each get through to the main event. A player has to win three matches to do it. Anyone who loses in the last round can still get in as a lucky loser if somebody withdraws late.\n\nThe main singles draw is made on Thursday 14 January, three days before the first match.\n\nThe women's singles final is on Saturday 30 January and the men's is the next day.\n\nElena Rybakina and Carlos Alcaraz are the defending champions. Rybakina is also the world number one. Alexander Zverev is top of the men's rankings and was due to be seeded first when the entry lists came out on 9 December, with Alcaraz second. Novak Djokovic, who has won the title 10 times, is on course for his 22nd main draw in Melbourne, which would be a men's record in the Open era.\n\nJannik Sinner isn't playing after knee surgery, and Jack Draper has pulled out to start his season in Europe: https://thearchv.ca/tennis/questions/2026-12-25/jack-draper-to-miss-2027-australian-open/\n\nThe dates at a glance:\n\n10 January: Kids Tennis Day and the start of Opening Week.\n11 January: qualifying begins.\n14 January: singles draw.\n17 January: main draw begins.\n30 January: women's singles final.\n31 January: men's singles final.\n\nSources: Australian Open, The Tico Times",
+    status: "verified",
+    publishedAt: "2026-12-27T09:15:00-05:00",
+    index: "index",
+    photo: {"src":"/photos/tennis-2026-12-10-madison-keys-out-of-2027-australian-open.webp","square":"/photos/sq/tennis-2026-12-10-madison-keys-out-of-2027-australian-open.webp","alt":"Rod Laver Arena at Melbourne Park before the 2025 Australian Open women's doubles final, photographed 26 January 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Rod_Laver_Arena_before_the_2025_Australian_Open_Women%27s_Doubles_Final_-_26_January_2025.jpg","attribution":"CityBoy777"}},
+    seoTitle: "Australian Open 2027 dates: draw, start and finals",
+    sources: [{"outlet":"Australian Open","url":"https://ausopen.com/articles/news/australian-open-2027-dates-announced","published":"2026-03-23"},{"outlet":"The Tico Times","url":"https://ticotimes.net/2026/12/07/australian-open-2027-opening-week","published":"2026-12-07"}],
+    tier: "confirmed",
+    expires: "2027-01-31",
+  },
+  {
     date: "2026-12-25",
     slug: "jack-draper-to-miss-2027-australian-open",
     day: "Friday",

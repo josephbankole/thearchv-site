@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const tennisDays: DayEntry[] = [
   {
+    date: "2026-12-25",
+    slug: "jack-draper-to-miss-2027-australian-open",
+    day: "Friday",
+    headline: "Jack Draper to miss 2027 Australian Open, his fifth Grand Slam absence in a row",
+    dek: "The former world number four, now ranked 159th, will skip qualifying in Melbourne and start his season in Europe in mid to late January.",
+    body: "Jack Draper will miss the 2027 Australian Open. The British player said on social media on Thursday, 24 December 2026, that he will begin his season in Europe in the second half of January instead of travelling to Melbourne.\n\nIt will be the fifth Grand Slam in a row without him. Bone bruising in his left arm, the one he serves with, kept him out of all four in 2026.\n\n\"My pre-season has been going really well and I am feeling stronger day by day, week by week,\" Draper said. \"It is a long season and I believe this will help me be back on court consistently in 2027.\"\n\nHis team say he has not had another setback, the Telegraph reported. He has been training in Majorca with Casper Ruud at Rafael Nadal's academy.\n\nThe ranking has suffered. Draper, 25, is a former world number four. He played only 15 matches this year, won eight, and has dropped to 159th. That left him on the entry list for qualifying, with extra rounds to get through before a main draw played over five sets. Qualifying matches in Melbourne start on 11 January and the main draw runs from 17 to 31 January.\n\nHis last match was a defeat by Martin Landaluce at the Cincinnati Open in August. He had lost in Montreal the week before and was in tears afterwards, and he ended his season early to deal with the arm.\n\nThe year had its good weeks. In March he beat Novak Djokovic in three sets at Indian Wells, where he was the defending champion, and reached the quarter-finals. He got to the semi-finals at Eastbourne.\n\nAndy Murray became his coach in May. Ben Haran joined the team in November, at first on trial, Sky Sports reported.\n\nDraper withdrew from the 2026 Australian Open at the same point last year, on Boxing Day, and gave the demands of best-of-five matches as the reason. He has won three ATP titles, in Stuttgart, Vienna and Indian Wells, and played in a US Open semi-final in 2024.\n\nJannik Sinner is also missing from Melbourne, after knee surgery. The rest of the entry list is here: https://thearchv.ca/tennis/questions/2026-12-09/australian-open-2027-entry-list/\n\nDraper has not named his first tournament. The Telegraph expects it to be on the Challenger Tour, because the ATP Tour has no events during a Grand Slam.\n\nSources: Sky Sports, The Telegraph via Yahoo Sports, The Independent via AOL, LTA",
+    status: "verified",
+    publishedAt: "2026-12-25T09:16:38-05:00",
+    index: "index",
+    photo: {"src":"/photos/tennis-2026-12-10-madison-keys-out-of-2027-australian-open.webp","square":"/photos/sq/tennis-2026-12-10-madison-keys-out-of-2027-australian-open.webp","alt":"Rod Laver Arena at Melbourne Park before the 2025 Australian Open women's doubles final, photographed 26 January 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Rod_Laver_Arena_before_the_2025_Australian_Open_Women%27s_Doubles_Final_-_26_January_2025.jpg","attribution":"CityBoy777"}},
+    seoTitle: "Jack Draper out of 2027 Australian Open, returns in Europe",
+    sources: [{"outlet":"Sky Sports","url":"https://www.skysports.com/tennis/news/13627322/jack-draper-british-tennis-player-to-miss-australian-open-as-comeback-from-arm-injury-delayed","published":"2026-12-24"},{"outlet":"The Telegraph via Yahoo Sports","url":"https://sports.yahoo.com/tennis/articles/jack-draper-withdraws-australian-open-194344655.html","published":"2026-12-24"},{"outlet":"The Independent via AOL","url":"https://www.aol.co.uk/articles/jack-draper-pulls-australian-open-083227000.html","published":"2026-12-25"},{"outlet":"LTA","url":"https://www.lta.org.uk/fan-zone/australian-open/news/preview-draws-schedule-order-of-play-uk-times-and-how-to-watch"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-23",
     slug: "akira-santillan-banned-seven-years-for-doping-and-tampering",
     day: "Wednesday",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T10:49:15.793Z",
+  "updatedAt": "2026-12-25T14:17:21.807Z",
   "sports": {
     "football": {
       "blocks": [
@@ -11,9 +11,9 @@
           "title": "Premier League table",
           "asOf": "2026-12-23",
           "fetchedAt": "2026-12-23T10:49:15.793Z",
-          "status": "fresh",
-          "heldReason": null,
-          "heldDays": 0,
+          "status": "held",
+          "heldReason": "source-stale",
+          "heldDays": 2,
           "lastFreshAsOf": "2026-12-23",
           "through": null,
           "throughLabel": null,
@@ -270,9 +270,9 @@
           "title": "Champions League: league phase",
           "asOf": "2026-12-23",
           "fetchedAt": "2026-12-23T10:49:15.793Z",
-          "status": "fresh",
-          "heldReason": null,
-          "heldDays": 0,
+          "status": "held",
+          "heldReason": "no-token",
+          "heldDays": 2,
           "lastFreshAsOf": "2026-12-23",
           "through": null,
           "throughLabel": "After matchday 6",
@@ -687,12 +687,12 @@
           "kind": "fixtures",
           "league": null,
           "title": "Manchester United: next",
-          "asOf": "2026-12-23",
-          "fetchedAt": "2026-12-23T10:49:15.793Z",
+          "asOf": "2026-12-25",
+          "fetchedAt": "2026-12-25T14:17:21.807Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-23",
+          "lastFreshAsOf": "2026-12-25",
           "through": null,
           "throughLabel": null,
           "compactRows": null,
@@ -700,7 +700,7 @@
           "rows": [
             {
               "date": "2026-12-27",
-              "kickoff": "2026-12-27T16:30:00Z",
+              "kickoff": "2026-12-27T16:30:00.000Z",
               "home": "Man Utd",
               "away": "Nott'm Forest",
               "competition": "Premier League",
@@ -708,7 +708,7 @@
             },
             {
               "date": "2026-12-30",
-              "kickoff": "2026-12-30T19:30:00Z",
+              "kickoff": "2026-12-30T19:30:00.000Z",
               "home": "Man Utd",
               "away": "Sunderland",
               "competition": "Premier League",
@@ -716,7 +716,7 @@
             },
             {
               "date": "2027-01-02",
-              "kickoff": "2027-01-02T12:30:00Z",
+              "kickoff": "2027-01-02T12:30:00.000Z",
               "home": "Brighton",
               "away": "Man Utd",
               "competition": "Premier League",
@@ -724,12 +724,12 @@
             }
           ],
           "source": {
-            "name": "football-data.org",
-            "attribution": "Football data provided by the Football-Data.org API",
-            "url": "https://www.football-data.org/",
-            "licence": null,
-            "licenceUrl": null,
-            "adapted": false
+            "name": "openfootball",
+            "attribution": "Fixtures and results: openfootball. Table computed by The ARCHV.",
+            "url": "https://github.com/openfootball/football.json",
+            "licence": "CC0 1.0",
+            "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "adapted": true
           },
           "emptyText": "No fixture listed yet."
         },
@@ -740,9 +740,9 @@
           "title": "Manchester United: results",
           "asOf": "2026-12-23",
           "fetchedAt": "2026-12-23T10:49:15.793Z",
-          "status": "fresh",
-          "heldReason": null,
-          "heldDays": 0,
+          "status": "held",
+          "heldReason": "source-stale",
+          "heldDays": 2,
           "lastFreshAsOf": "2026-12-23",
           "through": "2026-12-20",
           "throughLabel": null,
@@ -799,13 +799,13 @@
           "kind": "standings",
           "league": "nfl",
           "title": "NFL standings",
-          "asOf": "2026-12-23",
-          "fetchedAt": "2026-12-23T10:49:15.793Z",
+          "asOf": "2026-12-25",
+          "fetchedAt": "2026-12-25T14:17:21.807Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-23",
-          "through": "2026-12-21",
+          "lastFreshAsOf": "2026-12-25",
+          "through": "2026-12-24",
           "throughLabel": null,
           "compactRows": 1,
           "columns": [
@@ -935,10 +935,10 @@
               "name": "Houston Texans",
               "group": "AFC South",
               "cells": {
-                "w": 5,
+                "w": 6,
                 "l": 9,
                 "t": 0,
-                "pct": ".357"
+                "pct": ".400"
               }
             },
             {
@@ -1036,9 +1036,9 @@
               "group": "NFC East",
               "cells": {
                 "w": 4,
-                "l": 10,
+                "l": 11,
                 "t": 0,
-                "pct": ".286"
+                "pct": ".267"
               }
             },
             {
@@ -1177,25 +1177,17 @@
           "kind": "fixtures",
           "league": "nfl",
           "title": "NFL: week 16",
-          "asOf": "2026-12-23",
-          "fetchedAt": "2026-12-23T10:49:15.793Z",
+          "asOf": "2026-12-25",
+          "fetchedAt": "2026-12-25T14:17:21.807Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-23",
+          "lastFreshAsOf": "2026-12-25",
           "through": null,
           "throughLabel": null,
           "compactRows": null,
           "columns": [],
           "rows": [
-            {
-              "date": "2026-12-24",
-              "kickoff": "2026-12-25T01:15:00.000Z",
-              "home": "Philadelphia Eagles",
-              "away": "Houston Texans",
-              "competition": "NFL",
-              "round": "Week 16"
-            },
             {
               "date": "2026-12-25",
               "kickoff": "2026-12-25T18:00:00.000Z",
@@ -1332,12 +1324,12 @@
           "kind": "results",
           "league": "nfl",
           "title": "NFL: week 15 results",
-          "asOf": "2026-12-23",
-          "fetchedAt": "2026-12-23T10:49:15.793Z",
+          "asOf": "2026-12-25",
+          "fetchedAt": "2026-12-25T14:17:21.807Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
-          "lastFreshAsOf": "2026-12-23",
+          "lastFreshAsOf": "2026-12-25",
           "through": "2026-12-21",
           "throughLabel": null,
           "compactRows": null,

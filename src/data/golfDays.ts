@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const golfDays: DayEntry[] = [
   {
+    date: "2026-12-28",
+    slug: "2027-golf-majors-dates-venues-masters-pga-us-open-open",
+    day: "Monday",
+    headline: "Golf majors 2027: dates and courses for the Masters, PGA, US Open and the Open",
+    dek: "The Masters starts on 8 April. Frisco, Pebble Beach and St Andrews follow, and the Ryder Cup is at Adare Manor in September.",
+    body: "The first men's golf major of 2027 is the Masters, from Thursday 8 April to Sunday 11 April at Augusta National. The other three are played in May, June and July, at PGA Frisco, Pebble Beach and St Andrews.\n\nRory McIlroy is the defending champion at Augusta. The players who have already qualified through the world ranking are here: https://thearchv.ca/golf/questions/2026-12-19/masters-2027-invitations-world-ranking-puig-penge-smotherman/\n\nThe PGA Championship is from 20 to 23 May at Fields Ranch East, the course at PGA Frisco in Texas. Aaron Rai won it in 2026.\n\nThe US Open goes to Pebble Beach in California from 17 to 20 June, with Wyndham Clark as the holder.\n\nThe Open is back on the Old Course at St Andrews from 15 to 18 July. It will be the 155th, and Ryan Fox is the defending champion.\n\nIt's a Ryder Cup year too. Europe defend the trophy at Adare Manor in County Limerick, Ireland, from 17 to 19 September.\n\nThe women's majors with confirmed dates are the US Women's Open at Inverness Club in Toledo, Ohio, from 3 to 6 June, the Women's PGA Championship at Congressional in Bethesda, Maryland, from 24 to 27 June, and the Women's Open at Royal St George's in Sandwich, England, from 28 July to 1 August. Sky Sports still lists the Chevron Championship in Houston in April and the Evian Championship in France in July without exact dates.\n\nThe men's majors at a glance:\n\n8 to 11 April: the Masters, Augusta National, Georgia.\n20 to 23 May: PGA Championship, PGA Frisco, Texas.\n17 to 20 June: US Open, Pebble Beach, California.\n15 to 18 July: the Open, St Andrews, Scotland.\n\nSources: Sky Sports, SportsFoundation",
+    status: "verified",
+    publishedAt: "2026-12-28T09:15:00-05:00",
+    index: "index",
+    photo: {"src":"/photos/golf-2026-12-19-masters-2027-invitations-augusta.webp","square":"/photos/sq/golf-2026-12-19-masters-2027-invitations-augusta.webp","alt":"The 12th green at Augusta National Golf Club, with the Hogan Bridge behind it, photographed in 2006","width":960,"height":1200,"licence":{"name":"CC BY-SA 3.0","url":"https://creativecommons.org/licenses/by-sa/3.0/","source":"https://commons.wikimedia.org/wiki/File:AGNC-12.jpg","attribution":"Florian Fritsch"}},
+    seoTitle: "Golf majors 2027: dates and venues for all four",
+    sources: [{"outlet":"Sky Sports","url":"https://www.skysports.com/golf/news/13563739/golf-majors-in-2027-schedule-dates-venues-for-the-open-us-open-ryder-cup-and-more"},{"outlet":"SportsFoundation","url":"https://sportsfoundation.org/golf-majors-dates/","published":"2026-11-05"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-25",
     slug: "new-york-golf-club-win-first-wtgl-title-motor-city",
     day: "Friday",

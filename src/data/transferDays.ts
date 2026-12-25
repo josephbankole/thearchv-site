@@ -6,6 +6,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const transferDays: DayEntry[] = [
   {
+    date: "2026-12-26",
+    day: "Saturday",
+    headline: "January transfer window 2027: when it opens, when it shuts and what clubs can do",
+    dek: "The Premier League window opens on Friday 1 January and closes at 11pm GMT on Monday 1 February. Here are the rules on loans, squads and pre-contracts.",
+    body: "The Premier League's January transfer window opens on Friday 1 January 2027 and closes at 11pm GMT on Monday 1 February.\n\nA deal that is nearly done at 11pm isn't always dead. Clubs can send the league a deal sheet before the deadline, which gives them two more hours to finish the paperwork.\n\nThe other big leagues keep slightly different dates, according to Football360. Germany and France are also open from 1 January to 1 February. Italy runs from 2 January to 1 February and Spain from 2 January to 2 February. The Saudi Pro League opens on 3 January and closes on 31 January, a day before England does.\n\nJanuary is also when next summer's free agents can start to move. A Premier League player whose contract ends this season can agree a pre-contract deal with a club outside England from 1 January, and join it in the summer. It works the other way too, so Premier League clubs can sign up players from foreign clubs whose deals are running out.\n\nLoans can be undone, but only if the contract allows it. A club can bring a player back in January when the loan deal has a recall clause. Premier League clubs can have two players registered on loan from other English clubs at any one time, and loans from abroad don't count towards that.\n\nThen there is the squad list. Each club can register up to 25 players, and no more than 17 of them can be players who aren't home grown. Under-21s don't need a place on the list. Clubs send in their updated squads once the window has closed.\n\nManchester United were bottom of the table at Christmas. They play Nottingham Forest on 27 December and Sunderland on 30 December, both at Old Trafford, before the window opens. The players Mauricio Pochettino has been linked with are here: https://thearchv.ca/desk/transfer/2026-12-25/\n\nSources: Premier League, Sports Mole, Football360",
+    status: "verified",
+    publishedAt: "2026-12-26T09:15:00-05:00",
+    index: "noindex",
+    photo: {"src":"/photos/transfer-2026-09-16-old-trafford.webp","square":"/photos/sq/transfer-2026-09-16-old-trafford.webp","alt":"Old Trafford, Manchester United's home ground, seen from the Stretford End","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Old_Trafford,_view_from_Stretford_End_2.jpg","attribution":"Joris van Rooden"}},
+    seoTitle: "January transfer window 2027: opening and closing dates",
+    sources: [{"outlet":"Premier League","url":"https://www.premierleague.com/en/news/4508636/january-2027-transfer-window-all-you-need-to-know"},{"outlet":"Sports Mole","url":"https://www.sportsmole.co.uk/football/feature/when-is-the-january-transfer-window-opening-and-closing-dates-for-premier-league_604293.html"},{"outlet":"Football360","url":"https://football360.com.au/premier-league-january-transfer-window-2027-dates-deadline-day/","published":"2026-12-15"}],
+    tier: "confirmed",
+    expires: "2027-02-01",
+  },
+  {
     date: "2026-12-25",
     day: "Friday",
     headline: "Pochettino wants 'warriors' in January as Manchester United consider Ivan Toney",

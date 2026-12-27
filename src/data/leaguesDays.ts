@@ -7,13 +7,13 @@ import type { DayEntry } from './worldCupDays';
 
 export const leaguesDays: DayEntry[] = [
   {
-    date: "2026-12-28",
-    day: "Monday",
+    date: "2026-12-27",
+    day: "Sunday",
     headline: "George Best's first Manchester United goal came two days after a 6-1 defeat",
     dek: "Burnley beat Manchester United 6-1 on Boxing Day 1963. On 28 December they met again, Matt Busby picked George Best, and it finished 5-1 the other way.",
     body: "George Best scored his first goal for Manchester United on 28 December 1963, in a 5-1 win over Burnley at Old Trafford. He was 17 and it was his second game for the club.\n\nTwo days earlier Burnley had beaten the same opponents 6-1. Andy Lochhead scored four of them at Turf Moor and Willie Morgan, who later played for United, got the other two. David Herd scored for United, and Pat Crerand was sent off with the score at 4-1.\n\nIt was a strange day all round. The ten First Division matches played on Boxing Day 1963 produced 66 goals, and Fulham beat Ipswich 10-1.\n\nClubs often played each other home and away over Christmas then, so Burnley were at Old Trafford on the Saturday. Matt Busby kept nine of the players who had lost. The two he brought in were teenagers. Willie Anderson was 16 and making his debut. Best had played once before, against West Bromwich Albion on 14 September, and had waited 15 weeks for another chance.\n\nHerd scored after 11 minutes and Graham Moore after 25. Best made it 3-0 in the 38th minute. Moore and Herd scored again in the second half before Lochhead got one back for Burnley near the end. The attendance was 47,834.\n\nBest stayed in the side. He finished the season with 17 league appearances and four league goals, according to the Dictionary of Irish Biography. On 18 January 1964 he, Denis Law and Bobby Charlton all started a game together for the first time, away to West Brom. All three scored in a 4-1 win.\n\nSources: MUFCInfo, Dictionary of Irish Biography, Dragon Football, Football BH",
     status: "verified",
-    publishedAt: "2026-12-28T09:15:00-05:00",
+    publishedAt: "2026-12-27T15:39:00-05:00",
     index: "noindex",
     photo: {"src":"/photos/leagues-2026-12-23-old-trafford-protest.webp","square":"/photos/sq/leagues-2026-12-23-old-trafford-protest.webp","alt":"Outside Old Trafford, Manchester United's stadium, photographed in August 2021","width":960,"height":1200,"licence":{"name":"CC BY 2.0","url":"https://creativecommons.org/licenses/by/2.0","source":"https://commons.wikimedia.org/wiki/File:Outside_Old_Trafford_(51399306366).jpg","attribution":"Daniel from Glasgow, United Kingdom"}},
     seoTitle: "George Best's first Manchester United goal: Burnley, 1963",

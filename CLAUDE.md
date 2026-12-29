@@ -1105,6 +1105,16 @@ their own JSON-LD. Only the head moved.
   `twitterImage: false`. It reads as an oversight rather than a decision
   and is worth a separate call; it was not fixed in passing.
 
+**Search descriptions stop at 155 characters (29 Dec 2026).** `sentenceDescription()` keeps a
+single sentence over the cap whole rather than cutting it, so a long opening sentence still ships
+long. The fix is a hand-written line, never a cut: `seoDescription` in a `content/` page's
+frontmatter, on a glossary entry or on a football lane in `build-lane-pages.mjs`; a row in
+`scripts/data/search-descriptions.json` for a dated desk entry or a long read, whose text the
+desks own. A row stops applying when its standfirst changes. og, the JSON-LD and the visible page
+keep the full text, except on glossary entries, where og and the meta description are one string.
+`scripts/check-descriptions.mjs` runs near the end of the build and lists every indexable page
+over 155. It warns and never fails.
+
 ## The About page, and where the trust pages went (2026-10-19)
 
 Founder, 2026-10-19: "fewer sections, merge how we verify, standards, corrections, privacy, contact

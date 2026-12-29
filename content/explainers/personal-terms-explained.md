@@ -5,6 +5,7 @@ section: "explainers"
 eyebrow: "ARCHV Explains · Transfer mechanics"
 datePublished: "2026-08-24"
 description: "What personal terms actually cover beyond wages, why a deal collapses over them, why they are usually agreed before the clubs agree a fee, and what release clauses and image rights are doing in there."
+seoDescription: "Personal terms in a football transfer cover more than wages. They are usually agreed before the clubs agree a fee, and a deal can collapse over them."
 quickAnswer: "Personal terms are the contract between the player and the buying club: wages, contract length, signing-on fee, bonuses, image rights, and any release or buy-out clause. They are separate from the transfer fee, which is agreed between the two clubs. Personal terms are usually settled first, because a club will not pay a fee for a player it cannot then sign."
 players: ["Alejandro Balde", "Lewis Hall"]
 ogImage: "/og.jpg"

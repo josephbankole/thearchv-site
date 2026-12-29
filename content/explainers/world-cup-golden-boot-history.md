@@ -5,6 +5,7 @@ section: "explainers"
 eyebrow: "ARCHV Explains · World Cup"
 datePublished: "2026-07-22"
 description: "Kylian Mbappe won the 2026 Golden Boot on ten goals without playing the final, the first man to win it twice, and passed Lionel Messi as the World Cup's all-time top scorer. The full history of the award, from Guillermo Stabile in 1930 to Just Fontaine's untouched 13."
+seoDescription: "Kylian Mbappe won the 2026 World Cup Golden Boot on ten goals, the first man to win it twice, and passed Lionel Messi as the all-time top scorer."
 quickAnswer: "The World Cup Golden Boot goes to the tournament's top scorer. Kylian Mbappe won it in 2026 with ten goals, becoming the first player to win it twice. Just Fontaine's 13 goals for France in 1958 is still the single-tournament record. Mbappe's 22 career goals passed Lionel Messi as the all-time leader."
 ogImage: "/og.jpg"
 related: ["oldest-world-cup-goalscorers", "most-world-cup-titles", "biggest-world-cup-upsets"]

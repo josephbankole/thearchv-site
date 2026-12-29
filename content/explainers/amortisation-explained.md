@@ -5,6 +5,7 @@ section: "explainers"
 eyebrow: "ARCHV Explains · Football finance"
 datePublished: "2026-08-24"
 description: "How clubs spread a transfer fee across a contract in their accounts, why Chelsea's eight-year deals worked, and the five-year cap UEFA and the Premier League brought in to stop them."
+seoDescription: "Football clubs spread a transfer fee across a contract in their accounts. UEFA and the Premier League set a five-year cap after Chelsea's eight-year deals."
 quickAnswer: "Amortisation spreads a transfer fee across the length of a player's contract in a club's accounts, so a £100m signing on a five-year deal costs £20m a year rather than £100m in one. UEFA closed the loophole that let clubs stretch it over eight-year contracts, and Premier League clubs voted to match: a fee is now amortised over a maximum of five years however long the contract runs."
 players: ["Andrey Santos", "Youri Tielemans", "Carlos Baleba"]
 ogImage: "/og.jpg"

@@ -13,6 +13,7 @@ teams: ["Paris Saint-Germain", "Arsenal"]
 score: "Paris Saint-Germain 1 - 1 Arsenal (Paris Saint-Germain win 4-3 on pens)"
 players: ["Ousmane Dembélé", "Kai Havertz", "Gabriel Magalhães", "Eberechi Eze", "Vitinha"]
 description: "Paris Saint-Germain 1-1 Arsenal, Paris Saint-Germain win on penalties, Puskás Aréna, 30 May 2026: Arsenal reach a first Champions League final in 140 years and lose it from twelve yards."
+seoDescription: "Paris Saint-Germain beat Arsenal on penalties after a 1-1 draw in the Champions League final at the Puskás Aréna on 30 May 2026."
 quickAnswer: "Paris Saint-Germain beat Arsenal on penalties after a 1-1 draw in the 2026 Champions League final at the Puskás Aréna in Budapest on 30 May 2026. Ousmane Dembélé scored a 65th-minute penalty and Kai Havertz equalised. Eberechi Eze and Gabriel Magalhães missed in the shootout. Paris Saint-Germain retained the trophy; Arsenal have still never won it."
 ogImage: "/og.jpg"
 related: []

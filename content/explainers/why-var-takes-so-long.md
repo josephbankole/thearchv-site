@@ -5,6 +5,7 @@ section: "explainers"
 eyebrow: "ARCHV Explains · Officiating"
 datePublished: "2026-08-01"
 description: "What actually happens in the four minutes a stadium spends waiting: the four situations VAR is allowed to touch, why the video referee rebuilds the whole attack in order, where the offside lines went, and what changed at the 2026 World Cup."
+seoDescription: "A VAR check takes minutes because the video referee rebuilds the whole attack in order. This page also covers what changed at the 2026 World Cup."
 quickAnswer: "A VAR check takes time because the video referee has to rebuild the whole passage of play in order, from the goal back to the last restart, and judge every incident in it. Most checks are silent and take seconds. The long delays come from on-field reviews, where the referee watches the footage at the pitchside monitor before deciding."
 ogImage: "/og.jpg"
 related: []

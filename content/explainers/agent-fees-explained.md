@@ -5,6 +5,7 @@ section: "explainers"
 eyebrow: "ARCHV Explains · Football finance"
 datePublished: "2026-08-24"
 description: "How agent commission actually works, why the buying club usually pays the player's agent, what dual representation is, and where FIFA's contested fee cap stands after the July 2026 ruling."
+seoDescription: "The buying club usually pays the player's agent in a football transfer. FIFA's cap on agent fees is still contested after the July 2026 court ruling."
 quickAnswer: "An agent fee is commission paid for arranging a transfer or contract, usually a percentage of the player's wages or the fee. In practice the buying club pays the player's agent. FIFA's Football Agent Regulations introduced a cap on service fees and a ban on multiple representation; the cap was ruled unenforceable in England in 2023, and in July 2026 the Court of Justice of the European Union confirmed the key elements can be justified."
 players: ["Jonathan Barnett", "Alejandro Balde"]
 ogImage: "/og.jpg"

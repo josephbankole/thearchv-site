@@ -5,6 +5,7 @@ section: "explainers"
 eyebrow: "ARCHV Explains · World Cup"
 datePublished: "2026-06-20"
 description: "The full story of the United States at the World Cup, from a third-place finish in 1930 and the 1950 win over England to the 2002 quarter-final, the 2018 collapse, and co-hosting the 2026 finals."
+seoDescription: "The United States finished third at the 1930 World Cup, beat England in 1950, reached the 2002 quarter-final and co-hosted the 2026 finals."
 quickAnswer: "The United States have appeared at eleven World Cups, with 2026 their twelfth as co-hosts. Their best finish is third at the inaugural 1930 tournament. The modern peak is the 2002 quarter-final, a 1-0 loss to Germany. In 2026 they co-host with Canada and Mexico, the first three-nation World Cup."
 ogImage: "/og.jpg"
 related: ["biggest-world-cup-upsets"]

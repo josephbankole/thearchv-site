@@ -5,6 +5,7 @@ section: "explainers"
 eyebrow: "ARCHV Explains · Transfer mechanics"
 datePublished: "2026-07-29"
 description: "What a loan with an obligation to buy actually is, how it differs from an option to buy, and the four recent Manchester United deals that show every way the clause can end: triggered, bought out, left to expire, or flipped on for profit."
+seoDescription: "A loan with an obligation to buy differs from one with an option. Four recent Manchester United deals show every way the clause can end."
 quickAnswer: "A loan with an obligation to buy is a transfer in which the borrowing club must sign the player permanently once agreed conditions are met, usually appearances played, promotion, or European qualification. An option to buy leaves that decision open. The difference between the two is simply who carries the risk if the loan goes badly."
 players: ["Rasmus Hojlund", "Jadon Sancho", "Marcus Rashford", "Fikayo Tomori"]
 ogImage: "/og.jpg"

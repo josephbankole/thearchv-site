@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const basketballDays: DayEntry[] = [
   {
+    date: "2026-12-29",
+    slug: "stephen-curry-right-knee-bone-bruise-warriors-lose-suns",
+    day: "Tuesday",
+    headline: "Stephen Curry day-to-day with bone bruise in right knee as Warriors lose 110-107 to Suns",
+    dek: "Scans on Stephen Curry's hyperextended right knee showed a bone bruise. The Warriors are 4-10 without him and host the Rockets on 30 December.",
+    body: "Stephen Curry has a bone bruise in his right knee and is day-to-day, the Golden State Warriors said on Monday, 28 December 2026. An MRI and a CT scan followed the hyperextension he suffered a night earlier against the Minnesota Timberwolves, and ESPN reports that the MRI showed no structural damage.\n\nCurry stayed in San Francisco while the Warriors lost 110-107 to the Phoenix Suns on Monday night. ESPN's team sources expect a short absence. Golden State's next two games are at home, against the Houston Rockets on Wednesday, 30 December and the Brooklyn Nets on Saturday, 2 January.\n\nThe injury happened with 2:40 left on Sunday and the Warriors a point down. Curry went up for a defensive rebound, landed awkwardly and limped straight to the locker room. He was back on the bench before the next time-out had finished, played the last 2:29 and helped the Warriors win 105-104.\n\n\"He didn't have to convince me,\" coach Steve Kerr said of putting him back in.\n\nBy Monday Kerr was more careful. \"He's definitely banged up right now,\" he said before the Suns game, adding that Curry's sore right elbow is still a problem. The 38-year-old has also missed time this season with a torn abdominal muscle.\n\nIt is the same knee that cost him two months late last season, when he had pain, swelling and a bone bruise. He is averaging 28.4 points in 19 games in 2026-27. The Warriors are 12-7 when he plays and 4-10 when he does not, which is most of the explanation for a 16-17 record.\n\nThe 14 games he has missed also matter for awards. The NBA asks for 65 appearances in an 82-game season, so he can sit out three more and stay eligible.\n\nThey nearly got away with it in Phoenix. Draymond Green and Al Horford were also out, both with back trouble, and the Suns led by 23. Brandon Williams came off the bench to score 34 points in 22 minutes, and his two free throws with 18 seconds left cut the lead to 108-107. Devin Booker, who finished with 32, made two at the other end and Yaxel Lendeborg's three-pointer from the corner rimmed out.\n\nCurry's comeback from the abdominal injury earlier this month brought 47 points against the New Orleans Pelicans (https://thearchv.ca/basketball/questions/2026-12-08/stephen-curry-47-points-return-warriors-beat-pelicans/). Wednesday's game against the Rockets tips off at 10 p.m. ET.\n\nSources: ESPN, NBA.com (AP), theScore",
+    status: "verified",
+    publishedAt: "2026-12-29T02:13:57-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-08-stephen-curry-47-return.webp","square":"/photos/sq/basketball-2026-12-08-stephen-curry-47-return.webp","alt":"Stephen Curry on court for the United States at the Paris 2024 Olympic Games","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Stephen_Curry,_Olympic_Games_2024.jpg","attribution":"Clément Bardot"}},
+    seoTitle: "Stephen Curry day-to-day with right knee bone bruise",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50905088/warriors-stephen-curry-day-day-right-knee-bone-bruise","published":"2026-12-28"},{"outlet":"NBA.com (AP)","url":"https://www.nba.com/news/warriors-stephen-curry-to-get-mri-on-right-knee-will-miss-game-vs-suns","published":"2026-12-28"},{"outlet":"theScore","url":"https://www.thescore.com/nba/news/3694449/curry-day-to-day-with-bone-bruise-after-undergoing-mri-on-knee","published":"2026-12-28"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-25",
     slug: "demar-derozan-nuggets-split-away-from-team",
     day: "Friday",

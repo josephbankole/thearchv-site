@@ -128,7 +128,7 @@ function entrySchema(entry, url, image) {
 function renderEntry(entry, hasCard = false) {
   const url = `${SITE}/glossary/${entry.slug}/`;
   const ogImage = hasCard ? `${url}og.png` : `${SITE}/og.jpg`;
-  const description = clampDescription(firstSentence(entry.answer));
+  const description = entry.seoDescription || clampDescription(firstSentence(entry.answer));
   const socialTitle = `${entry.title} · The ARCHV`;
   const depth = entry.depth.map((p) => `<p>${esc(p)}</p>`).join("\n        ");
   // Item (d), glossary deepening (2026-11-30): an optional dated revision appended after depth.
@@ -146,7 +146,7 @@ function renderEntry(entry, hasCard = false) {
   // `seoTitle` (the answer, under 60) when the entry carries one; the question otherwise. The
   // visible <h2> and the FAQPage question stay `question`, which also matches the homepage FAQ.
   title: answerTitle(entry.seoTitle, [entry.question, "The ARCHV glossary"]),
-  // `description` is already clampDescription'd where it is built, above.
+  // `description` is already short where it is built, above.
   metaDescription: description,
   description,
   socialTitle,

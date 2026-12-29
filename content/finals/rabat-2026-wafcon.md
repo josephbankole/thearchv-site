@@ -13,6 +13,7 @@ teams: ["Cameroon", "Malawi"]
 score: "Cameroon 3 - 0 Malawi"
 players: ["Marie Ngah", "Naomi Eto", "Temwa Chawinga", "Tabitha Chawinga"]
 description: "Cameroon 3-0 Malawi, Rabat, 16 August 2026: Cameroon win a first Women's Africa Cup of Nations at a fourth final, and Malawi reach one on their debut ranked 153rd in the world."
+seoDescription: "Cameroon beat Malawi 3-0 in Rabat on 16 August 2026 to win a first Women's Africa Cup of Nations. Malawi reached the final on their tournament debut."
 quickAnswer: "Cameroon beat Malawi 3-0 in the 2026 Women's Africa Cup of Nations final in Rabat on 16 August 2026. Marie Ngah scored twice and Naomi Eto once. It is Cameroon's first title, at their fourth final. Malawi reached the final on their tournament debut, ranked 153rd in the world."
 ogImage: "/og.jpg"
 related: []

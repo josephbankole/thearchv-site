@@ -123,6 +123,15 @@
       "was": "\"240. That is how many touchdown passes Josh Allen has now thrown, three past Jim Kelly's Buffalo Bills record\".",
       "now": "244, seven past Jim Kelly's 237. The 240 was Allen's total after the Packers game on 13 December; he threw four more against the Bears on 19 December, the day before the page went up.",
       "source": "NFL.com career statistics; Pro Football Reference; NFL.com game log, 19 December 2026."
+    },
+    {
+      "at": "2026-12-29T16:20:00-05:00",
+      "kind": "correction",
+      "path": "/finals/budapest-2026/",
+      "title": "Budapest 2026",
+      "was": "\"had never played in a European Cup final\"; \"Ousmane Dembélé put Paris Saint-Germain ahead\"; \"Kai Havertz equalised\"; \"a lead they never had\".",
+      "now": "Arsenal lost the 2006 final 2-1 to Barcelona. In 2026 Kai Havertz scored first for Arsenal, in the sixth minute, and Ousmane Dembélé equalised from the penalty spot in the 65th.",
+      "source": "ESPN match record, 30 May 2026; Wikipedia, 2006 and 2026 UEFA Champions League finals."
     }
   ]
 }

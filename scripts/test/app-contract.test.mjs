@@ -27,7 +27,7 @@ const readFeed = (name) => JSON.parse(readFileSync(join(DIST, "feed", `${name}.j
 const SHAPES = {
   DayEntry: {
     required: ["date", "day", "headline", "dek", "body", "status"],
-    optional: ["image", "imageAlt", "section", "url", "infogram", "infogramAlt",
+    optional: ["image", "imageAlt", "section", "url", "infogram", "infogramAlt", "bodyMarkdown",
       // Additive photo fields (21 Nov 2026); unknown to every app build so far, ignored by its decoder.
       "photo", "photoSquare", "photoAlt", "photoCredit", "photoLicence", "photoLicenceUrl", "photoSource"],
   },
@@ -230,4 +230,29 @@ test("photo fields, where present, are a full set beside the illustration (21 No
   assert.ok(photoProblems({ ...logo, photoLicence: "© Getty Images" }, "g").length > 0, "another rights holder is not the brand");
   assert.ok(photoProblems({ ...good, photoSource: "https://thearchv.ca" }, "g").length > 0, "a third-party photo still needs its Commons page");
   console.log(`# ${seen} feed entries carry a photo`);
+});
+
+// Links to our own stories (29 Dec 2026; feedBody in scripts/shared/source-links.mjs). A minimal
+// reading of what feedBody() writes: a backslash escape is its character, a link is its label.
+const unescapeMd = (s) => s.replace(/\\(.)/g, "$1");
+const readMarkdown = (md) => md.replace(/\\(.)|\[((?:\\.|[^\\\]])+)\]\(https:\/\/thearchv\.ca\/[^\s()]*\)/g, (_m, c, label) => c ?? unescapeMd(label));
+
+test("bodyMarkdown reads back as exactly body, and a body without it holds no link to our own site", () => {
+  const today = readFeed("today");
+  const entries = [...laneFeeds().flatMap((n) => readFeed(n).days.map((d, i) => [`${n}.days[${i}]`, d])),
+    ...[today.lead, ...today.wrap].filter(Boolean).map((d, i) => [`today[${i}]`, d])];
+  const list = [];
+  let seen = 0;
+  for (const [where, e] of entries) {
+    if (e.bodyMarkdown === undefined) {
+      if (/https:\/\/(?:www\.)?thearchv\.ca(?![\w.-])/.test(e.body)) list.push(`${where}.body: our own link as typed, and no bodyMarkdown`);
+      continue;
+    }
+    seen++;
+    if (!e.bodyMarkdown.includes("](https://thearchv.ca/")) list.push(`${where}.bodyMarkdown: no link to our own site`);
+    if (readMarkdown(e.bodyMarkdown) !== e.body) list.push(`${where}.bodyMarkdown: does not read back as body`);
+  }
+  assertClean(list);
+  assert.equal(readMarkdown("a\\*b [c \\[d\\]](https://thearchv.ca/f1/) \\\\"), "a*b c [d] \\");
+  console.log(`# ${seen} feed entries carry bodyMarkdown`);
 });

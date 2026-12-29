@@ -5,6 +5,7 @@ section: "explainers"
 eyebrow: "ARCHV Explains · Transfer mechanics"
 datePublished: "2026-08-29"
 description: "The difference between a release clause, a Spanish buy-out clause and a buy-back clause: who pays, who has no say, why a buy-out cannot be refused, and the deals that prove each one."
+seoDescription: "A release clause, a Spanish buy-out clause and a buy-back clause differ in who pays and who has a say. A club cannot refuse a buy-out."
 quickAnswer: "A release clause forces a club to accept any bid meeting a set figure. A Spanish buy-out clause goes further: the player himself pays the clause to end his own contract, with the club given no say. A buy-back clause lets a selling club repurchase a player at a fixed price."
 players: ["Neymar", "Luis Suárez", "Álvaro Morata", "Dani Carvajal", "Christian Benteke"]
 ogImage: "/og.jpg"

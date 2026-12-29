@@ -259,12 +259,15 @@ export function answerTitleFlags(items) {
         body, where the caller has one) is appended, but only if the whole of it still fits. The
         body never stands in for the dek: when no dek sentence fits at all, rule 4 applies;
      4. a first sentence that is itself longer than `max` is kept whole up to `overflow`, because a
-        complete sentence a little over the cap reads better than a cut one;
+        complete sentence a little over the cap reads better than a cut one. That is how a page
+        still ships over 155: give it a hand-written line (see scripts/check-descriptions.mjs);
      5. only past that does it cut, at the last clause break (comma, semicolon, colon, dash) or
         word, and drops any trailing connective. It never appends an ellipsis.
    Nothing here writes a new word: every description is a run of sentences the page already shows. */
+// The house cap. check-descriptions.mjs warns about any built page over it.
+export const DESC_MAX = 155;
 const CONNECTIVE_TAIL = /\s+(?:and|or|but|the|a|an|of|to|in|on|at|for|with|from|by|as|than|then|so|nor)$/;
-export function sentenceDescription(text, max = 155, { min = 50, then = "", overflow = Math.round(max * 1.5) } = {}) {
+export function sentenceDescription(text, max = DESC_MAX, { min = 50, then = "", overflow = Math.round(max * 1.5) } = {}) {
   const str = String(text ?? "").trim().replace(/\s+/g, " ");
   if (str.length <= max) return str;
   const parts = sentences(str).map((x) => x.trim()).filter(Boolean);
@@ -297,8 +300,8 @@ export function sentenceDescription(text, max = 155, { min = 50, then = "", over
 
 // clampDescription: the general description builder for every page family except the dated desk
 // pages (which call sentenceDescription with their body, in build-article-pages.mjs). Same rule,
-// at the 160-character cap these families have always used.
-export function clampDescription(s, max = 160) {
+// same cap; it was 160 here until 29 Dec 2026.
+export function clampDescription(s, max = DESC_MAX) {
   return sentenceDescription(s, max);
 }
 

@@ -122,6 +122,22 @@ function ownLinkParts(text, titles) {
 export const plainOwnLinks = (text, titles = new Map()) =>
   ownLinkParts(text, titles).map((x) => (typeof x === "string" ? x : x.label)).join("");
 
+/* The app feed's form of a filed body (29 Dec 2026). With no link to our own site it is the body as
+   filed and nothing else. With one, `body` is the plain text above and `bodyMarkdown` is the same
+   text with each of our links as [label](https://thearchv.ca/path) and everything else escaped, so
+   inline-only Markdown (the app's AttributedString) renders exactly `body` plus those links. "!" and
+   "^" are escaped because one straight before a link turns it into an image or an attribute, and
+   "://" and "www." because the parser links bare addresses by itself. */
+const mdEsc = (s) => s.replace(/[\\`*_[\]<>&~!^#]|:(?=\/\/)|(?<=www)\./gi, "\\$&");
+export function feedBody(text, titles = new Map()) {
+  const parts = ownLinkParts(text, titles);
+  if (parts.length === 1) return { body: text };
+  return {
+    body: plainOwnLinks(text, titles),
+    bodyMarkdown: parts.map((x) => (typeof x === "string" ? mdEsc(x) : `[${mdEsc(x.label)}](https://thearchv.ca${x.path})`)).join(""),
+  };
+}
+
 // One paragraph as inner HTML: escaped, our own story links made, and outlets linked when it is the
 // sources line. Both callers build their own <p> around it (the page adds
 // class="article__sources", the feed does not).
@@ -205,6 +221,17 @@ export const noteLinked = (html) =>
     const got = sourcesAwareParagraph(filed, titles);
     if (got !== (html ?? filed)) throw new Error(`own-link self-test: expected ${html ?? filed}, got ${got}`);
     if (plainOwnLinks(filed, titles) !== (plain ?? filed)) throw new Error(`own-link self-test: plain text of ${filed} is wrong`);
+  }
+  const odd = storyTitles([{ base: "/f1/questions/", days: [{ date: "2026-12-29", headline: "A [b] *c* _d_ \\ R&D" }] }], (d) => d.date);
+  const at = "https://thearchv.ca/f1/questions/2026-12-29/";
+  for (const [filed, body, bodyMarkdown] of [
+    ["No link: *a* [b](https://example.com/) & c_d", "No link: *a* [b](https://example.com/) & c_d", undefined],
+    [`One.\n\nSee ${at}.\n\nThree.`, "One.\n\nSee A [b] *c* _d_ \\ R&D.\n\nThree.", `One.\n\nSee [A \\[b\\] \\*c\\* \\_d\\_ \\\\ R\\&D](${at}).\n\nThree.`],
+    [`*x* R&amp;D \\ <b> ~~y~~ #1 [the *big* a_b \\ R&D](https://www.thearchv.ca/f1/)`, "*x* R&amp;D \\ <b> ~~y~~ #1 the *big* a_b \\ R&D", "\\*x\\* R\\&amp;D \\\\ \\<b\\> \\~\\~y\\~\\~ \\#1 [the \\*big\\* a\\_b \\\\ R\\&D](https://thearchv.ca/f1/)"],
+    [`Won![x](${at})^[y](${at}) (https://www.espn.com/a_b)`, "Won!x^y (https://www.espn.com/a_b)", `Won\\![x](${at})\\^[y](${at}) (https\\://www\\.espn.com/a\\_b)`],
+  ]) {
+    const got = feedBody(filed, odd);
+    if (got.body !== body || got.bodyMarkdown !== bodyMarkdown) throw new Error(`feedBody self-test: got ${JSON.stringify(got)} for ${filed}`);
   }
   const note = noteLinked("Correction, 22 September 2026: this page said 982 days.");
   if (!note.startsWith('<a class="article__note-link" href="/about/#log">Correction, 22 September 2026</a>:')) {

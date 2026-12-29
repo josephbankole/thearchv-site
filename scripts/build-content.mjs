@@ -250,7 +250,9 @@ function render(p, allPages) {
   // Optional search-only `seoTitle` in the frontmatter (2026-09-12): answer first, <= 60, same rule
   // as the Answer Desk and glossary pages (answerTitle). H1, og and share text keep `title`.
   title: answerTitle(p.seoTitle, [p.title, "The ARCHV"]),
-  metaDescription: clampDescription(p.description),
+  // Optional search-only `seoDescription` (29 Dec 2026), for a `description` whose first sentence is
+  // over 155 characters. og, the JSON-LD and the section fronts keep `description`.
+  metaDescription: p.seoDescription || clampDescription(p.description),
   description: p.description,
   socialTitle: p.title,
   robots: ROBOTS_INDEXABLE,

@@ -1,5 +1,6 @@
-/* scripts/build-about-page.mjs — emits the one About page, dist/about/index.html, and the four
-   redirect stubs that replace the pages it absorbed.
+/* scripts/build-about-page.mjs — emits the one About page, dist/about/index.html, the full
+   corrections log, dist/about/corrections/index.html, and the four redirect stubs that replace the
+   pages it absorbed.
 
    WHY (founder, 2026-10-19): "fewer sections, merge how we verify, standards, corrections,
    privacy, contact and Joseph Bankole all to the About section". One About page holds all of
@@ -36,6 +37,7 @@ import {
   ROBOTS_NOINDEX_FOLLOW, cspMeta, scriptHash, MASTHEAD_SCRIPT_HASH, POSTHOG_SCRIPT_HASH,
   ORG_REF, ORG_NODE, AUTHOR_NAME, AUTHOR_PERSONAL_URL,
 } from "./shared/page-shell.mjs";
+import { appendUrls } from "./shared/sitemap.mjs";
 import { photoCreditHtml, entryArt, photoObjectArt } from "./shared/illustrated.mjs";
 import { PL_NOTICE } from "./shared/logos.mjs";
 import { loadDayData } from "./shared/day-data.mjs";
@@ -53,13 +55,21 @@ const URL = `${SITE}${PATH}`;
 const TITLE = "About The ARCHV";
 // Both carried over from the old hand-built /about/ (its meta description and its og:description).
 const META_DESCRIPTION =
-  "The ARCHV is a verification-first illustrated sports publication: a daily archive of football, NFL, F1, tennis, golf, basketball, baseball, hockey, boxing and MMA, written plainly and drawn in its own house style. Founded by Joseph Bankole.";
+  "The ARCHV is a verification-first illustrated sports publication, founded by Joseph Bankole, with a daily archive drawn in its own house style.";
 const SOCIAL_DESCRIPTION =
   "A verification-first illustrated sports publication. A daily archive of football, NFL, F1, tennis, golf, basketball, baseball, hockey, boxing and MMA, written plainly and drawn in its own house style.";
 
-// The newest correction log rows show; any older ones sit inside one native <details> (never a
-// button plus a zero-height panel: see the long-reads rule in CLAUDE.md).
-const LOG_VISIBLE = 10;
+// The newest correction log rows /about/#log shows. The full log is its own page (29 Dec 2026): it
+// gains rows every day, and /about/ was carrying all of them.
+const LOG_VISIBLE = 25;
+const LOG_PATH = "/about/corrections/";
+const LOG_URL = `${SITE}${LOG_PATH}`;
+const LOG_TITLE = "Corrections log · The ARCHV";
+const LOG_DESCRIPTION =
+  "Every correction, update and revision note on The ARCHV, newest first and grouped by month, each one linked to the page it belongs to.";
+// Past this the full log should be split into /about/corrections/<yyyy-mm>/ pages, with this page
+// keeping one heading per month so the month anchors still land. Warn-only, like the log itself.
+const LOG_SPLIT_BYTES = 500_000;
 
 // The privacy policy's "Last updated" day. Change the policy, change this (the policy promises
 // the date moves with it). It renders the visible line and feeds the AboutPage dateModified.
@@ -102,7 +112,7 @@ const ABOUT_STYLES = `<style>
     .log .meta { font-size: .82rem; letter-spacing: .04em; color: var(--ink-muted); }
     .log .was { color: var(--ink-muted); }
     .log strong { color: var(--ink); font-weight: 600; }
-    .log .src { font-size: .85rem; color: var(--ink-muted); }
+    .log .src { font-size: .85rem; color: var(--ink-muted); overflow-wrap: anywhere; }
     .log-older { margin: 0 0 1rem; }
     .log-older > summary { cursor: pointer; padding: .6rem 0; color: var(--accent-ink); font-weight: 600; }
     .log-older > summary:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 3px; }
@@ -122,19 +132,19 @@ const newestLogDay = rows.length ? correctionDay(rows[0].at) : "";
 const dateModified = newestLogDay > PRIVACY_UPDATED ? newestLogDay : PRIVACY_UPDATED;
 
 /* ---------- the corrections log ---------- */
-const visibleRows = rows.slice(0, LOG_VISIBLE);
-const olderRows = rows.slice(LOG_VISIBLE);
-const logHtml = [
-  `<ul class="log">\n${visibleRows.map((r) => correctionItem(r, "          ")).join("\n")}\n        </ul>`,
-  olderRows.length
-    ? `<details class="log-older">
-          <summary>Earlier entries in the log (${olderRows.length})</summary>
-          <ul class="log">
-${olderRows.map((r) => correctionItem(r, "            ")).join("\n")}
-          </ul>
-        </details>`
-    : "",
-].filter(Boolean).join("\n        ");
+const logList = (list) => `<ul class="log">\n${list.map((r) => correctionItem(r, "          ")).join("\n")}\n        </ul>`;
+const logHtml = logList(rows.slice(0, LOG_VISIBLE));
+// The full log's groups, "December 2026" first. Its id is the month in words (#december-2026).
+const months = new Map();
+for (const r of rows) {
+  const name = longDate(correctionDay(r.at)).replace(/^\d+ /, "");
+  if (!months.has(name)) months.set(name, []);
+  months.get(name).push(r);
+}
+const LOG_NOTE = `<p>The log is rebuilt from the pages each time the site is published. A correction quotes what
+        the page said, then what is right and where we checked it. An update or a revision adds to a
+        page without saying it was wrong, so its note appears as it stands.</p>`;
+const monthId = (name) => name.toLowerCase().replace(" ", "-");
 
 /* ---------- portrait credits (audit gap4-2, 2026-11-15) ----------
    Every portrait made from a Wikimedia Commons photo credits its photographer and licence, read
@@ -409,12 +419,12 @@ const html = `${documentShell({
         up.</p>
 
         <h3 id="log">The corrections log</h3>
-        <p>Every correction, update and revision note on the site is listed here as well as on its
-        page, newest first, and each note on a page links back here. The list is rebuilt from the
-        pages each time the site is published. A correction quotes what the page said, then what is
-        right and where we checked it. An update or a revision adds to a page without saying it was
-        wrong, so its note appears as it stands.</p>
+        <p>Every correction, update and revision note on the site is logged as well as shown on its
+        page. There are ${rows.length} so far, and the newest ${Math.min(rows.length, LOG_VISIBLE)} are below.
+        <a href="${LOG_PATH}">Read the full corrections log</a>, grouped by month.</p>
+        ${LOG_NOTE}
         ${logHtml}
+        <p><a href="${LOG_PATH}">All ${rows.length} entries in the corrections log</a></p>
       </section>
 
       <section class="about__section">
@@ -609,11 +619,94 @@ const html = `${documentShell({
 mkdirSync(join(OUT, "about"), { recursive: true });
 writeFileSync(join(OUT, "about", "index.html"), html);
 console.log(
-  `${TAG} wrote ${PATH} (${rows.length} log row(s), ${Math.min(rows.length, LOG_VISIBLE)} shown, ${olderRows.length} in <details>; ` +
+  `${TAG} wrote ${PATH} (${rows.length} log row(s), newest ${Math.min(rows.length, LOG_VISIBLE)} shown; ` +
   `${recent.length} desk entr${recent.length === 1 ? "y" : "ies"}, ${united.length} long read(s), ${explainers.length} explainer(s); ` +
   `portrait: ${portrait.real ? "headshot" : "crest fallback, no headshot in repo"})`,
 );
-reportCorrections(TAG, corrections, PATH);
+
+/* ---------- the full corrections log, /about/corrections/ (29 Dec 2026) ----------
+   Indexable, and in the sitemap: it is the only place the whole log can be read, it was indexable
+   as part of /about/, and the founder ruled on 3 Dec 2026 that it stays public. Its lastmod is the
+   newest row's day, never the build date. /about/#log, where every note label points, shows the
+   newest rows and links here. */
+const logSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": `${LOG_URL}#webpage`,
+      url: LOG_URL,
+      name: "Corrections log",
+      description: LOG_DESCRIPTION,
+      inLanguage: "en-GB",
+      isPartOf: { "@type": "WebSite", name: "The ARCHV", url: `${SITE}/` },
+      about: ORG_REF,
+      publisher: ORG_REF,
+      ...(newestLogDay ? { dateModified: newestLogDay } : {}),
+    },
+    ORG_NODE,
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "The ARCHV", item: `${SITE}/` },
+        { "@type": "ListItem", position: 2, name: "About", item: URL },
+        { "@type": "ListItem", position: 3, name: "Corrections log", item: LOG_URL },
+      ],
+    },
+  ],
+};
+const logPage = `${documentShell({
+  title: LOG_TITLE,
+  metaDescription: LOG_DESCRIPTION,
+  description: LOG_DESCRIPTION,
+  socialTitle: LOG_TITLE,
+  robots: ROBOTS_INDEXABLE,
+  canonical: LOG_URL,
+  ogUrl: LOG_URL,
+  ogType: "website",
+  ogImage: `${SITE}/og.jpg`,
+  csp: PAGE_CSP,
+  jsonLd: logSchema,
+  extraHead: [ABOUT_STYLES],
+})}
+<body>
+  ${masthead(NO_SPORT)}
+  <main class="wrap" id="main">
+    <article class="standards about">
+      <p class="breadcrumb"><a href="/">The ARCHV</a> / <a href="${PATH}">About</a> / Corrections log</p>
+      <h1>Corrections log</h1>
+
+      <p class="lead">Every correction, update and revision note on the site, ${rows.length} so far, newest first.</p>
+
+      <nav class="onpage" aria-labelledby="onpage-title">
+        <p class="onpage__title" id="onpage-title">By month</p>
+        <ul class="onpage__list">
+${[...months].map(([name, list]) => `          <li><a href="#${monthId(name)}">${name} (${list.length})</a></li>`).join("\n")}
+        </ul>
+      </nav>
+
+      <section class="about__section">
+        ${LOG_NOTE}
+        <p>What gets corrected, and how to report an error, is on the <a href="${PATH}#corrections">About page</a>.</p>
+      </section>
+${[...months].map(([name, list]) => `
+      <section class="about__section">
+        <h2 id="${monthId(name)}">${name}</h2>
+        ${logList(list)}
+      </section>`).join("\n")}
+    </article>
+  </main>
+  ${footer()}
+</body>
+</html>
+`;
+mkdirSync(join(OUT, "about", "corrections"), { recursive: true });
+writeFileSync(join(OUT, "about", "corrections", "index.html"), logPage);
+appendUrls([{ loc: LOG_URL, lastmod: newestLogDay, changefreq: "daily", priority: "0.3" }]);
+const logBytes = Buffer.byteLength(logPage);
+console.log(`${TAG} wrote ${LOG_PATH} (${rows.length} log row(s) in ${months.size} month(s), ${Math.round(logBytes / 1024)} KB)`);
+if (logBytes > LOG_SPLIT_BYTES) console.warn(`${TAG} ${LOG_PATH} is over ${LOG_SPLIT_BYTES / 1000} KB: split it by month (see LOG_SPLIT_BYTES)`);
+reportCorrections(TAG, corrections, LOG_PATH);
 
 /* ---------- the redirect stubs ----------
    GitHub Pages cannot send a 301, so each old URL is a small page that hands the reader on.

@@ -748,6 +748,16 @@ reads only; `/reads/` lists them all. `archive.longReads[]` in the feed gained `
 because the app renders the same markdown (thearchv-app `21a24fd`). The converter and the weekly
 mirror live in `../dispatch/site-longreads/` (`substack_to_longread.py`).
 
+**Links to our own stories in a day entry's body (29 Dec 2026, additive).** Desks file them as
+`[words](https://thearchv.ca/...)` or as a bare address. An entry with at least one goes out with
+`body` as the plain words (a bare address becomes the target's headline) and an optional
+`bodyMarkdown`: the same paragraphs, each of our links as `[label](https://thearchv.ca/path)` and every
+other character Markdown could read backslash-escaped, so inline-only Markdown gives exactly `body`
+plus the links. Entries without one are byte-identical and carry no `bodyMarkdown`. `feedBody()` in
+`scripts/shared/source-links.mjs` writes both, over the one parse the pages and RSS use;
+`app-contract.test.mjs` reads every pair back. The feed's `body` is therefore not the filed text:
+never copy it into an amend, take the body from the data file on main.
+
 **`dist/feed/videos.json` (`archv-videos/1`, 2026-11-21, additive, a new standalone file).**
 Written by `build-feed.mjs` outside the manifest loop, so `index.json` and every existing feed stay
 byte-identical. Shape: `{ schema, fetchedAt, long[], shorts[] }`, each item
@@ -1105,6 +1115,16 @@ their own JSON-LD. Only the head moved.
   `twitterImage: false`. It reads as an oversight rather than a decision
   and is worth a separate call; it was not fixed in passing.
 
+**Search descriptions stop at 155 characters (29 Dec 2026).** `sentenceDescription()` keeps a
+single sentence over the cap whole rather than cutting it, so a long opening sentence still ships
+long. The fix is a hand-written line, never a cut: `seoDescription` in a `content/` page's
+frontmatter, on a glossary entry or on a football lane in `build-lane-pages.mjs`; a row in
+`scripts/data/search-descriptions.json` for a dated desk entry or a long read, whose text the
+desks own. A row stops applying when its standfirst changes. og, the JSON-LD and the visible page
+keep the full text, except on glossary entries, where og and the meta description are one string.
+`scripts/check-descriptions.mjs` runs near the end of the build and lists every indexable page
+over 155. It warns and never fails.
+
 ## The About page, and where the trust pages went (2026-10-19)
 
 Founder, 2026-10-19: "fewer sections, merge how we verify, standards, corrections, privacy, contact
@@ -1137,7 +1157,10 @@ pageStyles; its own CSS through `extraHead`). Sections in order: the lead and Wh
   is under 3:1. The breadcrumb, "On this page" and the author's link lists stay plain.
 - **The corrections log** is gathered by `scripts/shared/corrections-log.mjs` (desk records in
   `src/data/*Days.ts`, `scripts/data/corrections-evergreen.json`, dated note paragraphs) and
-  rendered at build time in `#log`: the newest ten rows, the rest inside one native `<details>`.
+  rendered at build time: the newest 25 rows and the total in `/about/#log` (where every note label
+  links), and every row at `/about/corrections/`, grouped by month (`#december-2026`). That page is
+  indexable and in the sitemap with the newest row's day as lastmod. Over 500 KB the build warns:
+  split it into `/about/corrections/<yyyy-mm>/` and keep a heading per month on the index.
   The AboutPage `dateModified` is the later of the newest row's date and `PRIVACY_UPDATED`.
 - **The author name is FROZEN as "Joseph Bankole"** (founder ruling 2026-08-04). Never vary
   it, and never introduce "Fola Bankole" anywhere on the site.

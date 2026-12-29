@@ -10,6 +10,21 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-29",
+    slug: "raptors-beat-pelicans-108-95-rj-barrett-27-barnes-update",
+    day: "Tuesday",
+    headline: "RJ Barrett scores 27 as Raptors beat Pelicans 108-95 to end three-game skid",
+    dek: "A 19-2 run after half-time won it for Toronto. Scottie Barnes has resumed on-court work on his right knee but is out for at least another week.",
+    body: "RJ Barrett scored 27 points as the Toronto Raptors beat the New Orleans Pelicans 108-95 at Scotiabank Arena on Monday, 28 December 2026, ending a three-game losing run. Immanuel Quickley had 23 points and 10 assists, and 15 of those points came in the third quarter.\n\nToronto led only 55-52 at half-time. The Raptors then opened the second half with a 19-2 run in just over four minutes, and Barrett's lay-up with 7:55 left in the quarter put them 20 up. New Orleans had not made a basket in the half by then. The Pelicans' first came from Herb Jones, 44 seconds later.\n\nJakob Poeltl made 10 of his 11 shots for 20 points and took nine rebounds. Collin Murray-Boyles had 14 points and 13 rebounds, and Toronto were 37 points better than New Orleans in his 30 minutes on court.\n\nThey won it near the basket, scoring 60 points in the paint and another 29 from 21 Pelicans turnovers. From further out it was grim. Toronto went 10 for 36 on three-pointers, and The Canadian Press had them second-worst in the NBA from that range before the game. They also missed 11 of their 25 free throws.\n\nScottie Barnes sat out for the sixth game in a row. The Raptors said on Monday that he is back doing on-court work on the right knee he hyperextended against the San Antonio Spurs on 16 December, but he is out for at least another week, and the club plans its next update then. Barnes was averaging 28.1 points. Toronto are 4-8 without him this season.\n\n\"He's talking to the guys, he's in the huddles, he's bringing a lot of energy,\" coach Darko Rajakovic said of Barnes before the game.\n\nZion Williamson fouled out with 12 points for New Orleans, who have lost eight straight and 11 of their last 12.\n\nIt was Toronto's third home win in a row, after the comeback against the Houston Rockets on 20 December (https://thearchv.ca/basketball/questions/2026-12-21/raptors-beat-rockets-108-106-murray-boyles-barnes-out-week/). They are 13-19 and 12th in the Eastern Conference. The Washington Wizards, two places below them at 12-21, visit on Wednesday, 30 December at 7:30 p.m. ET.\n\nSources: The Canadian Press (Global News), ESPN, TSN",
+    status: "verified",
+    publishedAt: "2026-12-29T02:14:00-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-08-scottie-barnes-54-scotiabank-arena.webp","square":"/photos/sq/basketball-2026-12-08-scottie-barnes-54-scotiabank-arena.webp","alt":"Scotiabank Arena in Toronto, home of the Toronto Raptors, photographed in February 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Scotiabank_Arena_Exterior.jpg","attribution":"SamKramer123"}},
+    seoTitle: "Raptors beat Pelicans 108-95, RJ Barrett scores 27",
+    sources: [{"outlet":"The Canadian Press (Global News)","url":"https://globalnews.ca/news/12208686/rj-barrett-leads-raptors-past-pelicans-108-95/","published":"2026-12-28"},{"outlet":"ESPN","url":"https://www.espn.com/nba/recap/_/gameId/401910207","published":"2026-12-28"},{"outlet":"TSN","url":"https://www.tsn.ca/nba/article/barnes-knee-resumes-on-court-activities-but-not-yet-cleared-for-play/","published":"2026-12-28"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-29",
     slug: "stephen-curry-right-knee-bone-bruise-warriors-lose-suns",
     day: "Tuesday",
     headline: "Stephen Curry day-to-day with bone bruise in right knee as Warriors lose 110-107 to Suns",

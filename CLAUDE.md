@@ -1137,7 +1137,10 @@ pageStyles; its own CSS through `extraHead`). Sections in order: the lead and Wh
   is under 3:1. The breadcrumb, "On this page" and the author's link lists stay plain.
 - **The corrections log** is gathered by `scripts/shared/corrections-log.mjs` (desk records in
   `src/data/*Days.ts`, `scripts/data/corrections-evergreen.json`, dated note paragraphs) and
-  rendered at build time in `#log`: the newest ten rows, the rest inside one native `<details>`.
+  rendered at build time: the newest 25 rows and the total in `/about/#log` (where every note label
+  links), and every row at `/about/corrections/`, grouped by month (`#december-2026`). That page is
+  indexable and in the sitemap with the newest row's day as lastmod. Over 500 KB the build warns:
+  split it into `/about/corrections/<yyyy-mm>/` and keep a heading per month on the index.
   The AboutPage `dateModified` is the later of the newest row's date and `PRIVACY_UPDATED`.
 - **The author name is FROZEN as "Joseph Bankole"** (founder ruling 2026-08-04). Never vary
   it, and never introduce "Fola Bankole" anywhere on the site.

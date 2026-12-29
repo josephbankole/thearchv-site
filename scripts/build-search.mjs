@@ -144,6 +144,7 @@ const DESTINATIONS = [
   ["About The ARCHV", "Photo credits, licence notices, standards, corrections and the privacy policy.", "/about/", "About"],
   ["Standards", "How the desk sources an entry and credits its photos.", "/about/#standards", "About"],
   ["Corrections", "Every correction the desk has made, dated and kept.", "/about/#corrections", "About"],
+  ["Corrections log", "Every dated correction, update and revision note, month by month.", "/about/corrections/", "About"],
 ];
 for (const [title, dek, url, lane] of DESTINATIONS) add(title, dek, url, lane);
 

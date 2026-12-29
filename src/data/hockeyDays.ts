@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const hockeyDays: DayEntry[] = [
   {
     date: "2026-12-29",
+    slug: "detroit-clutch-beat-toronto-sceptres-4-3-unbeaten-at-home",
+    day: "Tuesday",
+    headline: "Detroit Clutch beat Toronto Sceptres 4-3 to stay unbeaten at home",
+    dek: "Stephanie Markowski scored twice and Hilary Knight got the winner as Detroit took a third straight home victory in front of 12,520 fans.",
+    body: "The Detroit Clutch beat the Toronto Sceptres 4-3 in the PWHL on Monday, 28 December, in front of 12,520 fans at Little Caesars Arena. The expansion team has won all three of its home games and has yet to lose in regulation after five.\n\nDefender Stephanie Markowski scored the first two goals, 7:26 apart in the second period. The first was on a power play and the second on a delayed penalty. She had two goals in her previous 62 PWHL games, according to the league.\n\nKirsten Simms, a rookie from Plymouth, Michigan, got one back for Toronto at 18:27. Nina Jobst-Smith restored the two-goal lead on another power play in the third with the first goal of her PWHL career, and Simms answered 49 seconds later. She now leads the league with six goals.\n\nCaptain Hilary Knight scored the winner at 16:59, a shot into the top corner from the right side. It was her fifth of the season, on the day she was named PWHL Player of the Week, and it extended her point streak to five games. She had never had one that long in four seasons in the league. The award followed a hat trick against the Ottawa Charge on 23 December that included two goals in seven seconds, the fastest pair in PWHL history.\n\nToronto pulled goaltender Raygan Kirk and Sara Hjalmarsson made it 4-3 at 18:40. Kirk stopped 30 shots. Andrea Brändli needed only 14 saves for Detroit, because Toronto managed 17 shots, its fewest this season.\n\nDaryl Watts, who led Toronto in scoring in both of her seasons there, had two assists against her old team.\n\nDetroit's power play went 2-for-3 and is running at 50 per cent, five goals from 10 chances, the best in the league. \"I think having offense from the blue line and getting offense from your second power play shows another layer for what our group's all about,\" Clutch coach Josh Sciba said, per the PWHL.\n\nEvery game the Clutch have played has been decided by one goal. They are 3-0-2-0, and their five-game point streak ties Minnesota in 2024 for the longest by a PWHL team at the start of its first season.\n\nThe Sceptres had been the last team in the league without a road defeat. Their first regulation loss of the season came eight days earlier, when [the San Jose Sea Lions won 5-3 in Toronto](https://thearchv.ca/hockey/questions/2026-12-21/san-jose-sea-lions-first-win-5-3-toronto-sceptres/). Toronto coach Pascal Rhéaume said the next week would involve \"a lot of individual video sessions.\"\n\nToronto is at home to the Montreal Victoire on Sunday, 3 January. Detroit starts a run of three road games against the Hamilton Havoc on Tuesday, 5 January.\n\nSources: PWHL",
+    status: "verified",
+    publishedAt: "2026-12-29T03:00:01-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-29-hilary-knight.webp","square":"/photos/sq/hockey-2026-12-29-hilary-knight.webp","alt":"Hilary Knight in a game for the Seattle Torrent, her club before the Detroit Clutch, photographed April 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Knight_2nd_4_18_(55220599348).jpg","attribution":"Jenn G from Seattle, WA"}},
+    seoTitle: "Detroit Clutch beat Toronto Sceptres 4-3, Knight wins it",
+    sources: [{"outlet":"PWHL","url":"https://www.thepwhl.com/en/news/2026/december/28/detroit-stays-unbeaten-at-home-with-4-3-win-over-toronto","published":"2026-12-28"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-29",
     slug: "alex-ovechkin-1700-points-capitals-beat-oilers-4-2",
     day: "Tuesday",
     headline: "Alex Ovechkin reaches 1,700 points as Capitals beat Connor McDavid's Oilers 4-2",

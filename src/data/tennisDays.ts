@@ -8,6 +8,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const tennisDays: DayEntry[] = [
   {
+    date: "2026-12-29",
+    slug: "six-kings-slam-2026-final-djokovic-musetti-alcaraz-zverev",
+    day: "Tuesday",
+    headline: "Musetti beats Alcaraz to set up Six Kings Slam final against Djokovic",
+    dek: "Lorenzo Musetti won 6-4, 7-5 without facing a break point in Riyadh. Novak Djokovic beat Alexander Zverev 6-3, 6-4.",
+    body: "Lorenzo Musetti beat Carlos Alcaraz 6-4, 7-5 in the semi-finals of the 2026 Six Kings Slam in Riyadh on Monday, 28 December, and will play Novak Djokovic in the final on Wednesday.\n\nMusetti was not supposed to be in Saudi Arabia at all. The Italian came into the six-man exhibition as a late replacement for Alex de Minaur, then beat Daniil Medvedev in the quarter-finals on Sunday. Against Alcaraz he did not face a break point and lost 10 points on serve all night, according to Sky Sports, which said it was his first win over the Spaniard since 2022.\n\nOne break settled each set. Alcaraz double-faulted on the way to dropping serve in the third game, and Musetti held on to take the opener in 40 minutes. At 5-5 in the second, Alcaraz fell 0-40 behind, saved two of the break points and hit the ball wide on the third.\n\n\"I think I never served like this,\" Musetti said on Netflix afterwards.\n\nDjokovic beat Alexander Zverev, the world No. 1, 6-3, 6-4 in the second semi-final. It took him 91 minutes. The 39-year-old finished 2026 outside the top 10 after a season of physical trouble, with one title, at the China Open.\n\nHe put the performance down to rest. \"I had the longest off-season,\" Djokovic said, comparing himself with the rest of the field, and he called it one of his best matches of the year.\n\nThe results do not count towards the rankings, because the Six Kings Slam is an exhibition. The money is real enough. Sky Sports reports that each player gets £1,171,553 for turning up and that the winner leaves with £4,686,210 in total.\n\nThere will be a new name on the trophy. Jannik Sinner won the first two editions, in 2024 and 2025, beating Alcaraz in both finals, and he is out after knee surgery: https://thearchv.ca/tennis/questions/2026-12-04/sinner-out-of-2027-australian-open-knee-surgery/\n\nTuesday is a rest day. On Wednesday, 30 December, Alcaraz plays Zverev for third place at 11:30 a.m. ET, and the final between Djokovic and Musetti is listed for 1 p.m. ET. Both are on Netflix. Djokovic's first tournament of 2027 is in Adelaide, the week before the Australian Open.\n\nSources: Sky Sports, Bleacher Report, VAVEL, Tennis Up To Date",
+    status: "verified",
+    publishedAt: "2026-12-29T02:31:04-05:00",
+    index: "index",
+    photo: {"src":"/photos/tennis-2026-12-29-six-kings-slam-musetti.webp","square":"/photos/sq/tennis-2026-12-29-six-kings-slam-musetti.webp","alt":"Lorenzo Musetti at the net at the 2026 Cincinnati Open","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Lorenzo_Musetti_Cincinnati_Open_2026.jpg","attribution":"Navin75"}},
+    seoTitle: "Six Kings Slam final: Djokovic v Musetti time and results",
+    sources: [{"outlet":"Sky Sports","url":"https://www.skysports.com/tennis/news/13628194/six-kings-slam-carlos-alcaraz-upset-by-lorenzo-musetti-as-novak-djokovic-takes-down-alexander-zverev","published":"2026-12-28"},{"outlet":"Bleacher Report","url":"https://bleacherreport.com/articles/25549880-six-kings-slam-2026-semis-scores-bracket-results-highlights-and-final-schedule","published":"2026-12-28"},{"outlet":"VAVEL","url":"https://www.vavel.com/en/more-sport/2026/12/29/tennis/1285370-musetti-stuns-alcaraz-to-reach-six-kings-slam-final.html","published":"2026-12-29"},{"outlet":"Tennis Up To Date","url":"https://tennisuptodate.com/atp/six-kings-slam-2026-results-schedule-field-prize-money-history-and-format","published":"2026-12-28"}],
+    tier: "confirmed",
+    expires: "2026-12-31",
+  },
+  {
     date: "2026-12-27",
     slug: "australian-open-2027-dates-draw-qualifying-finals",
     day: "Sunday",

@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-29",
+    slug: "josiah-trotter-jeremiah-trotter-jr-torn-acl-week-16",
+    day: "Tuesday",
+    headline: "Brothers Josiah Trotter and Jeremiah Trotter Jr. both tear ACLs in Week 16",
+    dek: "The Buccaneers rookie was hurt on Sunday, three days after his brother went down for the Eagles. Both linebackers are out for the season.",
+    body: "Josiah Trotter of the Tampa Bay Buccaneers and his older brother Jeremiah Trotter Jr. of the Philadelphia Eagles both tore an anterior cruciate ligament in Week 16 of the 2026 NFL season, according to reports on Monday, 28 December. Both are linebackers, and both seasons are over.\n\nJeremiah was hurt first, in the second quarter of the Eagles' 17-13 loss to the Houston Texans on Thursday (https://thearchv.ca/nfl/questions/2026-12-25/texans-beat-eagles-17-13-stroud-marvin-harrison-jr-46-seconds-left/). ESPN says his leg appeared to give way while he was engaged in a block, and he was carted to the locker room. Mike Garafolo of NFL Network reported the torn ligament on Monday morning.\n\nJosiah went down on Sunday in Tampa Bay's 26-9 win over the Atlanta Falcons. He was rushing quarterback Daniel Jones in the third quarter when he fell holding his knee, Yahoo Sports reported. He walked off with help and was then carted to the locker room. Adam Schefter of ESPN reported the result of his scan on Monday night.\n\nIt ends a strong first year for the younger Trotter. Tampa Bay took him in the second round of the 2026 draft, and he won a starting job over the summer. In Week 1 he returned a Joe Burrow interception 38 yards for a touchdown. He finishes with 133 tackles and two sacks from 14 games, according to Pro Football Rumors.\n\nJeremiah, 24, is in his third season. The Eagles drafted him in the fifth round in 2024, and ESPN lists him with eight starts in 14 games this year. Philadelphia already have linebacker Zack Baun on injured reserve with a back injury, which leaves Jihaad Campbell and Smael Mondon Jr. as the main pair.\n\nTheir father, Jeremiah Trotter, also played linebacker for the Eagles. He was a four-time Pro Bowl selection and is in the club's Hall of Fame.\n\nRecovery from a torn ACL usually runs most of a year. Pro Football Rumors says it is not known whether Josiah will be ready for the start of next season.\n\nBoth clubs are out of the playoff race. The Buccaneers (6-9) host the Los Angeles Rams on Sunday, 3 January at 1 p.m. ET, and the Eagles (4-11) visit the San Francisco 49ers at 4:25 p.m. ET.\n\nSources: ESPN, Yahoo Sports, Pro Football Rumors",
+    status: "verified",
+    publishedAt: "2026-12-29T02:24:43-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-29-jeremiah-trotter-jr-eagles.webp","square":"/photos/sq/nfl-2026-12-29-jeremiah-trotter-jr-eagles.webp","alt":"Philadelphia Eagles linebacker Jeremiah Trotter Jr., in a green number 54 jersey, reaches to make a tackle against the Washington Commanders in Philadelphia, January 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Commanders_at_Eagles_JAN2026_-_Deebo_Samuel.jpg","attribution":"All-Pro Reels"}},
+    seoTitle: "Josiah Trotter, Jeremiah Trotter Jr. both have torn ACLs",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50905521/trotter-brothers-suffer-torn-acls","published":"2026-12-29"},{"outlet":"Yahoo Sports","url":"https://sports.yahoo.com/nfl/breaking-news/article/buccaneers-rookie-josiah-trotter-suffers-torn-acl-3-days-after-brother-jeremiah-suffers-same-injury-014322453.html","published":"2026-12-29"},{"outlet":"Pro Football Rumors","url":"https://www.profootballrumors.com/2026/12/bucs-lb-josiah-trotter-suffers-torn-acl","published":"2026-12-28"}],
+    tier: "reported",
+  },
+  {
+    date: "2026-12-29",
     slug: "nfl-week-17-playoff-clinching-scenarios-2026",
     day: "Tuesday",
     headline: "NFL playoff picture: all seven open places could be settled in Week 17",

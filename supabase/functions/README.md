@@ -11,6 +11,10 @@ key and never sees the service role key.
 | `ticket-reply` | POST | add a message to its own ticket |
 | `register-push` | POST | register or update the daily-push token, opt-in and sport |
 
+`site-media-upload` is not for the app. The desks' upload script calls it (from the founder's Mac, with
+its own token) for a one-use link that adds one file to the public `site-media` bucket, where Buffer
+picks up images and videos. It cannot overwrite, list or delete.
+
 ## Deploy
 
 **Before any function deploy, run every suite and deploy nothing on red:**

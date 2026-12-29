@@ -8,8 +8,9 @@
    This runs last in `npm run build`. It prints the total and the largest top-level folders, warns
    above the documented Pages limit, and FAILS the build above the budget, so the growth stops at
    a line someone chose instead of at a refused deploy. DIST_BUDGET_MB overrides the budget for one
-   run. Raising the default is a decision, not a fix: prune public/media or move Buffer media off
-   Pages first. */
+   run. The budget was 2,500 MB until 29 Dec 2026, when Buffer media moved to the Supabase bucket
+   `site-media` (founder) and the site fell well under the limit; it is now set just below it. Raising
+   it is a decision, not a fix. */
 import { readdirSync, statSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -19,7 +20,7 @@ const DIST = process.env.CONTENT_OUT || join(ROOT, "dist");
 const TAG = "[check-dist-size]";
 const MB = 1024 * 1024;
 const PAGES_LIMIT_MB = 1024;
-const DEFAULT_BUDGET_MB = 2500;
+const DEFAULT_BUDGET_MB = 1000;
 
 export function budgetMb(env = process.env) {
   const raw = env.DIST_BUDGET_MB;

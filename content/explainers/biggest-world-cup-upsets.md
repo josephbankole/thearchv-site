@@ -5,7 +5,7 @@ section: "explainers"
 eyebrow: "ARCHV Explains · World Cup"
 datePublished: "2026-06-16"
 description: "The ten greatest World Cup upsets, from the USA beating England in 1950 to Saudi Arabia stunning Argentina in 2022, and why the favourites are never as safe as the bracket says."
-seoDescription: "The ten greatest World Cup upsets run from the USA beating England in 1950 to Saudi Arabia stunning Argentina in 2022. No favourite is ever safe."
+seoDescription: "The ten greatest World Cup upsets run from the USA beating England in 1950 to Saudi Arabia beating Argentina in 2022."
 quickAnswer: "The most famous World Cup upsets include the USA beating England 1-0 in 1950, North Korea knocking out Italy in 1966, Cameroon beating defending champions Argentina in 1990, Senegal beating holders France in 2002, South Korea eliminating Germany in 2018, and Saudi Arabia beating eventual winners Argentina in 2022. The thread running through all of them: at a World Cup, the gap between the favourites and everyone else is smaller than the rankings suggest."
 ogImage: "/og.jpg"
 related: []

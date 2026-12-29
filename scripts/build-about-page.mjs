@@ -112,7 +112,7 @@ const ABOUT_STYLES = `<style>
     .log .meta { font-size: .82rem; letter-spacing: .04em; color: var(--ink-muted); }
     .log .was { color: var(--ink-muted); }
     .log strong { color: var(--ink); font-weight: 600; }
-    .log .src { font-size: .85rem; color: var(--ink-muted); }
+    .log .src { font-size: .85rem; color: var(--ink-muted); overflow-wrap: anywhere; }
     .log-older { margin: 0 0 1rem; }
     .log-older > summary { cursor: pointer; padding: .6rem 0; color: var(--accent-ink); font-weight: 600; }
     .log-older > summary:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 3px; }

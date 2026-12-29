@@ -22,7 +22,7 @@ import {
   appCtaBlock, APP_CTA_STYLES, sentenceDescription, entrySeg
 } from "./shared/page-shell.mjs";
 import { publishedAt, modifiedAt, wasUpdated, dateFieldReport, torontoIso } from "./shared/entry-dates.mjs";
-import { isSourcesPara, sourcesAwareParagraph, noteLinked } from "./shared/source-links.mjs";
+import { isSourcesPara, sourcesAwareParagraph, noteLinked, storyTitles, plainOwnLinks } from "./shared/source-links.mjs";
 import { entryArt, shareArt, photoCreditHtml } from "./shared/illustrated.mjs";
 import { pageCard } from "./shared/page-card.mjs";
 import { loadDayData } from "./shared/day-data.mjs";
@@ -113,6 +113,9 @@ for (const sport of SPORTS) {
   }
 }
 
+// Headline by path, for links to our own stories inside a body (source-links.mjs).
+const STORY_TITLES = storyTitles(sections, entrySeg);
+
 /* ---------- the sources line ----------
    SOURCE_LINKS, linkSources and isSourcesPara moved to scripts/shared/source-links.mjs on
    2026-08-09, because build-rss.mjs renders the same paragraph into content:encoded and was
@@ -137,7 +140,7 @@ function bodyHtml(text, sources = []) {
       if (list) return "";
       return `<p class="article__sources">${sourcesAwareParagraph(p)}</p>`;
     }
-    return `<p>${noteLinked(sourcesAwareParagraph(p))}</p>`;
+    return `<p>${noteLinked(sourcesAwareParagraph(p, STORY_TITLES))}</p>`;
   }).filter(Boolean);
   if (list && !placed) html.push(list);
   return html.join("\n        ");
@@ -448,7 +451,7 @@ function render(entry, section, hasCard, hasWide, moreFrom, decision) {
   // its answer as the body. Those two facts drive the FAQPage block; the three football lanes file
   // news and take none.
   const faq = section.laneKey === "questions"
-    ? { question: entry.headline, answer: questionAnswer(entry.dek, entry.body) }
+    ? { question: entry.headline, answer: questionAnswer(entry.dek, plainOwnLinks(entry.body, STORY_TITLES)) }
     : null;
   const url = `${SITE}${section.base}${entrySeg(entry)}/`;
   const ogImage = hasCard ? `${SITE}${section.base}${entrySeg(entry)}/og.png` : `${SITE}/og.jpg`;
@@ -507,7 +510,7 @@ function render(entry, section, hasCard, hasWide, moreFrom, decision) {
   title: answerTitle(entry.seoTitle, [entry.headline, lane.seoSuffix, "The ARCHV"]),
   // NOT clampDescription: this family has its own metaDescription() (G11), which returns the
   // standfirst og:description and twitter:description carry, cut at a sentence only past 155.
-  metaDescription: metaDescription(entry.dek, entry.body),
+  metaDescription: metaDescription(entry.dek, plainOwnLinks(entry.body, STORY_TITLES)),
   description: entry.dek,
   socialTitle: entry.headline,
   // G1 (search plan week 4): noindex,follow when the entry was filed noindex, or when an enforced

@@ -16,7 +16,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { byDateDesc, esc, escAttr, SPORTS, laneByFeedKey, entrySeg } from "./shared/page-shell.mjs";
 import { loadDayData } from "./shared/day-data.mjs";
-import { sourcesAwareParagraph } from "./shared/source-links.mjs";
+import { sourcesAwareParagraph, storyTitles } from "./shared/source-links.mjs";
 import { publishedAt, rfc822, newest, torontoIso } from "./shared/entry-dates.mjs";
 import { isIndexable } from "./shared/retro-noindex.mjs";
 
@@ -57,6 +57,8 @@ for (const sport of SPORTS) {
     lanes.push({ base: `/${sport.urlBase}/${laneKey}/`, days: SPORT_DATA[sport.key] || [] });
   }
 }
+// Headline by path, for links to our own stories inside a body (source-links.mjs).
+const STORY_TITLES = storyTitles(lanes, entrySeg);
 // Long reads (2026-08-09). They got real URLs at /reads/<slug>/ in the same pass
 // (scripts/build-reads-pages.mjs) and a feed a reader subscribes to should carry them. Mapped
 // onto the same {headline, dek, body, date, base} shape the daily entries use, with the essay's
@@ -131,7 +133,7 @@ function bodyHtml(text) {
     .split(/\n{2,}/)
     .map((p) => p.trim())
     .filter(Boolean)
-    .map((p) => `<p>${sourcesAwareParagraph(p)}</p>`)
+    .map((p) => `<p>${sourcesAwareParagraph(p, STORY_TITLES)}</p>`)
     .join("\n");
 }
 

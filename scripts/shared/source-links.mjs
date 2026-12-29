@@ -76,14 +76,61 @@ export function linkSources(escapedText) {
   });
 }
 
-// The sources paragraph is the one that opens with "Sources:" (or "Source:"). Everything else in
-// the body is left exactly as it was: no in-body linkification, deliberately.
+// The sources paragraph is the one that opens with "Sources:" (or "Source:"). Outlet names are
+// linked there and nowhere else.
 export const isSourcesPara = (p) => /^Sources?\s*:/i.test(p);
 
-// One paragraph, escaped, and linkified only when it is the sources line. Both callers build
-// their own <p> around it (the page adds class="article__sources", the feed does not), so this
-// returns the inner HTML and nothing else.
-export const sourcesAwareParagraph = (p) => (isSourcesPara(p) ? linkSources(esc(p)) : esc(p));
+/* ---------- links to our own stories (founder, 29 Dec 2026: "Make them clickable") ----------
+   Desks file a link to an earlier story in two forms, "[words](https://thearchv.ca/...)" and a bare
+   "https://thearchv.ca/...". Both used to print as typed, brackets and all, because nothing outside
+   the sources line was linked. Only this site's own https addresses become links; an address on any
+   other host stays exactly as filed.
+     - the bracket form keeps its words;
+     - a bare address shows the target story's headline, looked up in `titles`, or the address
+       without its scheme when it is not a filed story.
+   Links are site-root ("/nfl/..."); build-rss.mjs makes them absolute for the feed.
+   `titles` is a Map of "/nfl/questions/2026-12-29/slug/" to headline, from storyTitles(). */
+const OWN_LINK_RE = /\[([^\[\]\n]+)\]\(https:\/\/(?:www\.)?thearchv\.ca(\/[^\s()<>"]*)?\)|https:\/\/(?:www\.)?thearchv\.ca(?![\w.-])(\/[^\s()<>"[\]]*)?/g;
+
+export const storyTitles = (lanes, segOf) =>
+  new Map(lanes.flatMap(({ base, days }) => days.map((d) => [`${base}${segOf(d)}/`, d.headline])));
+
+// Splits filed text into plain strings and { path, label } links. The page, the feed and the plain
+// text used in descriptions and schema all read this one parse, so they cannot disagree.
+function ownLinkParts(text, titles) {
+  const parts = [];
+  let at = 0;
+  for (const m of String(text).matchAll(OWN_LINK_RE)) {
+    const words = m[1];
+    let path = (words === undefined ? m[3] : m[2]) || "/";
+    let end = m.index + m[0].length;
+    if (words === undefined) {
+      // A full stop or comma after a bare address belongs to the sentence, not to the address.
+      const tail = path.match(/[.,;:!?'\u2019]+$/);
+      if (tail) { path = path.slice(0, -tail[0].length); end -= tail[0].length; }
+    }
+    const page = path.replace(/[?#].*$/, "").replace(/\/?$/, "/");
+    parts.push(String(text).slice(at, m.index));
+    parts.push({ path, label: words ?? titles.get(page) ?? `thearchv.ca${path}` });
+    at = end;
+  }
+  parts.push(String(text).slice(at));
+  return parts;
+}
+
+// The body as a reader sees it, with no markup: for the meta description and the FAQ answer.
+export const plainOwnLinks = (text, titles = new Map()) =>
+  ownLinkParts(text, titles).map((x) => (typeof x === "string" ? x : x.label)).join("");
+
+// One paragraph as inner HTML: escaped, our own story links made, and outlets linked when it is the
+// sources line. Both callers build their own <p> around it (the page adds
+// class="article__sources", the feed does not).
+export const sourcesAwareParagraph = (p, titles = new Map()) =>
+  isSourcesPara(p)
+    ? linkSources(esc(p))
+    : ownLinkParts(p, titles)
+      .map((x) => (typeof x === "string" ? esc(x) : `<a href="${escAttr(x.path)}">${esc(x.label)}</a>`))
+      .join("");
 
 // Dated note paragraphs ("Correction, 22 September 2026: ...", also Update / Revised / Revision)
 // link their label to the corrections log on /about/ (founder, 3 Dec 2026: "Restore both").
@@ -110,10 +157,24 @@ export const noteLinked = (html) =>
     throw new Error("linkSources self-test: the club-official phrase should link to the club site");
   }
   const body = ["Sky Sports report that Manchester United moved.", "Sources: Sky Sports."]
-    .map(sourcesAwareParagraph)
+    .map((p) => sourcesAwareParagraph(p))
     .join("\n");
   if ((body.match(/<a /g) || []).length !== 1) {
     throw new Error("linkSources self-test: only the sources paragraph may be linkified");
+  }
+  const titles = storyTitles([{ base: "/nfl/questions/", days: [{ date: "2026-12-29", slug: "a-b", headline: 'Bears & "Lions"' }] }], (d) => `${d.date}/${d.slug}`);
+  const story = "https://thearchv.ca/nfl/questions/2026-12-29/a-b/";
+  const storyLink = (label) => `<a href="/nfl/questions/2026-12-29/a-b/">${label}</a>`;
+  for (const [filed, html, plain] of [
+    [`They [beat <them>](${story}). Next`, `They ${storyLink("beat &lt;them&gt;")}. Next`, "They beat <them>. Next"],
+    [`It is here: ${story}`, `It is here: ${storyLink('Bears &amp; "Lions"')}`, 'It is here: Bears & "Lions"'],
+    [`Won (${story}), then ${story}.`, `Won (${storyLink('Bears &amp; "Lions"')}), then ${storyLink('Bears &amp; "Lions"')}.`, 'Won (Bears & "Lions"), then Bears & "Lions".'],
+    ["See https://thearchv.ca/about/.", 'See <a href="/about/">thearchv.ca/about/</a>.', "See thearchv.ca/about/."],
+    ["[x](https://example.com/a) https://thearchv.ca.evil.com/ [y](javascript:alert)", null, null],
+  ]) {
+    const got = sourcesAwareParagraph(filed, titles);
+    if (got !== (html ?? filed)) throw new Error(`own-link self-test: expected ${html ?? filed}, got ${got}`);
+    if (plainOwnLinks(filed, titles) !== (plain ?? filed)) throw new Error(`own-link self-test: plain text of ${filed} is wrong`);
   }
   const note = noteLinked("Correction, 22 September 2026: this page said 982 days.");
   if (!note.startsWith('<a class="article__note-link" href="/about/#log">Correction, 22 September 2026</a>:')) {

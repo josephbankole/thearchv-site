@@ -13,6 +13,7 @@ teams: ["Manchester City", "Brighton & Hove Albion"]
 score: "Manchester City 4 - 0 Brighton & Hove Albion"
 players: ["Bunny Shaw", "Alex Greenwood", "Vivianne Miedema", "Fran Kirby"]
 description: "Manchester City 4-0 Brighton & Hove Albion, Wembley, 31 May 2026: City complete the Women's Super League and FA Cup double in front of 43,917 on Brighton's first final day."
+seoDescription: "Manchester City beat Brighton & Hove Albion 4-0 in the Women's FA Cup final at Wembley on 31 May 2026 to complete a Women's Super League and FA Cup double."
 quickAnswer: "Manchester City beat Brighton & Hove Albion 4-0 in the 2026 Women's FA Cup final at Wembley Stadium on 31 May 2026, in front of 43,917. Bunny Shaw, Alex Greenwood, Aoba Fujino and Vivianne Miedema scored. City completed the domestic double after winning the Women's Super League; it was Brighton's first women's cup final."
 ogImage: "/og.jpg"
 related: []

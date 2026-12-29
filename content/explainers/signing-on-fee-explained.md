@@ -5,6 +5,7 @@ section: "explainers"
 eyebrow: "ARCHV Explains · Transfer mechanics"
 datePublished: "2026-08-24"
 description: "What a signing-on fee is, why it is paid in instalments rather than a lump, how it differs from a loyalty bonus, and why a free transfer often costs more than a cheap one."
+seoDescription: "A signing-on fee is usually paid in instalments and is different from a loyalty bonus. It helps explain why a free transfer can cost more than a cheap one."
 quickAnswer: "A signing-on fee is money paid to the player for agreeing to join or to sign a new contract, separate from wages and separate from the transfer fee paid to his old club. It is usually split into instalments across the contract's years rather than handed over on day one, and it is a large part of why free transfers are rarely cheap."
 players: ["Karl Darlow"]
 ogImage: "/og.jpg"

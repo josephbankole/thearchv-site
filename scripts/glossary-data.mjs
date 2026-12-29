@@ -20,6 +20,9 @@
               FAQPage/DefinedTerm answer text in the page's JSON-LD, so keep it free of &, <, >
               and " to stay byte-identical across the escaped HTML and the JSON. Its first
               sentence is reused as the page's meta description.
+     seoDescription OPTIONAL, 2026-12-29: the meta, og and twitter description, 155 characters or
+              fewer, for an `answer` whose first sentence is longer. It is not on the page, so
+              setting one does not move `updated`.
      depth    2-3 short paragraphs of history / why it matters / a concrete pre-2025 example.
      revision OPTIONAL, 2026-11-30 (search plan item (d), glossary deepening): { date, note, cases:
               [{ q, paras }], sources: [{ label, url }] }. Rendered after `depth` as the dated note,
@@ -126,6 +129,7 @@ export const glossaryEntries = [
     updated: "2026-07-14",
     title: "The low block",
     question: "What is a low block?",
+    seoDescription: "A low block is a defensive shape in which a football team drops almost every outfield player into its own half to deny the opponent space in behind.",
     answer:
       "A low block is a defensive shape in which a team drops almost every outfield player into their own half, often to the edge of their own box, to deny space in behind and force the opponent to break them down in a crowded area. It trades possession for compactness, usually to protect a lead against a stronger side.",
     depth: [
@@ -182,6 +186,7 @@ export const glossaryEntries = [
     updated: "2026-07-28",
     title: "A loan with an obligation to buy",
     question: "What is a loan with an obligation to buy?",
+    seoDescription: "A loan with an obligation to buy is a temporary transfer the club must make permanent once agreed conditions are met, such as appearances or promotion.",
     answer:
       "A loan with an obligation to buy is a transfer structure in which a player moves to a club temporarily, but that club must sign them permanently once agreed conditions are met, such as appearances played or promotion. It differs from a loan with an option to buy, where the permanent deal is a choice, not a requirement.",
     depth: [
@@ -199,6 +204,7 @@ export const glossaryEntries = [
     updated: "2026-07-28",
     title: "A loan with an option to buy",
     question: "What is a loan with an option to buy?",
+    seoDescription: "A loan with an option to buy is a temporary transfer in which the borrowing club can, but need not, sign the player permanently at a pre-agreed price.",
     answer:
       "A loan with an option to buy is a temporary transfer in which the borrowing club has the right, but not the duty, to sign the player permanently at a price fixed in advance. If the club declines, the player simply returns to their parent club when the loan ends.",
     depth: [
@@ -482,6 +488,7 @@ export const glossaryEntries = [
     updated: "2026-07-28",
     title: "Personal terms",
     question: "What does agreeing personal terms mean?",
+    seoDescription: "Personal terms are the parts of a transfer agreed between the club and the player, such as wages, contract length, bonuses and image rights.",
     answer:
       "Personal terms are the parts of a transfer agreed between the club and the player rather than between the two clubs: wages, contract length, bonuses, image rights and any release clause. A deal needs both, so a fee agreed between clubs still collapses if personal terms cannot be settled.",
     depth: [
@@ -496,6 +503,7 @@ export const glossaryEntries = [
     updated: "2026-07-28",
     title: "The transfer medical",
     question: "What happens in a football transfer medical?",
+    seoDescription: "A transfer medical is the physical examination a signing club runs before completing a deal, including injury scans, cardiac screening and blood tests.",
     answer:
       "A transfer medical is the physical examination a signing club runs before completing a deal, covering scans of past injuries, cardiac screening, blood tests and movement assessments. It is a risk check on a long and expensive contract, and a poor result can reduce the fee or end the transfer.",
     depth: [
@@ -625,6 +633,7 @@ export const glossaryEntries = [
     updated: "2026-07-28",
     title: "Add-ons in a transfer fee",
     question: "What are add-ons in a transfer fee?",
+    seoDescription: "Add-ons are extra payments on top of a base transfer fee, triggered only if agreed conditions happen, such as appearances, goals or a trophy.",
     answer:
       "Add-ons are extra payments on top of a base transfer fee, triggered only if agreed conditions happen: a number of appearances, goals, international caps, a trophy or qualification for European competition. They let a buying club pay less up front and a selling club share in the player succeeding.",
     depth: [
@@ -779,6 +788,7 @@ export const glossaryEntries = [
     updated: "2026-07-28",
     title: "Domestic and international transfer windows",
     question: "What is the difference between a domestic and an international transfer window?",
+    seoDescription: "Every national association sets two registration periods with FIFA: one for transfers in and out of the country, and one for moves between its own clubs.",
     answer:
       "Every national association sets two registration periods with FIFA: an international window governing transfers in and out of the country, and a domestic window for moves between clubs in the same association. They usually run together, but they can close at different times, so the two deadlines are not always the same hour.",
     depth: [
@@ -924,6 +934,7 @@ export const glossaryEntries = [
     updated: "2026-07-28",
     title: "Formula 1 power unit allocation",
     question: "How many engines can a Formula 1 driver use in a season?",
+    seoDescription: "Each Formula 1 driver gets a fixed allocation of power unit parts for the season, counted separately for each part, such as the engine and turbocharger.",
     answer:
       "Each Formula 1 driver gets a fixed allocation of power unit parts for the season, counted separately for the engine, turbocharger, energy store, electrical components and exhaust. Going past the allowance for any one part brings a grid penalty, ten places for the first extra part and five for each one after.",
     depth: [

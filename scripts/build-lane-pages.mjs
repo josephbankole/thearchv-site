@@ -60,7 +60,8 @@ const TODAY = torontoIso().slice(0, 10);
 const LANES = {
   transfer: { ...LANE_META.transfer, days: transferDays, glossary: ["loan-with-obligation", "xg"], intro: "Manchester United transfer news. A deal marked VERIFIED is done and confirmed; one marked RUMOUR is a reported link, not yet a certainty." },
   "world-cup": { ...LANE_META["world-cup"], days: worldCupDays, glossary: ["var", "offside"], intro: "World Cup 2026 and international football, men's and women's, every competition covered while it is being played." },
-  leagues: { ...LANE_META.leagues, days: leaguesDays, glossary: ["pressing", "half-space"], intro: "The club season across the Premier League, the Champions League and the rest of Europe's top divisions: title races, promotions, relegation fights and the sackings behind them." },
+  leagues: { ...LANE_META.leagues, days: leaguesDays, glossary: ["pressing", "half-space"], intro: "The club season across the Premier League, the Champions League and the rest of Europe's top divisions: title races, promotions, relegation fights and the sackings behind them.",
+    seoDescription: "The ARCHV follows the club season in the Premier League, the Champions League and Europe's other top divisions, from title races to relegation fights." },
 };
 
 function laneCard(entry, laneKey) {
@@ -126,7 +127,7 @@ function render(laneKey, lane) {
 
   return `${documentShell({
   title: clampTitle(pageTitle.split(" \u00b7 ")),
-  metaDescription: clampDescription(lane.intro),
+  metaDescription: lane.seoDescription || clampDescription(lane.intro),
   description: lane.intro,
   socialTitle,
   robots: ROBOTS_INDEXABLE,

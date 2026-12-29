@@ -5,6 +5,7 @@ section: "explainers"
 eyebrow: "ARCHV Explains · World Cup"
 datePublished: "2026-07-01"
 description: "Canada's full World Cup story: a scoreless debut in 1986, a 36-year wait, Alphonso Davies' record-fast goal in 2022, and the 2026 co-host run that finally delivered a first-ever knockout win."
+seoDescription: "Canada's World Cup story runs from a scoreless debut in 1986, through a 36-year wait, to a first knockout win as co-hosts of the 2026 tournament."
 quickAnswer: "Canada have played at three World Cups: 1986, 2022 and 2026. They lost all three games without scoring in 1986 and finished bottom of their group in 2022, despite Alphonso Davies' record-fast opener. As 2026 co-hosts, they beat South Africa 1-0 in the Round of 32 to reach the knockout stage for the first time ever."
 ogImage: "/og.jpg"
 related: ["biggest-world-cup-upsets", "usa-at-the-world-cup"]

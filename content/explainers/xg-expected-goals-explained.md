@@ -5,6 +5,7 @@ section: "explainers"
 eyebrow: "ARCHV Explains · Football data"
 datePublished: "2026-08-24"
 description: "How expected goals is calculated, what a 0.08 chance actually means, why Manchester United can post 1.81 xG and lose 2-0, and the four things xG genuinely cannot tell you."
+seoDescription: "Manchester United can post 1.81 xG and lose 2-0. This page explains how expected goals is calculated, what a 0.08 chance means and what xG cannot tell you."
 quickAnswer: "Expected goals, or xG, assigns every shot a probability of being scored based on how similar shots have historically been converted, using distance, angle, body part, assist type and defensive pressure. A team's xG for a match is the sum of those probabilities. It measures chance quality, not what happened, and it is a poor guide over one match and a good one over a season."
 players: []
 ogImage: "/og.jpg"

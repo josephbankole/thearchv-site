@@ -1,0 +1,49 @@
+{
+  "_note": "Search-only descriptions for pages whose text lives in desk-owned src/data files: dated desk entries and long reads, keyed by page path. `from` is the standfirst (or a long read's first sentence) the line was written from, copied word for word. The build uses `description` only while that text is unchanged, so a corrected standfirst never ships beside an old summary: scripts/shared/search-descriptions.mjs. 155 characters or fewer, no fact that is not on the page. It lives here, not in src/data, because the desks write those files straight to main. Content pages, glossary entries and the lane fronts carry their own `seoDescription` instead.",
+  "byPath": {
+    "/desk/leagues/2026-08-13/": {
+      "from": "Manchester United drew 1-1 with Leeds United at a sold-out Croke Park on Wednesday 12 August 2026 and won the pre-season penalty shootout 5-4, with Joshua Zirkzee scoring and Bruno Fernandes missing from the spot.",
+      "description": "Manchester United drew 1-1 with Leeds United in pre-season at Croke Park on Wednesday 12 August 2026 and won the penalty shootout 5-4."
+    },
+    "/desk/leagues/2026-08-14/": {
+      "from": "The 2026-27 Premier League season opens on Friday 21 August with Arsenal against newly promoted Coventry City at the Emirates, the first of 380 matches that end on 30 May 2027.",
+      "description": "The 2026-27 Premier League season opens on Friday 21 August with Arsenal against newly promoted Coventry City at the Emirates and ends on 30 May 2027."
+    },
+    "/desk/transfer/2026-07-29/": {
+      "from": "Manchester United have agreed personal terms with Manu Kone and have spoken to his agents, but no offer has reached AS Roma, who need a sale by Friday to stay inside their UEFA settlement.",
+      "description": "Manchester United have agreed personal terms with Manu Kone, but no offer has reached AS Roma, who need a sale by Friday to stay inside a UEFA settlement."
+    },
+    "/desk/transfer/2026-08-13/": {
+      "from": "Manchester United have turned to RB Leipzig captain David Raum after Newcastle United refused to sell Lewis Hall, with TEAMtalk reporting a £34m release clause and a player open to the move.",
+      "description": "Manchester United have turned to RB Leipzig captain David Raum, with a £34m release clause reported, after Newcastle United refused to sell Lewis Hall."
+    },
+    "/desk/transfer/2026-08-14/": {
+      "from": "Fabrizio Romano reports concrete and strong chances that Marcus Rashford stays at Manchester United this season, with the No.14 shirt his and first minutes since December 2024 expected against AC Milan in Wroclaw on Saturday.",
+      "description": "Fabrizio Romano reports strong chances that Marcus Rashford stays at Manchester United this season, with the No.14 shirt and minutes due against AC Milan."
+    },
+    "/desk/transfer/2026-08-18/": {
+      "from": "Sky Sports and Fabrizio Romano both reported on 18 August that the captain is staying, that Manchester United are negotiating a new deal, and that the release clause foreign clubs could once trigger has expired.",
+      "description": "Bruno Fernandes is staying at Manchester United and a new deal is being negotiated, Sky Sports and Fabrizio Romano both reported on 18 August."
+    },
+    "/desk/world-cup/2026-09-22/": {
+      "from": "DPR Korea beat Canada 2-0 in the quarter-final of the FIFA Under-20 Women's World Cup in Lodz on Sunday, with both goals in stoppage time, and the shot count read 29 to 4.",
+      "description": "DPR Korea beat Canada 2-0 in the FIFA Under-20 Women's World Cup quarter-final in Lodz on Sunday, with both goals in stoppage time and 29 shots to 4."
+    },
+    "/reads/manchester-city-guilty-on-114-of-115-charges-reports-say/": {
+      "from": "Two of this week’s biggest decisions came out of rooms nobody else can see into: a commission’s verdict that has not been published, and a stewards’ penalty the driver was in no position to serve.",
+      "description": "The commission verdict on Manchester City has not been published, and a stewards' penalty went to a driver who was in no position to serve it."
+    },
+    "/reads/trinity-rodman-x-ben-shelton/": {
+      "from": "Just after three in the morning in New York, Ben Shelton closed out a five-set quarter-final against Carlos Alcaraz, the defending champion, and the US Open had its latest finish on record.",
+      "description": "Ben Shelton beat defending champion Carlos Alcaraz in a five-set US Open quarter-final that ended after 3am, the tournament's latest finish on record."
+    },
+    "/reads/four-brasileirao-players-manchester-united-could-sign-in-january/": {
+      "from": "Manchester United lost 4-0 at home to Brentford on Saturday 28 November, Mauricio Pochettino's first match at Old Trafford, and went to bed 19th in the Premier League with eight points from 12 games (ESPN).",
+      "description": "Manchester United lost 4-0 at home to Brentford on 28 November, Mauricio Pochettino's first match at Old Trafford, and sat 19th in the Premier League."
+    },
+    "/reads/wta-finals-practice-mics-were-live-and-the-wta-told-nobody/": {
+      "from": "Two tours spent this week explaining themselves: the WTA over live microphones on the practice courts at the WTA Finals, the DP World Tour over a tuft of grass in Abu Dhabi.",
+      "description": "The WTA spent this week explaining live microphones on the WTA Finals practice courts, and the DP World Tour a tuft of grass in Abu Dhabi."
+    }
+  }
+}

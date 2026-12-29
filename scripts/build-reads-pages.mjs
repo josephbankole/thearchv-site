@@ -22,6 +22,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadDayData } from "./shared/day-data.mjs";
 import { appendUrls } from "./shared/sitemap.mjs";
+import { searchDescription } from "./shared/search-descriptions.mjs";
 import {
   SITE, esc, escAttr, longDate, clampTitle, clampDescription,
   masthead, footer, documentShell, ROBOTS_INDEXABLE,
@@ -99,10 +100,10 @@ const words = (body) => longreadPlain(body);
    itself refuses to default them. og:type is "article" on the index as well as on the reads, which
    is how this family has always shipped. `ogImage` is the essay's own card (2026-10-12) when
    page-card.mjs drew one, the site-wide /og.jpg otherwise and on the /reads/ front. */
-function head({ title, description, url, extraLd, ogImage = `${SITE}/og.jpg` }) {
+function head({ title, description, metaDescription = null, url, extraLd, ogImage = `${SITE}/og.jpg` }) {
   return documentShell({
     title: clampTitle([title, "The ARCHV"]),
-    metaDescription: clampDescription(description),
+    metaDescription: metaDescription || clampDescription(description),
     description,
     socialTitle: title,
     robots: ROBOTS_INDEXABLE,
@@ -146,6 +147,7 @@ function renderRead(read, hasCard = false) {
   return `${head({
   title: plainTitle(read.title),
   description,
+  metaDescription: searchDescription(path, description),
   url,
   ogImage,
   extraLd: {

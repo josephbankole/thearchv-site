@@ -19,7 +19,7 @@ import {
   deskNav, masthead, footer, documentShell, ROBOTS_INDEXABLE, ROBOTS_NOINDEX_FOLLOW,
   cspMeta, scriptHash, extractScriptBody, MASTHEAD_SCRIPT_HASH, POSTHOG_SCRIPT_HASH,
   SPORTS, QUESTION_LANE_META, ORG_REF, ORG_NODE, DESK_BYLINE, DESK_DISCLOSURE, HOW_MADE_PATH,
-  appCtaBlock, APP_CTA_STYLES, sentenceDescription, entrySeg
+  appCtaBlock, APP_CTA_STYLES, sentenceDescription, DESC_MAX, entrySeg
 } from "./shared/page-shell.mjs";
 import { publishedAt, modifiedAt, wasUpdated, dateFieldReport, torontoIso } from "./shared/entry-dates.mjs";
 import { isSourcesPara, sourcesAwareParagraph, noteLinked, linkNoteSources, storyTitles, plainOwnLinks } from "./shared/source-links.mjs";
@@ -27,6 +27,7 @@ import { entryArt, shareArt, photoCreditHtml } from "./shared/illustrated.mjs";
 import { pageCard } from "./shared/page-card.mjs";
 import { loadDayData } from "./shared/day-data.mjs";
 import { appendUrls } from "./shared/sitemap.mjs";
+import { searchDescription } from "./shared/search-descriptions.mjs";
 import { retroNoindex, retroNoindexReport, retroInSitemap } from "./shared/retro-noindex.mjs";
 import { glossaryEntries } from "./glossary-data.mjs";
 import { sentences, abbreviationStop } from "./shared/sentences.mjs";
@@ -184,7 +185,6 @@ function expiryLine(entry, section) {
      - never an ellipsis.
    The rule itself is sentenceDescription() in scripts/shared/page-shell.mjs, shared with
    clampDescription(), so the two families cannot drift. */
-const DESC_MAX = 155;
 function metaDescription(dek, body = "") {
   const firstPara = String(body).split(/\n{2,}/).map((p) => p.trim()).filter(Boolean)[0] || "";
   return sentenceDescription(dek, DESC_MAX, { then: firstPara });
@@ -509,8 +509,9 @@ function render(entry, section, hasCard, hasWide, moreFrom, decision) {
   // headline + entity suffix path, byte-identical for every entry filed before 2026-09-11.
   title: answerTitle(entry.seoTitle, [entry.headline, lane.seoSuffix, "The ARCHV"]),
   // NOT clampDescription: this family has its own metaDescription() (G11), which returns the
-  // standfirst og:description and twitter:description carry, cut at a sentence only past 155.
-  metaDescription: metaDescription(entry.dek, plainOwnLinks(entry.body, STORY_TITLES)),
+  // standfirst og:description and twitter:description carry, cut at a sentence only past 155. A
+  // hand-written short line wins (scripts/data/search-descriptions.json).
+  metaDescription: searchDescription(`${section.base}${entrySeg(entry)}/`, entry.dek) ?? metaDescription(entry.dek, plainOwnLinks(entry.body, STORY_TITLES)),
   description: entry.dek,
   socialTitle: entry.headline,
   // G1 (search plan week 4): noindex,follow when the entry was filed noindex, or when an enforced

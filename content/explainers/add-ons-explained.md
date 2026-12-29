@@ -5,6 +5,7 @@ section: "explainers"
 eyebrow: "ARCHV Explains · Transfer mechanics"
 datePublished: "2026-08-24"
 description: "What add-ons in a transfer fee actually are, why two reporters can print two different fees for the same deal, and how Carlos Baleba's move was reported as both 65 and 70 million pounds without either being wrong."
+seoDescription: "Add-ons are why two reporters can print different fees for the same transfer. Carlos Baleba's was reported as both £65m and £70m, and neither was wrong."
 quickAnswer: "Add-ons are conditional payments on top of a guaranteed transfer fee, triggered by things like appearances, goals, trophies or the buying club qualifying for a competition. They are only paid if the condition happens. This is why one outlet reports 65 million pounds and another 70 million for the same transfer: one is quoting the guaranteed fee, the other the maximum."
 players: ["Carlos Baleba", "Andrey Santos"]
 ogImage: "/og.jpg"

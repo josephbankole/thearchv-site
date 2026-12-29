@@ -10,6 +10,21 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-29",
+    slug: "nuggets-waive-demar-derozan-26-games",
+    day: "Tuesday",
+    headline: "Nuggets waive DeMar DeRozan after 26 games, all of them off the bench",
+    dek: "Denver released the six-time All-Star on 28 December. Coach David Adelman says he struggled to find rhythm in short spells as a substitute.",
+    body: "The Denver Nuggets waived DeMar DeRozan on Monday, 28 December 2026, ending the six-time All-Star's stay after 26 games, every one of them as a substitute. If no team claims him off waivers, the 37-year-old forward becomes a free agent who can sign almost anywhere.\n\n\"The way it ended is not the way I wanted it to,\" Nuggets coach David Adelman told reporters. He said DeRozan \"was having a hard time finding his rhythm with the minutes he was playing\", and that the front office, the player and his agent had all agreed it was better to move on.\n\nWe reported on 25 December that the two sides were working on a split (https://thearchv.ca/basketball/questions/2026-12-25/demar-derozan-nuggets-split-away-from-team/). DeRozan played six first-half minutes in the win over the Los Angeles Lakers on 23 December and did not appear after half-time. He then missed the Christmas Day game at Golden State and Sunday's win over the Indiana Pacers.\n\nOne detail from that night is now disputed. ESPN's Shams Charania first reported that DeRozan had left the arena early, and our 25 December story repeated it. Sam Amick of The Athletic reports that he stayed in the locker room for the rest of the game and later apologised to his team-mates and coaches, according to Hoops Rumors.\n\nDeRozan averaged 9.8 points and 2.3 rebounds for Denver and shot a career-low 41 per cent. He had played at least 24 minutes in each of the first five games, ESPN says. Then his time shrank, and the 16 December trade that sent Aaron Gordon to the LA Clippers brought back Rui Hachimura, Derrick Jones Jr. and Kris Dunn, who all play ahead of him (https://thearchv.ca/basketball/questions/2026-12-17/nuggets-trade-aaron-gordon-clippers-hachimura-jones-dunn/).\n\nHe started all 1,187 games he played over the previous 16 seasons for the Toronto Raptors, San Antonio Spurs, Chicago Bulls and Sacramento Kings. He is 16th on the NBA's career scoring list and has never won a championship.\n\nThe Kings are the one team that cannot sign him. They waived him in July with $10 million of his $25.7 million salary guaranteed, and spread that money over three seasons, which rules out a return. His Denver contract was a one-year deal for the veteran minimum, about $3.9 million.\n\nThe Nuggets lost 113-101 to the Minnesota Timberwolves a few hours after the announcement, which ended a run of four straight wins and left them 18-13. The same two teams play again in Minneapolis on Thursday, 31 December at 4 p.m. ET.\n\nSources: ESPN, NBA.com (AP), Hoops Rumors",
+    status: "verified",
+    publishedAt: "2026-12-29T02:14:09-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-17-nuggets-trade-aaron-gordon-clippers.webp","square":"/photos/sq/basketball-2026-12-17-nuggets-trade-aaron-gordon-clippers.webp","alt":"Denver Nuggets players at the free-throw line at Ball Arena in Denver, photographed March 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:Knicks_@_Nuggets,_Ball_Arena,_2026.jpg","attribution":"MhcL947"}},
+    seoTitle: "Nuggets waive DeMar DeRozan after 26 games",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50902680/sources-nuggets-granting-veteran-demar-derozan-release","published":"2026-12-28"},{"outlet":"NBA.com (AP)","url":"https://www.nba.com/news/nuggets-waive-veteran-swingman-demar-derozan-ending-short-stint-with-nikola-jokic-and-the-team","published":"2026-12-28"},{"outlet":"Hoops Rumors","url":"https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html","published":"2026-12-28"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-29",
     slug: "raptors-beat-pelicans-108-95-rj-barrett-27-barnes-update",
     day: "Tuesday",
     headline: "RJ Barrett scores 27 as Raptors beat Pelicans 108-95 to end three-game skid",

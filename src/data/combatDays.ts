@@ -8,6 +8,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const combatDays: DayEntry[] = [
   {
+    date: "2026-12-29",
+    slug: "kazuto-ioka-reymart-gaballo-daiya-kira-vargas-tokyo-new-years-eve",
+    day: "Tuesday",
+    headline: "Kazuto Ioka headlines Tokyo on New Year's Eve as unbeaten Kira and Vargas meet for a WBA belt",
+    dek: "Ioka v Reymart Gaballo tops the 31 December card in Ota, streaming in Japan from midnight ET. Daiya Kira goes for a title in a second division.",
+    body: "Kazuto Ioka fights Reymart Gaballo at the Ebara Wave Arena Ota in Tokyo on Thursday, 31 December 2026, at the top of a New Year's Eve card whose broadcast starts at 2 p.m. in Japan. That is midnight in Toronto and New York as Wednesday turns into Thursday, and 5 a.m. in the UK.\n\nThe main event is not for a world title. The Ring reports that it is an IBF bantamweight eliminator for the No. 2 position. Ioka is ranked sixth by the IBF and Gaballo twelfth.\n\nIoka, 37, has won world titles at strawweight, junior flyweight, flyweight and junior bantamweight, and wants to become the first Japanese boxer to win one in a fifth division. He tried in May and lost a 12-round decision to WBC champion Takuma Inoue. His record is 32-5-1 with 17 knockouts, and this will be the 14th time he has boxed on New Year's Eve.\n\nGaballo, a 30-year-old from the Philippines, is 31-2 with 26 knockouts. Nonito Donaire stopped him in 2020 and Kenbun Torres did it in one round in May 2024. He has won four in a row since.\n\nThe title bout is at flyweight. Daiya Kira, 5-0, meets Venezuela's Jean Carlos Vargas, 22-0, over 12 rounds. Kira won the WBA \"regular\" light flyweight title on 2 September by stopping Carlos Cañizales in the seventh round in Yokohama, and is moving up for a second title in what will be his sixth professional fight.\n\nThe status of the belt is unclear. The Ring describes it as the vacant WBA \"regular\" flyweight title, the secondary belt the WBA hands out in a division where it also has a \"super\" champion. Max Boxing found that the WBA's November list still named Sergio Mendoza as its flyweight champion, and it could find nothing from the WBA confirming that he had been moved up. ESPN's schedule lists the bout without a title.\n\nFormer WBC flyweight champion Daigo Higa boxes Yonnaiquer Rondon over eight rounds. Akane Fujiwara and Peeyalux Sanpokang also meet over eight, for Fujiwara's regional OPBF women's super bantamweight title.\n\nU-NEXT is streaming the card in Japan only. Max Boxing had found no broadcaster in the United States or the UK when it last checked, on 27 December.\n\nTokyo has a world title fight again on 11 January, when WBC junior flyweight champion Shokichi Iwata faces WBA and WBO champion Rene Santiago.\n\nSources: The Ring, Max Boxing, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-29T02:37:39-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-29-ota-city-gymnasium-tokyo.webp","square":"/photos/sq/combat-2026-12-29-ota-city-gymnasium-tokyo.webp","alt":"The main arena at Ota City General Gymnasium in Tokyo, now the Ebara Wave Arena Ota, set up for basketball, photographed November 2025","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%94%B0%E5%8C%BA%E7%B7%8F%E5%90%88%E4%BD%93%E8%82%B2%E9%A4%A8_%E3%83%A1%E3%82%A4%E3%83%B3%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%8A.jpg"}},
+    seoTitle: "Ioka vs Gaballo, Kira vs Vargas: Tokyo card, start time",
+    sources: [{"outlet":"The Ring","url":"https://www.ringmagazine.com/news/kazuto-ioka-reymart-gaballo-headlines-dec-31-card-in-japan-7yEBRemGyoX4Zwnz3KKPL4","published":"2026-12-01"},{"outlet":"Max Boxing","url":"https://www.maxboxing.com/news/daiya-kira-v-jean-carlos-vargas-preview-uk-time-and-how-to-watch","published":"2026-12-22"},{"outlet":"ESPN","url":"https://www.espn.com/boxing/story/_/id/12508267/boxing-schedule","published":"2026-12-29"}],
+    tier: "confirmed",
+    expires: "2027-01-01",
+  },
+  {
     date: "2026-12-25",
     slug: "cedric-doumbe-knocks-out-jake-paul-sixth-round-dubai",
     day: "Friday",

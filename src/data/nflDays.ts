@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-29",
+    slug: "nfl-week-17-playoff-clinching-scenarios-2026",
+    day: "Tuesday",
+    headline: "NFL playoff picture: all seven open places could be settled in Week 17",
+    dek: "Seven teams are in and seven more can clinch in Week 17. The Bears and Lions play for the NFC North, and the Bills need one result for the top seed.",
+    body: "Seven of the 14 NFL playoff places are taken with two weeks of the 2026 regular season left, and the other seven could all be settled in Week 17, which runs from Thursday, 31 December to Monday, 4 January. The Buffalo Bills, Denver Broncos and Jacksonville Jaguars are in from the AFC. The San Francisco 49ers, Chicago Bears, Carolina Panthers and Detroit Lions are in from the NFC.\n\nThe scenarios below are the ones published by Sports Illustrated after Monday night's game, checked against USA Today's list.\n\nThe Bills (13-2) take the AFC's No. 1 seed and its first-round bye with a win or a tie at the Miami Dolphins on Sunday. A Jaguars loss or tie at home to the Washington Commanders on Saturday would do it for them a day early.\n\nThe Cincinnati Bengals (10-5) play first, at home to the Baltimore Ravens on Thursday at 8:15 p.m. ET. A win gives them the AFC North, and a tie is enough for a playoff place. The Kansas City Chiefs (10-5) are in if they win at the Los Angeles Chargers on Saturday night. If they lose, the Broncos (11-4) are AFC West champions.\n\nCincinnati and Kansas City can also get in through somebody else's bad weekend. A loss for the Pittsburgh Steelers is enough for both, and so is a loss or tie for either the New England Patriots or the Cleveland Browns.\n\nPittsburgh (8-6-1) must win at the Tennessee Titans and have Cleveland or New England lose. The Patriots (8-7) need to beat Denver on Sunday night and have the Browns (8-7) lose at home to the Indianapolis Colts. The Browns cannot clinch this week.\n\nIn the NFC, the winner of Sunday's game between the Lions and Bears, both 12-3, takes the NFC North. Detroit set that up by beating the New York Giants 17-10 (https://thearchv.ca/nfl/questions/2026-12-29/lions-beat-giants-17-10-bears-nfc-north-decider/). If they tie, the 49ers (13-2) can secure the No. 1 seed by beating the Philadelphia Eagles.\n\nThe Minnesota Vikings (10-5) are through with a win at the New York Jets, or if the Los Angeles Rams or Seattle Seahawks lose. The Seahawks (10-5) need a win or a tie at the Panthers, or a Green Bay Packers loss or tie against the Houston Texans on Monday.\n\nThe Giants (8-6-1) win the NFC East if they beat the Dallas Cowboys and the Commanders (7-7-1) lose or tie. The Rams and Packers, both 8-7, are still alive but can only be knocked out this week, not go through.\n\nThe Bengals and Ravens kick off at Paycor Stadium at 8:15 p.m. ET on Thursday.\n\nSources: Sports Illustrated, USA Today via Yahoo Sports, NFL.com",
+    status: "verified",
+    publishedAt: "2026-12-29T02:24:34-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-29-joe-burrow-bengals.webp","square":"/photos/sq/nfl-2026-12-29-joe-burrow-bengals.webp","alt":"Cincinnati Bengals quarterback Joe Burrow holding a football during offseason training in Los Angeles, July 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Joe_Burrow_during_offseason_training_in_Los_Angeles_-_2026-07-13.jpg","attribution":"FinleySim"}},
+    seoTitle: "NFL Week 17 playoff clinching scenarios for every team",
+    sources: [{"outlet":"Sports Illustrated","url":"https://www.si.com/nfl/nfl-week-17-playoff-clinching-scenarios-2026","published":"2026-12-29"},{"outlet":"USA Today via Yahoo Sports","url":"https://sports.yahoo.com/nfl/articles/nfl-playoffs-far-division-winners-190700147.html","published":"2026-12-28"},{"outlet":"NFL.com","url":"https://www.nfl.com/playoffs/playoff-picture/"}],
+    tier: "confirmed",
+    expires: "2027-01-04",
+  },
+  {
+    date: "2026-12-29",
     slug: "lions-beat-giants-17-10-bears-nfc-north-decider",
     day: "Tuesday",
     headline: "Lions beat Giants 17-10 to set up NFC North decider against Bears",

@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const tennisDays: DayEntry[] = [
   {
     date: "2026-12-29",
+    slug: "carlos-alcaraz-right-knee-treatment-australian-open-2027",
+    day: "Tuesday",
+    headline: "Alcaraz reveals right knee treatment three weeks before Australian Open defence",
+    dek: "Carlos Alcaraz says the knee concerns him \"a little bit\" and limited his practice, but he has not withdrawn from the 2027 Australian Open.",
+    body: "Carlos Alcaraz says his right knee is worrying him \"a little bit\" less than three weeks before he defends his Australian Open title, after treatment that cut into his practice time.\n\nThe 23-year-old Spaniard was speaking in Riyadh on Monday, 28 December, hours after he lost 6-4, 7-5 to Lorenzo Musetti in the semi-finals of the Six Kings Slam, an exhibition: https://thearchv.ca/tennis/questions/2026-12-29/six-kings-slam-2026-final-djokovic-musetti-alcaraz-zverev/\n\n\"After my holidays, I had a couple of treatments on my right knee. I wasn't able to practice a lot before coming to this tournament,\" Alcaraz said, in comments released by the organisers and carried by Tennis Majors. He said the knee was not why he lost, and that it would be fine \"in the next few days\".\n\nHe has not pulled out of anything. Alcaraz is still due to play Alexander Zverev for third place in Riyadh on Wednesday, 30 December.\n\nThe knee has been strapped before. Alcaraz had a bandage on it at his first practice in Turin before November's ATP Finals, Punto de Break reported at the time. He won that tournament anyway, beating Zverev in the final.\n\nAlcaraz lost a large part of 2026 to injury. A right wrist problem kept him out for about four and a half months, and he missed the French Open and Wimbledon before coming back for the US Open. Flashscore quoted him this week saying he would not hesitate to skip tournaments in 2027 if he needed the rest.\n\nAlcaraz has not entered a warm-up event in January, Tennis365 reported, so Wednesday's match may be his last before Melbourne. He won the 2026 Australian Open by beating Novak Djokovic in the final, his first title there.\n\nThere are ranking points on the line as well. Alcaraz is No. 3 on 7,600 points and the 2,000 he won in Melbourne come off in January. Tennis365 says Ben Shelton, fourth on 5,570, could pass him if Alcaraz loses early and the American goes deep.\n\nJannik Sinner, the world No. 2, is out of the tournament after surgery on his own right knee, which is why Alcaraz is in line to be seeded second behind Zverev.\n\nThe singles draw is made on Thursday, 14 January, and the first round starts on Sunday, 17 January.\n\nSources: Tennis Majors, Tennis365, Flashscore, Punto de Break",
+    status: "verified",
+    publishedAt: "2026-12-29T08:30:45-05:00",
+    index: "index",
+    photo: {"src":"/photos/tennis-2026-12-29-carlos-alcaraz-right-knee.webp","square":"/photos/sq/tennis-2026-12-29-carlos-alcaraz-right-knee.webp","alt":"Carlos Alcaraz tossing the ball to serve at the 2026 US Open","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_(2026_US_Open)_-_03.jpg","attribution":"Oleg Yunakov"}},
+    seoTitle: "Carlos Alcaraz knee: Australian Open 2027 injury update",
+    sources: [{"outlet":"Tennis Majors","url":"https://www.tennismajors.com/atp/the-right-knee-concerns-me-a-little-bit-alcaraz-reveals-knee-treatment-ahead-of-his-australian-open-title-defence-868573.html","published":"2026-12-29"},{"outlet":"Tennis365","url":"https://www.tennis365.com/tennis-news/carlos-alcaraz-injury-update-spaniard-raises-concerns-2027-season","published":"2026-12-29"},{"outlet":"Flashscore","url":"https://www.flashscore.com.ar/noticias/tenis-six-kings-slam-alcaraz-molestias-rodilla-derecha/hrB737sC/"},{"outlet":"Punto de Break","url":"https://www.puntodebreak.com/en/2026/11/11/alcaraz-raises-alarms-about-his-knee-before-the-atp-finals","published":"2026-11-11"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-29",
     slug: "victoria-mboko-knee-return-united-cup-2027-canada",
     day: "Tuesday",
     headline: "Victoria Mboko says knee is '100%' before United Cup comeback for Canada",

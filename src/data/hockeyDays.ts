@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const hockeyDays: DayEntry[] = [
   {
     date: "2026-12-29",
+    slug: "alex-ovechkin-1700-points-capitals-beat-oilers-4-2",
+    day: "Tuesday",
+    headline: "Alex Ovechkin reaches 1,700 points as Capitals beat Connor McDavid's Oilers 4-2",
+    dek: "The Washington Capitals captain is the 10th NHL player to get there, with an assist that was credited to him about 15 minutes after the goal.",
+    body: "Alex Ovechkin became the 10th player in NHL history to reach 1,700 points on Monday, 28 December, as the Washington Capitals beat the Edmonton Oilers 4-2 at Capital One Arena. The 41-year-old got there with a secondary assist, and the building found out late.\n\nIt came on the winning goal, 1:15 into the third period. Ovechkin's power-play shot missed the net, Jakob Chychrun moved the puck behind the goal to Dylan Strome, and Strome sent it back in front for Chychrun to score. Ovechkin was not on the original scoresheet. The extra assist was announced at a television timeout about 15 minutes later, NHL.com reported.\n\nOvechkin now has 932 goals, the most in league history, and 768 assists in 1,609 games. He is the fifth player to score 1,700 points for one team, after Gordie Howe and Steve Yzerman with the Detroit Red Wings and Sidney Crosby and Mario Lemieux with the Pittsburgh Penguins.\n\nLemieux is the next name above him on the career list, with 1,723 points. Ovechkin has 13 points in 36 games this season, and Washington has 48 left. At that rate he would finish about six short.\n\nHe said on 5 October that this season, his 22nd, will be his last. This month he [asked to be left off the All-Star ballot](https://thearchv.ca/hockey/questions/2026-12-18/alex-ovechkin-asks-off-nhl-all-star-ballot-2027/).\n\nMonday was also his last scheduled game against Connor McDavid, and the Oilers lined up to shake his hand afterwards. \"It's cool, and it's kind of sad,\" Ovechkin said, as quoted by the Associated Press. They could meet again this season only in the Stanley Cup Final.\n\nMcDavid scored after 37 seconds and assisted on Evan Bouchard's power-play goal at 8:02. That gives him 87 points in 41 games and at least one in 17 straight. Ilya Protas and Anthony Beauvillier had Washington level at 2-2 by the first intermission, and Edmonton did not score again. Aliaksei Protas finished it into an empty net with 38 seconds left.\n\nChychrun was playing for the first time since 28 November after an upper-body injury. Logan Thompson made 22 saves.\n\nThe Capitals are 21-15-0 and have won 10 of their past 13, but they are still outside the playoff places in the Eastern Conference. The Oilers, at 28-9-4, lead the West.\n\nWashington visits the New York Islanders on Wednesday, 30 December, at 4 p.m. ET. The Islanders are third in the Metropolitan Division on 45 points, three ahead of the Capitals.\n\nSources: NHL.com, ESPN (Associated Press)",
+    status: "verified",
+    publishedAt: "2026-12-29T02:58:28-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-18-alex-ovechkin-all-star-ballot.webp","square":"/photos/sq/hockey-2026-12-18-alex-ovechkin-all-star-ballot.webp","alt":"Alex Ovechkin, number 8 for the Washington Capitals, against the Florida Panthers, photographed March 2025","width":960,"height":1200,"licence":{"name":"CC BY 2.0","url":"https://creativecommons.org/licenses/by/2.0","source":"https://commons.wikimedia.org/wiki/File:Capitals_6_-_Florida_Panthers_3_(54406326281).jpg","attribution":"David"}},
+    seoTitle: "Alex Ovechkin reaches 1,700 points, 10th in NHL history",
+    sources: [{"outlet":"NHL.com","url":"https://www.nhl.com/news/alex-ovechkin-shown-respect-by-edmonton-oilers-after-getting-1-700th-point","published":"2026-12-29"},{"outlet":"ESPN","url":"https://www.espn.com/nhl/story/_/id/50906780/alex-ovechkin-reaches-1700th-points-capitals-top-oilers","published":"2026-12-29"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-29",
     slug: "maple-leafs-fire-jim-hiller-gerard-gallant-interim-coach",
     day: "Tuesday",
     headline: "Maple Leafs fire Jim Hiller after 40 games, name Gerard Gallant interim coach",

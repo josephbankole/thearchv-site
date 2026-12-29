@@ -2,8 +2,9 @@
    (search plan G12, 2026-10-04). Moved out of the retired scripts/build-corrections-log.mjs on
    2026-10-19, when /corrections/ merged into /about/ (founder: one About page holding how we
    verify, standards, corrections, privacy, contact and Joseph Bankole). The log now renders at
-   build time inside /about/#log, from scripts/build-about-page.mjs, instead of being spliced into
-   a hand-built page between two comment markers after Vite had copied it.
+   build time from scripts/build-about-page.mjs, instead of being spliced into a hand-built page
+   between two comment markers after Vite had copied it: the newest rows in /about/#log and, since
+   29 December 2026, every row at /about/corrections/.
 
    WHY. /about/ promises that a correction is added to the page, dated, and that the original
    wording stays readable. The log was once hand-written HTML: it listed the ten notes of

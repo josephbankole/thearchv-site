@@ -117,6 +117,7 @@ const targets = [
   // The one About page (build-about-page.mjs, 2026-10-19): how we verify, standards, corrections,
   // privacy, contact and Joseph Bankole as sections. Shared masthead + PostHog pair only.
   ["about: /about/", join(DIST, "about", "index.html")],
+  ["about: /about/corrections/", join(DIST, "about", "corrections", "index.html")],
   ...FOOTBALL_LANES.map((lane) => [`lane: /desk/${lane}/`, join(DIST, "desk", lane, "index.html")]),
   // Evergreen surfaces (build-glossary-pages.mjs): the shared masthead + PostHog inline scripts,
   // so their static hashes must be in each page's CSP.

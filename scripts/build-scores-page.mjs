@@ -76,16 +76,18 @@ function styles() {
     .scores-page { padding: 1.6rem 0 1rem; }
     .scores-page .lede { margin: 0 0 .5rem; color: var(--ink-soft); font-size: .95rem; }
     .scores__nav { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: 0 0 1rem; }
-    .scores__nav[hidden] { display: none; }
+    /* Hidden until the day list arrives, but its space is kept: when it appeared it pushed every
+       score down (layout shift 0.42, site review 29 Dec 2026). The footer waits below the fold. */
+    .scores__nav[hidden], .scores__tz[hidden] { visibility: hidden; }
+    .scores:has(> .scores__note--loading) { min-height: 100vh; }
     .scores__btn, .scores__pick { margin: 0; padding: .5rem .8rem; border: 1px solid var(--rule); border-radius: .5rem; background: none; color: var(--ink); font: inherit; font-size: .9rem; line-height: 1.2; }
     .scores__btn { cursor: pointer; white-space: nowrap; }
     .scores__btn:hover:not(:disabled), .scores__pick:hover { background: var(--bg-sunken); }
     .scores__btn:disabled { color: var(--ink-muted); cursor: default; opacity: .55; }
     .scores__btn:focus-visible, .scores__pick:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
     .scores__btn[hidden] { display: none; }
-    .scores__pick { flex: 1 1 9rem; min-width: 0; max-width: 100%; cursor: pointer; }
+    .scores__pick { flex: 1 1 6rem; min-width: 0; max-width: 100%; cursor: pointer; }
     .scores__tz { flex: 1 0 100%; margin: .1rem 0 0; color: var(--ink-muted); font-size: .85rem; }
-    .scores__tz[hidden] { display: none; }
     .scores__sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
     .scores__updated { margin: 0 0 1.4rem; min-height: 1.2em; color: var(--ink-muted); font-family: var(--font-mono); font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; }
     .scores__group { margin: 0 0 2rem; }
@@ -257,7 +259,7 @@ const html = `${documentShell({
         <p class="scores__noscript">The scores need JavaScript, which is off in this browser.</p>
       </noscript>
       <div class="scores" id="scores"${plLogo() ? ` data-pl-logo="${PL_LOGO.src}" data-pl-logo-alt="${PL_LOGO.alt}" data-pl-logo-w="${PL_LOGO.width}" data-pl-logo-h="${PL_LOGO.height}" data-pl-notice="${PL_NOTICE}"` : ""}>
-        <p class="scores__note">Loading scores.</p>
+        <p class="scores__note scores__note--loading">Loading scores.</p>
       </div>
       <p class="scores__foot">Scores, ratings, lineups and team stats from API-Football.</p>
     </section>

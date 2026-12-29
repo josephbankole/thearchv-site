@@ -87,7 +87,16 @@ jobs:
       - name: Refresh the video list
         continue-on-error: true
         run: node scripts/fetch-videos.mjs
+      # Finished share cards, kept between builds (scripts/shared/card-brand.mjs). A card whose words
+      # or art changed has a new name, so an old one can never be served for it.
+      - uses: actions/cache@v4
+        with:
+          path: node_modules/.cache/share-cards
+          key: share-cards-${{ hashFiles('src/data/*.ts', 'package-lock.json') }}
+          restore-keys: share-cards-
       - run: npm run build
+      - name: Drop share cards no build has used for a month
+        run: find node_modules/.cache/share-cards -name '*.png' -mtime +30 -delete 2>/dev/null || true
       # The commit this artifact was built from, so "Verify live" can tell this deployment from
       # the one before it.
       - name: Stamp the build

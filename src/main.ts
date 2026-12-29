@@ -24,6 +24,24 @@ function safe(name: string, init: () => void): void {
   }
 }
 
+/* Analytics and the motion layer are about 110 KB that nobody needs before the lead photo. On a slow
+   phone they shared the line with it and it landed after 4.6 seconds (site review, 29 Dec 2026), so
+   they wait until it has arrived. The cap keeps a stalled photo from holding them back. */
+const LEAD_PHOTO_WAIT_MS = 3000;
+function afterLeadPhoto(run: () => void): void {
+  const img = document.querySelector<HTMLImageElement>('img[fetchpriority="high"]');
+  if (!img || img.complete) return run();
+  let done = false;
+  const once = () => {
+    if (done) return;
+    done = true;
+    run();
+  };
+  img.addEventListener('load', once, { once: true });
+  img.addEventListener('error', once, { once: true });
+  setTimeout(once, LEAD_PHOTO_WAIT_MS);
+}
+
 function boot(): void {
   // Old section anchors (#football-leagues and friends) go to the page that holds the section now.
   // First, so the redirect starts before anything else touches the page.
@@ -77,12 +95,14 @@ function boot(): void {
   });
 
   // Privacy-friendly analytics (no-op until a PostHog key is configured)
-  safe('initAnalytics', initAnalytics);
+  afterLeadPhoto(() => {
+    safe('initAnalytics', initAnalytics);
 
-  // Motion layer
-  if (animate) {
-    import('./anim/scroll').then(({ initScroll }) => initScroll());
-  }
+    // Motion layer
+    if (animate) {
+      import('./anim/scroll').then(({ initScroll }) => initScroll());
+    }
+  });
 }
 
 if (document.readyState === 'loading') {

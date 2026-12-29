@@ -26,6 +26,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { SPORTS, esc, escAttr, longDate, entrySeg } from "./page-shell.mjs";
 import { loadDayData } from "./day-data.mjs";
+import { sourcesAwareParagraph, storyTitles, linkNoteSources } from "./source-links.mjs";
 import { loadContentPages } from "./content-pages.mjs";
 import { torontoIso, fallbackPublished } from "./entry-dates.mjs";
 
@@ -50,6 +51,7 @@ function notesIn(body, fallbackYear) {
     .filter(Boolean);
 }
 
+let noteTitles = new Map();
 const covers = (records, kind) => records.some((r) => String(r.kind).includes(kind === "revised" ? "revis" : kind));
 
 /** Every log row, newest first, plus the paths of correction notes that have no was/now record. */
@@ -66,6 +68,8 @@ export async function correctionsRows() {
     for (const laneKey of sport.lanes) lanes.push({ base: `/${sport.urlBase}/${laneKey}/`, label: sport.label, days: sportDays[sport.key] || [] });
   }
 
+  // A quoted note keeps its links to our own stories, as on the page it comes from.
+  noteTitles = storyTitles(lanes, entrySeg);
   const rows = [];
   const unrecorded = [];
 
@@ -110,7 +114,7 @@ export function correctionItem(r, indent = "      ") {
   const inner = `${indent}  `;
   const meta = `<p class="meta">${esc(longDate(correctionDay(r.at)))} · ${esc(kindLabel(r.kind))} · <a href="${escAttr(r.path)}">${esc(r.title)}</a></p>`;
   const body = r.note
-    ? `<p>${esc(r.note)}</p>`
+    ? `<p>${linkNoteSources(sourcesAwareParagraph(r.note, noteTitles))}</p>`
     : [
         `<p class="was"><strong>Was:</strong> ${esc(r.was)}</p>`,
         `<p><strong>Now:</strong> ${esc(r.now)}</p>`,

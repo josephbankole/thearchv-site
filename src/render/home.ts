@@ -48,6 +48,9 @@ const leadPhotoSrc = (src: string): string => (isPhotoSquare(src) ? `/thumbs/320
 // The square's own width is the descriptor: a few originals were small, so their square is under 640.
 const leadPhotoSrcset = (src: string, size = 640): string =>
   isPhotoSquare(src) ? ` srcset="/thumbs/320${src} 320w, ${src} ${size}w" sizes="160px"` : '';
+// A small slot: the 128px thumb covers it up to 2x, the 320px one covers 3x.
+const smallPhotoSrcset = (src: string, slot: number): string =>
+  isPhotoSquare(src) ? ` srcset="/thumbs/128${src} 128w, /thumbs/320${src} 320w" sizes="${slot}px"` : '';
 
 import seasonal from '../../scripts/data/seasonal-tiles.json';
 
@@ -269,7 +272,7 @@ export function renderReads(): string {
   const items = reads
     .map(
       (r) => `<li class="homereads__item${r.photo?.square ? ' homereads__item--photo' : ''}"><a href="${esc(readPath(r.title))}">
-              ${r.photo?.square ? `<img class="homereads__thumb" src="${esc(r.photo.square)}" alt="${esc(r.photo.alt)}" width="48" height="48" loading="lazy" decoding="async" />` : ''}
+              ${r.photo?.square ? `<img class="homereads__thumb" src="${esc(leadPhotoSrc(r.photo.square))}"${smallPhotoSrcset(r.photo.square, 48)} alt="${esc(r.photo.alt)}" width="48" height="48" loading="lazy" decoding="async" />` : ''}
               <span class="homereads__kicker">${esc(longDate(r.date))}</span>
               <span class="homereads__headline">${esc(r.title)}</span>
               <span class="homereads__time">${esc(readLabel(longreadPlain(r.body)))}</span>

@@ -132,6 +132,25 @@ export const sourcesAwareParagraph = (p, titles = new Map()) =>
       .map((x) => (typeof x === "string" ? esc(x) : `<a href="${escAttr(x.path)}">${esc(x.label)}</a>`))
       .join("");
 
+// Bare addresses of our own pages in HTML that is already built (the older long reads print "Read
+// it: https://thearchv.ca/..."). Text inside a link or a tag is left alone.
+export const linkOwnAddresses = (html) =>
+  String(html).split(/(<a\b[^>]*>.*?<\/a>|<[^>]+>)/s).map((part, i) => (i % 2 ? part
+    : part.replace(/https:\/\/thearchv\.ca(\/[\w/#-]*)/g, (_m, path) => `<a href="${path}">thearchv.ca${path}</a>`))).join("");
+
+/* A correction names its source as a bare address in brackets, "(https://www.espn.com/...)". Inside
+   a dated note, and only there, that address becomes a link showing the site it goes to. It runs on
+   the finished paragraph, on text outside any tag, so a link already made is never touched. */
+const NOTE_URL_RE = /(^|[\s(])https:\/\/((?:[a-z0-9-]+\.)+[a-z]{2,})(\/[^\s<>()"]*)?/gi;
+export const linkNoteSources = (html) =>
+  NOTE_LABEL.test(String(html).replace(/^<a [^>]*>([^<]*)<\/a>/, "$1"))
+    ? String(html).split(/(<a\b[^>]*>.*?<\/a>|<[^>]+>)/).map((part, i) => (i % 2 ? part : part.replace(NOTE_URL_RE, (_m, lead, host, path = "") => {
+        const tail = (path.match(/[.,;:!?]+$/) || [""])[0];
+        const href = `https://${host}${tail ? path.slice(0, -tail.length) : path}`;
+        return `${lead}<a href="${href.replace(/"/g, "&quot;")}" rel="noopener">${host.replace(/^www\./, "")}</a>${tail}`;
+      }))).join("")
+    : String(html);
+
 // Dated note paragraphs ("Correction, 22 September 2026: ...", also Update / Revised / Revision)
 // link their label to the corrections log on /about/ (founder, 3 Dec 2026: "Restore both").
 // Takes the paragraph's already-escaped HTML; the label itself carries no escapable characters.
@@ -161,6 +180,17 @@ export const noteLinked = (html) =>
     .join("\n");
   if ((body.match(/<a /g) || []).length !== 1) {
     throw new Error("linkSources self-test: only the sources paragraph may be linkified");
+  }
+  const own = linkOwnAddresses('<p>Read it: https://thearchv.ca/desk/ <a href="https://thearchv.ca/desk/">https://thearchv.ca/desk/</a></p>');
+  if (own !== '<p>Read it: <a href="/desk/">thearchv.ca/desk/</a> <a href="https://thearchv.ca/desk/">https://thearchv.ca/desk/</a></p>') {
+    throw new Error(`linkOwnAddresses self-test: got ${own}`);
+  }
+  const src = linkNoteSources("Correction, 8 December 2026: 9-1 is right (https://www.espn.com/nfl/recap?gameId=4&amp;x=1).");
+  if (src !== 'Correction, 8 December 2026: 9-1 is right (<a href="https://www.espn.com/nfl/recap?gameId=4&amp;x=1" rel="noopener">espn.com</a>).') {
+    throw new Error(`linkNoteSources self-test: got ${src}`);
+  }
+  if (linkNoteSources("See https://www.espn.com/x.") !== "See https://www.espn.com/x.") {
+    throw new Error("linkNoteSources self-test: only dated notes are linked");
   }
   const titles = storyTitles([{ base: "/nfl/questions/", days: [{ date: "2026-12-29", slug: "a-b", headline: 'Bears & "Lions"' }] }], (d) => `${d.date}/${d.slug}`);
   const story = "https://thearchv.ca/nfl/questions/2026-12-29/a-b/";

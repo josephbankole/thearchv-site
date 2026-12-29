@@ -16,6 +16,7 @@
    masthead, footer, brand CSS, PostHog, self-hosted fonts, CSP). Runs after build-content.mjs, which
    writes dist/sitemap.xml first; this script appends its rows to whatever sitemap exists at that
    point, the pattern build-lane-pages.mjs and build-article-pages.mjs already use. */
+import { linkOwnAddresses } from "./shared/source-links.mjs";
 import { writeFileSync, mkdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -83,7 +84,7 @@ function firstSentence(body) {
 // The body through the one long-read renderer (src/lib/longreadMd.ts): it escapes first and only
 // ever writes its own small set of tags, so no raw HTML in a body can reach the page. A plain
 // paragraph comes out exactly as `<p>${esc(p)}</p>` did before, joined with the same indent.
-const paras = (body) => longreadHtml(body, "\n        ");
+const paras = (body) => linkOwnAddresses(longreadHtml(body, "\n        "));
 // Read time and schema wordCount count the words a reader gets, not the markdown around them.
 const words = (body) => longreadPlain(body);
 

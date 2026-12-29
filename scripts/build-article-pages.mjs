@@ -22,7 +22,7 @@ import {
   appCtaBlock, APP_CTA_STYLES, sentenceDescription, entrySeg
 } from "./shared/page-shell.mjs";
 import { publishedAt, modifiedAt, wasUpdated, dateFieldReport, torontoIso } from "./shared/entry-dates.mjs";
-import { isSourcesPara, sourcesAwareParagraph, noteLinked, storyTitles, plainOwnLinks } from "./shared/source-links.mjs";
+import { isSourcesPara, sourcesAwareParagraph, noteLinked, linkNoteSources, storyTitles, plainOwnLinks } from "./shared/source-links.mjs";
 import { entryArt, shareArt, photoCreditHtml } from "./shared/illustrated.mjs";
 import { pageCard } from "./shared/page-card.mjs";
 import { loadDayData } from "./shared/day-data.mjs";
@@ -140,7 +140,7 @@ function bodyHtml(text, sources = []) {
       if (list) return "";
       return `<p class="article__sources">${sourcesAwareParagraph(p)}</p>`;
     }
-    return `<p>${noteLinked(sourcesAwareParagraph(p, STORY_TITLES))}</p>`;
+    return `<p>${noteLinked(linkNoteSources(sourcesAwareParagraph(p, STORY_TITLES)))}</p>`;
   }).filter(Boolean);
   if (list && !placed) html.push(list);
   return html.join("\n        ");

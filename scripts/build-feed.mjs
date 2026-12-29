@@ -14,7 +14,7 @@ import { loadDayData } from "./shared/day-data.mjs";
 import { infogramEligible, infogramAlt, infogramRelPath } from "./shared/infogram.mjs";
 import { withAppArt, entryPhotoFields } from "./shared/app-art.mjs";
 import { resolveLongReadSport } from "./shared/longread-sport.mjs";
-import { storyTitles, feedBody } from "./shared/source-links.mjs";
+import { storyTitles, feedBody, shortNoteSources } from "./shared/source-links.mjs";
 import { loadVideos, VIDEOS_SCHEMA } from "./videos/lib.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -87,7 +87,7 @@ const STORY_TITLES = storyTitles([
   { base: `/desk/${LANES.leagues}/`, days: leaguesDays },
   ...SPORTS.filter((s) => s.key !== "football").map((s) => ({ base: `/${s.urlBase}/${s.lanes[0]}/`, days: SPORT_RAW[s.key] || [] })),
 ], entrySeg);
-const withStoryLinks = (entry) => ({ ...entry, ...feedBody(entry.body, STORY_TITLES) });
+const withStoryLinks = (entry) => ({ ...entry, ...feedBody(shortNoteSources(entry.body), STORY_TITLES) });
 
 // Today = newest dated entry across Transfer Desk + World Cup + Leagues, lead + the next four cards.
 // (today.lead/wrap reuse these same tagged objects, so the infogram fields propagate there too.)

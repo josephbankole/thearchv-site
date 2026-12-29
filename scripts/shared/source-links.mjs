@@ -90,7 +90,7 @@ export const isSourcesPara = (p) => /^Sources?\s*:/i.test(p);
        without its scheme when it is not a filed story.
    Links are site-root ("/nfl/..."); build-rss.mjs makes them absolute for the feed.
    `titles` is a Map of "/nfl/questions/2026-12-29/slug/" to headline, from storyTitles(). */
-const OWN_LINK_RE = /\[([^\[\]\n]+)\]\(https:\/\/(?:www\.)?thearchv\.ca(\/[^\s()<>"]*)?\)|https:\/\/(?:www\.)?thearchv\.ca(?![\w.-])(\/[^\s()<>"[\]]*)?/g;
+const OWN_LINK_RE = /\[([^\[\]\n]+)\]\(https:\/\/(?:www\.)?thearchv\.ca(\/[^\s()<>"]*)?\)|https:\/\/(?:www\.)?thearchv\.ca(?![\w.-])(\/[^\s()<>"[\]\u201c\u201d\u2013\u2014\u2026]*)?/g;
 
 export const storyTitles = (lanes, segOf) =>
   new Map(lanes.flatMap(({ base, days }) => days.map((d) => [`${base}${segOf(d)}/`, d.headline])));
@@ -158,14 +158,22 @@ export const linkOwnAddresses = (html) =>
    a dated note, and only there, that address becomes a link showing the site it goes to. It runs on
    the finished paragraph, on text outside any tag, so a link already made is never touched. */
 const NOTE_URL_RE = /(^|[\s(])https:\/\/((?:[a-z0-9-]+\.)+[a-z]{2,})(\/[^\s<>()"]*)?/gi;
+const urlTail = (path) => (path.match(/[.,;:!?]+$/) || [""])[0];
+/** Every bare https address in finished HTML, outside any tag or link, as a link named by its site. */
+export const linkAddresses = (html) =>
+  String(html).split(/(<a\b[^>]*>.*?<\/a>|<[^>]+>)/).map((part, i) => (i % 2 ? part : part.replace(NOTE_URL_RE, (_m, lead, host, path = "") => {
+    const tail = urlTail(path);
+    const href = `https://${host}${tail ? path.slice(0, -tail.length) : path}`;
+    return `${lead}<a href="${href.replace(/"/g, "&quot;")}" rel="noopener">${host.replace(/^www\./, "")}</a>${tail}`;
+  }))).join("");
 export const linkNoteSources = (html) =>
-  NOTE_LABEL.test(String(html).replace(/^<a [^>]*>([^<]*)<\/a>/, "$1"))
-    ? String(html).split(/(<a\b[^>]*>.*?<\/a>|<[^>]+>)/).map((part, i) => (i % 2 ? part : part.replace(NOTE_URL_RE, (_m, lead, host, path = "") => {
-        const tail = (path.match(/[.,;:!?]+$/) || [""])[0];
-        const href = `https://${host}${tail ? path.slice(0, -tail.length) : path}`;
-        return `${lead}<a href="${href.replace(/"/g, "&quot;")}" rel="noopener">${host.replace(/^www\./, "")}</a>${tail}`;
-      }))).join("")
-    : String(html);
+  NOTE_LABEL.test(String(html).replace(/^<a [^>]*>([^<]*)<\/a>/, "$1")) ? linkAddresses(html) : String(html);
+/** The same address in the app feed's plain text: the site's name, as the page shows it. Dated notes
+    only, and never one of our own addresses, which feedBody() turns into links. */
+export const shortNoteSources = (body) =>
+  String(body ?? "").split(/(\n{2,})/).map((p) => (NOTE_LABEL.test(p)
+    ? p.replace(NOTE_URL_RE, (m, lead, host, path = "") => (/^(?:www\.)?thearchv\.ca$/i.test(host) ? m : `${lead}${host.replace(/^www\./, "")}${urlTail(path)}`))
+    : p)).join("");
 
 // Dated note paragraphs ("Correction, 22 September 2026: ...", also Update / Revised / Revision)
 // link their label to the corrections log on /about/ (founder, 3 Dec 2026: "Restore both").
@@ -208,6 +216,10 @@ export const noteLinked = (html) =>
   if (linkNoteSources("See https://www.espn.com/x.") !== "See https://www.espn.com/x.") {
     throw new Error("linkNoteSources self-test: only dated notes are linked");
   }
+  const noted = shortNoteSources("See https://www.espn.com/x.\n\nCorrection, 8 December 2026: 9-1 is right (https://www.espn.com/nfl/recap?gameId=4). See https://thearchv.ca/desk/.");
+  if (noted !== "See https://www.espn.com/x.\n\nCorrection, 8 December 2026: 9-1 is right (espn.com). See https://thearchv.ca/desk/.") {
+    throw new Error(`shortNoteSources self-test: got ${noted}`);
+  }
   const titles = storyTitles([{ base: "/nfl/questions/", days: [{ date: "2026-12-29", slug: "a-b", headline: 'Bears & "Lions"' }] }], (d) => `${d.date}/${d.slug}`);
   const story = "https://thearchv.ca/nfl/questions/2026-12-29/a-b/";
   const storyLink = (label) => `<a href="/nfl/questions/2026-12-29/a-b/">${label}</a>`;
@@ -215,6 +227,7 @@ export const noteLinked = (html) =>
     [`They [beat <them>](${story}). Next`, `They ${storyLink("beat &lt;them&gt;")}. Next`, "They beat <them>. Next"],
     [`It is here: ${story}`, `It is here: ${storyLink('Bears &amp; "Lions"')}`, 'It is here: Bears & "Lions"'],
     [`Won (${story}), then ${story}.`, `Won (${storyLink('Bears &amp; "Lions"')}), then ${storyLink('Bears &amp; "Lions"')}.`, 'Won (Bears & "Lions"), then Bears & "Lions".'],
+    [`\u201c${story}\u201d and ${story}\u2026`, `\u201c${storyLink('Bears &amp; "Lions"')}\u201d and ${storyLink('Bears &amp; "Lions"')}\u2026`, '\u201cBears & "Lions"\u201d and Bears & "Lions"\u2026'],
     ["See https://thearchv.ca/about/.", 'See <a href="/about/">thearchv.ca/about/</a>.', "See thearchv.ca/about/."],
     ["[x](https://example.com/a) https://thearchv.ca.evil.com/ [y](javascript:alert)", null, null],
   ]) {

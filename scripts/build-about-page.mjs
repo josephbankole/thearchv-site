@@ -11,8 +11,7 @@
      /privacy/                -> /about/#privacy         (the App Store policy URL and the app's
                                                           Settings link; slashless /privacy is
                                                           301ed to /privacy/ by GitHub Pages)
-     /authors/joseph-bankole/ -> /about/#joseph-bankole  (carries #recent-work, #long-reads,
-                                                          #explainers)
+     /authors/joseph-bankole/ -> /about/  (the profile section it carried is gone)
 
    It replaces three hand-built public/ pages (about, corrections, privacy) and three generators
    (build-standards-page.mjs, build-author-page.mjs, build-corrections-log.mjs). Copy moved word
@@ -731,8 +730,8 @@ const STUBS = [
   // The App Store privacy policy URL and the iOS app's Settings link (AppConfig.privacyURL).
   { dir: "privacy", title: "Privacy policy · The ARCHV", fallback: "privacy", keep: [],
     line: "The privacy policy is now part of the About page." },
-  { dir: "authors/joseph-bankole", title: `${AUTHOR_NAME} · The ARCHV`, fallback: "joseph-bankole", keep: ["recent-work", "long-reads", "explainers"],
-    line: `${AUTHOR_NAME}'s profile is now part of the About page.` },
+  { dir: "authors/joseph-bankole", title: `${AUTHOR_NAME} · The ARCHV`, fallback: "main", keep: [],
+    line: "The author page is now part of the About page." },
 ];
 
 function stubScript({ keep, fallback }) {

@@ -12,6 +12,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { APP_STORE_URL, SHOP_URL, cspMeta, documentShell, ROBOTS_NOINDEX_FOLLOW, clampTitle, clampDescription, longDate, esc, escAttr, LANE_META, ORG_REF, ORG_NODE, FOOTER_LINKS } from "./shared/page-shell.mjs";
 import { loadDayData } from "./shared/day-data.mjs";
+import { sourcesAwareParagraph, storyTitles } from "./shared/source-links.mjs";
 
 // These legacy pages have no inline <script> at all (their masthead is two plain links, no
 // hamburger JS) and no PostHog/Google Fonts CDN (/content.css is self-hosted, no remote font
@@ -44,9 +45,12 @@ const SECTIONS = {
   worldcup: { base: "world-cup", lane: "world-cup", label: LANE_META["world-cup"].label, laneHref: "/desk/world-cup/", days: worldCupDays },
 };
 
+// Headline by path, for links to our own stories inside a body (source-links.mjs).
+const STORY_TITLES = storyTitles(Object.values(SECTIONS).map((s) => ({ base: s.laneHref, days: s.days })), (d) => d.date);
+
 function body(text) {
   return String(text).split(/\n{2,}/).map((p) => p.trim()).filter(Boolean)
-    .map((p) => `<p>${esc(p)}</p>`).join("\n        ");
+    .map((p) => `<p>${sourcesAwareParagraph(p, STORY_TITLES)}</p>`).join("\n        ");
 }
 
 function schema(entry, url, label, laneHref) {

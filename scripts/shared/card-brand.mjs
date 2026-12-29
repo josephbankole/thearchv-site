@@ -22,7 +22,8 @@
    already, and it is the reason scripts/shared/infogram.mjs still carries its own copies of the
    `div`/`text` helpers rather than importing these. That module is imported by build-feed.mjs and
    states its own rule about staying free of the render stack; importing from here would break it. */
-import { readFileSync, existsSync } from "node:fs";
+import { readFileSync, existsSync, mkdirSync, writeFileSync, renameSync, utimesSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import satori from "satori";
@@ -36,6 +37,7 @@ import {
   LOCKUP_BASELINE_FROM_BOTTOM,
 } from "./brand-lockup.mjs";
 
+const CARD_ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const FONTS_DIR = join(dirname(fileURLToPath(import.meta.url)), "..", "fonts");
 
 export const CARD = {
@@ -122,11 +124,46 @@ export function lockupOnDark(height = 38) {
    functions below throw on a real failure so each generator's own try/catch keeps deciding what
    that means. artPng returns null only for the one non-failure: no art to draw. */
 
+/* The card cache (site review, 29 Dec 2026). Every deploy redrew about 1,400 cards, nearly all of
+   them unchanged, and that was most of the wait before a new story went live. A finished PNG is kept
+   under a hash of everything that decides its pixels: the whole tree (art bytes included), the size,
+   the fonts, and the lockfile, which pins satori and resvg. Anything different draws a new card. The
+   folder is outside dist, the deploy workflow carries it between runs, and an unreadable or missing
+   file just means the card is drawn again. */
+const CACHE_DIR = process.env.CARD_CACHE_DIR || join(CARD_ROOT, "node_modules", ".cache", "share-cards");
+let cacheSalt = "";
+function cardCachePath(tree, width, height, fonts) {
+  if (!cacheSalt) {
+    const h = createHash("sha256").update(readFileSync(join(CARD_ROOT, "package-lock.json")));
+    for (const f of CARD_FONTS) h.update(`${f.name}|${f.weight}|${f.style}|`).update(Buffer.from(f.data));
+    cacheSalt = h.digest("hex");
+  }
+  if (fonts !== CARD_FONTS) return null;
+  return join(CACHE_DIR, `${createHash("sha256").update(cacheSalt).update(JSON.stringify([width, height, tree])).digest("hex")}.png`);
+}
+
 /** satori -> resvg -> PNG bytes. `width` doubles as the raster width, which is what every caller
     wanted: the cards are drawn at their final pixel size, never scaled. */
 export async function renderCard(tree, { width, height, fonts = CARD_FONTS }) {
+  const cached = cardCachePath(tree, width, height, fonts);
+  if (cached && existsSync(cached)) {
+    try {
+      const png = readFileSync(cached);
+      // The workflow drops cards no build has used for a month, so a hit counts as a use.
+      utimesSync(cached, new Date(), new Date());
+      if (png.length > 1000) return png;
+    } catch { /* draw it again */ }
+  }
   const svg = await satori(tree, { width, height, fonts });
-  return new Resvg(svg, { fitTo: { mode: "width", value: width } }).render().asPng();
+  const png = new Resvg(svg, { fitTo: { mode: "width", value: width } }).render().asPng();
+  if (cached) {
+    try {
+      mkdirSync(CACHE_DIR, { recursive: true });
+      writeFileSync(`${cached}.${process.pid}.tmp`, png);
+      renameSync(`${cached}.${process.pid}.tmp`, cached);
+    } catch { /* the cache is only a saving */ }
+  }
+  return png;
 }
 
 /** A banked head or badge as PNG bytes, ready to be inlined as a data URI. satori and resvg

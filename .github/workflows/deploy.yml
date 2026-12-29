@@ -92,7 +92,7 @@ jobs:
       - uses: actions/cache@v6
         with:
           path: node_modules/.cache/share-cards
-          key: share-cards-${{ hashFiles('src/data/*.ts', 'package-lock.json') }}
+          key: share-cards-${{ hashFiles('src/data/*.ts', 'package-lock.json', 'scripts/shared/card-brand.mjs', 'scripts/shared/page-card.mjs') }}
           restore-keys: share-cards-
       - run: npm run build
       - name: Drop share cards no build has used for a month

@@ -27,7 +27,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { SPORTS, esc, escAttr, longDate, entrySeg } from "./page-shell.mjs";
 import { loadDayData } from "./day-data.mjs";
-import { sourcesAwareParagraph, storyTitles, linkNoteSources } from "./source-links.mjs";
+import { sourcesAwareParagraph, storyTitles, linkNoteSources, linkAddresses } from "./source-links.mjs";
 import { loadContentPages } from "./content-pages.mjs";
 import { torontoIso, fallbackPublished } from "./entry-dates.mjs";
 
@@ -119,7 +119,7 @@ export function correctionItem(r, indent = "      ") {
     : [
         `<p class="was"><strong>Was:</strong> ${esc(r.was)}</p>`,
         `<p><strong>Now:</strong> ${esc(r.now)}</p>`,
-        r.source ? `<p class="src">Sources: ${esc(sourceLine(r.source))}.</p>` : "",
+        r.source ? `<p class="src">Sources: ${linkAddresses(esc(sourceLine(r.source)))}.</p>` : "",
       ].filter(Boolean).join(`\n${inner}`);
   return `${indent}<li>\n${inner}${meta}\n${inner}${body}\n${indent}</li>`;
 }

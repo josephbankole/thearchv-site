@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-29",
+    slug: "malik-willis-season-over-core-muscle-surgery-dolphins",
+    day: "Tuesday",
+    headline: "Dolphins shut down Malik Willis for season with core muscle surgery ahead",
+    dek: "Kyle McCord is set to start Miami's last two games. A loss to the Buffalo Bills on Sunday would hand the 1-14 Dolphins the No. 1 draft pick.",
+    body: "Malik Willis will miss the Miami Dolphins' last two games of the 2026 NFL season and have core muscle surgery, according to reports from NFL Network, ESPN and the Associated Press on Monday, 28 December. Kyle McCord is expected to start in his place against the Buffalo Bills on Sunday.\n\nCoach Jeff Hafley had said a few hours earlier that the club was discussing it. Willis was sore during Sunday's 22-20 loss to the Los Angeles Chargers and still sore the next day, he said. \"Ultimately he's going to have to have surgery on it, whether or not he plays in the next two games,\" Hafley told reporters, according to the club's transcript.\n\nWillis had started the first eight games, then missed five. Miami [activated him from injured reserve](https://thearchv.ca/nfl/questions/2026-12-20/dolphins-activate-malik-willis-injured-reserve-packers/) on 19 December, in time to face the Green Bay Packers, his old club. Against the Chargers he did not run the ball once, the first time that had happened in his 10 appearances this season. Hafley said that opening up to run was \"really hard for him\".\n\nHe signed a three-year, $67.5 million contract in March and became a full-time starter for the first time. He finishes the season having completed 58.1 per cent of his passes for 1,739 yards, with seven touchdowns and eight interceptions, and with 270 rushing yards. He was sacked 32 times.\n\nAll $45 million of the contract's guaranteed money was fully guaranteed at signing, Pro Football Rumors reported, so the surgery changes nothing about what he is owed in 2027.\n\nMiami are 1-14, the worst record in the league. ESPN says they secure the first pick in the 2027 draft if they lose to Buffalo, or if the Chargers and the Tennessee Titans both win or tie this weekend. The Dolphins have not picked first since they took tackle Jake Long in 2008.\n\nMcCord, who arrived from Green Bay in an August trade, started the five games Willis missed. The AP counts him as the 29th quarterback to start for Miami in the 27 seasons since Dan Marino last played for them.\n\nThe Bills are 13-2 and need only a win or a tie for the AFC's top seed. Kick-off at Hard Rock Stadium is 1 p.m. ET on Sunday, 3 January, on CBS, and the Dolphins finish at the New England Patriots on 10 January.\n\nSources: ESPN, Associated Press (Local 10), MiamiDolphins.com, Pro Football Rumors",
+    status: "verified",
+    publishedAt: "2026-12-29T07:53:43-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-29-malik-willis-dolphins.webp","square":"/photos/sq/nfl-2026-12-29-malik-willis-dolphins.webp","alt":"Miami Dolphins quarterback Malik Willis on the run against the Washington Commanders, photographed August 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Malik_Willis_-_2026_Commanders_vs_Dolphins.jpg","attribution":"All-Pro Reels"}},
+    seoTitle: "Malik Willis out for season, to have core muscle surgery",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50902371/dolphins-shut-qb-malik-willis","published":"2026-12-28"},{"outlet":"Local 10 (Associated Press)","url":"https://www.local10.com/sports/local/2026/12/29/dolphins-shutting-down-quarterback-malik-willis-who-needs-surgery-ap-source-says/","published":"2026-12-29"},{"outlet":"MiamiDolphins.com","url":"https://www.miamidolphins.com/news/transcript-hc-jeff-hafley-press-conference-december-28","published":"2026-12-28"},{"outlet":"Pro Football Rumors","url":"https://www.profootballrumors.com/2026/12/dolphins-to-shut-down-qb-malik-willis","published":"2026-12-28"}],
+    tier: "reported",
+    expires: "2027-01-03",
+  },
+  {
+    date: "2026-12-29",
     slug: "drake-maye-not-practising-week-17-patriots-broncos",
     day: "Tuesday",
     headline: "Drake Maye will not practise this week as Patriots prepare for Broncos",

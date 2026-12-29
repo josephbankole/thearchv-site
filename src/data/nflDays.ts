@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-29",
+    slug: "drake-maye-not-practising-week-17-patriots-broncos",
+    day: "Tuesday",
+    headline: "Drake Maye will not practise this week as Patriots prepare for Broncos",
+    dek: "Mike Vrabel ruled out a Week 17 return to practice for Drake Maye, a day after a report said it was likely. Week 18 is still possible.",
+    body: "Drake Maye will not practise with the New England Patriots this week, coach Mike Vrabel said on Monday, 28 December 2026. That all but rules the quarterback out of Sunday night's NFL game against the Denver Broncos and leaves Tommy DeVito in line for a sixth straight start.\n\nESPN had reported on Sunday that Maye was likely to resume practice this week and could return for the last game of the regular season. Vrabel, asked about it, told reporters that the way to get accurate information was to ask him.\n\nMaye has been out since 15 November, when he fractured his right fibula in the loss to the Detroit Lions in Germany. He was never placed on injured reserve, so the Patriots can bring him back whenever he is ready. \"There's always a chance,\" Vrabel said of Week 18, in quotes carried by ESPN and NFL.com. He added that he did not know how big a chance it was.\n\nNew England are 3-2 with DeVito starting. The wins include the Buffalo Bills and a [23-20 comeback at the Kansas City Chiefs](https://thearchv.ca/nfl/questions/2026-12-22/patriots-beat-chiefs-23-20-devito-henry-late-touchdown/).\n\nOn Sunday they lost 34-0 to the New York Jets at MetLife Stadium, the Jets' first shutout of the Patriots since 1993, the Associated Press reported. New England gained 97 net yards to New York's 450 and had five first downs. DeVito completed nine of 13 passes for 49 yards, was sacked three times and gave way to rookie Behren Morton in the fourth quarter.\n\n\"We got our butts whipped, plain and simple,\" safety Kevin Byard told the AP.\n\nThe Jets did most of it with their own backup. Geno Smith hurt his left knee early on, and Cade Klubnik threw for 260 yards and two touchdowns in his place.\n\nThe Patriots, last season's AFC champions, are 8-7 and still hold the conference's seventh and final playoff place, on a tiebreaker over the Cleveland Browns. They are [through this weekend](https://thearchv.ca/nfl/questions/2026-12-29/nfl-week-17-playoff-clinching-scenarios-2026/) if they beat Denver and the Browns lose at home to the Indianapolis Colts. Fox Sports says two wins from two would settle it whatever else happens.\n\nStarting linebacker Christian Elliss is in the concussion protocol, Vrabel said. The Broncos are 11-4 and already in the playoffs.\n\nDenver visit Gillette Stadium at 8:20 p.m. ET on Sunday, 3 January, on NBC. The Patriots finish at home to the Miami Dolphins.\n\nSources: NFL.com, ESPN, Associated Press (ESPN), Fox Sports",
+    status: "verified",
+    publishedAt: "2026-12-29T07:53:41-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-29-drake-maye-patriots.webp","square":"/photos/sq/nfl-2026-12-29-drake-maye-patriots.webp","alt":"New England Patriots quarterback Drake Maye against the Tennessee Titans, photographed November 2024","width":960,"height":1200,"licence":{"name":"CC BY 3.0","url":"https://creativecommons.org/licenses/by/3.0","source":"https://commons.wikimedia.org/wiki/File:Drake_Maye_Patriots_vs_Titans_NOV2024.png","attribution":"Tennessee Titans","title":"Drake Maye Patriots vs Titans NOV2024"}},
+    seoTitle: "Drake Maye injury: Patriots QB set to miss Broncos game",
+    sources: [{"outlet":"NFL.com","url":"https://www.nfl.com/news/mike-vrabel-drake-maye-wont-practice-week-17-patriots","published":"2026-12-28"},{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos","published":"2026-12-28"},{"outlet":"Fox Sports","url":"https://www.foxsports.com/stories/nfl/new-england-patriots-drake-mayer-injury-tommy-devito-broncos","published":"2026-12-28"}],
+    tier: "confirmed",
+    expires: "2027-01-03",
+  },
+  {
+    date: "2026-12-29",
     slug: "drew-allar-start-steelers-titans-will-howard-benched",
     day: "Tuesday",
     headline: "Steelers bench Will Howard after four interceptions, Drew Allar to start at Titans",

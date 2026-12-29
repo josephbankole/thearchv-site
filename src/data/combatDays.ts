@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const combatDays: DayEntry[] = [
   {
     date: "2026-12-29",
+    slug: "jake-paul-retirement-serious-consideration-ksi-fight",
+    day: "Tuesday",
+    headline: "Jake Paul gives 'serious consideration' to retiring, says KSI would be next if he fights on",
+    dek: "Paul, knocked out by Cédric Doumbé on 24 December, will decide in the coming weeks and says KSI is the probable opponent if he continues.",
+    body: "Jake Paul says he is giving \"serious consideration\" to retiring from boxing after Cédric Doumbé knocked him out in Dubai on Thursday, 24 December 2026, and that he will decide over the next few weeks. If he carries on, he expects the next fight to be against KSI.\n\nPaul, 29, was speaking at the World Sports Summit in Dubai, in comments ESPN and MMA Junkie reported on Monday. \"Now it's two losses in a row and there's health implications with fighting,\" he said.\n\nAnthony Joshua broke Paul's jaw in December 2025, in a fight that also ended in a sixth-round knockout, and it took two operations to repair. Doumbé finished him with one second left on the clock.\n\n\"Am I still the same after getting my jaw broken? Can I stay in there?\" Paul said, describing the question he now has to answer.\n\nHis position has moved around. He said before the Doumbé fight that he would retire if he lost it. The day after, according to ESPN, he said he would \"heal up\" and \"go back to the drawing board\", and that the defeat would not define him.\n\nOur report on the knockout is here: https://thearchv.ca/combat/questions/2026-12-25/cedric-doumbe-knocks-out-jake-paul-sixth-round-dubai/\n\nPaul's record is 12-3 with seven knockouts. The other loss was on points, to Tommy Fury.\n\nKSI, the British YouTuber whose real name is Olajide Olatunji, climbed into the ring after the Doumbé fight and pushed Paul's chin, and security had to step in. Paul told the summit that he thinks \"the fans need to see that one happen\". KSI has already boxed Paul's older brother Logan twice: a draw in an amateur bout in 2018, then a split-decision win as professionals in 2019.\n\nKSI has said a contract for the Jake Paul fight is signed and that he expects it to happen in 2027. No date or venue has been announced, and Paul has only said that he will make up his mind over the next couple of weeks.\n\nSources: ESPN, MMA Junkie via Yahoo Sports, Sherdog, Bleacher Report",
+    status: "verified",
+    publishedAt: "2026-12-29T02:37:50-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-21-jake-paul-cedric-doumbe-dubai.webp","square":"/photos/sq/combat-2026-12-21-jake-paul-cedric-doumbe-dubai.webp","alt":"Jake Paul in a light grey suit in front of a blue curtain in Hebron, Kentucky, photographed March 2026","width":960,"height":1200,"licence":{"name":"Public domain","url":"https://creativecommons.org/publicdomain/mark/1.0/","source":"https://commons.wikimedia.org/wiki/File:Jake_Paul_March_2026_(3x4_cropped).jpg"}},
+    seoTitle: "Jake Paul weighs retirement, KSI fight likely if he stays",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/boxing/story/_/id/50902237/jake-paul-ksi-boxing","published":"2026-12-28"},{"outlet":"MMA Junkie via Yahoo Sports","url":"https://sports.yahoo.com/boxing/articles/jake-paul-giving-serious-consideration-191527943.html","published":"2026-12-28"},{"outlet":"Bleacher Report","url":"https://bleacherreport.com/articles/25548806-ksi-says-jake-paul-fight-contract-signed-boxers-scuffled-video-after-cedric-doumbes-ko-win","published":"2026-12-24"}],
+    tier: "confirmed",
+    expires: "2027-01-31",
+  },
+  {
+    date: "2026-12-29",
     slug: "floyd-mayweather-matty-floyd-bangkok-2-january-start-time-court-ruling",
     day: "Tuesday",
     headline: "Mayweather v Matty Floyd stays on for 2 January in Bangkok after judge refuses CSI request",

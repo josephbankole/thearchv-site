@@ -9,7 +9,7 @@ import { budgetMb, sizeOf, verdict } from "../check-dist-size.mjs";
 const MB = 1024 * 1024;
 
 test("the budget defaults, takes an override and refuses nonsense", () => {
-  assert.equal(budgetMb({}), 2500);
+  assert.equal(budgetMb({}), 1000);
   assert.equal(budgetMb({ DIST_BUDGET_MB: "800" }), 800);
   assert.throws(() => budgetMb({ DIST_BUDGET_MB: "lots" }));
   assert.throws(() => budgetMb({ DIST_BUDGET_MB: "-1" }));

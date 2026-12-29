@@ -14,6 +14,7 @@ import { loadDayData } from "./shared/day-data.mjs";
 import { infogramEligible, infogramAlt, infogramRelPath } from "./shared/infogram.mjs";
 import { withAppArt, entryPhotoFields } from "./shared/app-art.mjs";
 import { resolveLongReadSport } from "./shared/longread-sport.mjs";
+import { storyTitles, feedBody } from "./shared/source-links.mjs";
 import { loadVideos, VIDEOS_SCHEMA } from "./videos/lib.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -77,6 +78,17 @@ function feedFields(d) {
   return rest;
 }
 
+// Links to our own stories inside a body (29 Dec 2026): `body` goes out as the words a reader sees and
+// an additive `bodyMarkdown` carries the links, the same pair the long reads ship. An entry with no
+// such link is untouched. Applied last, so the art match below still reads the body as filed.
+const STORY_TITLES = storyTitles([
+  { base: `/desk/${LANES.transfer}/`, days: transferDays },
+  { base: `/desk/${LANES.worldcup}/`, days: worldCupDays },
+  { base: `/desk/${LANES.leagues}/`, days: leaguesDays },
+  ...SPORTS.filter((s) => s.key !== "football").map((s) => ({ base: `/${s.urlBase}/${s.lanes[0]}/`, days: SPORT_RAW[s.key] || [] })),
+], entrySeg);
+const withStoryLinks = (entry) => ({ ...entry, ...feedBody(entry.body, STORY_TITLES) });
+
 // Today = newest dated entry across Transfer Desk + World Cup + Leagues, lead + the next four cards.
 // (today.lead/wrap reuse these same tagged objects, so the infogram fields propagate there too.)
 // v3: every day entry gains `sport` (resolved here, always populated, so the app never has to
@@ -84,9 +96,9 @@ function feedFields(d) {
 // `image` is the app's only card art: withAppArt swaps in the app-grade portrait (or drops a
 // sub-600px one) and fills it from the illustrated registry when the desk filed none.
 // See scripts/shared/app-art.mjs.
-const transferTagged = transferDays.map((d) => withAppArt(withInfogram({ ...feedFields(d), section: "transfer", sport: "football", url: articleUrl("transfer", d.date) }, "transfer")));
-const worldCupTagged = worldCupDays.map((d) => withAppArt(withInfogram({ ...feedFields(d), section: "worldcup", sport: "football", url: articleUrl("worldcup", d.date) }, "worldcup")));
-const leaguesTagged = leaguesDays.map((d) => withAppArt(withInfogram({ ...feedFields(d), section: "leagues", sport: "football", url: articleUrl("leagues", d.date) }, "leagues")));
+const transferTagged = transferDays.map((d) => withStoryLinks(withAppArt(withInfogram({ ...feedFields(d), section: "transfer", sport: "football", url: articleUrl("transfer", d.date) }, "transfer"))));
+const worldCupTagged = worldCupDays.map((d) => withStoryLinks(withAppArt(withInfogram({ ...feedFields(d), section: "worldcup", sport: "football", url: articleUrl("worldcup", d.date) }, "worldcup"))));
+const leaguesTagged = leaguesDays.map((d) => withStoryLinks(withAppArt(withInfogram({ ...feedFields(d), section: "leagues", sport: "football", url: articleUrl("leagues", d.date) }, "leagues"))));
 // The today-pool is every football lane, Leagues included (2026-10-12). Leagues was held out
 // while its launch batch landed, so the batch could not displace the day's transfer or World Cup
 // lead. That reason is long gone, and leaving it out had /start/ calling a 7 October transfer
@@ -117,7 +129,7 @@ for (const sport of SPORTS) {
   // Already newest-first out of day-data.mjs; .map returns a new array, so the shared one is
   // never touched.
   const days = (SPORT_RAW[sport.key] || [])
-    .map((d) => withAppArt({ ...feedFields(d), section: sport.key, sport: sport.key, url: `${SITE}/${sport.urlBase}/${laneKey}/${entrySeg(d)}/` }));
+    .map((d) => withStoryLinks(withAppArt({ ...feedFields(d), section: sport.key, sport: sport.key, url: `${SITE}/${sport.urlBase}/${laneKey}/${entrySeg(d)}/` })));
   sportFeeds[sport.key] = { days, lastUpdated: newestOf(days) };
 }
 

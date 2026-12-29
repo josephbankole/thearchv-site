@@ -748,6 +748,16 @@ reads only; `/reads/` lists them all. `archive.longReads[]` in the feed gained `
 because the app renders the same markdown (thearchv-app `21a24fd`). The converter and the weekly
 mirror live in `../dispatch/site-longreads/` (`substack_to_longread.py`).
 
+**Links to our own stories in a day entry's body (29 Dec 2026, additive).** Desks file them as
+`[words](https://thearchv.ca/...)` or as a bare address. An entry with at least one goes out with
+`body` as the plain words (a bare address becomes the target's headline) and an optional
+`bodyMarkdown`: the same paragraphs, each of our links as `[label](https://thearchv.ca/path)` and every
+other character Markdown could read backslash-escaped, so inline-only Markdown gives exactly `body`
+plus the links. Entries without one are byte-identical and carry no `bodyMarkdown`. `feedBody()` in
+`scripts/shared/source-links.mjs` writes both, over the one parse the pages and RSS use;
+`app-contract.test.mjs` reads every pair back. The feed's `body` is therefore not the filed text:
+never copy it into an amend, take the body from the data file on main.
+
 **`dist/feed/videos.json` (`archv-videos/1`, 2026-11-21, additive, a new standalone file).**
 Written by `build-feed.mjs` outside the manifest loop, so `index.json` and every existing feed stay
 byte-identical. Shape: `{ schema, fetchedAt, long[], shorts[] }`, each item

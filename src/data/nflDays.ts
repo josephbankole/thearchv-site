@@ -8,6 +8,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const nflDays: DayEntry[] = [
   {
+    date: "2026-12-29",
+    slug: "lions-beat-giants-17-10-bears-nfc-north-decider",
+    day: "Tuesday",
+    headline: "Lions beat Giants 17-10 to set up NFC North decider against Bears",
+    dek: "Jahmyr Gibbs scored twice as the Detroit Lions reached 12-3. Sunday's winner in Chicago takes the NFC North.",
+    body: "The Detroit Lions beat the New York Giants 17-10 at Ford Field on Monday Night Football, 28 December 2026, and will play the Chicago Bears on Sunday with the NFC North title going to the winner. Both teams are 12-3.\n\nJahmyr Gibbs scored Detroit's two touchdowns in the second quarter, the first on a four-yard pass from Jared Goff and the second on a 20-yard run. ESPN Research has him on 23 touchdowns from scrimmage this season, the most by any player since Randy Moss caught 23 for the New England Patriots in 2007. He also lost a fumble late in the third quarter, and that let the Giants back in.\n\nThree plays later J.J. McCarthy found Isaiah Likely for a 40-yard touchdown. Abdul Carter then stripped Goff, Ben Sauls kicked a 44-yard field goal, and a 14-0 game was 14-10 with just under ten minutes left. Jake Bates answered with a 37-yard field goal for Detroit. The Giants' last throw, from Jameis Winston, fell incomplete in the end zone.\n\nWinston was on the field because McCarthy hurt his right hand on the final drive, when it struck the helmet of Lions pass rusher D.J. Wonnum. McCarthy said he would know more on Tuesday.\n\nDetroit's worry is safety Brian Branch. He hit McCarthy at the goal line on the last play of the first half, saved a touchdown and did not return. Head coach Dan Campbell said Branch is in the concussion protocol, with a separate problem around his back and side, and he was taken to hospital for tests.\n\nAmon-Ra St. Brown played with a broken rib, suffered in the 27-24 win over the Minnesota Vikings (https://thearchv.ca/nfl/questions/2026-12-21/lions-beat-vikings-27-24-tie-bears-nfc-north/), and caught five passes for 104 yards. \"He's the combination of a Ferrari and an old beat-up pickup truck,\" Campbell said, in quotes carried by the Associated Press.\n\nThe Giants are 8-6-1 and lead the Washington Commanders by one game in the NFC East with two to play. NFL.com notes that Washington hold the head-to-head tiebreaker.\n\nThe Lions have won 10 of their last 11. The defeat was to Chicago on Thanksgiving Day, 39-35, on a Caleb Williams touchdown pass with three seconds left. A Bears win on Sunday would give them the division for a second straight year; a Lions win would make it three titles in four seasons for Detroit.\n\nKick-off at Soldier Field is 4:25 p.m. ET on Sunday, 3 January.\n\nSources: NFL.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-29T02:24:26-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-29-amon-ra-st-brown-lions.webp","square":"/photos/sq/nfl-2026-12-29-amon-ra-st-brown-lions.webp","alt":"Detroit Lions wide receiver Amon-Ra St. Brown reaches for a football during offseason training in Los Angeles, July 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Amon-Ra_St._Brown_during_offseason_training_in_Los_Angeles_-_2026-07-21.jpg","attribution":"FinleySim"}},
+    seoTitle: "Lions beat Giants 17-10, face Bears for NFC North title",
+    sources: [{"outlet":"NFL.com","url":"https://www.nfl.com/news/giants-lions-on-monday-night-football-what-we-learned-from-detroit-s-17-10-win","published":"2026-12-29"},{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50905519/2026-nfl-week-16-detroit-lions-new-york-giants","published":"2026-12-29"}],
+    tier: "confirmed",
+    expires: "2027-01-03",
+  },
+  {
     date: "2026-12-25",
     slug: "texans-beat-eagles-17-13-stroud-marvin-harrison-jr-46-seconds-left",
     day: "Friday",

@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const baseballDays: DayEntry[] = [
   {
+    date: "2026-12-29",
+    slug: "marlins-prospect-pedro-montero-dies-at-19",
+    day: "Tuesday",
+    headline: "Marlins pitching prospect Pedro Montero dies at 19 in motorcycle accident",
+    dek: "The Miami Marlins right-hander died on Sunday 27 December in El Cercado, his hometown in the Dominican Republic. A friend riding with him survived.",
+    body: "Pedro Montero, a 19-year-old pitching prospect in the Miami Marlins organisation, died on Sunday 27 December 2026 in a motorcycle accident in El Cercado, his hometown in the Dominican Republic. The Marlins confirmed his death that day.\n\nMontero was riding with a friend when the accident happened, according to Héctor Gómez, communications director for the Dominican Ministry of Sports. The friend survived and was still in hospital when MLB.com published its report on Sunday. That report did not give a cause, and neither did those from CBS Sports and MLB Trade Rumors.\n\n\"The Miami Marlins are deeply saddened by the passing of Pedro Montero,\" the club said in a statement on X, which also offered support to his family and friends.\n\nMontero was a right-hander who joined the Marlins as an amateur free agent in January 2025, in the same signing class as Kevin Defrank and Andrew Salas. Both were among the teammates who posted tributes to him, MLB.com reported. MLB Trade Rumors put his signing bonus at $35,000.\n\nHe played one professional season. In 2025 he made 11 starts for the Marlins' team in the Dominican Summer League, with a 3.00 earned run average over 36 innings, 44 strikeouts and 14 walks. He then needed Tommy John surgery, the operation that rebuilds an elbow ligament, and missed the whole of 2026.\n\nFanGraphs still ranked him 45th among Miami's prospects in June, during the season he missed, and recorded his fastball at up to 97 miles per hour.\n\nDavid Hernandez-Beayne, the Marlins' director of international scouting, said in a statement to the website Fish On First that Montero was one of the first players the group had signed. He called him \"a quiet, reserved young man with tremendous talent, so much promise and so much more to give\".\n\nSources: MLB.com, CBS Sports, MLB Trade Rumors",
+    status: "verified",
+    publishedAt: "2026-12-29T02:11:00-05:00",
+    index: "index",
+    photo: {"src":"/photos/baseball-2026-12-29-marlins-loandepot-park.webp","square":"/photos/sq/baseball-2026-12-29-marlins-loandepot-park.webp","alt":"The field and seats inside loanDepot park in Miami, home of the Miami Marlins, photographed during World Baseball Classic practice in March 2023","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:2023_world_baseball_classic_final_practice.jpg","attribution":"CubanoBoi"}},
+    seoTitle: "Marlins prospect Pedro Montero dies at 19",
+    sources: [{"outlet":"MLB.com","url":"https://www.mlb.com/news/marlins-prospect-pedro-montero-dies","published":"2026-12-27"},{"outlet":"CBS Sports","url":"https://www.cbssports.com/mlb/news/marlins-pedro-montero-motorcycle-accident/","published":"2026-12-28"},{"outlet":"MLB Trade Rumors","url":"https://www.mlbtraderumors.com/2026/12/marlins-prospect-pedro-montero-passes-away.html","published":"2026-12-27"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-25",
     slug: "rob-manfred-letter-congress-mlb-lost-money-seven-seasons",
     day: "Friday",

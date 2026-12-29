@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-29",
+    slug: "drew-allar-start-steelers-titans-will-howard-benched",
+    day: "Tuesday",
+    headline: "Steelers bench Will Howard after four interceptions, Drew Allar to start at Titans",
+    dek: "Rookie Drew Allar gets his first NFL start on Sunday in Tennessee, with the Pittsburgh Steelers half a game clear in the AFC wild-card race.",
+    body: "Drew Allar will start at quarterback for the Pittsburgh Steelers against the Tennessee Titans on Sunday, 3 January 2027, in Week 17 of the NFL season. Coach Mike McCarthy named the rookie straight after a 16-6 home loss to the Carolina Panthers on 27 December, in which Will Howard threw four interceptions and was benched.\n\nIt was Howard's [first NFL start](https://thearchv.ca/nfl/questions/2026-12-25/will-howard-first-nfl-start-steelers-panthers-cooper-rush-signed/). He completed 10 of 26 passes for 116 yards. CBS Sports counts him as the fifth quarterback since 1970 to throw four interceptions and no touchdowns on his debut.\n\nPittsburgh were 16-0 down when Allar came on with 8:14 to play. He completed all six passes on his first drive, covering 62 yards, and ran the last three himself for the Steelers' only touchdown. His seventh and last pass was intercepted in the closing seconds.\n\n\"We always knew these guys were pretty much neck and neck,\" McCarthy said, in quotes carried by NFL.com. He said Howard had earned the start and that the blame for Sunday began with himself.\n\nAllar, a third-round pick from Penn State, taken 76th overall, will be the fourth quarterback to start for Pittsburgh this season. Aaron Rodgers had the first 10 games and was released in November. Mason Rudolph followed until he hurt a hamstring in the 13-13 tie with the Baltimore Ravens. Then came Howard.\n\nNone of them has fixed the scoring. ESPN has the offence averaging 10.8 points and four touchdowns in total over the five games since Rodgers was benched. Against Carolina the running game managed 2.1 yards a carry.\n\nMcCarthy was asked on Monday whether he would hand the play-calling to somebody else, as he once did with the Green Bay Packers and the Dallas Cowboys. He will not. Keeping it is \"in the best interest of the team\", he said, according to ESPN.\n\nThe defence has kept the season alive. Carolina had scored 97 points in their previous two games, NFL.com noted, and Pittsburgh held them to 16 with three takeaways and two sacks from T.J. Watt.\n\nThe Steelers are 8-6-1 and sixth in the AFC, half a game ahead of the New England Patriots and the Cleveland Browns. They reach the playoffs this weekend [if they win and either of those two loses](https://thearchv.ca/nfl/questions/2026-12-29/nfl-week-17-playoff-clinching-scenarios-2026/). Tennessee are 3-12.\n\nKick-off at Nissan Stadium in Nashville is 1 p.m. ET on Sunday, on CBS. Pittsburgh finish the regular season away to the Ravens.\n\nSources: NFL.com, ESPN, CBS Sports, Steelers.com",
+    status: "verified",
+    publishedAt: "2026-12-29T07:53:38-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-29-drew-allar-steelers.webp","square":"/photos/sq/nfl-2026-12-29-drew-allar-steelers.webp","alt":"Pittsburgh Steelers quarterback Drew Allar at training camp, photographed August 2026","width":960,"height":1200,"licence":{"name":"CC0 1.0","url":"https://creativecommons.org/publicdomain/zero/1.0","source":"https://commons.wikimedia.org/wiki/File:DrewAllar2.jpg"}},
+    seoTitle: "Drew Allar to start for Steelers vs Titans in Week 17",
+    sources: [{"outlet":"NFL.com","url":"https://www.nfl.com/news/steelers-to-start-qb-drew-allar-in-week-17-vs-titans","published":"2026-12-27"},{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50904028/mike-mccarthy-says-continue-steelers-playcaller","published":"2026-12-29"},{"outlet":"CBS Sports","url":"https://www.cbssports.com/nfl/news/mike-mccarthy-names-drew-allar-starting-qb-after-disaster-vs-panthers/","published":"2026-12-27"},{"outlet":"Steelers.com","url":"https://www.steelers.com/news/allar-s-poise-a-reassuring-tap-for-pat-punting-demons","published":"2026-12-28"}],
+    tier: "confirmed",
+    expires: "2027-01-03",
+  },
+  {
+    date: "2026-12-29",
     slug: "josiah-trotter-jeremiah-trotter-jr-torn-acl-week-16",
     day: "Tuesday",
     headline: "Brothers Josiah Trotter and Jeremiah Trotter Jr. both tear ACLs in Week 16",

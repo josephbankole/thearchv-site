@@ -6,7 +6,7 @@
 // Configure by EITHER:
 //   build env:  VITE_POSTHOG_KEY=phc_xxx  VITE_POSTHOG_HOST=https://us.i.posthog.com
 //   or in HTML: <meta name="posthog-key" content="phc_xxx"> <meta name="posthog-host" content="...">
-import type { PostHog } from 'posthog-js';
+import type { PostHog } from 'posthog-js/dist/module.slim';
 
 let ph: PostHog | null = null;
 let ready = false;
@@ -76,7 +76,9 @@ export async function initAnalytics(): Promise<void> {
   if (!key) return; // dormant until a key is provided
   if (privacySignal()) return; // the reader asked not to be tracked
 
-  const { default: posthog } = await import('posthog-js');
+  // The slim build (29 Dec 2026): same events, but no code at all for replay, surveys, chat, logs or
+  // feature flags. The default entry went from 66 to 121 kB gzipped between 1.386 and 1.467.
+  const { default: posthog } = await import('posthog-js/dist/module.slim');
   posthog.init(key, {
     api_host: host,
     autocapture: false,

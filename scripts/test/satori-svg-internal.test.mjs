@@ -4,7 +4,10 @@
    reader: today every card is satori to SVG, then resvg to PNG, and only the PNG is written. These
    checks keep it that way until satori takes its planned major bump. If one fails, a script has
    started importing satori somewhere new or writing an .svg file; route it through card-brand.mjs
-   or page-card.mjs and write the PNG instead. */
+   or page-card.mjs and write the PNG instead.
+
+   0.67.1 was tried on 29 Dec 2026 and left out: from 0.42 satori defaults to content-box, so every
+   padded card ran off its right edge. Its `legacyCompatibility` option puts most of that back. */
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync, statSync } from "node:fs";

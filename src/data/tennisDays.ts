@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const tennisDays: DayEntry[] = [
   {
     date: "2026-12-29",
+    slug: "victoria-mboko-knee-return-united-cup-2027-canada",
+    day: "Tuesday",
+    headline: "Victoria Mboko says knee is '100%' before United Cup comeback for Canada",
+    dek: "The Canadian has not played since hurting her left knee on 10 June. She is due to face Elisabetta Cocciaretto in Perth on 3 January.",
+    body: "Victoria Mboko says her left knee is fully healed and she is set to play her first match in almost seven months for Canada at the 2027 United Cup in Perth on Sunday, 3 January.\n\n\"The knee feels really good, 100%,\" the 20-year-old said after landing in Perth, in comments carried by Tennis Majors. \"I'm really eager to get back out there.\"\n\nMboko has been out since 10 June, when she slipped on the grass at Queen's Club in London during her second-round match against Karolina Pliskova. She damaged the medial collateral ligament and missed Wimbledon, the US Open and the defence of the Canadian Open title she won in Montreal in 2025.\n\nShe also had surgery, which only became public in mid-December. Guillaume Marx, Tennis Canada's vice-president of high performance, told The Canadian Press it was not a major operation, Tennis Majors reported.\n\nThe injury stopped a very good season. Mboko was 24-10 in singles in 2026, reached finals in Adelaide, Doha and Strasbourg, and climbed to a career-high No. 9 in March. She is now ranked 21st.\n\nShe does not get long to ease back in. Tennis Up To Date counts 597 ranking points for her to defend in January alone: a win at the United Cup, the Adelaide final and a run to the fourth round of the Australian Open.\n\nCanada are in Group C with Italy and Denmark, and every tie is one women's singles, one men's singles and one mixed doubles. Mboko is due to play Cocciaretto first and then Clara Tauson of Denmark, whom she beat in three sets at the 2026 Australian Open. Felix Auger-Aliassime, ranked 17th, is lined up against Flavio Cobolli and Holger Rune.\n\n\"She's coming back also after a long wait, so I'm sure she will be eager to step back on the court,\" Auger-Aliassime told the United Cup website.\n\nBoth ties fall at awkward hours in Canada. TSN lists Canada against Italy in the early hours of Sunday, 3 January, with coverage from 3:50 a.m. ET, and Canada against Denmark on Monday, 4 January, from 8:50 p.m. ET, which is Tuesday morning in Perth.\n\nThe group winners go through to the quarter-finals along with the best runner-up in each city. Perth plays its quarter-finals on 6 January and the final is in Sydney on 10 January. Mboko is entered in Adelaide from 11 January, and the Australian Open main draw starts on 17 January.\n\nSources: Tennis Majors, United Cup, TSN, Tennis Up To Date",
+    status: "verified",
+    publishedAt: "2026-12-29T02:32:20-05:00",
+    index: "index",
+    photo: {"src":"/photos/tennis-2026-12-29-victoria-mboko-united-cup.webp","square":"/photos/sq/tennis-2026-12-29-victoria-mboko-united-cup.webp","alt":"Victoria Mboko playing at the 2025 Washington Open","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Victoria_Mboko_(2025_DC_Open)_01.jpg","attribution":"Hameltion"}},
+    seoTitle: "Victoria Mboko injury return: United Cup date and time",
+    sources: [{"outlet":"Tennis Majors","url":"https://www.tennismajors.com/others-news/united-cup/mboko-knee-united-cup-2027-return-868540.html","published":"2026-12-27"},{"outlet":"United Cup","url":"https://www.unitedcup.com/en/media/news/auger-aliassime-united-cup-2027-arrival","published":"2026-12-17"},{"outlet":"TSN","url":"https://www.tsn.ca/tennis/article/2027-united-cup-tennis-schedule/","published":"2026-12-02"},{"outlet":"Tennis Up To Date","url":"https://tennisuptodate.com/wta/whats-stopping-me-right-victoria-mboko-sets-bold-ambitions-after-seven-months-of-injury-misery","published":"2026-12-28"}],
+    tier: "confirmed",
+    expires: "2027-01-10",
+  },
+  {
+    date: "2026-12-29",
     slug: "six-kings-slam-2026-final-djokovic-musetti-alcaraz-zverev",
     day: "Tuesday",
     headline: "Musetti beats Alcaraz to set up Six Kings Slam final against Djokovic",

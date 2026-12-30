@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const combatDays: DayEntry[] = [
   {
     date: "2026-12-30",
+    slug: "amanda-serrano-last-fight-skye-falzon-knockout-record",
+    day: "Wednesday",
+    headline: "Amanda Serrano one knockout from women's record before final fight on 9 January",
+    dek: "Serrano, 38, shares the record of 32 with Christy Martin and defends two featherweight titles against Skye Falzon in San Juan in her last fight.",
+    body: "Amanda Serrano will box for the last time on Saturday, 9 January 2027, when she defends the WBA and WBO featherweight titles against Skye Falzon at the Coliseo de Puerto Rico in San Juan. One more knockout would give her the women's record on her own.\n\nSerrano has 32, level with Christy Martin. The last of those came in May, when she stopped Cheyenne Hanson.\n\nShe had a chance to pass Martin on 21 August and came close to losing instead. Lucrecia Manzur of Argentina took her the full 12 rounds in California, and one judge scored it 114-114. The other two had Serrano ahead 116-112, which made it a majority decision and her 50th win. NESN's unofficial card had Manzur in front.\n\nSerrano is 38, with a record of 50-4-1. She was born in Carolina, Puerto Rico, and has won world titles in seven weight divisions. In 2023 she became the first undisputed champion from Puerto Rico, man or woman, by holding all four major belts at featherweight.\n\nShe later gave up the WBC title because she wanted to box three-minute rounds, as the men do. Championship fights for women are normally 10 rounds of two minutes. This one is 12 rounds of three.\n\nFalzon, also 38, is an Australian with a 12-2 record and seven knockouts. The WBA ranked her fourth when the fight was announced in October. She lost two of her first three fights and has won every one since, 11 in a row, Max Boxing reported.\n\nThe promoter, Most Valuable Promotions, lists the main card for 7 p.m. but does not say in which time zone. If that means San Juan, it is 6 p.m. in Toronto and New York. No ring-walk time has been given. DAZN has the card worldwide, and TNT and truTV are also listed for the United States.\n\nThree more world title fights are on the bill. Oscar Collazo defends the WBA minimumweight title against Joey Canoy, and Adelaida Ruiz defends the WBC women's super flyweight title against the unbeaten LeAnna Cruz. Elise Soto and Mia Ellis box for the vacant WBO women's super featherweight title.\n\nSerrano's four defeats include all three of her fights with Katie Taylor, in 2022, 2024 and 2025.\n\nSources: Most Valuable Promotions, Al Jazeera, Max Boxing, NESN via Yahoo Sports, NY Fights, Dan Rafael",
+    status: "verified",
+    publishedAt: "2026-12-30T09:19:27-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-30-amanda-serrano.webp","square":"/photos/sq/combat-2026-12-30-amanda-serrano.webp","alt":"Amanda Serrano in blue ring gear at an open workout in New York, photographed July 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Katie_Taylor_vs._Amanda_Serrano_workout_-_03.jpg","attribution":"Oleg Yunakov"}},
+    seoTitle: "Amanda Serrano last fight: date, opponent and KO record",
+    sources: [{"outlet":"Most Valuable Promotions","url":"https://www.mostvaluablepromotions.com/amanda-serrano-vs-skye-falzon-the-last-walk-january-9/","published":"2026-10-28"},{"outlet":"Al Jazeera","url":"https://www.aljazeera.com/sports/2026/10/28/boxer-serrano-to-hang-up-gloves-in-puerto-rico-farewell-on-january-9","published":"2026-10-28"},{"outlet":"Max Boxing","url":"https://www.maxboxing.com/news/amanda-serrano-last-fight-skye-falzon-9-january-2027","published":"2026-12-22"},{"outlet":"NESN via Yahoo Sports","url":"https://sports.yahoo.com/articles/amanda-serrano-vs-lucrecia-manzur-220001986.html","published":"2026-08-22"},{"outlet":"NY Fights","url":"https://nyfights.com/boxing/amanda-serrano-skye-falzon-puerto-rico/","published":"2026-11-03"}],
+    tier: "confirmed",
+    expires: "2027-01-10",
+  },
+  {
+    date: "2026-12-30",
     slug: "ufc-tnt-tbs-2027-dana-white-simulcast-plan",
     day: "Wednesday",
     headline: "Dana White says UFC plans to put fights on TNT and TBS in 2027",

@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-30",
+    slug: "cardinals-fire-gm-monti-ossenfort-19-47",
+    day: "Wednesday",
+    headline: "Cardinals fire general manager Monti Ossenfort with two games left",
+    dek: "The Arizona Cardinals went 19-47 in almost four seasons under Monti Ossenfort. Owner Michael Bidwill has begun the search for a replacement.",
+    body: "The Arizona Cardinals fired general manager Monti Ossenfort on Tuesday, 29 December 2026, with two games of the NFL season left. The team are 4-11 and went 19-47 in his four seasons in charge of the roster.\n\n\"Ultimately, we have not achieved the results or level of performance that we expect and, more importantly, that our fans deserve,\" owner Michael Bidwill said in a club statement. He said the process of finding new leadership was already under way.\n\nArizona have not named an interim. Ossenfort's duties will be shared among the personnel staff until somebody is hired, the club said.\n\nBidwill had this choice in front of him a year ago. He fired head coach Jonathan Gannon after a 3-14 season, kept Ossenfort and let him work with a new coach, Mike LaFleur. This season's four wins are one more than last year's total, and the last two games were defeats by the New York Jets and the New Orleans Saints.\n\nOssenfort's first-round picks have mostly disappointed. Marvin Harrison Jr., taken fourth overall in 2024, was traded to the Houston Texans earlier this season. Defensive linemen Darius Robinson and Walter Nolen III, first-round picks in 2024 and 2025, have not produced what the club hoped for. Running back Jeremiyah Love, the third overall pick this year, had 108 yards from scrimmage against the Saints on Sunday, but ankle injuries have limited him to seven games.\n\nQuarterback was never settled either. Kyler Murray, who missed more than half of Ossenfort's first season with a knee injury and much of 2025 with a foot injury, was released last offseason. Carson Beck, a third-round rookie, threw three interceptions in the loss to New Orleans.\n\nOssenfort, 48, came from the Tennessee Titans in 2023, where he was director of player personnel. His best season was 8-9 in 2024. Arizona have not reached the playoffs since the 2021 season.\n\nHe is the second general manager to lose his job during this season, after Chris Ballard of the Indianapolis Colts. Moving now gives the Cardinals a head start on clubs that wait until the season ends.\n\nThey host the Las Vegas Raiders at State Farm Stadium on Sunday, 3 January, at 4:05 p.m. ET, on CBS.\n\nSources: AZCardinals.com, NFL.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-30T07:55:09-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-30-jeremiyah-love.webp","square":"/photos/sq/nfl-2026-12-30-jeremiyah-love.webp","alt":"Jeremiyah Love, the Arizona Cardinals' first-round pick in 2026, at a Notre Dame media day, photographed January 2025","width":960,"height":1200,"licence":{"name":"CC BY 3.0","url":"https://creativecommons.org/licenses/by/3.0","source":"https://commons.wikimedia.org/wiki/File:2025-0118_Jeremiyah_Love.jpg","attribution":"Bobak Ha'Eri"}},
+    seoTitle: "Cardinals fire GM Monti Ossenfort after 19-47 record",
+    sources: [{"outlet":"AZCardinals.com","url":"https://www.azcardinals.com/news/cardinals-relieve-gm-monti-ossenfort-of-duties","published":"2026-12-29"},{"outlet":"NFL.com","url":"https://www.nfl.com/news/cardinals-fire-gm-monti-ossenfort-after-three-plus-seasons-with-team","published":"2026-12-29"},{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50911343/cardinals-fire-gm-monti-ossenfort-four-seasons","published":"2026-12-29"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-30",
     slug: "jj-mccarthy-broken-thumb-jameis-winston-start-giants-cowboys",
     day: "Wednesday",
     headline: "Jameis Winston to start for Giants at Cowboys with J.J. McCarthy out a few weeks",

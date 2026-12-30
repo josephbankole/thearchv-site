@@ -6,6 +6,20 @@ import type { DayEntry } from './worldCupDays';
 
 export const transferDays: DayEntry[] = [
   {
+    date: "2026-12-30",
+    day: "Wednesday",
+    headline: "Manchester United's £50m January budget could rise to £150m, ESPN reports",
+    dek: "Mark Ogden says the briefed £50m net spend could reach £150m. Mauricio Pochettino wants two defenders and a goalscorer at the very least.",
+    body: "The figure Manchester United have been briefing for January is £50 million, net. Mark Ogden of ESPN reported on 29 December that it could go as high as £150 million \"if the situation demands\".\n\nUnited are 17th in the Premier League with 14 points from 17 games, one point above Fulham in 18th, before Sunderland visit Old Trafford on Wednesday night. The window opens on Friday 1 January.\n\nRob Dawson, in the same ESPN report, says the club insist there is no set budget and that cash flow is a major problem. They could bring money forward from next summer, as they did to sign Benjamin Sesko in 2025. The snag is that next summer's budget was built on qualifying for the Champions League.\n\nMauricio Pochettino wants two new defenders and a goalscorer at the very least, according to Ogden. Dawson says the club expect to sign two players and might stretch to three, with a centre-forward and a centre-back first. Calvin Bassey of Fulham is among the top targets, and Mohamed Simakan of Al Nassr is another centre-back under discussion. United fear Crystal Palace would ask about £40 million for Jean-Philippe Mateta, who has six months left on his contract.\n\nThe rules are not what is stopping them. Under the Premier League's new Squad Cost Ratio, clubs can spend up to 85 per cent of their football revenue on the squad. Ogden puts United's ceiling at £550 million. Ian Herbert of the Daily Mail puts it at about £430 million. Neither expects them to go near it.\n\nHerbert also priced the alternative. If United were relegated, their commercial, broadcast and matchday income could fall by £350 million, and there are no relegation clauses in the players' contracts.\n\nJason Wilcox, the director of football, was sacked this month. Christopher Vivell, the director of recruitment, and Matt Hargreaves, who runs player negotiations, are leading the January work, Chris Wheeler and Nathan Salt reported in the Daily Mail. They are due to meet at Carrington this week to finish the plan. Pochettino wants a say in who is signed.\n\nWilcox had less to work with. On deadline day in September, Ogden reports, he was given £2 million to find a left-back on loan.\n\nSources: ESPN, Daily Mail, GOAL",
+    status: "verified",
+    publishedAt: "2026-12-30T06:29:50-05:00",
+    index: "noindex",
+    photo: {"src":"/photos/transfer-2026-12-30-mauricio-pochettino.webp","square":"/photos/sq/transfer-2026-12-30-mauricio-pochettino.webp","alt":"Mauricio Pochettino before the USA v Belgium friendly on 28 March 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_USMNT_v_Belgium_Mar_28_2026-55.jpg","attribution":"Bryan Berlin"}},
+    seoTitle: "Manchester United January budget: £50m, could reach £150m",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/soccer/story/_/id/50901619/man-united-january-transfers-signings-exits","published":"2026-12-29"},{"outlet":"Daily Mail","url":"https://www.dailymail.co.uk/sport/football/article-16399857/Manchester-United-Carrick-Fulham-transfers.html","published":"2026-12-29"},{"outlet":"GOAL","url":"https://www.goal.com/en-us/news/mauricio-pochettino-man-utd-relegation-battle-sunderland-clash/bltd6347459dd098e75","published":"2026-12-29"}],
+    tier: "reported",
+  },
+  {
     date: "2026-12-27",
     day: "Sunday",
     headline: "January transfer window 2027: when it opens, when it shuts and what clubs can do",

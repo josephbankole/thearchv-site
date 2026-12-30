@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2026-12-30",
+    slug: "pro-football-hall-of-fame-class-of-2027-finalists-eli-manning-out",
+    day: "Wednesday",
+    headline: "Eli Manning misses Hall of Fame cut as Roethlisberger and Gronkowski reach final vote",
+    dek: "Thirteen players, Bill Belichick and Robert Kraft are left for the Pro Football Hall of Fame's Class of 2027, to be announced on 13 February.",
+    body: "Eli Manning is out of the running for the Pro Football Hall of Fame's Class of 2027. The Hall named its last 13 player candidates on Tuesday, 29 December 2026, and the former New York Giants quarterback, who had reached the final stage in each of the previous two years, was not among them.\n\nFour men in their first year of eligibility are: Ben Roethlisberger, Rob Gronkowski, Adrian Peterson and Richard Sherman.\n\nThe 13, by position: quarterbacks Ken Anderson and Roethlisberger; running back Peterson; wide receiver Torry Holt; tight ends Gronkowski and Jason Witten; offensive linemen Willie Anderson, Jahri Evans and Marshal Yanda; defensive lineman Kevin Williams; linebacker Terrell Suggs; defensive backs Sherman and Darren Woodson.\n\nThey came from [a list of 25 published on 8 December](https://thearchv.ca/nfl/questions/2026-12-09/pro-football-hall-of-fame-class-of-2027-25-players-advance/). Reggie Wayne, L.C. Greenwood, Frank Gore, Antonio Brown and Steve Smith Sr. went out along with Manning.\n\nRoethlisberger won two Super Bowls in 18 seasons with the Pittsburgh Steelers. Gronkowski won four, three with the New England Patriots and one with the Tampa Bay Buccaneers. Peterson was the league's Most Valuable Player in 2012, when he ran for 2,097 yards for the Minnesota Vikings, and Sherman won a Super Bowl with the Seattle Seahawks.\n\nTwo more candidates join the players. Former Patriots head coach Bill Belichick is the coach nominee and Patriots owner Robert Kraft is the contributor nominee, and all 15 are now judged together.\n\nThe selection committee meets in person early next year. It will cut the 15 to 10, then to seven, and each selector may then vote for up to six of the seven. A candidate needs 80 per cent approval. The Hall says that will produce a class of three to seven.\n\nThis is the first class chosen under rules the Hall changed this year. ESPN reported that the committee went from 50 members to 28, of whom 25 vote. The separate categories for modern-era and senior players are gone, so Manning does not run out of time. He stays eligible and can be considered again next year.\n\nThe Class of 2027 will be announced at NFL Honors in Los Angeles on Saturday, 13 February, and enshrined in Canton, Ohio, on 7 August.\n\nSources: Pro Football Hall of Fame, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-30T07:55:12-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-30-rob-gronkowski.webp","square":"/photos/sq/nfl-2026-12-30-rob-gronkowski.webp","alt":"Rob Gronkowski with a soldier during a visit to US troops in Powidz, Poland, photographed July 2024","width":960,"height":1200,"licence":{"name":"Public domain","source":"https://commons.wikimedia.org/wiki/File:Rob_Gronkowski_visits_Task_Force_Pegasus_Troopers_(4).jpg","url":"https://creativecommons.org/publicdomain/mark/1.0/"}},
+    seoTitle: "Hall of Fame Class of 2027 finalists: 13 players, no Manning",
+    sources: [{"outlet":"Pro Football Hall of Fame","url":"https://www.profootballhof.com/news/13-players-advance-to-final-stage-for-pro-football-hall-of-fame-class-of-2027","published":"2026-12-29"},{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50911695/eli-manning-3-not-return-hall-fame-final-vote","published":"2026-12-29"}],
+    tier: "confirmed",
+    expires: "2027-02-13",
+  },
+  {
+    date: "2026-12-30",
     slug: "cardinals-fire-gm-monti-ossenfort-19-47",
     day: "Wednesday",
     headline: "Cardinals fire general manager Monti Ossenfort with two games left",

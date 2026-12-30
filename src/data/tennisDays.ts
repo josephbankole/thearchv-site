@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const tennisDays: DayEntry[] = [
   {
     date: "2026-12-30",
+    slug: "emma-raducanu-injury-return-united-cup-2027-diane-parry",
+    day: "Wednesday",
+    headline: "Raducanu expects 'hiccups' on United Cup return after more than six months out",
+    dek: "Emma Raducanu says she feels confident in her body before facing Diane Parry in Sydney on 2 January, her first match since 14 June.",
+    body: "Emma Raducanu is set to play her first match in more than six months on Saturday, 2 January, when Great Britain meet France at the 2027 United Cup in Sydney. Her opponent is Diane Parry.\n\n\"I feel confident in my body, I feel confident in what I'm building. I'm nowhere near the finished product,\" Raducanu told reporters in Sydney, in comments carried by the BBC and ESPN. She expects \"some hiccups down the road\".\n\nThe 24-year-old has not played since 14 June, when she lost the Queen's Club final to Donna Vekic. A stress fracture in her lower right leg then took her out of Wimbledon and the rest of the season.\n\nShe could have been back sooner. Raducanu said she probably could have played a tournament in December, but her team decided not to rush the rehabilitation. She has had two weeks of training in Dubai instead, ESPN reported, and is working with coach Andrew Richardson.\n\nThe time away has dropped her to 107th in the world. Players who are out injured for at least six months can enter tournaments on the ranking they held before, and hers is 38. That gets her straight into the Australian Open main draw.\n\nBefore the injury she had reached two finals in 2026, the first at the Transylvania Open in February, where she lost to Sorana Cirstea. They were her first since she won the US Open in 2021. Injury and illness still held her to 21 matches in the year.\n\nThe tie starts at 10:30 a.m. in Sydney, which is 11:30 p.m. GMT on Friday, 1 January, and 6:30 p.m. ET. Raducanu and Parry are on first. Wimbledon semi-finalist Arthur Fery plays Arthur Fils after them, and a mixed doubles finishes it. The United Cup lists Sky as a UK broadcaster, and TSN has the tie on TSN Premium in Canada.\n\nBritain play again the next day, against Australia at 5:30 p.m. in Sydney, which is 6:30 a.m. GMT on Sunday. Talia Gibson is the leading Australian in the women's singles.\n\nJack Draper, the other big British comeback, is taking longer. He [pulled out of Australian Open qualifying](https://thearchv.ca/tennis/questions/2026-12-25/jack-draper-to-miss-2027-australian-open/) on 24 December and is due to return on the Challenger Tour in January.\n\nThe Australian Open main draw starts on 17 January, 15 days after Raducanu's match with Parry.\n\nSources: BBC Sport, ESPN, WTA, United Cup, TSN",
+    status: "verified",
+    publishedAt: "2026-12-30T08:32:18-05:00",
+    index: "index",
+    photo: {"src":"/photos/tennis-2026-12-30-raducanu-united-cup-return.webp","square":"/photos/sq/tennis-2026-12-30-raducanu-united-cup-return.webp","alt":"Emma Raducanu smiling at the net during the Transylvania Open in Cluj-Napoca, February 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Transylvania_Open_2026_-_Emma_Raducanu_vs_Greet_Minnen_6-0,_6-4_-_01.02.2026_(55076013277).jpg","attribution":"Lucian Nuță"}},
+    seoTitle: "Emma Raducanu injury return: United Cup date and opponent",
+    sources: [{"outlet":"BBC Sport","url":"https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do","published":"2026-12-30"},{"outlet":"ESPN","url":"https://www.espn.com/tennis/story/_/id/50918450/emma-raducanu-united-cup-comeback","published":"2026-12-30"},{"outlet":"WTA","url":"https://www.wtatennis.com/news/4623639/united-cup-2027-preview-format-schedule-groups-and-everything-you-need-to-know","published":"2026-12-29"},{"outlet":"United Cup","url":"https://www.unitedcup.com/en/about/broadcasters"},{"outlet":"TSN","url":"https://www.tsn.ca/tennis/article/2027-united-cup-tennis-schedule/","published":"2026-12-02"}],
+    tier: "confirmed",
+    expires: "2027-01-02",
+  },
+  {
+    date: "2026-12-30",
     slug: "united-cup-2027-canada-schedule-start-times-tv-channel",
     day: "Wednesday",
     headline: "United Cup 2027: Canada's match times, TV channel and opponents in Perth",

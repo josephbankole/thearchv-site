@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const basketballDays: DayEntry[] = [
   {
+    date: "2026-12-30",
+    slug: "breanna-stewart-backs-liberty-gm-jonathan-kolb-court-date",
+    day: "Wednesday",
+    headline: "Breanna Stewart backs Liberty general manager Jonathan Kolb before 5 January court date",
+    dek: "Kolb has pleaded not guilty to larceny charges over a dispute with a delivery driver. The New York Liberty's owners also support him.",
+    body: "Breanna Stewart has given her support to New York Liberty general manager Jonathan Kolb, who was arrested on 23 December 2026 and charged over a dispute with an Amazon delivery driver in Brooklyn. Kolb has pleaded not guilty and is due back in court on Tuesday, 5 January.\n\nStewart, the Liberty forward, addressed it on Monday while speaking to reporters before the new season of Unrivaled, the 3-on-3 league. \"(I) wholeheartedly have his back and am supporting him,\" she said, in comments carried by USA Today. She added that \"he's doing what he needs to do to make it right.\"\n\nKolb, 42, is charged with grand larceny, petit larceny and criminal possession of stolen property, the New York Police Department told ESPN. None of the charges has been tested in court.\n\nPolice say officers answered a 911 call on the evening of 5 December and were told that a man had snatched a 22-year-old driver's phone from his hand during an argument, then left in a black sedan. Court records seen by The Associated Press say Kolb also threatened to get the driver fired. A source told ESPN the argument was about a truck parked in Kolb's dedicated space.\n\nKolb's lawyer, Jacob Kaplan, disputes part of that. He told ESPN that Kolb gave the phone back, parked his car and walked home without knowing the police had been called. A team official and a law enforcement official both told the AP that the phone was returned within minutes.\n\nKolb handed himself in on 23 December, was arraigned in Brooklyn Criminal Court the same day and was released on his own recognizance.\n\nOwners Clara Wu Tsai and Joe Tsai said Kolb has their \"full support and confidence\". Their statement said they did not believe he meant to harm anyone, and that they take the matter seriously and respect the legal process.\n\nKolb has been the Liberty's general manager since 2019. He was the WNBA's Executive of the Year in 2023, and the team won its first championship in 2024. Earlier this month he [hired James Wade as head coach](https://thearchv.ca/basketball/questions/2026-12-11/new-york-liberty-hire-james-wade-head-coach/), the club's third in three seasons.\n\nThe Liberty open the 2027 season away to the Houston Comets on Friday, 7 May.\n\nSources: USA Today (Yahoo Sports), ESPN, ABC News (Good Morning America), The Associated Press (NBC New York)",
+    status: "verified",
+    publishedAt: "2026-12-30T07:40:10-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-30-breanna-stewart-liberty.webp","square":"/photos/sq/basketball-2026-12-30-breanna-stewart-liberty.webp","alt":"New York Liberty forward Breanna Stewart before a playoff game against the Minnesota Lynx at Target Center, September 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:260927_Lynx_Liberty_JohnMc83_(55555504385).jpg","attribution":"John Mac"}},
+    seoTitle: "Breanna Stewart backs Liberty GM Jonathan Kolb after arrest",
+    sources: [{"outlet":"USA Today (Yahoo Sports)","url":"https://uk.sports.yahoo.com/news/breanna-stewart-defends-york-liberty-201440337.html","published":"2026-12-29"},{"outlet":"ESPN","url":"https://www.espn.com/wnba/story/_/id/50869965/liberty-gm-kolb-charged-incident-delivery-driver","published":"2026-12-24"},{"outlet":"ABC News (Good Morning America)","url":"https://www.goodmorningamerica.com/news/story/ny-liberty-gm-jonathan-kolb-charged-dispute-amazon-139165813","published":"2026-12-24"},{"outlet":"The Associated Press (NBC New York)","url":"https://www.nbcnewyork.com/news/local/crime-and-courts/new-york-liberty-gm-arrested-taking-amazon-driver-phone-argument/6588207/","published":"2026-12-23"}],
+    tier: "confirmed",
+    expires: "2027-01-05",
+  },
+  {
     date: "2026-12-29",
     slug: "nuggets-waive-demar-derozan-26-games",
     day: "Tuesday",

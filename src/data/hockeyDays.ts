@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const hockeyDays: DayEntry[] = [
   {
     date: "2026-12-30",
+    slug: "maple-leafs-beat-ducks-5-2-gerard-gallant-debut-cowan",
+    day: "Wednesday",
+    headline: "Maple Leafs beat Ducks 5-2 in Gerard Gallant's first game to end seven-game skid",
+    dek: "Easton Cowan scored twice and William Nylander had three assists in Anaheim. Toronto had not won in regulation since 30 November.",
+    body: "The Toronto Maple Leafs beat the Anaheim Ducks 5-2 at Honda Center on Tuesday, 29 December, in Gerard Gallant's first game as interim coach. It ended a run of seven straight defeats, and it was their first win in regulation since 30 November.\n\nGallant had been in the job for two days, after [Toronto fired Jim Hiller 40 games into the season](https://thearchv.ca/hockey/questions/2026-12-29/maple-leafs-fire-jim-hiller-gerard-gallant-interim-coach/). He had not coached in the NHL since 2023. \"You be honest with them, you tell them the truth and you tell them how you want them to play, and they responded pretty good tonight,\" he told NHL.com.\n\nEaston Cowan scored after 3:59, finishing a two-on-one that began when William Nylander picked off a Cutter Gauthier pass. Jackson LaCombe levelled at 9:23. Cowan had the lead back 75 seconds later on a breakaway, and with it the first two-goal game of his NHL career.\n\nBrandon Duhaime made it 3-1 in the second period by banking a shot from below the goal line in off goaltender Lukas Dostal. On a Toronto power play later in the period, Darren Raddysh missed the puck on a slap shot and Judd Caulfield scored short-handed for Anaheim.\n\nGallant left his top power-play unit out there, and Gavin McKenna scored 59 seconds later. \"You're not going to take your best players off the ice for a power play because of something like that,\" Gallant said. Nick Paul finished it into an empty net with 3:13 left.\n\nMcKenna, the first pick in the 2026 draft, had gone six games without a point. He now has 10 goals in 39 games, and NHL.com says no Maple Leafs rookie has got there faster since Auston Matthews, Nylander and Mitch Marner in 2016-17.\n\nNylander had three assists, eight days after [Hiller benched him for a third period](https://thearchv.ca/hockey/questions/2026-12-22/jim-hiller-benches-william-nylander-capitals-shut-out-maple-leafs-3-0/). He has 420 in his career and has passed George Armstrong for eighth on the club's all-time list. Anthony Stolarz made 31 saves.\n\nAnaheim had won five in a row at home. \"I don't know if there's a game where it bothered me as much as this,\" Ducks coach Joel Quenneville said.\n\nThe standings have barely moved. Toronto is 13-21-7 with 33 points, still last in the Eastern Conference, and 12 behind the Buffalo Sabres in the second wild-card place.\n\nThe Maple Leafs play the Los Angeles Kings on Wednesday, 30 December, at 10 p.m. ET, and the San Jose Sharks on Saturday, 2 January, at 7 p.m. ET.\n\nSources: NHL.com, ESPN (Associated Press)",
+    status: "verified",
+    publishedAt: "2026-12-30T09:38:26-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-30-gavin-mckenna.webp","square":"/photos/sq/hockey-2026-12-30-gavin-mckenna.webp","alt":"Gavin McKenna of the Toronto Maple Leafs, number 92, reaching for the puck in a game against the Seattle Kraken, photographed October 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Mackie_Samoskevich_Gavin_McKenna.jpg","attribution":"Jenn G"}},
+    seoTitle: "Maple Leafs beat Ducks 5-2 in Gerard Gallant's debut",
+    sources: [{"outlet":"NHL.com","url":"https://www.nhl.com/news/toronto-maple-leafs-anaheim-ducks-game-recap-december-29-2026","published":"2026-12-30"},{"outlet":"ESPN","url":"https://www.espn.com/nhl/recap?gameId=401893029","published":"2026-12-30"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-30",
     slug: "ivan-demidov-ankle-surgery-canadiens-four-weeks",
     day: "Wednesday",
     headline: "Ivan Demidov has ankle surgery, expected to skate again in four weeks",

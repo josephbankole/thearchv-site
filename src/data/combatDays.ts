@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const combatDays: DayEntry[] = [
   {
+    date: "2026-12-30",
+    slug: "ufc-tnt-tbs-2027-dana-white-simulcast-plan",
+    day: "Wednesday",
+    headline: "Dana White says UFC plans to put fights on TNT and TBS in 2027",
+    dek: "White gave no start date or list of events. TKO president Mark Shapiro has pointed to Fight Nights and Contender Series rather than numbered cards.",
+    body: "UFC events could be shown on the American cable channels TNT and TBS in 2027, Dana White told Sports Business Journal in an interview reported on Tuesday, 29 December 2026. Asked whether simulcasts could begin next year, the UFC chief executive said: \"Yeah, absolutely. That's the plan.\"\n\nHe gave no start date and named no events.\n\nTNT and TBS belonged to Warner Bros. Discovery until Paramount Skydance bought the company this year for $111 billion. Paramount already had the UFC's American rights, under a seven-year deal worth $7.7 billion that began in January. The two channels now have the same owner as Paramount+ and CBS.\n\nThe bigger cards may not be the ones that move. Mark Shapiro, president of the UFC's parent company TKO, has pointed to UFC Fight Nights and Dana White's Contender Series as shows that could be simulcast, Sportsnaut reported. He did not single out the numbered events, which carry most of the title fights.\n\nThose are on Paramount+ in the United States, where the subscription replaced pay-per-view this year. Four UFC events were also shown on CBS in 2026, according to Sherdog.\n\nCanada has its own change coming. From 2027 Paramount+ will be the only place to watch the main card of all 13 numbered events, at no extra cost to subscribers. That six-year agreement was announced in June and ends the pay-per-view model for those cards in Canada. Sportsnet keeps the preliminary fights and the Fight Nights, Daily Hive reported. The reports on White's interview say nothing about TNT or TBS showing fights in Canada.\n\nStart times move as well. Main cards at numbered events will begin at 8 p.m. ET in 2027, an hour earlier than this year.\n\nThe first of them is in Toronto. UFC 336 is at Scotiabank Arena on Saturday, 30 January, with Joshua Van defending the flyweight title against Manel Kape.\n\nSources: MMA Fighting, Sportsnaut, Sherdog via Yahoo Sports, UFC.com, Daily Hive, BoxingNews.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-30T09:19:19-05:00",
+    index: "index",
+    photo: {"src":"/photos/combat-2026-12-30-dana-white.webp","square":"/photos/sq/combat-2026-12-30-dana-white.webp","alt":"Dana White smiling in a black polo shirt at the Lincoln Memorial in Washington, D.C., photographed June 2026","width":960,"height":1200,"licence":{"name":"Public domain","url":"https://creativecommons.org/publicdomain/mark/1.0/","source":"https://commons.wikimedia.org/wiki/File:U.S._Park_Police_Officers_meet_Dana_White_at_the_UFC_Freedom_250_Press_Conference_(27)_(cropped).jpg"}},
+    seoTitle: "UFC on TNT and TBS in 2027: what Dana White said",
+    sources: [{"outlet":"MMA Fighting","url":"https://www.mmafighting.com/ufc/528636/dana-white-reveals-ufc-will-start-airing-on-tnt-and-tbs-in-2027-promises-2027-will-be-way-better-than-this-year-was","published":"2026-12-29"},{"outlet":"Sportsnaut","url":"https://sportsnaut.com/ufc/ufc-simulcasts-on-tnt-tbs-in-2027-dana-white","published":"2026-12-29"},{"outlet":"Sherdog via Yahoo Sports","url":"https://sports.yahoo.com/mma/articles/dana-white-says-ufc-plans-000058146.html","published":"2026-12-30"},{"outlet":"UFC.com","url":"https://www.ufc.com/news/paramount-and-ufc-expand-partnership-canada-beginning-2027","published":"2026-06-04"},{"outlet":"Daily Hive","url":"https://dailyhive.com/edmonton/ufc-removing-pay-per-view-canada","published":"2026-06-04"}],
+    tier: "reported",
+  },
+  {
     date: "2026-12-29",
     slug: "jake-paul-retirement-serious-consideration-ksi-fight",
     day: "Tuesday",

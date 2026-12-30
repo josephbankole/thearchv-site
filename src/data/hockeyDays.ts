@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const hockeyDays: DayEntry[] = [
   {
     date: "2026-12-30",
+    slug: "ivan-demidov-ankle-surgery-canadiens-four-weeks",
+    day: "Wednesday",
+    headline: "Ivan Demidov has ankle surgery, expected to skate again in four weeks",
+    dek: "The Montreal Canadiens forward had a bone fragment removed on Monday. He has played five games this season, the last of them on 5 December.",
+    body: "Montreal Canadiens forward Ivan Demidov had surgery on Monday, 28 December, to remove a bone fragment from his right ankle, and is expected to resume skating in about four weeks. General manager Kent Hughes announced it on Tuesday and said the procedure, done by a specialist in New York, went without complication.\n\nFour weeks from the operation is 25 January, and that is only the date for skating. Hughes said he did not know whether Demidov would then need one, two or three weeks before he could play. On that count he would be back some time in the first half of February.\n\nDemidov, 21, blocked a shot in a pre-season game against the Ottawa Senators in Trois-Rivières on 21 September. The first X-rays came back negative, Hughes said, and he played the first two games of the season. The pain continued, and more scans found a small fracture.\n\nHe missed the next 25 games, a month longer than the club had first expected, then played three and stopped again. He has not appeared since 5 December. That makes five games out of 41, with one goal and one assist.\n\nThe Canadiens had been trying to avoid an operation. \"We had tried certain measures to reduce the inflammation and ultimately the pain before having to do a procedure,\" Hughes said, per TSN. Demidov still felt pain with certain movements.\n\nHe led all NHL rookies last season with 62 points in 82 games, and signed an eight-year, $73.2 million extension in the off-season.\n\nMontreal is short of forwards already. Dylan Larkin and Juraj Slafkovsky were both hurt in Saturday's 3-2 overtime win against the Toronto Maple Leafs, and each is expected to miss four to six weeks with a lower-body injury. Larkin had points in eight straight games. Defenceman Kaiden Guhle has been out since 10 December, although he skated on his own on Tuesday.\n\nFlorian Xhekaj and Adam Engstrom were called up from the Laval Rocket on Tuesday. The Canadiens lost 4-3 to the Columbus Blue Jackets that night, with Lane Hutson's power-play goal at 18:12 of the third period coming too late.\n\nAt 20-13-8, Montreal is third in the Atlantic Division on 48 points, two ahead of the Tampa Bay Lightning, who have a game in hand. The two teams meet in Tampa on Thursday, 31 December, at 2 p.m. ET, on TSN2 and RDS.\n\nSources: NHL.com, TSN, Daily Faceoff",
+    status: "verified",
+    publishedAt: "2026-12-30T09:38:24-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-30-slafkovsky-suzuki.webp","square":"/photos/sq/hockey-2026-12-30-slafkovsky-suzuki.webp","alt":"Montreal Canadiens forwards Juraj Slafkovsky, number 20, and Nick Suzuki, number 14, from behind during a warm-up, photographed September 2024","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Juraj_Slafkovsky_and_Nick_Suzuki_2024-09-28.jpg","attribution":"Maniacduhockey"}},
+    seoTitle: "Ivan Demidov ankle surgery: skating in about four weeks",
+    sources: [{"outlet":"NHL.com","url":"https://www.nhl.com/news/ivan-demidov-injury-status-update-december-29-2026","published":"2026-12-30"},{"outlet":"TSN","url":"https://www.tsn.ca/nhl/article/demidov-undergoes-ankle-surgery-expected-to-resume-skating-in-four-weeks/","published":"2026-12-29"},{"outlet":"Daily Faceoff","url":"https://www.dailyfaceoff.com/news/ivan-demidov-montreal-canadiens-ankle-surgery-bone-fragment-out-four-weeks-month-nhl-injury","published":"2026-12-29"}],
+    tier: "confirmed",
+    expires: "2027-01-26",
+  },
+  {
+    date: "2026-12-30",
     slug: "winter-classic-2027-start-time-tv-channel-mammoth-avalanche-rain",
     day: "Wednesday",
     headline: "Winter Classic 2027: Mammoth v Avalanche start time, TV channels and a wet forecast",

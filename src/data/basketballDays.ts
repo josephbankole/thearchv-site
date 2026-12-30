@@ -10,6 +10,22 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-30",
+    slug: "lebron-james-fastest-triple-double-76ers-beat-kings-128-85",
+    day: "Wednesday",
+    headline: "LeBron James needs 23 minutes for a triple-double as 76ers beat Kings 128-85",
+    dek: "He had 16 points, 10 rebounds and 11 assists on the eve of his 42nd birthday, then took questions about Draymond Green.",
+    body: "LeBron James had 16 points, 10 rebounds and 11 assists in under 24 minutes as the Philadelphia 76ers beat the Sacramento Kings 128-85 on Tuesday, 29 December 2026. It was his last game before turning 42 on Wednesday.\n\nIt was the quickest triple-double of his career and the sixth quickest in NBA history, according to ESPN. It was also his fifth since turning 41, an age at which nobody else has recorded one. He has 127 in all, [a list still led by Russell Westbrook](https://thearchv.ca/basketball/questions/2026-12-05/most-triple-doubles-nba-history-westbrook-jokic/).\n\nThe night did not start well. Zach LaVine caught him on the head 16 seconds in, and James missed both free throws, which won the Sacramento crowd free chicken. He finished one for five from the line. That was about the last thing the home fans had to enjoy, because Philadelphia led 33-11 after the first quarter and by as many as 51 in the fourth.\n\nDominick Barlow led the 76ers with 22 points. Joel Embiid had 18 points and 11 rebounds, and Tyrese Maxey had 18 points and nine assists. Jaylen Brown sat out to manage his left hamstring. The Kings are 4-27 and have lost five in a row.\n\nJames also had three steals, which moved him level with Gary Payton for fifth on the NBA's all-time list.\n\n[Green was traded from the Golden State Warriors to the Washington Wizards](https://thearchv.ca/basketball/questions/2026-12-30/anthony-davis-traded-to-warriors-draymond-green-wizards/) earlier on Tuesday, and ESPN reports he could look for a buyout and join a contender. The 76ers have been short of a backup big man all season. James saw the question coming and asked it himself before the reporters could.\n\n\"I'm not in the front office. That is the front office's job to see if it's good for our team,\" he said, in comments carried by ESPN. He did add that Green would bring value to any team trying to win a championship.\n\nPhiladelphia are 22-11, second in the Eastern Conference and two and a half games behind the Boston Celtics. They have won the first three games of a five-game road trip, which continues against the Phoenix Suns on Wednesday at 9 p.m. ET and ends with the Milwaukee Bucks on Friday at 8 p.m. ET.\n\nThe Associated Press expected James to play in Phoenix, although it is the second night of a back-to-back and he sat out Sunday's game against the Los Angeles Clippers. If he does, he will be the eighth player to appear in an NBA game at 42 or older.\n\nSources: ESPN, The Associated Press (NBA.com)",
+    status: "verified",
+    publishedAt: "2026-12-30T07:40:12-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-30-lebron-james.webp","square":"/photos/sq/basketball-2026-12-30-lebron-james.webp","alt":"LeBron James on court for the Los Angeles Lakers in Cleveland, January 2026, before he joined the Philadelphia 76ers","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:LeBron_James_(55095816551).jpg","attribution":"Erik Drost"}},
+    seoTitle: "LeBron James triple-double in 23 minutes, 76ers beat Kings",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50918248/lebron-draymond-green-asset-contender","published":"2026-12-30"},{"outlet":"The Associated Press (NBA.com)","url":"https://www.nba.com/news/lebron-turns-42-and-still-flashing-brilliance-for-a-76ers-team-searching-a-title","published":"2026-12-30"}],
+    tier: "confirmed",
+    expires: "2027-01-02",
+  },
+  {
+    date: "2026-12-30",
     slug: "breanna-stewart-backs-liberty-gm-jonathan-kolb-court-date",
     day: "Wednesday",
     headline: "Breanna Stewart backs Liberty general manager Jonathan Kolb before 5 January court date",

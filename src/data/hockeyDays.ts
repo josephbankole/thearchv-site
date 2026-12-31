@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const hockeyDays: DayEntry[] = [
   {
+    date: "2026-12-31",
+    slug: "artemi-panarin-1000-points-kings-beat-maple-leafs-3-2",
+    day: "Thursday",
+    headline: "Artemi Panarin reaches 1,000 points as Kings come back to beat Maple Leafs 3-2",
+    dek: "The Los Angeles winger got there with an assist in his 864th game. Toronto led 2-0 and lost for the first time under Gerard Gallant.",
+    body: "Artemi Panarin got his 1,000th NHL point on Wednesday, 30 December 2026, as the Los Angeles Kings came from two goals down to beat the Toronto Maple Leafs 3-2 at Crypto.com Arena.\n\nIt was an assist. Late in the second period he set up Alex Laferriere, who scored from the left circle, and the Kings came off the bench to celebrate with Panarin in the corner. He has 345 goals and 655 assists in 864 games, and the league says he is the 105th player to reach 1,000.\n\nPanarin was never drafted. Four others have reached 1,000 while playing for the Kings: Marcel Dionne, Dave Taylor, Luc Robitaille and Anze Kopitar. He thanked the grandparents who helped raise him. \"That's for them,\" he said.\n\nToronto had led 2-0 after the first period. Kings goalie Anton Forsberg mishandled an Auston Matthews dump-in behind his own net and Jack Roslovic scored into an empty goal, then John Tavares put in his own rebound.\n\nLaferriere's second goal, a Brian Dumoulin shot that went in off his thigh, tied it early in the third. Joel Armia won it with 5:49 left, shooting between the legs of Leafs defenceman Jake McCabe and past Sergei Bobrovsky.\n\nBobrovsky made 19 saves for Toronto and is 0-12-1 in his past 13 games. Interim coach Gerard Gallant did not blame him, saying the winner was \"a bit screened\" and that his goalie had made some key saves.\n\nIt was Gallant's second game and first defeat, a night after [a 5-2 win against the Anaheim Ducks](https://thearchv.ca/hockey/questions/2026-12-30/maple-leafs-beat-ducks-5-2-gerard-gallant-debut-cowan/). He took over when [Toronto fired Jim Hiller](https://thearchv.ca/hockey/questions/2026-12-29/maple-leafs-fire-jim-hiller-gerard-gallant-interim-coach/) on Sunday. The Leafs are 13-22-7 and last in the Eastern Conference. They also lost forward Nick Paul to a lower-body injury in the first period.\n\nThe Kings have won four in a row, which equals their best run of the season, and at 18-17-3 they have more wins than regulation losses for the first time in 2026-27. They did it without centre Quinton Byfield, who was ill.\n\nBoth teams play again on Saturday, 2 January. The Kings are at home to the New Jersey Devils and the Leafs go to the San Jose Sharks.\n\nSources: NHL.com, ESPN (Associated Press)",
+    status: "verified",
+    publishedAt: "2026-12-31T09:37:48-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-31-panarin-1000-bobrovsky.webp","square":"/photos/sq/hockey-2026-12-31-panarin-1000-bobrovsky.webp","alt":"Goalie Sergei Bobrovsky, now of the Toronto Maple Leafs, warming up for the Florida Panthers in April 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:BobApril25.jpg","attribution":"The Kip"}},
+    seoTitle: "Artemi Panarin reaches 1,000 NHL points as Kings beat Leafs",
+    sources: [{"outlet":"NHL.com","url":"https://www.nhl.com/news/toronto-maple-leafs-los-angeles-kings-game-recap-december-30-2026","published":"2026-12-30"},{"outlet":"ESPN","url":"https://www.espn.com/nhl/recap?gameId=401893034","published":"2026-12-31"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-30",
     slug: "maple-leafs-beat-ducks-5-2-gerard-gallant-debut-cowan",
     day: "Wednesday",

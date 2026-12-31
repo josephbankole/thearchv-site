@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const f1Days: DayEntry[] = [
   {
+    date: "2026-12-31",
+    slug: "lando-norris-mbe-2027-new-year-honours",
+    day: "Thursday",
+    headline: "Lando Norris made an MBE in New Year Honours, a year after the list left him out",
+    dek: "The 2025 Formula 1 champion is recognised for services to motorsport and to charity in the honours list published on 30 December.",
+    body: "Lando Norris has been made an MBE in King Charles III's New Year Honours for 2027, published by the UK government on Wednesday 30 December 2026. The official entry for the McLaren driver, who won the Formula 1 drivers' championship in 2025, reads \"For services to Motorsport and to Charity\".\n\nThe three British champions before him were honoured a year faster. Damon Hill, Lewis Hamilton and Jenson Button were each on the first New Year list after their first titles, according to Motorsport.com's history of drivers in the honours. Norris won his in Abu Dhabi in December 2025 and was not on the list that came out a few weeks later. That list did have Stuart Pringle, the Silverstone chief executive, who was made an OBE for services to motorsport.\n\n\"I'm incredibly proud and honoured to be appointed MBE, and it's pretty special to be recognised alongside so many inspiring people,\" Norris said in comments published by Formula1.com.\n\nBBC Sport asked him where it ranked. \"It's certainly up there because I think as much as I love racing and I've grown up just trying to achieve things in racing, the bigger thing is the impact you can have,\" he said.\n\nThe charity half of the citation covers work he has done in public. Norris has talked openly about his mental health and has campaigned with McLaren for the charity Mind, Motorsport.com reports. In September he helped found LN4 Fusion, a junior single-seater team, along with the LN4 Legacy Programme, which helps pay for young drivers who cannot fund their own way up.\n\nMBE stands for Member of the Order of the British Empire. The title Sir comes with a knighthood, which Hamilton received in the 2021 list after his seventh title, having been made an MBE after his first.\n\nNorris is the ninth of Britain's 11 world champions to be honoured, by Motorsport.com's count. Mike Hawthorn and James Hunt never were.\n\nHe is no longer the reigning champion. Kimi Antonelli of Mercedes took the title in 2026, when Norris won three races and finished fourth in the standings. The number 1 comes off the McLaren too: [Norris goes back to 4 on the 2027 entry list](https://thearchv.ca/f1/questions/2026-12-23/2027-f1-entry-list-drivers-numbers-antonelli-12/), for a season scheduled to start in Bahrain on 14 March.\n\nSources: GOV.UK, BBC Sport, Formula1.com, Motorsport.com, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-31T08:11:49-05:00",
+    index: "index",
+    photo: {"src":"/photos/f1-2026-12-31-lando-norris-mbe.webp","square":"/photos/sq/f1-2026-12-31-lando-norris-mbe.webp","alt":"Lando Norris in his McLaren race suit and cap after the sprint at the Dutch Grand Prix in Zandvoort on 22 August 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:2026-08-22_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2354.jpg","attribution":"Steffen Prößdorf"}},
+    seoTitle: "Lando Norris awarded MBE in 2027 New Year Honours list",
+    sources: [{"outlet":"GOV.UK","url":"https://www.gov.uk/government/publications/new-year-honours-list-2027","published":"2026-12-30"},{"outlet":"BBC Sport","url":"https://www.bbc.co.uk/sport/articles/cre33l4leyvyo","published":"2026-12-30"},{"outlet":"Formula1.com","url":"https://www.formula1.com/en/latest/article/norris-appointed-mbe-in-new-year-honours-list-for-services-to-motorsport-and-charity.4lzjOMk8xluoZzaVeAKWFe"},{"outlet":"Motorsport.com","url":"https://www.motorsport.com/f1/news/every-f1-driver-honoured-in-new-year-honours-from-knighthoods-to-mbes/10885722/","published":"2026-12-31"},{"outlet":"ESPN","url":"https://www.espn.com/f1/story/_/id/50919545/2027-new-year-honours-sports","published":"2026-12-30"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-30",
     slug: "2027-f1-season-opener-sepang-denies-talks-bahrain",
     day: "Wednesday",

@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const hockeyDays: DayEntry[] = [
   {
     date: "2026-12-31",
+    slug: "tia-chan-41-saves-san-jose-sea-lions-beat-boston-fleet-shootout",
+    day: "Thursday",
+    headline: "Tia Chan makes 41 saves, stops four in shootout as Sea Lions beat Fleet 3-2",
+    dek: "Boston had 43 shots to 17 and still lost. San Jose have won three in a row in their first PWHL season, and the Fleet have lost three.",
+    body: "Tia Chan made a career-high 41 saves and then stopped all four Boston shooters as the San Jose Sea Lions beat the Boston Fleet 3-2 in a shootout on Wednesday, 30 December 2026, at SAP Center in San Jose.\n\nIt is a third straight win for the Sea Lions, who are in their first PWHL season. Their first came [in Toronto earlier this month](https://thearchv.ca/hockey/questions/2026-12-21/san-jose-sea-lions-first-win-5-3-toronto-sceptres/). They had lost both of their previous shootouts, [to the Ottawa Charge](https://thearchv.ca/hockey/questions/2026-12-16/katerina-mrazova-pwhl-shootout-record-charge-beat-sea-lions/) and [to the Hamilton Havoc](https://thearchv.ca/hockey/questions/2026-12-18/hamilton-havoc-first-win-shootout-sea-lions-kayle-osborne/).\n\nBoston had 43 shots through overtime and San Jose had 17, by the league's count. Aerin Frankel, last season's MVP, made 15 saves at the other end.\n\nJenna Goodwin put the Fleet ahead in the first period, going past two defenders for her first PWHL goal. San Jose captain Kristin O'Neill tied it on the power play, oddly. She tipped a Rory Guilday shot wide of the net, and it came back off the boards and went in off Frankel's skate.\n\nHadley Hartmetz made it 2-1 early in the second period. It was her first regular-season goal in the league, and it came against the club she played for from 2024 to 2026.\n\nChan nearly had the win in regulation. With the Boston net empty in the final two minutes, Maggie Connors broke away for San Jose, and Jill Saulnier dived to knock the puck wide. The Fleet went straight up the ice and Abby Newhook scored from a rebound with 44 seconds left.\n\nO'Neill and Natálie Mlýnková scored in the shootout for San Jose. Boston have now lost two shootouts in a row without scoring in either.\n\n\"They're hot right now,\" Fleet coach François Méthot said of the Sea Lions. San Jose general manager and head coach Troy Ryan said his players keep telling him \"the vibes are good\".\n\nThe Sea Lions have a point in five straight games, level with the Detroit Clutch for the longest run in the league this season. The Fleet have lost three in a row, one of them in regulation, after starting with three wins from four.\n\nBoston play the Ottawa Charge on Saturday, 2 January, at Capital One Arena in Washington, the first Takeover Tour game of the season. San Jose go to the Minnesota Frost on Sunday.\n\nSources: PWHL, Associated Press (via TSN), Boston Globe",
+    status: "verified",
+    publishedAt: "2026-12-31T09:37:50-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2026-12-31-sea-lions-fleet-mlynkova.webp","square":"/photos/sq/hockey-2026-12-31-sea-lions-fleet-mlynkova.webp","alt":"Natálie Mlýnková, who scored in the shootout for the San Jose Sea Lions, playing for the Montreal Victoire in December 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Nat%C3%A1lie_Ml%C3%BDnkov%C3%A1_2025.jpg","attribution":"Jenn G"}},
+    seoTitle: "Tia Chan makes 41 saves as Sea Lions beat Fleet 3-2",
+    sources: [{"outlet":"PWHL","url":"https://www.thepwhl.com/en/news/2026/december/30/chan-heroic-in-3-2-san-jose-shootout-victory-over-boston","published":"2026-12-30"},{"outlet":"Associated Press (via TSN)","url":"https://www.tsn.ca/pwhl/article/chan-has-career-high-41-saves-adds-4-more-in-shootout-to-help-sea-lions-beat-fleet/","published":"2026-12-31"},{"outlet":"Boston Globe","url":"https://www.bostonglobe.com/2026/12/31/sports/pwhl-fleet-sea-lions-game-score/","published":"2026-12-31"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-31",
     slug: "artemi-panarin-1000-points-kings-beat-maple-leafs-3-2",
     day: "Thursday",
     headline: "Artemi Panarin reaches 1,000 points as Kings come back to beat Maple Leafs 3-2",

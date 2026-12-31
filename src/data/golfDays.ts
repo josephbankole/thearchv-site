@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const golfDays: DayEntry[] = [
   {
+    date: "2026-12-31",
+    slug: "denis-hutchinson-south-africas-voice-of-golf-dies-at-94",
+    day: "Thursday",
+    headline: "Denis Hutchinson, last amateur to win the South African Open, dies aged 94",
+    dek: "The South African beat Gary Player by a shot in 1959, then spent more than 40 years as his country's \"Voice of Golf\" on television.",
+    body: "Denis Hutchinson, the South African golfer and television commentator who won the 1959 South African Open as an amateur, has died aged 94. The PGA of South Africa confirmed his death on Thursday 31 December 2026, and GolfRSA, the country's amateur golf body, said he died peacefully.\n\nHutchinson, known across the sport as \"Hutchie\", beat Gary Player by one shot at Royal Johannesburg in March 1959. It was his 27th birthday. He had started the last day five strokes behind, according to GolfRSA, and finished on 282, with Harold Henning and Bobby Locke also near the top of the leaderboard. No amateur has won the South African Open since, GolfRSA said.\n\nHe told the story himself in a GolfRSA interview in December 2020. The final 36 holes were played in one day, he birdied the last, and Player took three to get down from the back edge of the green. His parents had travelled from Rhodesia and were standing behind the 18th.\n\nHutchinson was born on 14 March 1932 in Umtali, now Mutare in Zimbabwe, and moved to South Africa as a young man. Later in 1959 he won all four of his singles matches as South Africa took the Commonwealth Tournament, also at Royal Johannesburg. He turned professional near the end of that year. His wins as a professional included the 1966 French Open and the South African PGA Championship.\n\nLater generations knew him as a commentator. He covered golf on television for more than four decades and was called the \"Voice of Golf\" at home. He also worked as a coach, tournament director and fundraiser.\n\nErnie Els, who has won four majors, said on Thursday that Hutchinson was \"a very fine player in his day, but also a wonderful commentator\", News24 reported. Louis Oosthuizen, the 2010 Open champion, called him \"the true voice of South African golf\".\n\nGrant Hepburn, the chief executive of GolfRSA, said Hutchinson treated major champions and children from the development programme with the same warmth. \"We have lost a dear friend,\" Hepburn said.\n\nHutchinson was Honorary Life President of the PGA of South Africa and a lifetime member of the Sunshine Tour, the country's professional circuit. He was inducted into the South African Hall of Fame on 15 September 2025.\n\nHe took time off school to enter his first South African Open in 1950. In 2020 he attended the championship for the 70th year in a row.\n\nSources: GolfRSA, News24, SABC News",
+    status: "verified",
+    publishedAt: "2026-12-31T08:52:23-05:00",
+    index: "index",
+    photo: {"src":"/photos/golf-2026-12-31-royal-johannesburg.webp","square":"/photos/sq/golf-2026-12-31-royal-johannesburg.webp","alt":"The 18th hole of the West Course at Royal Johannesburg, the club where Denis Hutchinson won the 1959 South African Open, photographed January 2023","width":960,"height":1200,"licence":{"name":"CC0 1.0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Royal_Johannesburg_-_West_18th.jpg"}},
+    seoTitle: "Denis Hutchinson, South Africa's Voice of Golf, dies at 94",
+    sources: [{"outlet":"GolfRSA","url":"https://golfrsa.com/golfrsa-and-sagdb-salute-denis-hutchie-hutchinson/","published":"2026-12-31"},{"outlet":"News24","url":"https://www.news24.com/sport/golf/sas-voice-of-golf-denis-hutchinson-dies-20261231/","published":"2026-12-31"},{"outlet":"SABC News","url":"https://www.sabcnews.com/sabcnews/south-african-golf-legend-dennis-hutchinson-dies-at-94/","published":"2026-12-31"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-30",
     slug: "bryson-dechambeau-released-liv-golf-settlement-pga-tour",
     day: "Wednesday",

@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const tennisDays: DayEntry[] = [
   {
     date: "2026-12-31",
+    slug: "brisbane-international-2027-andreeva-rybakina-and-no-1",
+    day: "Thursday",
+    headline: "Andreeva can take world No. 1 from Rybakina at the Brisbane International",
+    dek: "Mirra Andreeva starts 2027 just 293 points behind Elena Rybakina, and the title in Brisbane on 10 January could put her top.",
+    body: "Mirra Andreeva can take the world No. 1 ranking from Elena Rybakina at the 2027 Brisbane International, which starts on Sunday, 3 January. Rybakina leads her by 293 points, 8,099 to 7,806, and both are in the field.\n\nBoth lost in the quarter-finals in Brisbane last year, so each has the same 108 points to replace. The champion gets 500.\n\nOn those totals, if Andreeva wins the title and Rybakina loses in the semi-finals, Andreeva goes top by 12 points, 8,198 to 8,186. If Rybakina reaches the final, she stays No. 1 whatever happens in it. Losing in the final could only be enough for Andreeva if Rybakina had gone out in her first match.\n\nThe seeds for the Australian Open will be set by the rankings of 11 January, the day after the Brisbane final, Tennis365 reports. So the top seeding in Melbourne is at stake too.\n\nAndreeva might not keep the ranking for long. The 19-year-old won Adelaide last January, and those 500 points come off a week later. After that it is Rybakina with the most to lose, because she is defending the 2,000 points she got for winning the Australian Open: [Australian Open 2027: dates for qualifying, the draw, the main event and the finals](https://thearchv.ca/tennis/questions/2026-12-27/australian-open-2027-dates-draw-qualifying-finals/)\n\nRybakina won the US Open as well in 2026 and went to No. 1 on 14 September, the first player from Kazakhstan to get there. Andreeva's four titles included Roland Garros and the WTA Finals.\n\nAryna Sabalenka, ranked third, has won in Brisbane two years running. Jessica Pegula and Iga Swiatek are entered, and it is Swiatek's first time there after four seasons of starting at the United Cup. Seven of the top 10 are playing.\n\nThe singles draw is on Friday, 1 January, at 10:30 a.m. in Brisbane, which is 7:30 p.m. ET on Thursday, 31 December. Seeded players have a bye, so neither Rybakina nor Andreeva will play before the second round on 5 and 6 January.\n\nThe final is on Sunday, 10 January, not before 5 p.m. local time. That is 2 a.m. ET and 7 a.m. GMT.\n\nSources: WTA, Tennis365",
+    status: "verified",
+    publishedAt: "2026-12-31T08:33:28-05:00",
+    index: "index",
+    photo: {"src":"/photos/tennis-2026-12-31-rybakina-brisbane-no-1.webp","square":"/photos/sq/tennis-2026-12-31-rybakina-brisbane-no-1.webp","alt":"Elena Rybakina waiting to return serve at Wimbledon, July 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Elena_Rybakina_at_the_2026_Wimbledon_Championships_(4).jpg","attribution":"danielcooper850"}},
+    seoTitle: "Brisbane International 2027: Andreeva, Rybakina and No. 1",
+    sources: [{"outlet":"WTA","url":"https://www.wtatennis.com/news/4624459/brisbane-international-2027-preview-everything-you-need-to-know-dates-draws-prize-money"},{"outlet":"Tennis365","url":"https://www.tennis365.com/wta-tour/mirra-andreeva-chance-topple-elena-rybakina-no-1-brisbane-reveals-stacked-field"}],
+    tier: "confirmed",
+    expires: "2027-01-10",
+  },
+  {
+    date: "2026-12-31",
     slug: "six-kings-slam-2026-final-result-musetti-beats-djokovic",
     day: "Thursday",
     headline: "Musetti beats Djokovic in third-set tie-break to win $6m Six Kings Slam",

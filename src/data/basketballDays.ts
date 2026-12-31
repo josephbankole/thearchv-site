@@ -10,6 +10,21 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-31",
+    slug: "rj-barrett-scores-35-as-raptors-beat-wizards-113-100",
+    day: "Thursday",
+    headline: "RJ Barrett scores season-high 35 as Raptors beat Wizards 113-100",
+    dek: "Jamal Shead added 17 points and 10 assists in place of Immanuel Quickley, who was out with a sprained finger. Toronto are 14-19.",
+    body: "RJ Barrett scored 35 points, his most this season, as the Toronto Raptors beat the Washington Wizards 113-100 at Scotiabank Arena on Wednesday, 30 December 2026. He made 12 of his 20 shots and added six assists and five rebounds.\n\nIt was the third game in a row in which Barrett has passed 25 points, after [27 in Monday's win over the New Orleans Pelicans](https://thearchv.ca/basketball/questions/2026-12-29/raptors-beat-pelicans-108-95-rj-barrett-27-barnes-update/).\n\n\"It feels good because we won, that makes everything feel better,\" Barrett said, in comments carried by Raptors HQ.\n\nToronto were short of guards before they started. Immanuel Quickley was out with a sprained finger on his right hand, so Jamal Shead came into the starting line-up. Shead had 11 points inside four minutes and ended the night with 17 and 10 assists.\n\nWashington had a bigger hole to fill. Anthony Davis, their leading scorer, was listed as \"not with team\" while [his trade to the Golden State Warriors](https://thearchv.ca/basketball/questions/2026-12-30/anthony-davis-traded-to-warriors-draymond-green-wizards/) waits to be completed. Alex Sarr led the Wizards with 24 points on 10-for-13 shooting, and the rookie AJ Dybantsa had 19.\n\nThe Raptors led by as many as 19 in the second quarter, let that slip to 64-58 by half-time, and were 88-74 up after three. They stayed at least 10 ahead for the whole of the fourth. As on Monday, the points came from close range: Toronto outscored Washington 60-36 in the paint. Jakob Poeltl had 19 points and nine rebounds, and Collin Murray-Boyles scored 16.\n\nThe oddest minute of the night came late in the second quarter, when a missed three from Ja'Kobe Walter got stuck behind the backboard. Bilal Coulibaly went after it with the handle of the court mop, missed four times and was booed, and Bub Carrington took over.\n\nScottie Barnes is still out. The Raptors said on Monday that he would miss at least another week with the right knee he hyperextended on 16 December.\n\nToronto are 14-19 and 11th in the Eastern Conference, half a game behind the Charlotte Hornets for the last play-in place. This is the fifth time they have won two in a row this season, and they have yet to make it three. The next chance is on Friday, 1 January at 7:30 p.m. ET, at home to the Los Angeles Clippers, who are 6-26.\n\nSources: NBA.com (AP), Raptors HQ, ESPN",
+    status: "verified",
+    publishedAt: "2026-12-31T07:40:44-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-31-scotiabank-arena-raptors.webp","square":"/photos/sq/basketball-2026-12-31-scotiabank-arena-raptors.webp","alt":"Scotiabank Arena, home of the Toronto Raptors, seen from above on Bay Street in Toronto, May 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Scotiabank_Arena_along_Bay_Street,_May_13_2026_(01).jpg","attribution":"Dillan Payne"}},
+    seoTitle: "RJ Barrett scores 35 as Raptors beat Wizards 113-100",
+    sources: [{"outlet":"NBA.com (AP)","url":"https://www.nba.com/game/was-vs-tor-0022600472","published":"2026-12-30"},{"outlet":"Raptors HQ","url":"https://www.raptorshq.com/raptors-scores-results/53952/rj-barrett-erupts-for-season-high-35-points-as-raptors-defeat-wizards","published":"2026-12-30"},{"outlet":"ESPN","url":"https://www.espn.com/nba/recap?gameId=401910221","published":"2026-12-31"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-31",
     slug: "celtics-unbeaten-in-december-13-straight-wins-12-0-month",
     day: "Thursday",
     headline: "Celtics finish December unbeaten as 115-100 win over Bulls makes it 13 in a row",

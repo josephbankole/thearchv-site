@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const tennisDays: DayEntry[] = [
   {
+    date: "2026-12-31",
+    slug: "six-kings-slam-2026-final-result-musetti-beats-djokovic",
+    day: "Thursday",
+    headline: "Musetti beats Djokovic in third-set tie-break to win $6m Six Kings Slam",
+    dek: "Lorenzo Musetti, a late replacement ranked 27th, beat Novak Djokovic 6-2, 5-7, 7-6 (4) in Riyadh. Carlos Alcaraz finished third.",
+    body: "Lorenzo Musetti beat Novak Djokovic 6-2, 5-7, 7-6 (4) in the final of the 2026 Six Kings Slam in Riyadh on Wednesday, 30 December, and won $6 million. He was only in the field because Alex de Minaur had dropped out of it.\n\nThe Italian, 24 and ranked 27th, very nearly let it go. He served for the title at 5-4 in the second set and was broken to love, with two double faults in the game, Tennis Majors reported. Djokovic took that set and led 2-0 in the third. Musetti broke straight back, and it went to a tie-break after nearly three hours.\n\n\"I left home saying: 'Come on, I'm gonna get the six million,'\" Musetti said on court. He had given up Christmas with his family to be there.\n\nTennis Majors puts the cheque at about two and a half times what he won in prize money in the whole of 2026. There is a golden racket to go with it, which the BBC values at £500,000.\n\nTo earn it he beat Daniil Medvedev, then Carlos Alcaraz, then a man who had won 10 of their previous 11 matches: [Musetti beats Alcaraz to set up Six Kings Slam final against Djokovic](https://thearchv.ca/tennis/questions/2026-12-29/six-kings-slam-2026-final-djokovic-musetti-alcaraz-zverev/)\n\nThe Six Kings Slam is an exhibition, so there are no ranking points and Djokovic still leads the official head-to-head 10-1.\n\n\"It felt like a Grand Slam final, to be honest,\" said Djokovic, who is 39 and won one tour title in 2026, at the China Open.\n\nAlcaraz finished third. He beat Alexander Zverev, the world No. 1, 6-3, 6-1 in 49 minutes, two days after losing to Musetti and in the same week he spoke about treatment on his right knee: [Alcaraz reveals right knee treatment three weeks before Australian Open defence](https://thearchv.ca/tennis/questions/2026-12-29/carlos-alcaraz-right-knee-treatment-australian-open-2027/)\n\nThe event was meant to be played in October and was postponed after deadly attacks on Riyadh. Jannik Sinner, who won the first two editions, missed this one after knee surgery.\n\nMusetti is entered in Hong Kong next, according to Tennis Majors, and the Australian Open main draw starts on 17 January. He led Djokovic by two sets in the quarter-finals there last January, then had to retire injured.\n\nSources: BBC Sport, Sky Sports, Tennis Majors, Bleacher Report",
+    status: "verified",
+    publishedAt: "2026-12-31T08:33:25-05:00",
+    index: "index",
+    photo: {"src":"/photos/tennis-2026-12-31-musetti-six-kings-slam-champion.webp","square":"/photos/sq/tennis-2026-12-31-musetti-six-kings-slam-champion.webp","alt":"Lorenzo Musetti walking on court with his racket at the Cincinnati Open, August 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Lorenzo_Musetti_Cincinnati_Open_2026.jpg","attribution":"Navin75"}},
+    seoTitle: "Six Kings Slam 2026 final result: Musetti beats Djokovic",
+    sources: [{"outlet":"BBC Sport","url":"https://www.bbc.co.uk/sport/tennis/articles/cqevvdxd3719o","published":"2026-12-30"},{"outlet":"Sky Sports","url":"https://www.skysports.com/tennis/news/13628653/six-kings-slam-lorenzo-musetti-beats-novak-djokovic-in-three-set-final-to-win-lucrative-exhibition-event-in-saudi-arabia","published":"2026-12-30"},{"outlet":"Tennis Majors","url":"https://www.tennismajors.com/atp/6-million-on-a-tie-break-musetti-overcomes-his-double-faults-to-beat-djokovic-in-the-six-kings-slam-final-868610.html","published":"2026-12-30"},{"outlet":"Bleacher Report","url":"https://bleacherreport.com/articles/25550564-lorenzo-musetti-beats-novak-djokovic-wins-6m-six-kings-slam-tournament-bracket","published":"2026-12-30"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-30",
     slug: "emma-raducanu-injury-return-united-cup-2027-diane-parry",
     day: "Wednesday",

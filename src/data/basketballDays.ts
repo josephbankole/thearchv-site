@@ -10,6 +10,21 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2026-12-31",
+    slug: "celtics-unbeaten-in-december-13-straight-wins-12-0-month",
+    day: "Thursday",
+    headline: "Celtics finish December unbeaten as 115-100 win over Bulls makes it 13 in a row",
+    dek: "Boston went 12-0 in the month, the club's first unbeaten one since December 1959. Payton Pritchard led them with 27 points off the bench.",
+    body: "The Boston Celtics beat the Chicago Bulls 115-100 on Wednesday, 30 December 2026, for their 13th straight regular-season win and a 12-0 December. It is only the second unbeaten month in the club's history, counting months of at least 10 games, ESPN reports. The other was December 1959.\n\nPayton Pritchard scored 27 points off the bench, Paul George had 25, and Jayson Tatum finished with 24 points and 10 assists.\n\nIt took some work. Boston led by 17 in the second quarter, then gave up a 13-0 run, and three quick three-pointers from Matas Buzelis put Chicago 76-74 ahead midway through the third. Tatum, who had six points at half-time, scored 15 in the last five minutes of the quarter, by The Boston Globe's count. The Celtics went into the fourth leading 95-83.\n\n\"Just getting older, learning from past experiences, understanding it's a long game, and finding times to pick my spot,\" Tatum told reporters, as quoted by the Globe.\n\nA month ago this looked unlikely. The Celtics lost six of seven games towards the end of November, the worst run of Tatum's 10-year career, according to ESPN. Their last defeat was on 29 November, away to the San Antonio Spurs. They have since beaten the Spurs in the NBA Cup final on 11 December, a game that does not count in the regular-season record or the streak.\n\nCoach Joe Mazzulla still had complaints. He brought up two offensive rebounds the Bulls took moments after tip-off. \"We won, but we can play better,\" he said.\n\nThis is Boston's longest winning run since they took 16 in a row in 2017-18. The club record is 19, set in 2008-09.\n\nAt 25-8 the Celtics lead the Eastern Conference, three and a half games clear of the Philadelphia 76ers. Chicago are 13-20 and have lost five of their last six.\n\nWednesday was the first of six straight road games for Boston. The next is against the Utah Jazz, who are 9-25, on Friday, 1 January at 9:30 p.m. ET, and they visit the Portland Trail Blazers a night later.\n\nSources: ESPN, NBA.com (AP), The Boston Globe",
+    status: "verified",
+    publishedAt: "2026-12-31T07:40:41-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2026-12-31-payton-pritchard-celtics.webp","square":"/photos/sq/basketball-2026-12-31-payton-pritchard-celtics.webp","alt":"Boston Celtics guard Payton Pritchard in the green road kit in Washington, photographed December 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Celtics_at_Wizards_2024-12-027_(cropped).jpg","attribution":"Hameltion"}},
+    seoTitle: "Celtics unbeaten in December: 13 straight wins, 12-0 month",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50927537/celtics-cap-perfect-december-victory-bulls","published":"2026-12-31"},{"outlet":"NBA.com (AP)","url":"https://www.nba.com/game/bos-vs-chi-0022600473","published":"2026-12-30"},{"outlet":"The Boston Globe","url":"https://www.bostonglobe.com/2026/12/30/sports/celtics-bulls-payton-pritchard/","published":"2026-12-30"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2026-12-31",
     slug: "anthony-davis-warriors-debut-saturday-v-nets-expected",
     day: "Thursday",
     headline: "Anthony Davis set for Warriors debut against Nets on Saturday, once trade is official",

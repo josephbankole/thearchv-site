@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const tennisDays: DayEntry[] = [
   {
     date: "2027-01-01",
+    slug: "chwalinska-beats-bencic-united-cup-2027-poland-switzerland",
+    day: "Friday",
+    headline: "Chwalinska wins nine games in a row to beat Bencic in Poland's United Cup opener",
+    dek: "Maja Chwalinska was 5-3 down to Belinda Bencic in Perth, then won 7-5, 6-1 and saved 12 of 13 break points.",
+    body: "Maja Chwalinska beat Belinda Bencic 7-5, 6-1 in Perth on Friday, 1 January, in Poland's first match of the 2027 United Cup. The win put the defending champion 1-0 up on Switzerland in Group E. Hubert Hurkacz and Jerome Kym were next in the men's singles, and the United Cup had not posted their result at 9:20 a.m. ET.\n\nBencic led 5-3 in the first set. Chwalinska then won nine games in a row, taking 12 of the last 14 points of the set and going 5-0 up in the second.\n\nShe faced 13 break points and saved 12 of them. \"I haven't played an official match since Wuhan, so I could definitely feel the nerves at the beginning,\" Chwalinska said, in comments published by the United Cup.\n\nBencic had won her last six singles matches at the tournament. She was its most valuable player a year ago, when she went 5-0 in singles and Switzerland lost the final 2-1 to Poland. One of those five wins was over Iga Swiatek in the final.\n\nSwiatek is not in the Polish team this time. She is starting her season at the [Brisbane International](https://thearchv.ca/tennis/questions/2026-12-31/brisbane-international-2027-andreeva-rybakina-and-no-1/), which leaves Chwalinska as Poland's first-choice singles player.\n\nLast May she was ranked 114th. She came through qualifying at Roland Garros and reached the final, the first qualifier to do that in the tournament's history, and later won the title in Wuhan. She starts 2027 ranked 12th, eight places above Bencic.\n\nPoland plays Germany next, at 10 a.m. in Perth on Monday, 4 January, which is 9 p.m. ET on Sunday. Switzerland plays Germany at the same time the day before.\n\nThe Group E winner is in Canada's side of the draw. It plays the winner of Group C, where Canada is with Italy and Denmark, in a quarter-final at 4 a.m. ET on Wednesday, 6 January. [Canada's match times are here](https://thearchv.ca/tennis/questions/2026-12-30/united-cup-2027-canada-schedule-start-times-tv-channel/).\n\nSources: United Cup, WTA, blue News, WP SportoweFakty",
+    status: "verified",
+    publishedAt: "2027-01-01T09:20:56-05:00",
+    index: "index",
+    photo: {"src":"/photos/tennis-2027-01-01-chwalinska-united-cup.webp","square":"/photos/sq/tennis-2027-01-01-chwalinska-united-cup.webp","alt":"Maja Chwalinska playing a forehand at the Transylvania Open in Cluj-Napoca, February 2025","width":960,"height":1200,"licence":{"name":"CC BY-SA 2.0","url":"https://creativecommons.org/licenses/by-sa/2.0","source":"https://commons.wikimedia.org/wiki/File:Qualifying_TransylvaniaOpen_Maja_Chwalinska_vs_Ilinca_Dalina_Amariei_6-1,6-1_(54321062650).jpg","attribution":"Lucian Nuță"}},
+    seoTitle: "Chwalinska beats Bencic 7-5, 6-1 at the United Cup 2027",
+    sources: [{"outlet":"United Cup","url":"https://www.unitedcup.com/en/media/news/poland-switzerland-united-cup-2027-friday","published":"2027-01-01"},{"outlet":"WTA","url":"https://www.wtatennis.com/news/4623639/united-cup-2027-preview-format-schedule-groups-and-everything-you-need-to-know","published":"2026-12-29"},{"outlet":"blue News","url":"https://www.bluewin.ch/en/sport/bencic-loses-in-opening-match-switzerland-trails-poland-li.3736609","published":"2027-01-01"},{"outlet":"WP SportoweFakty","url":"https://sportowefakty.wp.pl/tenis/1291838/chwalinska-zdemolowala-bencic-szwajcarka-nie-wiedziala-gdzie-jest","published":"2027-01-01"}],
+    tier: "confirmed",
+    expires: "2027-01-06",
+  },
+  {
+    date: "2027-01-01",
     slug: "brisbane-international-2027-draw-medvedev-shapovalov-zverev",
     day: "Friday",
     headline: "Brisbane draw: Medvedev starts title defence against Shapovalov, Zverev gets Vallejo",

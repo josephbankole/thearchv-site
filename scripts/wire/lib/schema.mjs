@@ -25,7 +25,7 @@ export const RECENT_DAYS = 7;
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 export const SOURCES = JSON.parse(readFileSync(join(HERE, "..", "sources.json"), "utf8"));
-const ATTRIBUTION_HOSTS = ["football-data.org", "github.com", "githubusercontent.com", "creativecommons.org", "wikipedia.org", "balldontlie.io", "jolpi.ca"];
+const ATTRIBUTION_HOSTS = ["football-data.org", "api-football.com", "github.com", "githubusercontent.com", "creativecommons.org", "wikipedia.org", "balldontlie.io", "jolpi.ca"];
 
 // A real calendar date in YYYY-MM-DD form. The round trip rejects what Date.parse rolls over
 // (2026-02-31 would otherwise become 3 March).

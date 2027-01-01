@@ -796,6 +796,18 @@ Design of record: `docs/wire-design-2026-09-26/design-final.md`. Code: `scripts/
 - Keys come from `FOOTBALL_DATA_TOKEN`, `BALLDONTLIE_API_KEY` and `ARCHV_JOLPICA_PERMITTED` only,
   read by name, never printed, never `VITE_`, never CI. Jolpica stays off until admin@jolpi.ca
   grants commercial use in writing.
+- **Football needs no key** (Jan 2027). Without `FOOTBALL_DATA_TOKEN`, `tables/live-football.mjs`
+  works the Premier League and Champions League tables out from the public `teams/<id>.json` files
+  scores-poll writes (API-Football, refreshed at 00, 06, 12 and 18 UTC), at no extra API-Football
+  request. They hold results, not standings, so **a points deduction goes in `DEDUCTIONS` by hand**.
+  openfootball is the last resort.
+- **`tables.json` on a schedule** (`.github/workflows/tables.yml`, Jan 2027), no key needed: 5:20 AM Montreal
+  time, and again at 12:40 PM only if a table is not yet fresh that day. It runs `fetch-tables.mjs`, then
+  `tables-guard.mjs` (a good table is never replaced by an empty or missing one), proves the file
+  with a full build, commits `tables.json` alone to main and starts the deploy, which a push made
+  with the workflow's own token does not do by itself. If a desk wrote `tables.json` while it ran,
+  the desk's copy stands. A run that could not refresh a required table publishes the others, then
+  fails and names the table. Pull requests that touch it run everything except the publish.
 - Tests: `npm run test:wire` (node:test, fixtures only, no network), which runs inside `build`.
 
 ## Third-party logos: the Premier League logo (founder ruling, 21 Nov 2026)

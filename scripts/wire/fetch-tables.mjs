@@ -38,7 +38,7 @@ export async function fetchTables({ prev, only, offline, nowMs, env, pause }) {
     let error = null;
     // The exception text stays in the local report. The feed is public, so a held block only
     // ever carries the fixed code.
-    try { result = await mod.run({ get, today, env, pause }); }
+    try { result = await mod.run({ get, today, env, pause, nowMs }); }
     catch (err) { error = String(err?.message ?? err); result = { blocks: [], failed: {}, skipped: "module-error" }; }
     const blocks = (result.blocks || []).map((b) => fresh(b, { today, fetchedAt }));
     const merged = inOrder(mergeSport(prev.sports[sport]?.blocks, { ...result, blocks }, today), mod.ORDER);

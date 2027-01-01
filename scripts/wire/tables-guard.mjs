@@ -4,7 +4,7 @@
    - a block that main has and the new file lost, or that came back with no rows, is put back held;
    - a block that is already fresh today on main is never replaced by a held copy of itself;
    - fixtures from a backup source that is out of date do not replace the main source's for the
-     three days a held block stays visible (openfootball had an FA Cup tie at the wrong hour);
+     three days a held block stays visible (openfootball misses matches moved for television);
    - invisible characters are stripped from every string;
    - the run says plainly whether anything is worth committing and whether every table refreshed.
 
@@ -93,7 +93,7 @@ const comparable = (t) => JSON.stringify(t.sports, (k, v) => (k === "fetchedAt" 
 export const changed = (a, b) => comparable(a) !== comparable(b);
 
 /* ---------- the run's summary page ---------- */
-const WHY = (r) => ({ "no-token": "FOOTBALL_DATA_TOKEN is not set in the repository's Actions secrets", "source-stale": "football-data.org gave nothing and the backup source is out of date", network: "no answer" }[r] || r);
+const WHY = (r) => ({ "no-token": "the live-scores files could not be read", "source-stale": "the live-scores files could not be used and the backup source is out of date", network: "no answer" }[r] || r);
 
 export function summary(tables, today, { title = "Tables" } = {}) {
   const lines = [`## ${title}, ${today}`, "", "| Table | Status | Last refreshed | Source |", "| --- | --- | --- | --- |"];
@@ -125,7 +125,9 @@ if (isMain(import.meta.url)) {
     const bad = problems(judged, today);
     writeFileSync(args.out, JSON.stringify(result, null, 2) + "\n");
     for (const p of bad) console.log(`::error title=Table not refreshed::${p.id}: ${WHY(p.reason)}. Readers keep the last good one (${p.lastFresh ?? "none"}).`);
-    if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary(judged, today));
+    const report = summary(judged, today);
+    console.log(report);
+    if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, report);
     emit({ publish: changed(prev, result), healthy: bad.length === 0 });
   }
 }

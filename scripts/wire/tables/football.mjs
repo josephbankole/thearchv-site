@@ -1,10 +1,13 @@
 /* football.mjs: the Premier League table, the Champions League league phase and Manchester
    United's fixtures and results.
    Primary when FOOTBALL_DATA_TOKEN is set: football-data.org v4 (attribution required word for
-   word, clause 7.1), which covers the PL and the CL. Otherwise openfootball (CC0), from which The
-   ARCHV computes the PL table; it has no Champions League. No crest, emblem or logo field is ever read. */
+   word, clause 7.1), which covers the PL and the CL. Without a token, or when that fails: the files
+   the site publishes for its live scores (live-football.mjs: API-Football, no key needed), PL and
+   CL. Last, openfootball (CC0), from which The ARCHV computes the PL table; it has no Champions
+   League. No crest, emblem or logo field is ever read. */
 import { wallToUtc } from "../lib/time.mjs";
 import { daysBetween } from "../lib/schema.mjs";
+import { LIVE_ATTR, readLive, standings, united as unitedLive } from "./live-football.mjs";
 
 const UNITED = "Manchester United FC";
 const UNITED_ID = 66;
@@ -35,7 +38,7 @@ export const ORDER = ["pl-table", "ucl-table", "mu-next", "mu-results"];
 
 export function sanityTable(rows) {
   if (rows.length !== 20) return `row-count ${rows.length} != 20`;
-  const bad = rows.find((r) => r._w * 3 + r._d !== r.cells.pts);
+  const bad = rows.find((r) => r._w * 3 + r._d - (r._off ?? 0) !== r.cells.pts);
   if (bad) return `points mismatch for ${bad.name}`;
   if (!rows.some((r) => r.name === UNITED || /manchester united/i.test(r.name))) return "united-missing";
   const played = rows.map((r) => r.cells.p);
@@ -53,7 +56,7 @@ export function sanityLeaguePhase(rows) {
   return null;
 }
 
-const strip = (rows) => rows.map(({ _w, _d, ...r }) => r);
+const strip = (rows) => rows.map(({ _w, _d, _off, ...r }) => r);
 
 /* ---------- openfootball ---------- */
 // Full time is { ft: [h, a] } for most results, but openfootball writes a 0-0 as a bare [0, 0].
@@ -136,12 +139,15 @@ export function fromFootballDataCl(json, today) {
   const season = json.season?.startDate?.slice(0, 4);
   const table = (json.standings || []).find((s) => s.stage === "LEAGUE_STAGE" && s.type === "TOTAL")?.table;
   if (!table?.length || (season && season !== SEASON(today).slice(0, 4))) return { failed: "no-league-phase" };
-  const rows = table.map(fdRow);
+  return uclBlock(table.map(fdRow), FD_ATTR, today);
+}
+
+function uclBlock(rows, source, today) {
   const why = sanityLeaguePhase(rows);
   if (why) return { failed: why };
   const n = rows[0].cells.p;
   const throughLabel = n > 0 && rows.every((r) => r.cells.p === n) ? `After matchday ${n}` : null;
-  return { block: { id: "ucl-table", kind: "standings", league: "champions-league", title: "Champions League: league phase", asOf: today, through: null, throughLabel, compactRows: 8, columns: COLUMNS, rows: strip(rows), source: FD_ATTR, emptyText: null } };
+  return { block: { id: "ucl-table", kind: "standings", league: "champions-league", title: "Champions League: league phase", asOf: today, through: null, throughLabel, compactRows: 8, columns: COLUMNS, rows: strip(rows), source, emptyText: null } };
 }
 
 function blocks({ rows, next, last, through }, source, today, { ucl = null, stale = null } = {}) {
@@ -166,7 +172,25 @@ const read = (what, fn) => {
   try { return fn(); } catch (err) { console.log(`[tables:football] ${what} unreadable (${err.message})`); return null; }
 };
 
-export async function run({ get, today, env }) {
+// The live-scores files (live-football.mjs): a result for run(), or null when they cannot be used.
+// `ucl` is a Champions League block football-data.org already gave, which stands.
+async function fromLive({ get, today, nowMs, ucl }) {
+  const season = Number(SEASON(today).slice(0, 4));
+  // A file of the wrong shape must not throw out of run() and hold what openfootball can still give.
+  const r = await readLive(get, season).catch(() => ({ failed: "parse-error" }));
+  if (r.failed) { console.log(`[tables:football] live-scores files not used (${r.failed})`); return null; }
+  return read("live-scores files", () => {
+    const pl = standings(r.matches, "premier-league", { season, nowMs });
+    if (pl.failed) { console.log(`[tables:football] live-scores files not used (premier-league ${pl.failed})`); return null; }
+    const cl = ucl?.block ? null : standings(r.matches, "champions-league", { season, nowMs });
+    const mu = unitedLive(r.matches, { today, nowMs });
+    const out = blocks({ rows: pl.rows, next: mu.next, last: mu.last, through: null }, LIVE_ATTR, today, { ucl: cl ? (cl.failed ? cl : uclBlock(cl.rows, LIVE_ATTR, today)) : ucl });
+    if (mu.stale) { out.blocks = out.blocks.filter((b) => b.id !== "mu-results"); out.failed["mu-results"] = "source-stale"; }
+    return { provider: "API-Football", ...out };
+  });
+}
+
+export async function run({ get, today, env, nowMs = Date.now() }) {
   const token = env.FOOTBALL_DATA_TOKEN;
   let ucl;
   if (token) {
@@ -179,8 +203,12 @@ export async function run({ get, today, env }) {
     if (ucl.failed) console.log(`[tables:football] Champions League table not refreshed (${ucl.failed}); ucl-table holds`);
     const fd = s.ok && m.ok ? read("football-data.org", () => blocks(fromFootballData(s.json, m.json, today), FD_ATTR, today, { ucl })) : null;
     if (fd) return { provider: "football-data.org", ...fd };
+    const live = await fromLive({ get, today, nowMs, ucl });
+    if (live) { console.log("[tables:football] football-data.org failed; using the live-scores files"); return live; }
     console.log(`[tables:football] football-data.org failed (${s.ok && m.ok ? "parse-error" : `${s.status}/${m.status}`}); falling back to openfootball`);
   } else {
+    const live = await fromLive({ get, today, nowMs });
+    if (live) { console.log("[tables:football] FOOTBALL_DATA_TOKEN not set: using the live-scores files (API-Football)"); return live; }
     console.log("[tables:football] FOOTBALL_DATA_TOKEN not set: skipping football-data.org, using openfootball (CC0)");
     ucl = { failed: "no-token" };
   }

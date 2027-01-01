@@ -10,7 +10,7 @@ on:
     - cron: "40 12 * * *"
       timezone: "America/Toronto"
   workflow_dispatch:
-  # A test: everything except the publish. A fork's pull request gets no key, so its football tables fail.
+  # A test: everything except the publish.
   pull_request:
     paths:
       - .github/workflows/tables.yml
@@ -24,8 +24,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # The only job that sees the football key. It runs no npm code: fetch-tables and the guard import
-  # nothing but Node itself.
+  # No key anywhere in this workflow: the football tables come from the site's own live-scores files
+  # (scripts/wire/tables/live-football.mjs). Runs no npm code.
   fetch:
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -58,12 +58,7 @@ jobs:
           fi
       - name: Fetch the tables
         if: steps.needed.outputs.needed == 'true'
-        env:
-          FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
         run: |
-          if [ -z "$FOOTBALL_DATA_TOKEN" ]; then
-            echo "::error title=Football key missing::Add FOOTBALL_DATA_TOKEN under Settings > Secrets and variables > Actions. Football tables cannot refresh without it."
-          fi
           code=0
           node scripts/wire/fetch-tables.mjs --prev scripts/data/daily/tables.json --out "$RUNNER_TEMP/fetched.json" || code=$?
           # 3 means some tables were held or switched off. F1 and basketball always are, so the guard decides.
@@ -85,7 +80,7 @@ jobs:
           if-no-files-found: error
           retention-days: 7
 
-  # The whole site built with the new tables, before they reach main. No key and no write access here.
+  # The whole site built with the new tables, before they reach main. No write access here.
   # A pull request or a manual run builds even when nothing changed, since the build is part of the test.
   prove:
     needs: fetch
@@ -112,7 +107,7 @@ jobs:
           path: scripts/data/daily
       - run: npm run build
 
-  # Can write to main, so it runs no npm code and never sees the key.
+  # Can write to main, so it runs no npm code.
   publish:
     needs: [fetch, prove]
     if: needs.fetch.outputs.publish == 'true' && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'

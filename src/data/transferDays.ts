@@ -6,6 +6,20 @@ import type { DayEntry } from './worldCupDays';
 
 export const transferDays: DayEntry[] = [
   {
+    date: "2027-01-01",
+    day: "Friday",
+    headline: "Real Madrid sign JJ Gabriel, 16, from Manchester United with the fee in dispute",
+    dek: "Both clubs confirmed it on New Year's Eve. The Daily Mail says the fee runs into the millions, and BBC Sport's sources put it well under £1m.",
+    body: "Real Madrid have agreed a deal with Manchester United to sign JJ Gabriel, the 16-year-old forward who walked out of the academy in September without playing a senior game. Both clubs announced it on Thursday 31 December. It is subject to international clearance and registration, Sky Sports reports.\n\nGabriel has signed a three-year contract and will go into Real Madrid's youth academy. \"I know what this badge means and also the history behind it,\" he said in a video recorded in Spanish.\n\nHis last Manchester United appearance was in the UEFA Youth League against Sabah FK in September. He scored a hat-trick. He [asked to leave days later](https://thearchv.ca/desk/transfer/2026-09-15/) and [stopped training with the club](https://thearchv.ca/desk/transfer/2026-09-16/), and by November he had a verbal agreement with Real Madrid. He has been training on his own in Spain, where his family have moved.\n\nHow much Manchester United are getting depends on the report. The Daily Mail says the fee is in the millions, with a significant sell-on clause. BBC Sport says its sources had firmly rejected a figure of about £1 million and put it significantly lower. Club sources told the BBC they had negotiated a \"strong deal\" in the circumstances.\n\nThose circumstances favoured the player. Manchester United held his registration until the end of the season, but Gabriel has an EU passport through his mother, who is of Cypriot heritage. That meant they could not stop him joining a club in another EU country.\n\nThe two sides still disagree about why he left. People close to Gabriel told the BBC he was overlooked in pre-season, then left off the Champions League squad list. Manchester United beat Sabah FK's senior side 4-0 on 10 September and had used all five substitutes by the 72nd minute, and he could not be one of them. The coaches feel they did everything they realistically could to show him a route to the first team. Officials had talked about him becoming the club's youngest ever player in the EFL Cup tie with Brighton the following week. His camp did not believe it would happen.\n\nHe can't play for Real Madrid in this season's Youth League, because he has already appeared in it for Manchester United. He is still their top scorer in the competition.\n\nManchester United said his welfare had \"always remained the club's absolute priority\" and wished him well.\n\nSources: BBC Sport, Sky Sports, Daily Mail",
+    status: "verified",
+    publishedAt: "2027-01-01T06:28:37-05:00",
+    index: "noindex",
+    photo: {"src":"/photos/transfer-2027-01-01-jj-gabriel.webp","square":"/photos/sq/transfer-2027-01-01-jj-gabriel.webp","alt":"JJ Gabriel on the Manchester United bench before a pre-season game against Atletico Madrid, 1 August 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0/","source":"https://commons.wikimedia.org/wiki/File:JJ_Gabriel.jpg","attribution":"Jahrenvisuals"}},
+    seoTitle: "JJ Gabriel joins Real Madrid from Manchester United",
+    sources: [{"outlet":"BBC Sport","url":"https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro","published":"2026-12-31"},{"outlet":"Sky Sports","url":"https://www.skysports.com/football/news/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet","published":"2026-12-31"},{"outlet":"Daily Mail","url":"https://www.dailymail.com/sport/football/article-16404413/man-united-real-madrid-jj-gabriel.html","published":"2026-12-31"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-30",
     day: "Wednesday",
     headline: "Manchester United's £50m January budget could rise to £150m, ESPN reports",

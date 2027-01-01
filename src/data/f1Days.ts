@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const f1Days: DayEntry[] = [
   {
+    date: "2027-01-01",
+    slug: "2023-las-vegas-grand-prix-refund-settlement-paid",
+    day: "Friday",
+    headline: "Las Vegas Grand Prix fans refunded up to $121 a ticket for 2023 practice they missed",
+    dek: "A $3.05 million settlement with Liberty Media paid out on 28 December, three years after a track cover damaged Carlos Sainz's Ferrari in first practice.",
+    body: "Fans who were sent home before second practice at the 2023 Las Vegas Grand Prix have been paid from a $3,047,986 settlement with Formula 1's owner, Liberty Media, and the race organiser. The money arrived on 28 December 2026, The Race reported, at $68.28 for each Thursday-only ticket and about $120.94 for each three-day ticket.\n\nJudge Gloria Navarro gave the deal final approval in the US District Court for Nevada on 13 November 2026. Her order says nobody filed an objection and only two people opted out.\n\nThe case goes back to Thursday 16 November 2023, the opening night of the race's first year on the Strip. About nine minutes into first practice, Carlos Sainz's Ferrari hit a water valve cover in the road and tore it loose. The session was abandoned while crews checked the other covers around the 3.8-mile circuit.\n\nSecond practice did not start until 2:30am local time. According to the fans' complaint, they had been told to leave an hour earlier, because there was not enough security and transport staff to keep the viewing areas open. The cars then ran without a single fan present, the complaint says.\n\nThe payment covers that second session only. Lawyers for the fans put the average Thursday ticket at $274 and the average three-day ticket at $3,235, and worked out how much of each price belonged to second practice: 40 per cent for Thursday, 6 per cent for the three days. On those averages, a Thursday fan has got back about a quarter of the ticket price and a three-day fan just under 4 per cent.\n\nThe class covered 32,219 tickets. Anyone who bought from the organisers or through Ticketmaster was to be paid automatically, by email to their last known address. People who got a ticket from someone else had to file a claim by 27 August 2026.\n\nThe court awarded the lawyers $914,395.80, which is 30 per cent of the fund. Running the settlement cost $59,399, and the five fans who led the case were awarded $2,500 each.\n\nLiberty Media and Las Vegas Grand Prix, Inc. denied wrongdoing, and the order says the settlement is not an admission of fault. Everyone in the class, apart from the two who opted out, has now given up the right to sue over that practice session.\n\nThe next Las Vegas Grand Prix is scheduled for 18 to 20 November 2027, round 22 of the season.\n\nSources: The Race, US District Court for the District of Nevada (order of 13 November 2026 and case filings), Formula1.com",
+    status: "verified",
+    publishedAt: "2027-01-01T08:11:34-05:00",
+    index: "index",
+    photo: {"src":"/photos/f1-2027-01-01-las-vegas-grand-prix-refund.webp","square":"/photos/sq/f1-2027-01-01-las-vegas-grand-prix-refund.webp","alt":"Charles Leclerc's Ferrari in the run-off area in front of fans during second practice at the Las Vegas Grand Prix, November 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Charles_Leclerc_2026_Las_Vegas_GP_FP2.jpg","attribution":"Wexford001"}},
+    seoTitle: "2023 Las Vegas Grand Prix refund: $68 to $121 a ticket",
+    sources: [{"outlet":"The Race","url":"https://www.the-race.com/business/fans-finally-repaid-from-3million-pool-over-f1s-2023-las-vegas-practice-debacle/","published":"2026-12-29"},{"outlet":"US District Court for the District of Nevada","url":"https://www.lvgp2023ticketsettlement.com/pdf/Order_Granting_Motion_for_Final_Approval.pdf","published":"2026-11-13"},{"outlet":"Formula1.com","url":"https://www.formula1.com/en/racing/2027"}],
+    tier: "reported",
+  },
+  {
     date: "2026-12-31",
     slug: "lando-norris-mbe-2027-new-year-honours",
     day: "Thursday",

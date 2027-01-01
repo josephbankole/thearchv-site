@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T10:49:25.824Z",
+  "updatedAt": "2027-01-01T14:30:35.549Z",
   "sports": {
     "football": {
       "blocks": [
@@ -10,7 +10,7 @@
           "league": "premier-league",
           "title": "Premier League table",
           "asOf": "2027-01-01",
-          "fetchedAt": "2027-01-01T10:49:25.824Z",
+          "fetchedAt": "2027-01-01T14:30:35.549Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
@@ -254,12 +254,12 @@
             }
           ],
           "source": {
-            "name": "football-data.org",
-            "attribution": "Football data provided by the Football-Data.org API",
-            "url": "https://www.football-data.org/",
+            "name": "API-Football",
+            "attribution": "Fixtures and results: API-Football. Tables computed by The ARCHV.",
+            "url": "https://www.api-football.com/",
             "licence": null,
             "licenceUrl": null,
-            "adapted": false
+            "adapted": true
           },
           "emptyText": null
         },
@@ -269,7 +269,7 @@
           "league": "champions-league",
           "title": "Champions League: league phase",
           "asOf": "2027-01-01",
-          "fetchedAt": "2027-01-01T10:49:25.824Z",
+          "fetchedAt": "2027-01-01T14:30:35.549Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
@@ -522,8 +522,8 @@
               }
             },
             {
-              "name": "VfB Stuttgart",
-              "short": "Stuttgart",
+              "name": "LASK Linz",
+              "short": "LASK",
               "cells": {
                 "pos": 22,
                 "p": 6,
@@ -532,10 +532,10 @@
               }
             },
             {
-              "name": "LASK Linz",
-              "short": "LASK",
+              "name": "VfB Stuttgart",
+              "short": "Stuttgart",
               "cells": {
-                "pos": 22,
+                "pos": 23,
                 "p": 6,
                 "gd": 0,
                 "pts": 7
@@ -552,16 +552,6 @@
               }
             },
             {
-              "name": "RB Leipzig",
-              "short": "RB Leipzig",
-              "cells": {
-                "pos": 25,
-                "p": 6,
-                "gd": -4,
-                "pts": 7
-              }
-            },
-            {
               "name": "SSC Napoli",
               "short": "Napoli",
               "cells": {
@@ -572,10 +562,20 @@
               }
             },
             {
+              "name": "RB Leipzig",
+              "short": "RB Leipzig",
+              "cells": {
+                "pos": 26,
+                "p": 6,
+                "gd": -4,
+                "pts": 7
+              }
+            },
+            {
               "name": "Lille OSC",
               "short": "Lille",
               "cells": {
-                "pos": 25,
+                "pos": 27,
                 "p": 6,
                 "gd": -4,
                 "pts": 7
@@ -673,12 +673,12 @@
             }
           ],
           "source": {
-            "name": "football-data.org",
-            "attribution": "Football data provided by the Football-Data.org API",
-            "url": "https://www.football-data.org/",
+            "name": "API-Football",
+            "attribution": "Fixtures and results: API-Football. Tables computed by The ARCHV.",
+            "url": "https://www.api-football.com/",
             "licence": null,
             "licenceUrl": null,
-            "adapted": false
+            "adapted": true
           },
           "emptyText": null
         },
@@ -688,7 +688,7 @@
           "league": null,
           "title": "Manchester United: next",
           "asOf": "2027-01-01",
-          "fetchedAt": "2027-01-01T10:49:25.824Z",
+          "fetchedAt": "2027-01-01T14:30:35.549Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
@@ -724,12 +724,12 @@
             }
           ],
           "source": {
-            "name": "football-data.org",
-            "attribution": "Football data provided by the Football-Data.org API",
-            "url": "https://www.football-data.org/",
+            "name": "API-Football",
+            "attribution": "Fixtures and results: API-Football. Tables computed by The ARCHV.",
+            "url": "https://www.api-football.com/",
             "licence": null,
             "licenceUrl": null,
-            "adapted": false
+            "adapted": true
           },
           "emptyText": "No fixture listed yet."
         },
@@ -739,7 +739,7 @@
           "league": null,
           "title": "Manchester United: results",
           "asOf": "2027-01-01",
-          "fetchedAt": "2027-01-01T10:49:25.824Z",
+          "fetchedAt": "2027-01-01T14:30:35.549Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
@@ -781,12 +781,12 @@
             }
           ],
           "source": {
-            "name": "football-data.org",
-            "attribution": "Football data provided by the Football-Data.org API",
-            "url": "https://www.football-data.org/",
+            "name": "API-Football",
+            "attribution": "Fixtures and results: API-Football. Tables computed by The ARCHV.",
+            "url": "https://www.api-football.com/",
             "licence": null,
             "licenceUrl": null,
-            "adapted": false
+            "adapted": true
           },
           "emptyText": null
         }
@@ -800,7 +800,7 @@
           "league": "nfl",
           "title": "NFL standings",
           "asOf": "2027-01-01",
-          "fetchedAt": "2027-01-01T10:49:25.824Z",
+          "fetchedAt": "2027-01-01T14:30:35.549Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
@@ -1178,7 +1178,7 @@
           "league": "nfl",
           "title": "NFL: week 17",
           "asOf": "2027-01-01",
-          "fetchedAt": "2027-01-01T10:49:25.824Z",
+          "fetchedAt": "2027-01-01T14:30:35.549Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,
@@ -1325,7 +1325,7 @@
           "league": "nfl",
           "title": "NFL: week 16 results",
           "asOf": "2027-01-01",
-          "fetchedAt": "2027-01-01T10:49:25.824Z",
+          "fetchedAt": "2027-01-01T14:30:35.549Z",
           "status": "fresh",
           "heldReason": null,
           "heldDays": 0,

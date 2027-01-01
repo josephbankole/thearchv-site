@@ -8,6 +8,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const hockeyDays: DayEntry[] = [
   {
+    date: "2027-01-01",
+    slug: "mammoth-beat-avalanche-2-1-winter-classic-vincent-trocheck",
+    day: "Friday",
+    headline: "Mammoth score twice in last 5:05 to beat Avalanche 2-1 in Winter Classic",
+    dek: "Vincent Trocheck tipped in the winner with 44 seconds left in front of 50,034 at Rice-Eccles Stadium in Salt Lake City.",
+    body: "The Utah Mammoth beat the Colorado Avalanche 2-1 in the 2027 NHL Winter Classic on Thursday, 31 December 2026, with Vincent Trocheck scoring the winner 44 seconds from the end. Utah had been losing until MacKenzie Weegar equalised with 5:05 to play.\n\nNHL.com says no team had trailed in the last 10 minutes of an outdoor game and still won it in regulation.\n\nBoth goals began the same way, with a face-off won in Colorado's end and Weegar shooting from the point. For the first, Logan Cooley won the draw, Dylan Guenther touched it back and Weegar's wrist shot went in off goalie Scott Wedgewood's glove. For the second, Trocheck won the draw himself against Gabriel Landeskog and drove at the net. Mikhail Sergachev had the puck and passed up the shot.\n\n\"I was shooting the puck the whole game and I couldn't hit the net,\" Sergachev told NHL.com, so he gave it to Weegar. Trocheck, with Landeskog leaning on him, got one hand on his stick and the stick on the puck.\n\n\"It was just more of a hope reach,\" Trocheck said.\n\nLandeskog had put Colorado ahead at 4:07 of the second period, redirecting a Martin Necas pass on the Avalanche's only power play. It was his first goal in an outdoor game.\n\nThe Avalanche should have had more. Coach Jared Bednar counted three 2-on-1s and a 2-on-0 that came to nothing, and Karel Vejmelka stopped Zachary L'Heureux on a breakaway late in the second. Vejmelka finished with 29 saves and Wedgewood with 28.\n\nThe crowd at Rice-Eccles Stadium was 50,034, a sellout. The [forecast that morning](https://thearchv.ca/hockey/questions/2026-12-30/winter-classic-2027-start-time-tv-channel-mammoth-avalanche-rain/) had put rain at 90 per cent. Bednar called it \"a perfect night to play hockey outside\".\n\nUtah has now won one outdoor game out of one. Colorado has won one of four, at Lake Tahoe in February 2021, when no fans were let in.\n\nIt is also three wins out of three for the Mammoth against Colorado this season, after 4-1 on 18 November and 3-2 in overtime on 14 December. They are 22-15-5 with 49 points, two behind the Avalanche, who are 23-11-5 and have played three games fewer.\n\nWeegar's goal and assist made him the only defenceman with more than one multi-point outdoor game, according to NHL.com. The other was for the Calgary Flames in the 2023 Heritage Classic.\n\nBoth teams are back indoors on Saturday, 2 January. Utah hosts the Vancouver Canucks and Colorado is at the Vegas Golden Knights, both at 10 p.m. ET.\n\nSources: NHL.com, ESPN (Associated Press)",
+    status: "verified",
+    publishedAt: "2027-01-01T09:38:00-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2027-01-01-karel-vejmelka-utah.webp","square":"/photos/sq/hockey-2027-01-01-karel-vejmelka-utah.webp","alt":"Goalie Karel Vejmelka in a white Utah jersey and mask, photographed December 2024","width":960,"height":1200,"licence":{"name":"CC BY-SA 2.0","url":"https://creativecommons.org/licenses/by-sa/2.0","source":"https://commons.wikimedia.org/wiki/File:Karel_Vejmelka_Utah_2024-12-30.jpg","attribution":"Jenn G"}},
+    seoTitle: "Winter Classic 2027 result: Mammoth 2-1 Avalanche",
+    sources: [{"outlet":"NHL.com","url":"https://www.nhl.com/news/colorado-avalanche-utah-mammoth-nhl-winter-classic-game-recap-december-31-2026","published":"2026-12-31"},{"outlet":"ESPN","url":"https://www.espn.com/nhl/story/_/id/50934736/trocheck-late-goal-mammoth-avs-winter-classic","published":"2026-12-31"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-31",
     slug: "nikita-kucherov-suspended-lightning-trade",
     day: "Thursday",

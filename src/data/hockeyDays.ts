@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const hockeyDays: DayEntry[] = [
   {
     date: "2027-01-01",
+    slug: "canada-v-slovakia-world-juniors-quarter-final-time-tv",
+    day: "Friday",
+    headline: "Canada to play Slovakia in world juniors quarter-final after 5-1 win over Czechia",
+    dek: "The game is on Saturday 2 January at 8:30 p.m. ET in Edmonton, on TSN. Maddox Schultz, 16, scored twice against Czechia.",
+    body: "Canada plays Slovakia in the quarter-finals of the 2027 IIHF World Junior Championship on Saturday, 2 January 2027, at 8:30 p.m. ET at Rogers Place in Edmonton. It beat Czechia 5-1 on Thursday to finish first in Group B with four wins out of four.\n\nIn Canada the game is on TSN1, TSN4 and TSN5, whose schedule has it from 8 p.m. ET, and on RDS in French. In the United States it is on NHL Network.\n\nThe puck drops at 10 p.m. in Newfoundland, 9:30 p.m. Atlantic, 7:30 p.m. in Alberta and Saskatchewan and 6:30 p.m. in British Columbia. Manitoba is on the same time as Ontario and Quebec this winter, so it is 8:30 p.m. there too.\n\nMaddox Schultz, who is 16, scored the first goal against Czechia after 2:06, going wide around a defenceman after Keaton Verhoeff caught the Czechs changing lines. He got the fourth late in the second period. That gives him five goals in four games, the most in the tournament. NHL.com says the only 16-year-old to score more at one world juniors is Wayne Gretzky, with eight in 1978.\n\n\"If that means laying a hit, being a glue guy in the room, on the bench, I'll be that,\" Schultz said.\n\nTynan Lawrence scored short-handed, Mathis Preston had a goal and an assist, and Caleb Malhotra got the fifth. Jack Ivankovic made 22 saves. Canada had 52 shots to Czechia's 23.\n\nCzechia had knocked Canada out of the last three tournaments. Losing this one sends the Czechs into a quarter-final with Sweden, the champions.\n\nSlovakia came fourth in Group A with one win, 3-2 in overtime against Germany. It lost 6-2 to Finland on Thursday, when Michal Pradel was replaced in goal after conceding three times on 11 shots. It also took the United States to 4-3.\n\n\"If we play the proper way, we can compete with anybody,\" Slovakia coach Peter Fruhauf said. \"But we have to play humble.\"\n\nThe same two countries met at this stage a year ago, and Canada won 7-1 with five goals in the first period. In 2023 it was 4-3 in overtime, and Canada needed Connor Bedard to settle it.\n\nCanada has scored 27 goals in this tournament and let in six. Switzerland and Czechia came closest, and each lost by four.\n\nThe other quarter-finals on Saturday are Finland v Switzerland at 1 p.m. ET, Czechia v Sweden at 3:30 p.m. ET and the United States v Latvia at 6 p.m. ET. The semi-finals are on Monday, 4 January, and the [full schedule is here](https://thearchv.ca/hockey/questions/2026-12-25/world-juniors-2027-schedule-canada-start-times-tsn/).\n\nSources: NHL.com, TSN, ESPN (Associated Press), Daily Hive, Hockey.com",
+    status: "verified",
+    publishedAt: "2027-01-01T09:38:09-05:00",
+    index: "index",
+    photo: {"src":"/photos/hockey-2027-01-01-landon-dupont.webp","square":"/photos/sq/hockey-2027-01-01-landon-dupont.webp","alt":"Canada defenceman Landon DuPont skating with the puck for the Everett Silvertips, photographed September 2024","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Dupont_Landon_Silvertips_2024.jpg"}},
+    seoTitle: "Canada v Slovakia world juniors quarter-final: time and TV",
+    sources: [{"outlet":"NHL.com","url":"https://www.nhl.com/news/2027-iihf-wjc-roundup-day-6-december-31-2026","published":"2026-12-31"},{"outlet":"TSN","url":"https://www.tsn.ca/hockey-canada/article/canadian-hockey-on-tsn-national-broadcast-schedule-2/"},{"outlet":"ESPN","url":"https://www.espn.com/olympics/hockey/story/_/id/50935376/us-canada-top-groups-world-junior-hockey-championship","published":"2026-12-31"},{"outlet":"Daily Hive","url":"https://dailyhive.com/vancouver/canada-czechia-blowout-world-juniors","published":"2026-12-31"},{"outlet":"Hockey.com","url":"https://www.hockey.com/world-juniors/2027/games/25"}],
+    tier: "confirmed",
+    expires: "2027-01-02",
+  },
+  {
+    date: "2027-01-01",
     slug: "mammoth-beat-avalanche-2-1-winter-classic-vincent-trocheck",
     day: "Friday",
     headline: "Mammoth score twice in last 5:05 to beat Avalanche 2-1 in Winter Classic",

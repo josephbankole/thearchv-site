@@ -10,6 +10,21 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2027-01-01",
+    slug: "lakers-sale-kushner-iger-sign-12-5-billion-agreement",
+    day: "Friday",
+    headline: "Josh Kushner and Bob Iger sign $12.5 billion agreement to buy the Lakers",
+    dek: "The NBA's owners still have to vote on it, early in 2027. Jeanie Buss stays on as a minority owner and is dropping her lawsuit.",
+    body: "Josh Kushner and Bob Iger have signed a definitive agreement to buy the Los Angeles Lakers from Mark Walter, in a deal that values the team at $12.5 billion. ESPN and the Los Angeles Times both reported the signing on Thursday, 31 December 2026, citing unnamed sources.\n\nThe two sides settled on that figure verbally in August. The NBA still has to approve the sale, and its board of governors, made up of the 30 team owners or their representatives, is due to vote in early 2027. \"We look forward to the NBA's review process in the new year,\" the Lakers said in a statement.\n\nKushner, who founded the investment firm Thrive Capital, would become the team's governor, the person who votes for the Lakers at league level. Iger, the former Walt Disney Company chief executive, would run the club day to day.\n\nThe signing also settles a family fight. The Buss family trust still holds 17.8 per cent of the team Jerry Buss bought in 1979. Five of his children wanted to sell that share to the new owners. Jeanie Buss, the current governor, went to court to stop them. Under the new arrangement the trust sells, and she buys back in as a minority owner and alternate governor. ESPN reports that the family's lawsuits will be dropped once the NBA approves the sale and it closes.\n\n\"We are pleased to have reached that resolution,\" Jim, Johnny, Janie, Joey and Jesse Buss said in a joint statement. Jim, whom Jeanie fired from the front office in 2017, added a note of his own. \"I wish you and the Lakers every success,\" he told her.\n\nOne dispute passes to the new owners. Spectrum SportsNet, the Lakers' local broadcaster, has said it will not pay a rights fee of roughly $200 million a year, starting with a payment due on Thursday, and its parent company Charter [sued the team last week](https://thearchv.ca/basketball/questions/2026-12-25/charter-spectrum-sportsnet-sues-lakers-tv-deal/). ESPN reports that the row did not change the price. Charter has promised to keep showing games until the regular season ends in April.\n\nThe buyers are getting a good team. The Lakers beat the New Orleans Pelicans 116-111 on Thursday night, with 36 points and 11 assists from Luka Doncic, and are 26-8, second in the Western Conference behind the San Antonio Spurs.\n\nAn NBA subcommittee is now doing its standard checks on the members of the new ownership group, according to ESPN, before the owners vote.\n\nSources: ESPN, Los Angeles Times, Hoops Rumors",
+    status: "verified",
+    publishedAt: "2027-01-01T07:41:51-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2027-01-01-bob-iger-lakers-sale.webp","square":"/photos/sq/basketball-2027-01-01-bob-iger-lakers-sale.webp","alt":"Bob Iger speaking on stage in December 2022","width":960,"height":1200,"licence":{"name":"CC BY 2.0","url":"https://creativecommons.org/licenses/by/2.0","source":"https://commons.wikimedia.org/wiki/File:Bob_Iger_(52547844704).jpg","attribution":"Village Global"}},
+    seoTitle: "Lakers sale: Kushner and Iger sign $12.5 billion agreement",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers","published":"2026-12-31"},{"outlet":"Los Angeles Times","url":"https://www.latimes.com/sports/lakers/story/2026-12-31/kushner-iger-sign-agreement-to-purchase-lakers-for-12-5-billion","published":"2026-12-31"},{"outlet":"Hoops Rumors","url":"https://www.hoopsrumors.com/2026/12/kushner-iger-sign-purchase-agreement-to-buy-lakers.html","published":"2026-12-31"}],
+    tier: "reported",
+  },
+  {
+    date: "2027-01-01",
     slug: "devin-booker-suns-record-11-30-point-games-december-knicks",
     day: "Friday",
     headline: "Devin Booker scores 37 against Knicks for Suns-record 11th 30-point game of December",

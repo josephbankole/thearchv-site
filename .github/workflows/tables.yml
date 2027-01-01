@@ -1,0 +1,156 @@
+name: Update the league tables
+
+# Refreshes scripts/data/daily/tables.json (Premier League, Champions League, Manchester United, NFL)
+# without anyone's computer being on. CLAUDE.md, "The Wire and the daily tables", has the rules.
+on:
+  schedule:
+    - cron: "20 5 * * *"
+      timezone: "America/Toronto"
+    # The catch-up. It stops after its first step when every table is already fresh today.
+    - cron: "40 12 * * *"
+      timezone: "America/Toronto"
+  workflow_dispatch:
+  # A test: everything except the publish. A fork's pull request gets no key, so its football tables fail.
+  pull_request:
+    paths:
+      - .github/workflows/tables.yml
+      - scripts/wire/**
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tables-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+  cancel-in-progress: false
+
+jobs:
+  # The only job that sees the football key. It runs no npm code: fetch-tables and the guard import
+  # nothing but Node itself.
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      needed: ${{ steps.needed.outputs.needed }}
+      publish: ${{ steps.guard.outputs.publish }}
+      healthy: ${{ steps.guard.outputs.healthy }}
+      base: ${{ steps.base.outputs.blob }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout: scripts
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Note which version of the tables this run starts from
+        id: base
+        run: echo "blob=$(git rev-parse HEAD:scripts/data/daily/tables.json)" >> "$GITHUB_OUTPUT"
+      - name: Is any table still to refresh today?
+        id: needed
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+            node scripts/wire/tables-guard.mjs --needed scripts/data/daily/tables.json
+          else
+            echo "needed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Fetch the tables
+        if: steps.needed.outputs.needed == 'true'
+        env:
+          FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
+        run: |
+          if [ -z "$FOOTBALL_DATA_TOKEN" ]; then
+            echo "::error title=Football key missing::Add FOOTBALL_DATA_TOKEN under Settings > Secrets and variables > Actions. Football tables cannot refresh without it."
+          fi
+          code=0
+          node scripts/wire/fetch-tables.mjs --prev scripts/data/daily/tables.json --out "$RUNNER_TEMP/fetched.json" || code=$?
+          # 3 means some tables were held or switched off. F1 and basketball always are, so the guard decides.
+          if [ "$code" != 0 ] && [ "$code" != 3 ]; then exit "$code"; fi
+      - name: Check them against the tables on the site
+        id: guard
+        if: steps.needed.outputs.needed == 'true'
+        run: |
+          mkdir -p "$RUNNER_TEMP/tables"
+          judge=""
+          if [ "$GITHUB_EVENT_NAME" != "schedule" ]; then judge="--as-fetched"; fi
+          node scripts/wire/tables-guard.mjs --prev scripts/data/daily/tables.json \
+            --next "$RUNNER_TEMP/fetched.json" --out "$RUNNER_TEMP/tables/tables.json" $judge
+      - uses: actions/upload-artifact@v7
+        if: steps.guard.outputs.publish == 'true' || (steps.guard.outcome == 'success' && github.event_name != 'schedule')
+        with:
+          name: tables
+          path: ${{ runner.temp }}/tables/tables.json
+          if-no-files-found: error
+          retention-days: 7
+
+  # The whole site built with the new tables, before they reach main. No key and no write access here.
+  # A pull request or a manual run builds even when nothing changed, since the build is part of the test.
+  prove:
+    needs: fetch
+    if: needs.fetch.outputs.needed == 'true' && (needs.fetch.outputs.publish == 'true' || github.event_name != 'schedule')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - uses: actions/cache/restore@v6
+        with:
+          path: node_modules/.cache/share-cards
+          key: share-cards-${{ hashFiles('src/data/*.ts', 'package-lock.json', 'scripts/shared/card-brand.mjs', 'scripts/shared/page-card.mjs') }}
+          restore-keys: share-cards-
+      - uses: actions/download-artifact@v8
+        with:
+          name: tables
+          path: scripts/data/daily
+      - run: npm run build
+
+  # Can write to main, so it runs no npm code and never sees the key.
+  publish:
+    needs: [fetch, prove]
+    if: needs.fetch.outputs.publish == 'true' && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          sparse-checkout: scripts
+      - uses: actions/download-artifact@v8
+        with:
+          name: tables
+          path: ${{ runner.temp }}/tables
+      - name: Commit tables.json to main
+        id: commit
+        env:
+          BASE_BLOB: ${{ needs.fetch.outputs.base }}
+        run: bash scripts/wire/publish-tables.sh "$RUNNER_TEMP/tables/tables.json" "$BASE_BLOB"
+      # A push made with this workflow's own token starts no other workflow. Starting one by hand does.
+      - name: Start the deploy
+        if: steps.commit.outputs.published == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --repo "$GITHUB_REPOSITORY" --ref main
+
+  # Last, so the tables that did refresh are already out. A failed run is what emails the owner.
+  all-refreshed:
+    name: Every table refreshed
+    needs: [fetch, prove, publish]
+    if: always() && needs.fetch.outputs.needed == 'true' && needs.fetch.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          HEALTHY: ${{ needs.fetch.outputs.healthy }}
+        run: |
+          if [ "$HEALTHY" != "true" ]; then
+            echo "::error::At least one table did not refresh. The fetch job's summary names it and says why. The last good copy stays on the site."
+            exit 1
+          fi
+          echo "Every table refreshed."

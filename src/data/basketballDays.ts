@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 
 export const basketballDays: DayEntry[] = [
   {
+    date: "2027-01-01",
+    slug: "devin-booker-suns-record-11-30-point-games-december-knicks",
+    day: "Friday",
+    headline: "Devin Booker scores 37 against Knicks for Suns-record 11th 30-point game of December",
+    dek: "Phoenix won 121-102 and are 18-16. They were 9-2 in December when Booker reached 30 points and 0-4 when he did not.",
+    body: "Devin Booker scored 37 points as the Phoenix Suns beat the New York Knicks 121-102 on Thursday, 31 December 2026. It was his 11th game of 30 or more in December, the most by a Suns player in any calendar month. The old record was 10, which Booker set in January 2020.\n\nHe had nine assists and six rebounds as well, and made 11 of his 12 free throws. He scored Phoenix's first eight points and had 21 by half-time, when Phoenix led 71-52.\n\nBooker finished December with 460 points in 15 games, the most in the NBA. That is an average of 30.7. He twice scored 40, against the Detroit Pistons on 16 December and the Minnesota Timberwolves five days later.\n\nPhoenix leaned on him heavily. They won nine of the 11 games in which he reached 30. In the other four he scored 13, 19, 22 and 26, and they lost every one by at least 10 points.\n\nThursday was easier. Jamaree Bouyea came off the bench to make all six of his shots for a season-high 16 points, and the Suns' reserves scored 55 between them. Dejounte Murray was out ill and Dillon Brooks missed a seventh straight game with a knee injury.\n\nNew York, the defending champions, were without OG Anunoby, who has a sprained left toe. Karl-Anthony Towns had 24 points and 20 rebounds, his 32nd double-double in a row to start the season. Bill Walton holds the league record with 34, from 1976-77. Jalen Brunson also scored 24, on 8-for-23 shooting. The Knicks have lost five of their last seven and are 17-17.\n\nThe night before, Booker had 36 in a 123-117 win over the Philadelphia 76ers and was called for a flagrant foul after knocking VJ Edgecombe out of the air on a dunk attempt. The NBA raised it to a flagrant 2, the more serious grade, on Thursday. X-rays on Edgecombe's back were negative, 76ers coach Nick Nurse said.\n\nThe Suns have won three in a row and eight of their last 10. That has them 10th in the Western Conference, the last of the play-in places. They host the Sacramento Kings, who are 4-28, on Saturday, 2 January at 9 p.m. ET.\n\nSources: ESPN (AP), NBA.com, The Sports Leader",
+    status: "verified",
+    publishedAt: "2027-01-01T07:41:43-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2027-01-01-devin-booker-record.webp","square":"/photos/sq/basketball-2027-01-01-devin-booker-record.webp","alt":"Devin Booker warming up for the United States at the 2024 Olympic Games","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Devin_Booker,_Olympic_Games_2024_(cropped).jpg","attribution":"Clément Bardot"}},
+    seoTitle: "Devin Booker sets Suns record with 11th 30-point game",
+    sources: [{"outlet":"ESPN","url":"https://www.espn.com/nba/recap/_/gameId/401910234","published":"2026-12-31"},{"outlet":"NBA.com","url":"https://www.nba.com/suns/news/12-30-2026-suns-vs-76ers-game-preview","published":"2026-12-30"},{"outlet":"The Sports Leader","url":"https://www.thesportsleader.com/2026/12/31/devin-booker-continues-scoring-hot-streak-as-suns-dump-knicks/","published":"2026-12-31"}],
+    tier: "confirmed",
+  },
+  {
     date: "2026-12-31",
     slug: "rj-barrett-scores-35-as-raptors-beat-wizards-113-100",
     day: "Thursday",

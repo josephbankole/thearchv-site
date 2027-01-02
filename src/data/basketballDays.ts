@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const basketballDays: DayEntry[] = [
   {
+    date: "2027-01-02",
+    slug: "collin-murray-boyles-nine-steals-raptors-record-clippers-130-95",
+    day: "Saturday",
+    headline: "Murray-Boyles ties Raptors record with nine steals in 130-95 rout of Clippers",
+    dek: "Collin Murray-Boyles also scored a career-high 28 as Toronto won three in a row for the first time this season. The Lakers visit on Sunday.",
+    body: "Collin Murray-Boyles had nine steals and a career-high 28 points as the Toronto Raptors beat the Los Angeles Clippers 130-95 at Scotiabank Arena on Friday, 1 January 2027. The steals matched the club record for one game, which Doug Christie set in February 1997.\n\nHe needed 29 minutes. Murray-Boyles made 11 of his 15 shots, both of his threes and all four free throws, and Toronto outscored the Clippers by 30 while he was on the floor. Nobody else in the NBA this season has had 20 points and seven steals in the same game.\n\nEarly in the third quarter he picked off an inbounds pass and finished with a windmill dunk, and the Clippers called time-out. He took the ball off Brook Lopez 23 seconds after that steal.\n\nRJ Barrett scored 25, the fourth game running in which he has reached that number and the longest such streak of his career. He had [35 against the Washington Wizards](https://thearchv.ca/basketball/questions/2026-12-31/rj-barrett-scores-35-as-raptors-beat-wizards-113-100/) on Wednesday. Immanuel Quickley came back from a sprained finger with 19 points and eight assists, and Allen Graves took a career-high 14 rebounds.\n\nToronto led 60-47 at half-time and 88-72 after three quarters, then scored 42 in the fourth.\n\nIt is the first time this season they have won three in a row, at the fifth attempt. They did it without Scottie Barnes, Kawhi Leonard and Jakob Poeltl, who has a bruised rib. Barnes, out since hyperextending his right knee on 16 December, is due another check early next week. Leonard has had knee surgery and is not expected back before the All-Star break.\n\nBrandon Ingram was on the other side this time. He went to the Clippers last summer in the trade that brought Leonard to Toronto, and had eight points in 21 minutes. Keaton Wagler, a rookie, led the visitors with 27 and hit six threes.\n\nThe Clippers are not much of a test at the moment. They are 6-28, have won one of 18 away from home and had played in Cleveland the night before.\n\nToronto are 15-19 and ninth in the Eastern Conference, level with the Indiana Pacers and inside the play-in places. Next up are Luka Doncic and the Los Angeles Lakers, who are 26-8, at Scotiabank Arena on Sunday, 3 January at 7 p.m. ET.\n\nSources: Associated Press (via theScore), ESPN, Raptors Republic, Raptors HQ",
+    status: "verified",
+    publishedAt: "2027-01-02T07:43:02-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2027-01-02-scotiabank-arena-raptors.webp","square":"/photos/sq/basketball-2027-01-02-scotiabank-arena-raptors.webp","alt":"Scotiabank Arena in Toronto, home of the Raptors, seen from CIBC Square Park, March 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Scotiabank_Arena_from_CIBC_Square_Park_-_20260308.jpg","attribution":"Sikander"}},
+    seoTitle: "Collin Murray-Boyles ties Raptors record with nine steals",
+    sources: [{"outlet":"Associated Press (via theScore)","url":"https://www.thescore.com/nba/news/3698730/murray-boyles-has-career-night-raptors-beat-clippers-for-3-rd-straight-win","published":"2027-01-02"},{"outlet":"ESPN","url":"https://www.espn.com/nba/recap/_/gameId/401910237","published":"2027-01-02"},{"outlet":"Raptors Republic","url":"https://raptorsrepublic.com/2027/01/01/collin-murray-boyles-offers-career-highs-dreams-as-raptors-smash-clippers-130-95/","published":"2027-01-01"},{"outlet":"Raptors HQ","url":"https://www.raptorshq.com/raptors-scores-results/53974/collin-murray-boyles-dunks-the-raptors-into-a-happy-new-year-win","published":"2027-01-02"}],
+    tier: "confirmed",
+    expires: "2027-01-04",
+  },
+  {
     date: "2027-01-01",
     slug: "anthony-davis-trade-official-warriors-retire-draymond-green-23",
     day: "Friday",

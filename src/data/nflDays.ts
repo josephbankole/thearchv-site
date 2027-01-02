@@ -9,6 +9,21 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2027-01-02",
+    slug: "jack-campbell-neck-injury-update-full-movement-lions",
+    day: "Saturday",
+    headline: "Lions linebacker Jack Campbell says he has full movement two months after neck injury",
+    dek: "The Detroit Lions linebacker was taken off on a board against Minnesota on 1 November. He says he is now working on getting his strength back.",
+    body: "Detroit Lions linebacker Jack Campbell said on Friday, 1 January 2027, that he has \"full movement and mobility in all extremities\", two months after a neck injury put him in hospital.\n\nHe gave the update on Instagram. Campbell, 26, wrote that he was doing \"great\" and was now rebuilding his strength. He thanked people for their prayers and support. He gave no date for playing again.\n\nCampbell was hurt in the fourth quarter of the Lions' win over the Minnesota Vikings on 1 November, when he tackled tight end T.J. Hockenson. The Associated Press reported that he lay face down and motionless for about 10 minutes. Medical staff strapped him to a board and he was taken from the field on a cart to hospital, where he spent several days.\n\nHis last public word had come on 4 November, in a statement through the team. He said then that he had full movement in his lower body and was still making progress with his upper body. In it he thanked the medical staff who treated him on the field and at Henry Ford Hospital.\n\nThe Lions put him on injured reserve on 7 November.\n\nDetroit drafted Campbell out of Iowa with the 18th pick in 2023. He was a first-team All-Pro in 2025, and last May he signed a four-year contract extension that runs through the 2030 season.\n\nThe Lions have won seven of their eight games since he was injured. They brought in [Bobby Wagner](https://thearchv.ca/nfl/questions/2026-12-12/bobby-wagner-lions-active-roster-titans-debut/), a 10-time Pro Bowl linebacker, in December.\n\nDetroit (12-3) play at the Chicago Bears (12-3) [for the NFC North title](https://thearchv.ca/nfl/questions/2026-12-31/lions-bears-start-time-channel-nfc-north-title/) on Sunday at 4:25 p.m. ET.\n\nSources: NFL.com, ESPN, CBS Sports, DetroitLions.com",
+    status: "verified",
+    publishedAt: "2027-01-02T07:56:10-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2027-01-02-lions-defence-ford-field.webp","square":"/photos/sq/nfl-2027-01-02-lions-defence-ford-field.webp","alt":"The Detroit Lions defence lined up against the New York Jets at Ford Field, photographed September 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:New_York_Jets_vs._Detroit_Lions_2026_09_(New_York_on_offense).jpg","attribution":"Michael Barera"}},
+    seoTitle: "Jack Campbell injury update: full movement, Lions LB says",
+    sources: [{"outlet":"NFL.com","url":"https://www.nfl.com/news/lions-lb-jack-campbell-says-in-instagram-post-that-he-has-full-movement-in-all-extremities","published":"2027-01-01"},{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50940981/lions-jack-campbell-gives-positive-update-health","published":"2027-01-02"},{"outlet":"CBS Sports","url":"https://www.cbssports.com/nfl/news/lions-jack-campbell-neck-injury-update-full-mobility/","published":"2027-01-01"},{"outlet":"DetroitLions.com","url":"https://www.detroitlions.com/news/statement-from-jack-campbell","published":"2026-11-04"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2027-01-02",
     slug: "myles-garrett-knee-ruled-out-rams-buccaneers-week-17",
     day: "Saturday",
     headline: "Myles Garrett ruled out as Rams try to stay in playoff race at Buccaneers",

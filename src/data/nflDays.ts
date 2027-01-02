@@ -8,6 +8,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const nflDays: DayEntry[] = [
   {
+    date: "2027-01-02",
+    slug: "giants-claim-carson-wentz-waivers-jj-mccarthy-injured-reserve",
+    day: "Saturday",
+    headline: "Giants claim Carson Wentz off waivers and put J.J. McCarthy on injured reserve",
+    dek: "Carson Wentz joins the New York Giants as cover for Jameis Winston. J.J. McCarthy's broken thumb now keeps him out until late January at the earliest.",
+    body: "The New York Giants claimed quarterback Carson Wentz off waivers on Friday, 1 January 2027, a day after the Minnesota Vikings let him go. J.J. McCarthy went on injured reserve to make room.\n\nJameis Winston still starts at the Dallas Cowboys on Sunday. ESPN reported that Jake Haener will be his backup for that game, with Wentz, 34, there as insurance behind them.\n\nInjured reserve costs McCarthy at least four games, and playoff games count. The Giants have two left in the regular season, so the NFC Championship Game is the first he could play in, if they get that far. Earlier in the week head coach John Harbaugh had put his absence at [a couple of weeks, maybe a few](https://thearchv.ca/nfl/questions/2026-12-30/jj-mccarthy-broken-thumb-jameis-winston-start-giants-cowboys/). McCarthy broke the thumb on his throwing hand in Monday's defeat by the Detroit Lions.\n\nWentz was not the first call. The Giants looked into signing Aaron Rodgers, which did not work out, and Daniel Jones turned down an offer to leave the Atlanta Falcons' practice squad, according to ESPN.\n\nWentz does know the man calling the offence. He was Patrick Mahomes' backup for the Kansas City Chiefs in 2024, when Matt Nagy, now the Giants' offensive coordinator, had the same job there.\n\nHe played four games for Minnesota this season, two of them as a starter, and completed 34 of 69 passes for 386 yards, three touchdowns and two interceptions. In the last of them, against the Buffalo Bills in Week 10, he was 8 of 25 for 81 yards with two interceptions. The Vikings then traded for Kirk Cousins. ESPN said they had hoped to bring Wentz back on their practice squad this week.\n\nOver 11 seasons he has started 101 regular-season games and thrown 162 touchdown passes. The Giants are the seventh team he has joined.\n\nIf he plays, he will be the fourth quarterback to take a snap for the Giants this season. Jaxson Dart, the Week 1 starter, has been out since he hurt his knee in Week 2, and Harbaugh said this week that he was \"not close\" to returning.\n\nNew York are 8-6-1 and [can win the NFC East this weekend](https://thearchv.ca/nfl/questions/2026-12-29/nfl-week-17-playoff-clinching-scenarios-2026/). Beating Dallas would do it if the Washington Commanders lose or tie at the Jacksonville Jaguars today, Saturday, in a game that starts at 4:30 p.m. ET on NBC. The Giants kick off at 1 p.m. ET on Sunday, on Fox.\n\nThey finish the regular season at home to the Philadelphia Eagles, the team that drafted Wentz second overall in 2016.\n\nSources: Giants.com, NFL.com, ESPN",
+    status: "verified",
+    publishedAt: "2027-01-02T07:55:59-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2027-01-02-jj-mccarthy-giants.webp","square":"/photos/sq/nfl-2027-01-02-jj-mccarthy-giants.webp","alt":"New York Giants quarterback J.J. McCarthy throwing a pass against the Washington Commanders, photographed October 2026","width":960,"height":1200,"licence":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0","source":"https://commons.wikimedia.org/wiki/File:Washington_Commanders_vs._New_York_Giants_(55686493478).jpg","attribution":"All-Pro Reels"}},
+    seoTitle: "Giants claim Carson Wentz, J.J. McCarthy to injured reserve",
+    sources: [{"outlet":"Giants.com","url":"https://www.giants.com/news/giants-claim-veteran-quarterback-carson-wentz-waivers-minnesota-vikings-jj-mccarthy-injured-reserve","published":"2027-01-01"},{"outlet":"NFL.com","url":"https://www.nfl.com/news/qb-needy-giants-claim-carson-wentz-off-waivers-from-vikings","published":"2027-01-01"},{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings","published":"2027-01-01"}],
+    tier: "confirmed",
+    expires: "2027-01-04",
+  },
+  {
     date: "2027-01-01",
     slug: "falcons-release-james-pearce-jr-zadarius-smith-fights",
     day: "Friday",

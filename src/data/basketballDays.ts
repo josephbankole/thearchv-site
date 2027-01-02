@@ -10,6 +10,21 @@ import type { DayEntry } from './worldCupDays';
 export const basketballDays: DayEntry[] = [
   {
     date: "2027-01-02",
+    slug: "lebron-james-42-oldest-triple-double-76ers-beat-bucks-113-101",
+    day: "Saturday",
+    headline: "LeBron James, 42, breaks his own record as oldest player with a triple-double",
+    dek: "He had 17 points, 11 rebounds and 11 assists as the Philadelphia 76ers won 113-101 in Milwaukee, the Bucks' 13th straight defeat.",
+    body: "LeBron James had 17 points, 11 rebounds and 11 assists for the Philadelphia 76ers in a 113-101 win over the Milwaukee Bucks on Friday, 1 January 2027. He turned 42 on Wednesday, and nobody that old has had a triple-double in the NBA before.\n\nThe record he broke was three days old and belonged to him. On Tuesday, his last game at 41, he [needed only 23 minutes](https://thearchv.ca/basketball/questions/2026-12-30/lebron-james-fastest-triple-double-76ers-beat-kings-128-85/) for 16 points, 11 assists and 10 rebounds against the Sacramento Kings. He spent his birthday resting his back while the 76ers lost 123-117 to the Phoenix Suns.\n\nFriday took longer. James played 37 minutes, made six of his 16 shots and turned the ball over five times. He had two assists at half-time and nine after it.\n\nJaylen Brown turned seven of those 11 passes into baskets and led Philadelphia with 30 points. \"My guys have to make the shots,\" James said. Tyrese Maxey scored 28 and Joel Embiid 26.\n\nIt was the 128th triple-double of James's career, fifth on the all-time list behind Russell Westbrook, Nikola Jokic, Oscar Robertson and Magic Johnson. Eight of them have come since he turned 40, and his teams have won all eight, according to ESPN. Karl Malone is the only other player to have had one in his forties.\n\nIt was close until late. Milwaukee were 104-101 down with about two minutes left and missed three three-pointers that would have tied the game. Maxey was then fouled while scoring, made the free throw, and the 76ers took the last nine points. Milwaukee were one for 14 from three in the fourth quarter.\n\nTyler Herro scored 35 for Milwaukee, who are 5-31. It is their second 13-game losing run of the season. The only longer one in the club's history is 15, in March 1996.\n\nJames was also playing against someone he used to coach. Brayden Burries, a Bucks rookie, came through his youth programme. \"It's pretty cool, man,\" James said. Burries had nine rebounds and eight points.\n\nPhiladelphia finished their road trip 4-1. They are 23-12, second in the Eastern Conference and three and a half games behind the Boston Celtics, and are at home to the Atlanta Hawks on Monday, 4 January.\n\nSources: NBA.com (AP), ESPN",
+    status: "verified",
+    publishedAt: "2027-01-02T07:43:05-05:00",
+    index: "index",
+    photo: {"src":"/photos/basketball-2027-01-02-lebron-james-triple-double.webp","square":"/photos/sq/basketball-2027-01-02-lebron-james-triple-double.webp","alt":"LeBron James in a Los Angeles Lakers uniform at Cleveland, January 2026","width":960,"height":1200,"licence":{"name":"CC BY 4.0","url":"https://creativecommons.org/licenses/by/4.0","source":"https://commons.wikimedia.org/wiki/File:LeBron_James_(55095816551)_(cropped).jpg","attribution":"Erik Drost"}},
+    seoTitle: "LeBron James, 42, is oldest player with a triple-double",
+    sources: [{"outlet":"NBA.com","url":"https://www.nba.com/news/lebron-james-nabs-another-triple-double-in-1st-game-since-42nd-birthday","published":"2027-01-02"},{"outlet":"ESPN","url":"https://www.espn.com/nba/story/_/id/50942817/76ers-lebron-james-breaks-own-mark-oldest-triple-double","published":"2027-01-02"}],
+    tier: "confirmed",
+  },
+  {
+    date: "2027-01-02",
     slug: "collin-murray-boyles-nine-steals-raptors-record-clippers-130-95",
     day: "Saturday",
     headline: "Murray-Boyles ties Raptors record with nine steals in 130-95 rout of Clippers",

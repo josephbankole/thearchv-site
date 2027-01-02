@@ -8,6 +8,22 @@ import type { DayEntry } from './worldCupDays';
 
 export const baseballDays: DayEntry[] = [
   {
+    date: "2027-01-02",
+    slug: "mark-teixeira-congress-mlb-lockout-manfred-meyer-meeting",
+    day: "Saturday",
+    headline: "Mark Teixeira heads to Congress with offer to host Manfred and union chief over lockout",
+    dek: "The former Yankees first baseman takes his House seat on 3 January. He wants MLB and the union to talk in Washington, with Congress staying out.",
+    body: "Mark Teixeira, who won the World Series with the New York Yankees in 2009, is due to take his seat in the United States House of Representatives on Sunday 3 January. He has offered to bring the two sides of the Major League Baseball lockout to Washington once he is there.\n\nTeixeira told ESPN's Jeff Passan on Monday that he would invite commissioner Rob Manfred and Bruce Meyer, the interim head of the players' union, to a small meeting with a few hand-picked representatives, Front Office Sports reported. It gave no date for the meeting.\n\nHe does not want Congress itself to step in. \"I don't believe that Congress should be getting involved in labor negotiations,\" he said. According to The Hill, he told Passan he was not taking the players' side or the owners', and that he was speaking as a fan and as a congressman whose constituents' jobs depend on a season.\n\nTeixeira also set a condition. He said talks would go nowhere until an outside accountant has checked the owners' claim that players as a group would earn more under a salary cap. He named PricewaterhouseCoopers and Ernst & Young as firms that could do it.\n\nManfred has already given Congress one set of claims. In [a 25-page letter on 23 December](https://thearchv.ca/baseball/questions/2026-12-25/rob-manfred-letter-congress-mlb-lost-money-seven-seasons/) he said MLB had lost money for seven straight seasons, without putting a dollar figure on the losses.\n\nOn free agency, Teixeira is closer to the players. They need six years of major league service to reach the open market, which he called far too long. By his own sums, based on wins above replacement, he was worth $203 million over his first six seasons. He put the next eight at $125 million, and said he was paid $180 million for them.\n\nHe expects Senator Dick Durbin's bill to end baseball's antitrust exemption to fail. Abdul El-Sayed, the Michigan Democrat elected to the Senate in November, told the same show he would remove the exemption, The Hill reported.\n\nTeixeira, a Republican, won Texas's 21st Congressional District in November, beating Democrat Kristin Hook for the seat Chip Roy gave up. He played 14 seasons for the Texas Rangers, Atlanta Braves, Los Angeles Angels and Yankees.\n\nThe lockout began on 2 December. MLB and the union [last met on 17 December](https://thearchv.ca/baseball/questions/2026-12-18/mlb-lockout-final-2026-talks-no-deal/) and broke up without a date for the next session, though talks are expected to resume this month. Opening day is scheduled for 24 March.\n\nSources: Front Office Sports, The Hill, ABC7 New York (with The Associated Press), ESPN",
+    status: "verified",
+    publishedAt: "2027-01-02T07:11:34-05:00",
+    index: "index",
+    photo: {"src":"/photos/baseball-2027-01-02-mark-teixeira-congress.webp","square":"/photos/sq/baseball-2027-01-02-mark-teixeira-congress.webp","alt":"Mark Teixeira with Congresswoman Sarah Elfreth, photo dated 23 November 2026","width":960,"height":1200,"licence":{"name":"Public domain","source":"https://commons.wikimedia.org/wiki/File:Sarah_Elfreth_with_Mark_Teixeira.jpg","attribution":"Congresswoman Sarah Elfreth","url":"https://creativecommons.org/publicdomain/mark/1.0/"}},
+    seoTitle: "Mark Teixeira offers to host MLB lockout talks in Washington",
+    sources: [{"outlet":"Front Office Sports","url":"https://frontofficesports.com/article/mark-teixeira-congress-mlb-lockout/","published":"2026-12-29"},{"outlet":"The Hill","url":"https://thehill.com/policy/sports-gaming/6310864-rep-elect-mark-teixeira-mlb-lockout/","published":"2026-12-31"},{"outlet":"ABC7 New York","url":"https://abc7ny.com/post/former-mlb-star-mark-teixeira-wins-us-house-seat-texas/20014245/","published":"2026-11-04"},{"outlet":"ESPN","url":"https://www.espn.com/mlb/story/_/id/50811250/mlb-mlbpa-hold-final-cba-talks-year-no-movement","published":"2026-12-17"}],
+    tier: "reported",
+    expires: "2027-01-04",
+  },
+  {
     date: "2027-01-01",
     slug: "mlb-lockout-february-1-285000-bonus-union-lawsuit-reply",
     day: "Friday",

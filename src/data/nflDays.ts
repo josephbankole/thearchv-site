@@ -9,6 +9,22 @@ import type { DayEntry } from './worldCupDays';
 export const nflDays: DayEntry[] = [
   {
     date: "2027-01-02",
+    slug: "myles-garrett-knee-ruled-out-rams-buccaneers-week-17",
+    day: "Saturday",
+    headline: "Myles Garrett ruled out as Rams try to stay in playoff race at Buccaneers",
+    dek: "The Los Angeles Rams pass rusher has a swollen knee and misses Sunday's game in Tampa. A defeat there would end their playoff hopes.",
+    body: "Myles Garrett will miss the Los Angeles Rams' game at the Tampa Bay Buccaneers on Sunday, 3 January 2027, because of a knee injury. Head coach Sean McVay ruled the pass rusher out on Friday, and the team's final injury report confirmed it.\n\nGarrett's knee swelled up after the Christmas night defeat by the Seattle Seahawks, and he did not practise all week. McVay said that after speaking to Reggie Scott, the Rams' head of sports medicine, Garrett \"just wasn't able to make it this week\".\n\nHe could not say whether Garrett will be back for the last game of the regular season, at home to Seattle, ESPN reported.\n\nThe 2025 sack leader arrived in a trade with the Cleveland Browns last summer and has played eight of the Rams' 15 games. He had arthroscopic knee surgery in September and missed seven in a row, then [strained a hamstring](https://thearchv.ca/nfl/questions/2026-12-06/myles-garrett-hamstring-strain-week-to-week-rams/) in December. He has five sacks. Nine games is now the most he can finish with, and NBC Sports says that would be the fewest of his career.\n\nGarrett was still picked for the Pro Bowl this week, for the eighth time. The Rams are 31st in the league with 27 sacks, according to the Associated Press.\n\nReceiver Davante Adams (hamstring) and linebacker Omar Speights (knee) are out as well. Adams misses a 10th straight game. Puka Nacua has been out for the season since knee surgery in November, so Matthew Stafford is missing both of them.\n\nAaron Donald, who came out of retirement to play this season, is available. So is Stafford, who was on the report with a right elbow problem but practised fully every day.\n\nTampa Bay (6-9) have ruled out running back Bucky Irving, centre Graham Barton and cornerback Jacob Parrish.\n\nThe Rams are 8-7 and only the last NFC wild-card place is within reach. To be alive next week they have to win, and they need the Seahawks to win at the Carolina Panthers and the Minnesota Vikings to lose at the New York Jets. All three games start at 1 p.m. ET on Sunday. The Rams are on Fox.\n\nIf all three go their way, they still have to beat Seattle in Week 18 and have the Vikings lose to the Chicago Bears.\n\nSources: TheRams.com, ESPN, Associated Press via Sportsnet, NBC Sports",
+    status: "verified",
+    publishedAt: "2027-01-02T07:56:01-05:00",
+    index: "index",
+    photo: {"src":"/photos/nfl-2026-12-06-myles-garrett-hamstring.webp","square":"/photos/sq/nfl-2026-12-06-myles-garrett-hamstring.webp","alt":"Myles Garrett smiling at Los Angeles Rams training camp, photographed August 2026","width":960,"height":1200,"licence":{"name":"CC0","url":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Myles_Garrett_2026.jpg"}},
+    seoTitle: "Myles Garrett (knee) ruled out for Rams at Buccaneers",
+    sources: [{"outlet":"TheRams.com","url":"https://www.therams.com/news/rams-injury-report-week-17-2026-at-bucs-myles-garrett-omar-speights-and-davante-adams-ruled-out","published":"2027-01-01"},{"outlet":"ESPN","url":"https://www.espn.com/nfl/story/_/id/50939693/rams-star-myles-garrett-knee-not-play-sunday-vs-bucs","published":"2027-01-01"},{"outlet":"Associated Press via Sportsnet","url":"https://www.sportsnet.ca/nfl/article/rams-myles-garrett-out-against-buccaneers-with-knee-injury/","published":"2027-01-01"},{"outlet":"NBC Sports","url":"https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-ruled-out-for-week-17-vs-buccaneers","published":"2027-01-01"}],
+    tier: "confirmed",
+    expires: "2027-01-04",
+  },
+  {
+    date: "2027-01-02",
     slug: "giants-claim-carson-wentz-waivers-jj-mccarthy-injured-reserve",
     day: "Saturday",
     headline: "Giants claim Carson Wentz off waivers and put J.J. McCarthy on injured reserve",
